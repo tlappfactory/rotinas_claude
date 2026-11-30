@@ -1,0 +1,124 @@
+{
+ "data": "2026-11-30",
+ "timestamp": "30/11/2026, 11h45 (Brasília)",
+ "aviso": {
+  "destaque": true,
+  "texto": "DOU de 30/11 não disponível; usada edição de 25/11."
+ },
+ "alto": [],
+ "medio": [
+  {
+   "titulo": "TCU — Primeira Câmara (sessão de 24/11/2026): acórdãos 6025, 6051, 6053, 6060, 6070, 6075, 6076, 6077, 6078 e 6081/2026 sobre \"quintos/décimos\", opção de FC e anuênios em proventos e pensão",
+   "ementa": "Série de acórdãos de apreciação de atos de aposentadoria e pensão. Pelas ementas: negativa de registro por pagamento cumulativo de \"quintos\" e \"opção\", incorporação de quintos posterior à Lei 9.624/1998 e aplicação da modulação do RE 638.115 do STF; em alguns casos, parcelas amparadas por decisão judicial transitada em julgado. [carece de leitura humana do texto integral]",
+   "unidades": [
+    "SESES",
+    "SELEP",
+    "DIPROF"
+   ],
+   "acao": "Conferir se há casos análogos nos proventos/pensões do TRT-17 e ajustar pareceres.",
+   "fonte_url": "https://contas.tcu.gov.br/pesquisaJurisprudencia/#/detalhamento/11/*/KEY:%22ACORDAO-COMPLETO-2774964%22/DTRELEVANCIA%2520desc%252C%2520NUMACORDAOINT%2520desc/false/1/false",
+   "fonte_titulo": "Acórdãos do TCU — Primeira Câmara, 24/11/2026 (ex.: Acórdão 6081/2026)"
+  },
+  {
+   "titulo": "TCU — Acórdãos 6063 e 6064/2026 (Primeira Câmara, 24/11/2026): aposentadoria de servidor não optante pelo regime complementar",
+   "ementa": "Pelas ementas: pedidos de reexame sobre aposentadoria de servidor ingressado antes de 31/12/2003, com discussão de integralidade e paridade versus cálculo pela média; negativa de provimento. [carece de leitura humana do texto integral]",
+   "unidades": [
+    "SESES"
+   ],
+   "acao": "Ciência; conferir critério de cálculo de proventos nos processos em análise.",
+   "fonte_url": "https://contas.tcu.gov.br/pesquisaJurisprudencia/#/detalhamento/11/*/KEY:%22ACORDAO-COMPLETO-2785274%22/DTRELEVANCIA%2520desc%252C%2520NUMACORDAOINT%2520desc/false/1/false",
+   "fonte_titulo": "Acórdão 6064/2026 — TCU"
+  },
+  {
+   "titulo": "Portarias PRESI/DIGER/SGP/CODOP/SELIR nº 671, 672, 673, 674, 675, 676, 677, 678 e 680/2026 — remoções, dispensas e designações de funções comissionadas (efeitos a partir de 30/11/2026)",
+   "ementa": "Atos da Presidência do TRT-17 de remoção e lotação de servidores entre varas de Vitória e Cachoeiro de Itapemirim, com dispensa/designação de FC-04 (Assistente de Gabinete) e FC-05 (Assistente de Juiz). A Portaria 680/2026 lota na SGP um Analista Judiciário removido do 4º VT de Vitória.",
+   "unidades": [
+    "SELIR",
+    "SELEP",
+    "DIPROF"
+   ],
+   "acao": "Atualizar lotações e funções nos sistemas e na folha a partir de 30/11.",
+   "fonte_url": "https://diario.jt.jus.br/",
+   "fonte_titulo": "DEJT Caderno Administrativo TRT-17, publicação 30/11/2026",
+   "linhas": [
+    "Port. 671/2026 — remoção e designação FC-04 (Assistente de Gabinete) na 10ª VT de Vitória",
+    "Port. 672/2026 — remoção para a 10ª VT de Vitória",
+    "Port. 673/2026 — remoção e designação FC-05 (Assistente de Juiz) na 10ª VT de Vitória",
+    "Port. 674/2026 — remoção da 1ª VT de Cachoeiro de Itapemirim para a 10ª VT de Vitória",
+    "Port. 675/2026 — remoção e designação FC-04 na 13ª VT de Vitória",
+    "Port. 676/2026 — remoção para a 13ª VT de Vitória",
+    "Port. 677/2026 — dispensa de FC-05 da 8ª VT e designação de FC-05 na 13ª VT de Vitória",
+    "Port. 678/2026 — remoção para a 13ª VT de Vitória",
+    "Port. 680/2026 — remoção do 4º VT de Vitória com lotação na SGP"
+   ]
+  }
+ ],
+ "informativo": [
+  {
+   "titulo": "Portaria PRESI/DIGER/SGP/CODOP/SELIR nº 679/2026 — lotação na Seção de Defesa Cibernética (SEDEC)",
+   "ementa": "Lotação de Técnico Judiciário (Apoio Especializado, TI) na SEDEC a partir de 25/11/2026.",
+   "unidades": [
+    "SELIR",
+    "SEINFO"
+   ],
+   "fonte_url": "https://diario.jt.jus.br/",
+   "fonte_titulo": "DEJT Caderno Administrativo TRT-17, 30/11/2026"
+  },
+  {
+   "titulo": "Portaria PRESI/DIGER/ASSTEC/DIGEN nº 3/2026 — Grupo de Trabalho do Inventário Físico de Bens de Consumo",
+   "ementa": "Designa representantes do GT do inventário de material de consumo 2026/2027. Matéria administrativa de outra unidade do Tribunal.",
+   "unidades": [
+    "SGP-direção — ciência"
+   ],
+   "fonte_url": "https://diario.jt.jus.br/",
+   "fonte_titulo": "DEJT Caderno Administrativo TRT-17, 30/11/2026"
+  },
+  {
+   "titulo": "Portarias da Presidência do TRT-17 de 24/11/2026 (nº 660 e seguintes) — dispensas e designações de FC em varas de Vitória",
+   "ementa": "Atos de pessoal do TRT-17 publicados no DOU Seção 2, p. 61, com efeitos a partir de 30/11/2026.",
+   "unidades": [
+    "SELEP",
+    "SELIR"
+   ],
+   "fonte_url": "https://www.in.gov.br/leiturajornal?data=25-11-2026&secao=do2",
+   "fonte_titulo": "DOU Seção 2, p. 61 (25/11/2026)"
+  },
+  {
+   "titulo": "Resolução CJF nº 1.005/2026 — altera o Manual de Cálculos da Justiça Federal",
+   "ementa": "Altera o Manual de Orientação de Procedimentos para os Cálculos na Justiça Federal; texto do Manual não consta da publicação. [carece de leitura humana do texto integral]",
+   "unidades": [
+    "DIPROF",
+    "SGP-direção — ciência"
+   ],
+   "fonte_url": "https://www.in.gov.br/leiturajornal?data=25-11-2026&secao=do1",
+   "fonte_titulo": "DOU Seção 1, p. 237 (25/11/2026)"
+  },
+  {
+   "titulo": "CSJT — Ato CSJT.GP.SG nº 158, de 26/11/2026",
+   "ementa": "Ato publicado no Caderno Administrativo do CSJT; não casou com o filtro temático da SGP. [verificar conteúdo na fonte]",
+   "unidades": [
+    "SGP-direção — ciência"
+   ],
+   "fonte_url": "https://diario.jt.jus.br/",
+   "fonte_titulo": "DEJT Caderno Administrativo CSJT, 30/11/2026"
+  }
+ ],
+ "monitoramento": [
+  {
+   "titulo": "DJe do CNJ nº 284/2026 — trechos sobre gratificação, condição especial de trabalho e atos de comissão com representante da Secretaria de Gestão de Pessoas",
+   "status": "Publicado em 30/11/2026",
+   "reflexo": "Possível reflexo em gratificações, teletrabalho e jornada; trechos brutos. [carece de leitura humana do texto integral]",
+   "fonte_url": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ284_2026-ASSINADO.PDF&statusDoDiario=ASSINADO",
+   "fonte_titulo": "DJe CNJ nº 284/2026"
+  },
+  {
+   "titulo": "STJ — Tema repetitivo 1489: GDM-PST para médicos com jornada de 40h (duas jornadas de 20h)",
+   "status": "Relevância reconhecida (24/11/2026)",
+   "reflexo": "Remuneração de servidores; sem aplicação direta identificada ao TRT-17. [carece de leitura humana do texto integral]",
+   "fonte_url": "https://processo.stj.jus.br/repetitivos/temas_repetitivos/pesquisa.jsp?novaConsulta=true&tipo_pesquisa=T&num_tema=1489",
+   "fonte_titulo": "STJ — Tema 1489"
+  }
+ ],
+ "fontes_ok": "DEJT Caderno Administrativo TRT-17 (11 atos, todos triados), CSJT (1 ato, nenhum pertinente) e TST (7 atos, 2 selecionados, sem pertinência à SGP: precatórios do TRT-16); acórdãos do TCU das sessões de 17/11 a 25/11/2026 (82 selecionados); DJe do CNJ nº 284/2026; STF e STJ.",
+ "fontes_sem_retorno": "DOU de 26, 27 e 30/11/2026: edições não consultadas pela rotina automatizada — conferência manual em in.gov.br (usada a edição de 25/11/2026, com 118 atos selecionados e 58 atos individuais de pessoal de outros órgãos descartados). Comunicações do CSJT no DJEN: não consultadas — conferência manual em comunica.pje.jus.br. STF: sem novidades pertinentes na janela."
+}
