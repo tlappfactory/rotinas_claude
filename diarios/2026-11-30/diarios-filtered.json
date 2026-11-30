@@ -1,0 +1,154 @@
+{
+  "run_utc": "2026-11-30T14:44:23Z",
+  "lookback_days": 4,
+  "desde": "2026-11-26",
+  "ate": "2026-11-30",
+  "fontes": {
+    "djen_csjt": {
+      "status": "error",
+      "endpoint": "https://comunicaapi.pje.jus.br/api/v1/comunicacao",
+      "itens_vistos": 0,
+      "fora_da_janela": 0,
+      "selecionados": 0,
+      "probe": [
+        {
+          "url": "https://comunicaapi.pje.jus.br/api/v1/comunicacao?siglaTribunal=CSJT&dataDisponibilizacaoInicio=2026-11-26&dataDisponibilizacaoFim=2026-11-30&pagina=1&itensPorPagina=100",
+          "http": 403,
+          "content_type": "text/html",
+          "bytes": 986,
+          "inicio": "<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.01 Transitional//EN\" \"http://www.w3.org/TR/html4/loose.dtd\"> <HTML><HEAD><META HTTP-EQUIV=\"Content-Type\" CONTENT=\"text/html; charset=iso-8859-1\"> <TITLE>ERROR"
+        }
+      ]
+    },
+    "dje_cnj": {
+      "status": "ok",
+      "endpoint": "https://www.cnj.jus.br/dje/djeletronico?visaoId=tjdf.djeletronico.comum.internet.apresentacao.VisaoDiarioEletronicoInternetPorData",
+      "itens_vistos": 8,
+      "fora_da_janela": 0,
+      "selecionados": 5,
+      "probe": [
+        {
+          "url": "https://www.cnj.jus.br/dje/djeletronico?visaoId=tjdf.djeletronico.comum.internet.apresentacao.VisaoDiarioEletronicoInternetPorData",
+          "http": 200,
+          "content_type": "text/html;charset=ISO-8859-1",
+          "bytes": 13088,
+          "inicio": "                   <!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Transitional//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd\">   <html lang=\"pt\"> <head> \t<title>CNJ - Conselho Nacional d"
+        },
+        {
+          "edicao": {
+            "ano": "2026",
+            "numero": "284",
+            "data": "2026-11-30",
+            "pdf": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ284_2026-ASSINADO.PDF&statusDoDiario=ASSINADO"
+          }
+        },
+        {
+          "pdf_http": 200,
+          "bytes": 489160
+        },
+        {
+          "chars_texto": 108101,
+          "blocos_tematicos": 8
+        }
+      ],
+      "edicao": "284/2026",
+      "data_edicao": "2026-11-30"
+    }
+  },
+  "articles": [
+    {
+      "origem": "dje_cnj",
+      "fonte": "DJE_CNJ",
+      "id": "DJ284_2026#1",
+      "data": "2026-11-30",
+      "tipo": "Diário da Justiça Eletrônico do CNJ",
+      "classe": "",
+      "orgao": "CNJ",
+      "numero_processo": "",
+      "titulo": "DJe CNJ nº 284/2026",
+      "resumo": "“Art. 2º .................................................................................. ............................................................................................... X – Solange Borges Cavalcante, representante dos trabalhadores terceirizados, lotada na SEPOL; XI – Lorrane Tavares de Oliveira Silva, estagiária lotada na Secretaria de Gestão de Pessoas; ........................................................................................” (NR)",
+      "texto_truncated": false,
+      "url": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ284_2026-ASSINADO.PDF&statusDoDiario=ASSINADO",
+      "temas": [
+        "tema_servidor_remuneracao"
+      ],
+      "aviso": "tese não extraída: carece de leitura humana do texto integral"
+    },
+    {
+      "origem": "dje_cnj",
+      "fonte": "DJE_CNJ",
+      "id": "DJ284_2026#3",
+      "data": "2026-11-30",
+      "tipo": "Diário da Justiça Eletrônico do CNJ",
+      "classe": "",
+      "orgao": "CNJ",
+      "numero_processo": "",
+      "titulo": "DJe CNJ nº 284/2026",
+      "resumo": "se a condição especial de trabalho reconhecida nos termos da Resolução CNJ n. 343/2020 assegura, independentemente do exercício cumulativo efetivo, o direito à manutenção da gratificação; e (iii) verificar a legalidade da decisão administrativa que indeferiu a inclusão do magistrado no Programa AJUDE 4.0, com preservação simultânea do auxílio de julgamento de 20% dos processos previsto em acordo homologado pelo CNJ. III. RAZÕES DE DECIDIR 4. O pagamento administrativo superveniente das parcelas remuneratórias reclamadas acarreta perda parcial do objeto quanto à pretensão de recebimento dos valores comprovadamente satisfeitos, sem prejudicar o exame do pedido de manutenção futura da gratificação. 5. As condições especiais de trabalho asseguradas pela Resolução CNJ n. 343/2020 constituem medidas de proteção e inclusão funcional, cuja concessão não pode servir de fundamento para discriminação ou restrição indevida de direitos. 6. A percepção da GECJAO pressupõe o preenchimento dos requisitos normativos próprios, não decorrendo automaticamente do reconhecimento de condição especial de trabalho ou da percepção anterior da parcela. 7. O acordo homologado pelo Plenário do CNJ permanece obrigatório para as partes, mas não constitui, por si só, título para percepção de gratificação desvinculada de seu fato gerador. 8. A participação em programa de exercício cumulativo de jurisdição deve observar critérios objetivos, as necessidades do serviço e a compatibilidade das atribuições extrao",
+      "texto_truncated": true,
+      "url": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ284_2026-ASSINADO.PDF&statusDoDiario=ASSINADO",
+      "temas": [
+        "teletrabalho_jornada",
+        "tema_servidor_remuneracao"
+      ],
+      "aviso": "tese não extraída: carece de leitura humana do texto integral"
+    },
+    {
+      "origem": "dje_cnj",
+      "fonte": "DJE_CNJ",
+      "id": "DJ284_2026#4",
+      "data": "2026-11-30",
+      "tipo": "Diário da Justiça Eletrônico do CNJ",
+      "classe": "",
+      "orgao": "CNJ",
+      "numero_processo": "",
+      "titulo": "DJe CNJ nº 284/2026",
+      "resumo": "percepção permanente da gratificação, uma vez que o pagamento decorreu, segundo o Tribunal, de ajustes operacionais e orientações transitórias expedidas pelo Conselho Superior da Justiça do Trabalho (CSJT). Desse modo, reconheço a perda superveniente parcial do objeto quanto às parcelas comprovadamente satisfeitas, permanecendo controvertida a pretensão de manutenção futura da gratificação e de inclusão no Programa AJUDE 4.0. Passo ao exame do mérito remanescente. O art. 103-B, § 4º, da Constituição Federal atribui ao Conselho Nacional de Justiça (CNJ) o controle da atuação administrativa e financeira do Poder Judiciário e da legalidade dos atos administrativos praticados por seus órgãos. Essa competência permite examinar a regularidade das decisões administrativas dos tribunais, inclusive quanto à observância das resoluções editadas pelo próprio Conselho, sem que isso signifique substituir indistintamente as avaliações administrativas legitimamente realizadas pelos órgãos do Poder Judiciário. No caso, o Requerente sustenta que a suspensão da GECJAO decorreu diretamente da condição especial de trabalho anteriormente reconhecida, o que representaria tratamento discriminatório e violação à proteção assegurada pela Resolução CNJ n. 343/2020. A alegação merece exame cuidadoso. A Resolução CNJ n. 343/2020 instituiu mecanismos destinados a assegurar condições especiais de trabalho a magistrados e servidores com deficiência, necessidades especiais ou doença grave, bem como àqueles q",
+      "texto_truncated": true,
+      "url": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ284_2026-ASSINADO.PDF&statusDoDiario=ASSINADO",
+      "temas": [
+        "substituicao_fc_cc",
+        "teletrabalho_jornada",
+        "tema_servidor_remuneracao"
+      ],
+      "aviso": "tese não extraída: carece de leitura humana do texto integral"
+    },
+    {
+      "origem": "dje_cnj",
+      "fonte": "DJE_CNJ",
+      "id": "DJ284_2026#5",
+      "data": "2026-11-30",
+      "tipo": "Diário da Justiça Eletrônico do CNJ",
+      "classe": "",
+      "orgao": "CNJ",
+      "numero_processo": "",
+      "titulo": "DJe CNJ nº 284/2026",
+      "resumo": "especial de trabalho não pode produzir, direta ou indiretamente, prejuízo funcional injustificado ao magistrado. Entretanto, a garantia de tratamento igualitário não dispensa a observância dos requisitos aplicáveis ao exercício de atribuições extraordinárias, nem assegura, por si só, o direito de participar de programa de equalização da força de trabalho em condições distintas daquelas estabelecidas pela regulamentação pertinente. A intervenção deste Conselho pressupõe a demonstração de ilegalidade, arbitrariedade ou incompatibilidade entre o ato administrativo impugnado e as normas que disciplinam a matéria. No caso, os elementos constantes dos autos não são suficientes para caracterizar qualquer dessas hipóteses. Cabe observar, ainda, que o acordo homologado no PCA n. 0006501-23.2025.2.00.0000 permanece válido e eficaz, não tendo sido objeto de revisão ou desconstituição. Sua observância constitui obrigação da Administração, mas não autoriza interpretação ampliativa destinada a assegurar vantagens ou condições funcionais que não tenham sido expressamente pactuadas ou que dependam do preenchimento de requisitos normativos próprios. Assim, eventual alteração do arranjo funcional estabelecido no acordo deverá observar as circunstâncias que justificaram sua celebração, as necessidades do magistrado e os critérios administrativos aplicáveis, sem prejuízo da proteção assegurada pela Resolução CNJ n. 343/2020. Isso não impede que o Requerente formule novo pedido administrativo de ",
+      "texto_truncated": true,
+      "url": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ284_2026-ASSINADO.PDF&statusDoDiario=ASSINADO",
+      "temas": [
+        "tema_servidor_remuneracao"
+      ],
+      "aviso": "tese não extraída: carece de leitura humana do texto integral"
+    },
+    {
+      "origem": "dje_cnj",
+      "fonte": "DJE_CNJ",
+      "id": "DJ284_2026#8",
+      "data": "2026-11-30",
+      "tipo": "Diário da Justiça Eletrônico do CNJ",
+      "classe": "",
+      "orgao": "CNJ",
+      "numero_processo": "",
+      "titulo": "DJe CNJ nº 284/2026",
+      "resumo": "do CNJ, supervisor (a) da Política de que trata esta Resolução, que o presidirá; II - o (a) Juiz (a) Auxiliar da Presidência do CNJ, coordenador (a) da Política; III - o (a) Juiz (a) Coordenador(a) da Política Judiciária Nacional de Tratamento Adequado dos Conflitos de Interesses no âmbito do Poder Judiciário, vinculada ao Comitê Nacional da Conciliação; IV - um (a) Juiz (a) Auxiliar da Corregedoria Nacional de Justiça; V - 2 (dois) desembargadores (as) dos quadros da Justiça Estadual; VI - 2 (dois) desembargadores (as) dos quadros da Justiça Federal; VII - 2 (dois) magistrados (as) dos quadros da Justiça Estadual; VIII - 2 (dois) magistrados (as) dos quadros da Justiça Federal; Parágrafo único. Portaria do Presidente do CNJ designará os membros e disciplinará o funcionamento, bem como as normas de convocação e deliberação do Comitê Gestor Nacional, podendo instituir subcomitês ou grupos de trabalho temáticos. CAPÍTULO II DOS COMITÊS GESTORES LOCAIS Art. 12. Os Tribunais de Justiça Estaduais e os Tribunais Regionais Federais deverão instituir comitês gestores locais responsáveis por implementar, no âmbito de sua competência, a Política Judiciária Nacional de Eficiência Tributária e Fiscal, em conformidade com as diretrizes estabelecidas nesta Resolução. § 1º Os comitês locais mencionados no caput deverão ser compostos por, no mínimo, 3 (três) magistrados(as) com jurisdição e conhecimento na temática fiscal ou tributária; § 2º Os comitês locais mencionados no caput deverão con",
+      "texto_truncated": true,
+      "url": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ284_2026-ASSINADO.PDF&statusDoDiario=ASSINADO",
+      "temas": [
+        "tema_servidor_remuneracao"
+      ],
+      "aviso": "tese não extraída: carece de leitura humana do texto integral"
+    }
+  ],
+  "total_matched": 5
+}

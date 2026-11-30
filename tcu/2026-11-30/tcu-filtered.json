@@ -1,0 +1,1712 @@
+{
+  "run_utc": "2026-11-30T14:44:14Z",
+  "lookback_days": 14,
+  "cutoff_date": "2026-11-16",
+  "endpoint": "https://dados-abertos.apps.tcu.gov.br/api/acordao/recupera-acordaos",
+  "pages_fetched": 3,
+  "items_seen": 1000,
+  "min_date_seen": "2026-10-28",
+  "max_date_seen": "2026-11-25",
+  "total_matched": 82,
+  "articles": [
+    {
+      "key": "ACORDAO-COMPLETO-2780325",
+      "tipo": "ACÓRDÃO",
+      "numeroAcordao": "5478",
+      "anoAcordao": "2026",
+      "colegiado": "Segunda Câmara",
+      "dataSessao": "17/11/2026",
+      "relator": "JORGE OLIVEIRA",
+      "situacao": "OFICIALIZADO",
+      "titulo": "ACÓRDÃO 5478/2026 ATA 40/2026 - SEGUNDA CÂMARA",
+      "sumario": "PENSÃO CIVIL. PERCEPÇÃO DA VANTAGEM \"OPÇÃO\", SEM QUE O INSTITUIDOR PREENCHESSE OS REQUISITOS LEGAIS PARA TAL, CUMULADA COM \"QUINTOS\" DE FUNÇÃO COMISSIONADA. ATO DE APOSENTADORIA DO INSTITUIDOR NÃO APRECIADO PELO TRIBUNAL. NÃO APLICAÇÃO DA TESE INAUGURADA PELO ACÓRDÃO 1.724/2025-PLENÁRIO. NEGATIVA DE REGISTRO. DETERMINAÇÕES. COMUNICAÇÕES.",
+      "urlAcordao": "https://contas.tcu.gov.br/pesquisaJurisprudencia/#/detalhamento/11/*/KEY:%22ACORDAO-COMPLETO-2780325%22/DTRELEVANCIA%2520desc%252C%2520NUMACORDAOINT%2520desc/false/1/false",
+      "urlArquivoPDF": null,
+      "strong_keywords": [
+        "aposentadoria",
+        "pensao",
+        "quintos_anuenios_ats"
+      ],
+      "weak_keywords": [
+        "substituicao_fc_cc"
+      ],
+      "trt17_hits": [],
+      "score": 16
+    },
+    {
+      "key": "ACORDAO-COMPLETO-2774964",
+      "tipo": "ACÓRDÃO",
+      "numeroAcordao": "6081",
+      "anoAcordao": "2026",
+      "colegiado": "Primeira Câmara",
+      "dataSessao": "24/11/2026",
+      "relator": "AUGUSTO SHERMAN",
+      "situacao": "OFICIALIZADO",
+      "titulo": "ACÓRDÃO 6081/2026 ATA 41/2026 - PRIMEIRA CÂMARA",
+      "sumario": "PESSOAL. PENSÃO CIVIL. PAGAMENTO CUMULATIVO DE PARCELAS REMUNERATÓRIAS ALUSIVAS A \"QUINTOS/DÉCIMOS\" E \"OPÇÃO\" EM DESCOMPASSO COM A NORMA DE REGÊNCIA E COM A JURISPRUDÊNCIA DESTA CORTE DE CONTAS E DO SUPREMO TRIBUNAL FEDERAL. ATO DA APOSENTADORIA DO INSTITUDOR NÃO REGISTRADO. NÃO INCIDÊNCIA, NO CASO CONCRETO, DO ENTENDIMENTO ADOTADO NO ACÓRDÃO 1.724/2025-PLENÁRIO. ILEGALIDADE DO ATO E NEGATIVA DO RESPECTIVO REGISTRO. POSSIBILIDADE DE OPÇÃO ENTRE UMA DAS VANTAGENS. DETERMINAÇÕES. CIÊNCIA.",
+      "urlAcordao": "https://contas.tcu.gov.br/pesquisaJurisprudencia/#/detalhamento/11/*/KEY:%22ACORDAO-COMPLETO-2774964%22/DTRELEVANCIA%2520desc%252C%2520NUMACORDAOINT%2520desc/false/1/false",
+      "urlArquivoPDF": null,
+      "strong_keywords": [
+        "aposentadoria",
+        "pensao",
+        "quintos_anuenios_ats"
+      ],
+      "weak_keywords": [],
+      "trt17_hits": [],
+      "score": 15
+    },
+    {
+      "key": "ACORDAO-COMPLETO-2782845",
+      "tipo": "ACÓRDÃO",
+      "numeroAcordao": "6077",
+      "anoAcordao": "2026",
+      "colegiado": "Primeira Câmara",
+      "dataSessao": "24/11/2026",
+      "relator": "AUGUSTO SHERMAN",
+      "situacao": "OFICIALIZADO",
+      "titulo": "ACÓRDÃO 6077/2026 ATA 41/2026 - PRIMEIRA CÂMARA",
+      "sumario": "PESSOAL. APOSENTADORIA. INCLUSÃO NOS PROVENTOS DA RUBRICA DENOMINADA \"QUINTOS/DÉCIMOS\" DECORRENTES DO EXERCÍCIO DE FUNÇÃO COMISSIONADA EM PERÍODOS ANTERIORES A 8/4/1998 CONFORME A REGÊNCIA. INCLUSÃO DA PARCELA REMUNERATÓRIA \"OPÇÃO\" NOS PROVENTOS DA INATIVA SEM O IMPLEMENTO DOS REQUISITOS TEMPORAIS. ILEGALIDADE E NEGATIVA DE REGISTRO DO ATO CONCESSÓRIO. DETERMINAÇÕES. CIÊNCIA.",
+      "urlAcordao": "https://contas.tcu.gov.br/pesquisaJurisprudencia/#/detalhamento/11/*/KEY:%22ACORDAO-COMPLETO-2782845%22/DTRELEVANCIA%2520desc%252C%2520NUMACORDAOINT%2520desc/false/1/false",
+      "urlArquivoPDF": null,
+      "strong_keywords": [
+        "aposentadoria",
+        "quintos_anuenios_ats"
+      ],
+      "weak_keywords": [
+        "substituicao_fc_cc"
+      ],
+      "trt17_hits": [],
+      "score": 11
+    },
+    {
+      "key": "ACORDAO-COMPLETO-2784559",
+      "tipo": "ACÓRDÃO",
+      "numeroAcordao": "6051",
+      "anoAcordao": "2026",
+      "colegiado": "Primeira Câmara",
+      "dataSessao": "24/11/2026",
+      "relator": "WEDER DE OLIVEIRA",
+      "situacao": "OFICIALIZADO",
+      "titulo": "ACÓRDÃO 6051/2026 ATA 41/2026 - PRIMEIRA CÂMARA",
+      "sumario": "APOSENTADORIA. SEGUNDA APRECIAÇÃO. ATO EM SUBSTITUIÇÃO A OUTRO CUJO REGISTRO FOI NEGADO. INCORPORAÇÃO DE QUINTOS DECORRENTES DO EXERCÍCIO DE FUNÇÕES COMISSIONADAS ENTRE 8.4.1998 E 4.9.2001. PARCELA AMPARADA POR DECISÃO JUDICIAL TRANSITADA EM JULGADO. BENEFICIÁRIA IDENTIFICADA NA AÇÃO COLETIVA. MODULAÇÃO DOS EFEITOS DO RE 638.115/CE. PARECERES CONVERGENTES. REGISTRO COM RESSALVA.",
+      "urlAcordao": "https://contas.tcu.gov.br/pesquisaJurisprudencia/#/detalhamento/11/*/KEY:%22ACORDAO-COMPLETO-2784559%22/DTRELEVANCIA%2520desc%252C%2520NUMACORDAOINT%2520desc/false/1/false",
+      "urlArquivoPDF": null,
+      "strong_keywords": [
+        "aposentadoria",
+        "quintos_anuenios_ats"
+      ],
+      "weak_keywords": [
+        "substituicao_fc_cc"
+      ],
+      "trt17_hits": [],
+      "score": 11
+    },
+    {
+      "key": "ACORDAO-COMPLETO-2780001",
+      "tipo": "ACÓRDÃO",
+      "numeroAcordao": "6025",
+      "anoAcordao": "2026",
+      "colegiado": "Primeira Câmara",
+      "dataSessao": "24/11/2026",
+      "relator": "BENJAMIN ZYMLER",
+      "situacao": "OFICIALIZADO",
+      "titulo": "ACÓRDÃO 6025/2026 ATA 41/2026 - PRIMEIRA CÂMARA",
+      "sumario": "APOSENTADORIA. INCLUSÃO NOS PROVENTOS DE \"OPÇÃO\" DE FUNÇÃO COMISSIONADA, EM DESACORDO COM A LEGISLAÇÃO DE REGÊNCIA. INCORPORAÇÃO DE \"QUINTOS/DÉCIMOS\" POSTERIORMENTE À EDIÇÃO DA LEI 9.624/1998. ILEGALIDADE. NEGATIVA DE REGISTRO. INCIDÊNCIA DA MODULAÇÃO ESTABELECIDA PELO SUPREMO TRIBUNAL FEDERAL NO RECURSO EXTRAORDINÁRIO 638.115. DETERMINAÇÕES.",
+      "urlAcordao": "https://contas.tcu.gov.br/pesquisaJurisprudencia/#/detalhamento/11/*/KEY:%22ACORDAO-COMPLETO-2780001%22/DTRELEVANCIA%2520desc%252C%2520NUMACORDAOINT%2520desc/false/1/false",
+      "urlArquivoPDF": null,
+      "strong_keywords": [
+        "aposentadoria",
+        "quintos_anuenios_ats"
+      ],
+      "weak_keywords": [
+        "substituicao_fc_cc"
+      ],
+      "trt17_hits": [],
+      "score": 11
+    },
+    {
+      "key": "ACORDAO-COMPLETO-2781961",
+      "tipo": "ACÓRDÃO",
+      "numeroAcordao": "5963",
+      "anoAcordao": "2026",
+      "colegiado": "Primeira Câmara",
+      "dataSessao": "17/11/2026",
+      "relator": "RODRIGO PACHECO",
+      "situacao": "OFICIALIZADO",
+      "titulo": "ACÓRDÃO 5963/2026 ATA 40/2026 - PRIMEIRA CÂMARA",
+      "sumario": "PENSÃO MILITAR. CINCO ATOS. PENSÃO CALCULADA COM BASE EM POSTO DOIS GRAUS ACIMA DAQUELE QUE SERVIU DE BASE AOS PROVENTOS DO INSTITUIDOR, BENEFICIADO PELO ART. 50, INCISO II, DA LEI 6.880/1980 (REDAÇÃO ORIGINAL). CONTRIBUIÇÃO ESPECÍFICA. ART. 6º DA LEI 3.765/1960. LEGALIDADE. ELEVAÇÃO DE POSTO POR INVALIDEZ SUPERVENIENTE À REFORMA CORRIGIDA NOS ATOS EXAMINADOS. ESTRUTURAS DE PROVENTOS DE REFORMA REGULARES E REGISTRADAS HÁ MAIS DE CINCO ANOS. ADICIONAL POR TEMPO DE SERVIÇO COMPATÍVEL COM O TEMPO APURADO ATÉ O EFETIVO DESLIGAMENTO. REGISTRO DE QUATRO ATOS. PROVENTOS DE SEGUNDO-TENENTE DEFERIDOS A SUBOFICIAL SEM O TEMPO EXIGIDO PELO ART. 51 DA LEI 4.902/1965. ATO ORIGINALMENTE CADASTRADO NO SISAC E DEVOLVIDO AO GESTOR, MANTIDA A DATA ORIGINAL DE INGRESSO NO TCU. TRANSCURSO DE MAIS DE CINCO ANOS. REGISTRO TÁCITO. ALTERAÇÃO POSTERIOR RESTRITA À SUPRESSÃO DE PARCELA INDEVIDA, SEM REPERCUSSÃO SOBRE A IMPROPRIEDADE JÁ IDENTIFICÁVEL NO ATO ORIGINAL. PRAZO PARA REVISÃO DE OFÍCIO EXAURIDO. CIÊNCIA.",
+      "urlAcordao": "https://contas.tcu.gov.br/pesquisaJurisprudencia/#/detalhamento/11/*/KEY:%22ACORDAO-COMPLETO-2781961%22/DTRELEVANCIA%2520desc%252C%2520NUMACORDAOINT%2520desc/false/1/false",
+      "urlArquivoPDF": null,
+      "strong_keywords": [
+        "pensao",
+        "quintos_anuenios_ats"
+      ],
+      "weak_keywords": [],
+      "trt17_hits": [],
+      "score": 10
+    },
+    {
+      "key": "ACORDAO-COMPLETO-2779765",
+      "tipo": "ACÓRDÃO",
+      "numeroAcordao": "5961",
+      "anoAcordao": "2026",
+      "colegiado": "Primeira Câmara",
+      "dataSessao": "17/11/2026",
+      "relator": "RODRIGO PACHECO",
+      "situacao": "OFICIALIZADO",
+      "titulo": "ACÓRDÃO 5961/2026 ATA 40/2026 - PRIMEIRA CÂMARA",
+      "sumario": "APOSENTADORIA. VANTAGEM \"OPÇÃO\" (ART. 2º DA LEI 8.911/1994 C/C ART. 193 DA LEI 8.112/1990). REQUISITOS DE APOSENTADORIA IMPLEMENTADOS APÓS A EMENDA CONSTITUCIONAL 20/1998. VEDAÇÃO. SÚMULA-TCU 290. PERCEPÇÃO CUMULATIVA COM QUINTOS INCORPORADOS. IMPOSSIBILIDADE. ART. 193, § 2º, DA LEI 8.112/1990. ILEGALIDADE. NEGATIVA DE REGISTRO. DETERMINAÇÕES. CIÊNCIA.",
+      "urlAcordao": "https://contas.tcu.gov.br/pesquisaJurisprudencia/#/detalhamento/11/*/KEY:%22ACORDAO-COMPLETO-2779765%22/DTRELEVANCIA%2520desc%252C%2520NUMACORDAOINT%2520desc/false/1/false",
+      "urlArquivoPDF": null,
+      "strong_keywords": [
+        "aposentadoria",
+        "quintos_anuenios_ats"
+      ],
+      "weak_keywords": [],
+      "trt17_hits": [],
+      "score": 10
+    },
+    {
+      "key": "ACORDAO-COMPLETO-2784141",
+      "tipo": "ACÓRDÃO",
+      "numeroAcordao": "5960",
+      "anoAcordao": "2026",
+      "colegiado": "Primeira Câmara",
+      "dataSessao": "17/11/2026",
+      "relator": "RODRIGO PACHECO",
+      "situacao": "OFICIALIZADO",
+      "titulo": "ACÓRDÃO 5960/2026 ATA 40/2026 - PRIMEIRA CÂMARA",
+      "sumario": "EMBARGOS DE DECLARAÇÃO EM PEDIDO DE REEXAME. APOSENTADORIA. QUINTOS INCORPORADOS ENTRE 8/4/1998 E 4/9/2001. ALEGAÇÃO DE CONTRADIÇÃO E OMISSÃO. VÍCIOS NÃO CONFIGURADOS. TENTATIVA DE REDISCUSSÃO DO MÉRITO. AÇÃO COLETIVA SINDICAL. LIMITES SUBJETIVOS FIXADOS NO PRÓPRIO TÍTULO JUDICIAL. INAPLICABILIDADE DO ENTENDIMENTO ADOTADO NO MS 39.881. CONHECIMENTO. REJEIÇÃO.",
+      "urlAcordao": "https://contas.tcu.gov.br/pesquisaJurisprudencia/#/detalhamento/11/*/KEY:%22ACORDAO-COMPLETO-2784141%22/DTRELEVANCIA%2520desc%252C%2520NUMACORDAOINT%2520desc/false/1/false",
+      "urlArquivoPDF": null,
+      "strong_keywords": [
+        "aposentadoria",
+        "quintos_anuenios_ats"
+      ],
+      "weak_keywords": [],
+      "trt17_hits": [],
+      "score": 10
+    },
+    {
+      "key": "ACORDAO-COMPLETO-2782310",
+      "tipo": "ACÓRDÃO",
+      "numeroAcordao": "5959",
+      "anoAcordao": "2026",
+      "colegiado": "Primeira Câmara",
+      "dataSessao": "17/11/2026",
+      "relator": "WEDER DE OLIVEIRA",
+      "situacao": "OFICIALIZADO",
+      "titulo": "ACÓRDÃO 5959/2026 ATA 40/2026 - PRIMEIRA CÂMARA",
+      "sumario": "APOSENTADORIA. INCORPORAÇÃO REGULAR DE QUINTOS. PARCELA COMPLEMENTAR AMPARADA POR DECISÃO JUDICIAL TRANSITADA EM JULGADO. PROPOSTA DE REGISTRO COM RESSALVA. TRANSCURSO DO PRAZO QUINQUENAL FIXADO PELO STF NO TEMA 445 DA REPERCUSSÃO GERAL. REGISTRO TÁCITO. RECONHECIMENTO. ARQUIVAMENTO.",
+      "urlAcordao": "https://contas.tcu.gov.br/pesquisaJurisprudencia/#/detalhamento/11/*/KEY:%22ACORDAO-COMPLETO-2782310%22/DTRELEVANCIA%2520desc%252C%2520NUMACORDAOINT%2520desc/false/1/false",
+      "urlArquivoPDF": null,
+      "strong_keywords": [
+        "aposentadoria",
+        "quintos_anuenios_ats"
+      ],
+      "weak_keywords": [],
+      "trt17_hits": [],
+      "score": 10
+    },
+    {
+      "key": "ACORDAO-COMPLETO-2778245",
+      "tipo": "ACÓRDÃO",
+      "numeroAcordao": "5958",
+      "anoAcordao": "2026",
+      "colegiado": "Primeira Câmara",
+      "dataSessao": "17/11/2026",
+      "relator": "WEDER DE OLIVEIRA",
+      "situacao": "OFICIALIZADO",
+      "titulo": "ACÓRDÃO 5958/2026 ATA 40/2026 - PRIMEIRA CÂMARA",
+      "sumario": "PESSOAL. APOSENTADORIA. ATOS INICIAL E DE ALTERAÇÃO. CUMULAÇÃO DE QUINTOS/DÉCIMOS COM OPÇÃO. REGISTROS TÁCITOS DOS ATOS. COMUNICAÇÕES.",
+      "urlAcordao": "https://contas.tcu.gov.br/pesquisaJurisprudencia/#/detalhamento/11/*/KEY:%22ACORDAO-COMPLETO-2778245%22/DTRELEVANCIA%2520desc%252C%2520NUMACORDAOINT%2520desc/false/1/false",
+      "urlArquivoPDF": null,
+      "strong_keywords": [
+        "aposentadoria",
+        "quintos_anuenios_ats"
+      ],
+      "weak_keywords": [],
+      "trt17_hits": [],
+      "score": 10
+    },
+    {
+      "key": "ACORDAO-COMPLETO-2782305",
+      "tipo": "ACÓRDÃO",
+      "numeroAcordao": "5957",
+      "anoAcordao": "2026",
+      "colegiado": "Primeira Câmara",
+      "dataSessao": "17/11/2026",
+      "relator": "WEDER DE OLIVEIRA",
+      "situacao": "OFICIALIZADO",
+      "titulo": "ACÓRDÃO 5957/2026 ATA 40/2026 - PRIMEIRA CÂMARA",
+      "sumario": "APOSENTADORIA. SEGUNDA APRECIAÇÃO. QUINTOS/DÉCIMOS. FUNÇÕES COMISSIONADAS EXERCIDAS ENTRE 8.4.1998 E 4.9.2001. AÇÃO COLETIVA. INTERESSADOS ABRANGIDOS POR DECISÃO JUDICIAL TRANSITADA EM JULGADO. AUSÊNCIA DE AMPARO PARA A MANUTENÇÃO DA PARCELA. ACÓRDÃO DETERMINANDO A CONVERSÃO EM PARCELA COMPENSATÓRIA. CUMPRIMENTO. REGISTRO.",
+      "urlAcordao": "https://contas.tcu.gov.br/pesquisaJurisprudencia/#/detalhamento/11/*/KEY:%22ACORDAO-COMPLETO-2782305%22/DTRELEVANCIA%2520desc%252C%2520NUMACORDAOINT%2520desc/false/1/false",
+      "urlArquivoPDF": null,
+      "strong_keywords": [
+        "aposentadoria",
+        "quintos_anuenios_ats"
+      ],
+      "weak_keywords": [],
+      "trt17_hits": [],
+      "score": 10
+    },
+    {
+      "key": "ACORDAO-COMPLETO-2780908",
+      "tipo": "ACÓRDÃO",
+      "numeroAcordao": "5954",
+      "anoAcordao": "2026",
+      "colegiado": "Primeira Câmara",
+      "dataSessao": "17/11/2026",
+      "relator": "WEDER DE OLIVEIRA",
+      "situacao": "OFICIALIZADO",
+      "titulo": "ACÓRDÃO 5954/2026 ATA 40/2026 - PRIMEIRA CÂMARA",
+      "sumario": "APOSENTADORIA. INCORPORAÇÃO DE QUINTOS/DÉCIMOS RELATIVOS AO EXERCÍCIO DE FUNÇÕES COMISSIONADAS NO PERÍODO DE 8.4.1998 A 4.9.2001. DECISÃO JUDICIAL TRANSITADA EM JULGADO. COMPROVAÇÃO DA CONDIÇÃO DE BENEFICIÁRIO. PROTEÇÃO DOS EFEITOS FINANCEIROS PELA COISA JULGADA. REGISTRO COM RESSALVA.",
+      "urlAcordao": "https://contas.tcu.gov.br/pesquisaJurisprudencia/#/detalhamento/11/*/KEY:%22ACORDAO-COMPLETO-2780908%22/DTRELEVANCIA%2520desc%252C%2520NUMACORDAOINT%2520desc/false/1/false",
+      "urlArquivoPDF": null,
+      "strong_keywords": [
+        "aposentadoria",
+        "quintos_anuenios_ats"
+      ],
+      "weak_keywords": [],
+      "trt17_hits": [],
+      "score": 10
+    },
+    {
+      "key": "ACORDAO-COMPLETO-2778249",
+      "tipo": "ACÓRDÃO",
+      "numeroAcordao": "5953",
+      "anoAcordao": "2026",
+      "colegiado": "Primeira Câmara",
+      "dataSessao": "17/11/2026",
+      "relator": "WEDER DE OLIVEIRA",
+      "situacao": "OFICIALIZADO",
+      "titulo": "ACÓRDÃO 5953/2026 ATA 40/2026 - PRIMEIRA CÂMARA",
+      "sumario": "APOSENTADORIA. PROVENTOS CALCULADOS PELA MÉDIA. INCLUSÃO INDEVIDA DE AUXÍLIO ALIMENTAÇÃO NO SALÁRIO DE CONTRIBUIÇÃO. ATO CONSIDERADO PREJUDICADO, POR INÉPCIA. ART. 260, § 6º, DO RI/TCU. DETERMINAÇÕES. ARQUIVAMENTO.",
+      "urlAcordao": "https://contas.tcu.gov.br/pesquisaJurisprudencia/#/detalhamento/11/*/KEY:%22ACORDAO-COMPLETO-2778249%22/DTRELEVANCIA%2520desc%252C%2520NUMACORDAOINT%2520desc/false/1/false",
+      "urlArquivoPDF": null,
+      "strong_keywords": [
+        "aposentadoria",
+        "auxilios_pessoal"
+      ],
+      "weak_keywords": [],
+      "trt17_hits": [],
+      "score": 10
+    },
+    {
+      "key": "ACORDAO-COMPLETO-2777181",
+      "tipo": "ACÓRDÃO",
+      "numeroAcordao": "5952",
+      "anoAcordao": "2026",
+      "colegiado": "Primeira Câmara",
+      "dataSessao": "17/11/2026",
+      "relator": "WEDER DE OLIVEIRA",
+      "situacao": "OFICIALIZADO",
+      "titulo": "ACÓRDÃO 5952/2026 ATA 40/2026 - PRIMEIRA CÂMARA",
+      "sumario": "APOSENTADORIA. SEGUNDA APRECIAÇÃO. QUINTOS/DÉCIMOS. FUNÇÕES COMISSIONADAS EXERCIDAS ENTRE 8.4.1998 E 4.9.2001. AÇÃO COLETIVA. INTERESSADA NÃO ABRANGIDA POR DECISÃO JUDICIAL TRANSITADA EM JULGADO. AUSÊNCIA DE AMPARO PARA A MANUTENÇÃO DA PARCELA. ACÓRDÃO DETERMINANDO A CONVERSÃO EM PARCELA COMPENSATÓRIA. CUMPRIMENTO DO ACÓRDÃO. NÃO ABSORÇÃO PELO REAJUSTE DE 2023 EVIDENCIADA NOS CONTRACHEQUES ATUAIS. REGISTRO. DETERMINAÇÕES.",
+      "urlAcordao": "https://contas.tcu.gov.br/pesquisaJurisprudencia/#/detalhamento/11/*/KEY:%22ACORDAO-COMPLETO-2777181%22/DTRELEVANCIA%2520desc%252C%2520NUMACORDAOINT%2520desc/false/1/false",
+      "urlArquivoPDF": null,
+      "strong_keywords": [
+        "aposentadoria",
+        "quintos_anuenios_ats"
+      ],
+      "weak_keywords": [],
+      "trt17_hits": [],
+      "score": 10
+    },
+    {
+      "key": "ACORDAO-COMPLETO-2784336",
+      "tipo": "ACÓRDÃO",
+      "numeroAcordao": "5948",
+      "anoAcordao": "2026",
+      "colegiado": "Primeira Câmara",
+      "dataSessao": "17/11/2026",
+      "relator": "WALTON ALENCAR RODRIGUES",
+      "situacao": "OFICIALIZADO",
+      "titulo": "ACÓRDÃO 5948/2026 ATA 40/2026 - PRIMEIRA CÂMARA",
+      "sumario": "APOSENTADORIA. ALTERAÇÃO. INCLUSÃO DA VANTAGEM \"OPÇÃO\". CUMULAÇÃO COM QUINTOS/DÉCIMOS. VEDAÇÃO LEGAL. NEGATIVA DE REGISTRO. EMBARGOS DE DECLARAÇÃO. ALEGAÇÃO DE OMISSÃO QUANTO AO PREENCHIMENTO DOS REQUISITOS TEMPORAIS, AO RECONHECIMENTO ADMINISTRATIVO DA VANTAGEM EM 2012 E AOS EFEITOS DA OPÇÃO ENTRE AS PARCELAS. CONHECIMENTO. REJEIÇÃO.",
+      "urlAcordao": "https://contas.tcu.gov.br/pesquisaJurisprudencia/#/detalhamento/11/*/KEY:%22ACORDAO-COMPLETO-2784336%22/DTRELEVANCIA%2520desc%252C%2520NUMACORDAOINT%2520desc/false/1/false",
+      "urlArquivoPDF": null,
+      "strong_keywords": [
+        "aposentadoria",
+        "quintos_anuenios_ats"
+      ],
+      "weak_keywords": [],
+      "trt17_hits": [],
+      "score": 10
+    },
+    {
+      "key": "ACORDAO-COMPLETO-2769396",
+      "tipo": "ACÓRDÃO",
+      "numeroAcordao": "5943",
+      "anoAcordao": "2026",
+      "colegiado": "Primeira Câmara",
+      "dataSessao": "17/11/2026",
+      "relator": "ODAIR CUNHA",
+      "situacao": "OFICIALIZADO",
+      "titulo": "ACÓRDÃO 5943/2026 ATA 40/2026 - PRIMEIRA CÂMARA",
+      "sumario": "APOSENTADORIA. PAGAMENTO CUMULATIVO DE SUBSÍDIO COM PARCELA DE \"QUINTOS/DÉCIMOS\" EM CONTRARIEDADE AOS DITAMES CONSTITUCIONAIS E À JURISPRUDÊNCIA DO PODER JUDICIÁRIO E DO TCU. NEGATIVA DE REGISTRO. DETERMINAÇÕES. DECISÃO JUDICIAL. INSTAURAÇÃO DE PROCEDIMENTO PARA O CONTRADITÓRIO E AMPLA DEFESA.",
+      "urlAcordao": "https://contas.tcu.gov.br/pesquisaJurisprudencia/#/detalhamento/11/*/KEY:%22ACORDAO-COMPLETO-2769396%22/DTRELEVANCIA%2520desc%252C%2520NUMACORDAOINT%2520desc/false/1/false",
+      "urlArquivoPDF": null,
+      "strong_keywords": [
+        "aposentadoria",
+        "quintos_anuenios_ats"
+      ],
+      "weak_keywords": [],
+      "trt17_hits": [],
+      "score": 10
+    },
+    {
+      "key": "ACORDAO-COMPLETO-2783975",
+      "tipo": "ACÓRDÃO",
+      "numeroAcordao": "5481",
+      "anoAcordao": "2026",
+      "colegiado": "Segunda Câmara",
+      "dataSessao": "17/11/2026",
+      "relator": "JORGE OLIVEIRA",
+      "situacao": "OFICIALIZADO",
+      "titulo": "ACÓRDÃO 5481/2026 ATA 40/2026 - SEGUNDA CÂMARA",
+      "sumario": "PEDIDO DE REEXAME EM APOSENTADORIA. TRIBUNAL REGIONAL DO TRABALHO DA 10ª REGIÃO/DF E TO. INCLUSÃO DAS VANTAGENS \"OPÇÃO\" E \"QUINTOS/DÉCIMOS\" NA BASE DE CÁLCULO DO BENEFÍCIO. ILEGALIDADE NO PAGAMENTO DA \"OPÇÃO\" DETECTADA E IMPUGNADA NO ATO DE APOSENTADORIA DO INSTITUIDOR. SENTENÇA JUDICIAL CUJO ALCANCE NÃO AMPARA A CONCESSÃO DA VANTAGEM À INTERESSADA. NEGATIVA DE REGISTRO. DETERMINAÇÕES. CONHECIMENTO DO PEDIDO DE REEXAME. INSUFICIÊNCIA DOS ARGUMENTOS RECURSAIS PARA DESCONSTITUIR O ACÓRDÃO ORIGINAL. NEGATIVA DE PROVIMENTO.",
+      "urlAcordao": "https://contas.tcu.gov.br/pesquisaJurisprudencia/#/detalhamento/11/*/KEY:%22ACORDAO-COMPLETO-2783975%22/DTRELEVANCIA%2520desc%252C%2520NUMACORDAOINT%2520desc/false/1/false",
+      "urlArquivoPDF": null,
+      "strong_keywords": [
+        "aposentadoria",
+        "quintos_anuenios_ats"
+      ],
+      "weak_keywords": [],
+      "trt17_hits": [],
+      "score": 10
+    },
+    {
+      "key": "ACORDAO-COMPLETO-2784536",
+      "tipo": "ACÓRDÃO",
+      "numeroAcordao": "5477",
+      "anoAcordao": "2026",
+      "colegiado": "Segunda Câmara",
+      "dataSessao": "17/11/2026",
+      "relator": "JORGE OLIVEIRA",
+      "situacao": "OFICIALIZADO",
+      "titulo": "ACÓRDÃO 5477/2026 ATA 40/2026 - SEGUNDA CÂMARA",
+      "sumario": "PEDIDO DE REEXAME EM APOSENTADORIA. CONCESSÃO FUNDAMENTADA NO ART. 20 DA EMENDA CONSTITUCIONAL 103/2019. NÃO INTEGRALIZAÇÃO DO PERÍODO ADICIONAL DE CONTRIBUIÇÃO PREVIDENCIÁRIA PREVISTO NAQUELE DISPOSITIVO (PEDÁGIO). EXIGUIDADE DO TEMPO FALTANTE. REGISTRO COM RESSALVA. CONHECIMENTO DO RECURSO. AUSÊNCIA DE PROVA DO CUMPRIMENTO INTEGRAL DO PEDÁGIO. NEGATIVA DE PROVIMENTO.",
+      "urlAcordao": "https://contas.tcu.gov.br/pesquisaJurisprudencia/#/detalhamento/11/*/KEY:%22ACORDAO-COMPLETO-2784536%22/DTRELEVANCIA%2520desc%252C%2520NUMACORDAOINT%2520desc/false/1/false",
+      "urlArquivoPDF": null,
+      "strong_keywords": [
+        "aposentadoria",
+        "tributario_folha"
+      ],
+      "weak_keywords": [],
+      "trt17_hits": [],
+      "score": 10
+    },
+    {
+      "key": "ACORDAO-COMPLETO-2784907",
+      "tipo": "ACÓRDÃO",
+      "numeroAcordao": "5471",
+      "anoAcordao": "2026",
+      "colegiado": "Segunda Câmara",
+      "dataSessao": "17/11/2026",
+      "relator": "MARCOS BEMQUERER",
+      "situacao": "OFICIALIZADO",
+      "titulo": "ACÓRDÃO 5471/2026 ATA 40/2026 - SEGUNDA CÂMARA",
+      "sumario": "PESSOAL. PENSÃO CIVIL. RUBRICA JUDICIAL REFERENTE À VANTAGEM \"VPNI-ARTIGO 14 DA LEI 12.716/2012\". AUSÊNCIA DO CÔMPUTO DE TAL PARCELA NA CONCESSÃO PENSIONAL. REGISTRO DO ATO.",
+      "urlAcordao": "https://contas.tcu.gov.br/pesquisaJurisprudencia/#/detalhamento/11/*/KEY:%22ACORDAO-COMPLETO-2784907%22/DTRELEVANCIA%2520desc%252C%2520NUMACORDAOINT%2520desc/false/1/false",
+      "urlArquivoPDF": null,
+      "strong_keywords": [
+        "pensao",
+        "quintos_anuenios_ats"
+      ],
+      "weak_keywords": [],
+      "trt17_hits": [],
+      "score": 10
+    },
+    {
+      "key": "ACORDAO-COMPLETO-2783681",
+      "tipo": "ACÓRDÃO",
+      "numeroAcordao": "5468",
+      "anoAcordao": "2026",
+      "colegiado": "Segunda Câmara",
+      "dataSessao": "17/11/2026",
+      "relator": "JHONATAN DE JESUS",
+      "situacao": "OFICIALIZADO",
+      "titulo": "ACÓRDÃO 5468/2026 ATA 40/2026 - SEGUNDA CÂMARA",
+      "sumario": "APOSENTADORIA. QUINTOS INCORPORADOS ENTRE 8/4/1998 E 4/9/2001. NOME DA INTERESSADA AUSENTE DA RELAÇÃO DE SUBSTITUÍDOS REFERIDA NA SENTENÇA. AUSÊNCIA DE AMPARO EM DECISÃO JUDICIAL TRANSITADA EM JULGADO. ABSORÇÃO PELO REAJUSTE DE 1º/2/2023. NEGATIVA DE REGISTRO. PEDIDO DE REEXAME. CONHECIMENTO. NÃO PROVIMENTO.",
+      "urlAcordao": "https://contas.tcu.gov.br/pesquisaJurisprudencia/#/detalhamento/11/*/KEY:%22ACORDAO-COMPLETO-2783681%22/DTRELEVANCIA%2520desc%252C%2520NUMACORDAOINT%2520desc/false/1/false",
+      "urlArquivoPDF": null,
+      "strong_keywords": [
+        "aposentadoria",
+        "quintos_anuenios_ats"
+      ],
+      "weak_keywords": [],
+      "trt17_hits": [],
+      "score": 10
+    },
+    {
+      "key": "ACORDAO-COMPLETO-2784585",
+      "tipo": "ACÓRDÃO",
+      "numeroAcordao": "5465",
+      "anoAcordao": "2026",
+      "colegiado": "Segunda Câmara",
+      "dataSessao": "17/11/2026",
+      "relator": "JHONATAN DE JESUS",
+      "situacao": "OFICIALIZADO",
+      "titulo": "ACÓRDÃO 5465/2026 ATA 40/2026 - SEGUNDA CÂMARA",
+      "sumario": "PESSOAL. APOSENTADORIA. SERVIDORA PÚBLICA QUE INGRESSOU ANTERIORMENTE A 31/12/2003 E QUE NÃO OPTOU PELO REGIME DE PREVIDÊNCIA COMPLEMENTAR. DIREITO À INTEGRALIDADE E À PARIDADE. EMENDA CONSTITUCIONAL 103/2019, ART. 20. INADEQUAÇÃO DO USO DA MÉDIA DAS CONTRIBUIÇÕES. NEGATIVA DE REGISTRO. PEDIDO DE REEXAME. ELEMENTOS INSUFICIENTES PARA ALTERAR A DELIBERAÇÃO RECORRIDA. CONHECIMENTO. NEGATIVA DE PROVIMENTO.",
+      "urlAcordao": "https://contas.tcu.gov.br/pesquisaJurisprudencia/#/detalhamento/11/*/KEY:%22ACORDAO-COMPLETO-2784585%22/DTRELEVANCIA%2520desc%252C%2520NUMACORDAOINT%2520desc/false/1/false",
+      "urlArquivoPDF": null,
+      "strong_keywords": [
+        "aposentadoria",
+        "funpresp"
+      ],
+      "weak_keywords": [],
+      "trt17_hits": [],
+      "score": 10
+    },
+    {
+      "key": "ACORDAO-COMPLETO-2783506",
+      "tipo": "ACÓRDÃO",
+      "numeroAcordao": "5463",
+      "anoAcordao": "2026",
+      "colegiado": "Segunda Câmara",
+      "dataSessao": "17/11/2026",
+      "relator": "JHONATAN DE JESUS",
+      "situacao": "OFICIALIZADO",
+      "titulo": "ACÓRDÃO 5463/2026 ATA 40/2026 - SEGUNDA CÂMARA",
+      "sumario": "PESSOAL. APOSENTADORIA. INGRESSO NO SERVIÇO PÚBLICO ANTERIOR A 31/12/2003. AUSÊNCIA DE OPÇÃO PELO REGIME DE PREVIDÊNCIA COMPLEMENTAR. ART. 20, § 2º, INCISO I, DA EC 103/2019. INEXISTÊNCIA DE DIREITO DE OPÇÃO PELO CÁLCULO PELA MÉDIA NA MESMA REGRA. INTEGRALIDADE E PARIDADE. NEGATIVA DE REGISTRO. PEDIDO DE REEXAME. CONHECIMENTO. ELEMENTOS INSUFICIENTES PARA ALTERAR O JUÍZO FORMULADO. NÃO PROVIMENTO.",
+      "urlAcordao": "https://contas.tcu.gov.br/pesquisaJurisprudencia/#/detalhamento/11/*/KEY:%22ACORDAO-COMPLETO-2783506%22/DTRELEVANCIA%2520desc%252C%2520NUMACORDAOINT%2520desc/false/1/false",
+      "urlArquivoPDF": null,
+      "strong_keywords": [
+        "aposentadoria",
+        "funpresp"
+      ],
+      "weak_keywords": [],
+      "trt17_hits": [],
+      "score": 10
+    },
+    {
+      "key": "ACORDAO-COMPLETO-2783937",
+      "tipo": "ACÓRDÃO",
+      "numeroAcordao": "5462",
+      "anoAcordao": "2026",
+      "colegiado": "Segunda Câmara",
+      "dataSessao": "17/11/2026",
+      "relator": "JHONATAN DE JESUS",
+      "situacao": "OFICIALIZADO",
+      "titulo": "ACÓRDÃO 5462/2026 ATA 40/2026 - SEGUNDA CÂMARA",
+      "sumario": "APOSENTADORIA. INCORPORAÇÃO DE QUINTOS APÓS A EDIÇÃO DA LEI 9.624/1998. RUBRICA NÃO ASSEGURADA POR SENTENÇA JUDICIAL TRANSITADA EM JULGADO. NEGATIVA DE REGISTRO. EMBARGOS DE DECLARAÇÃO. CONHECIMENTO E REJEIÇÃO. PEDIDO DE REEXAME. CONHECIMENTO E NÃO PROVIMENTO. EMBARGOS DE DECLARAÇÃO. ALEGAÇÃO DE CONTRADIÇÃO E OMISSÃO RELATIVAS A DIREITO ADQUIRIDO, SEGURANÇA JURÍDICA, MODULAÇÃO DOS EFEITOS DO RE 638.115/CE E EXTENSÃO DOS EFEITOS DE DECISÕES JUDICIAIS. AUSÊNCIA DOS VÍCIOS APONTADOS. TENTATIVA DE REDISCUSSÃO DO MÉRITO. CONHECIMENTO E REJEIÇÃO.",
+      "urlAcordao": "https://contas.tcu.gov.br/pesquisaJurisprudencia/#/detalhamento/11/*/KEY:%22ACORDAO-COMPLETO-2783937%22/DTRELEVANCIA%2520desc%252C%2520NUMACORDAOINT%2520desc/false/1/false",
+      "urlArquivoPDF": null,
+      "strong_keywords": [
+        "aposentadoria",
+        "quintos_anuenios_ats"
+      ],
+      "weak_keywords": [],
+      "trt17_hits": [],
+      "score": 10
+    },
+    {
+      "key": "ACORDAO-COMPLETO-2784556",
+      "tipo": "ACÓRDÃO",
+      "numeroAcordao": "5460",
+      "anoAcordao": "2026",
+      "colegiado": "Segunda Câmara",
+      "dataSessao": "17/11/2026",
+      "relator": "AUGUSTO NARDES",
+      "situacao": "OFICIALIZADO",
+      "titulo": "ACÓRDÃO 5460/2026 ATA 40/2026 - SEGUNDA CÂMARA",
+      "sumario": "APOSENTADORIA. REGRA DE TRANSIÇÃO PREVISTA NO ART. 20 DA EMENDA CONSTITUCIONAL 103/2019. SERVIDOR INVESTIDO EM CARGO PÚBLICO EFETIVO ANTERIORMENTE A 31/12/2003, NÃO OPTANTE PELO REGIME DE PREVIDÊNCIA COMPLEMENTAR. PROVENTOS CALCULADOS PELA MÉDIA DAS REMUNERAÇÕES DE CONTRIBUIÇÃO. IMPOSSIBILIDADE. INCIDÊNCIA, NA ESPÉCIE, DA DISCIPLINA ESTABELECIDA NO ART. 20, § 2º, INCISO I, DA EMENDA CONSTITUCIONAL, QUE EXIGE A APLICAÇÃO DA INTEGRALIDADE E PARIDADE. NEGATIVA DE REGISTRO. PEDIDO DE REEXAME. ARGUMENTOS INSUFICIENTES PARA DESCONSTITUIR A DELIBERAÇÃO RECORRIDA. CONHECIMENTO. NEGATIVA DE PROVIMENTO.",
+      "urlAcordao": "https://contas.tcu.gov.br/pesquisaJurisprudencia/#/detalhamento/11/*/KEY:%22ACORDAO-COMPLETO-2784556%22/DTRELEVANCIA%2520desc%252C%2520NUMACORDAOINT%2520desc/false/1/false",
+      "urlArquivoPDF": null,
+      "strong_keywords": [
+        "aposentadoria",
+        "funpresp"
+      ],
+      "weak_keywords": [],
+      "trt17_hits": [],
+      "score": 10
+    },
+    {
+      "key": "ACORDAO-COMPLETO-2739911",
+      "tipo": "ACÓRDÃO",
+      "numeroAcordao": "6078",
+      "anoAcordao": "2026",
+      "colegiado": "Primeira Câmara",
+      "dataSessao": "24/11/2026",
+      "relator": "AUGUSTO SHERMAN",
+      "situacao": "OFICIALIZADO",
+      "titulo": "ACÓRDÃO 6078/2026 ATA 41/2026 - PRIMEIRA CÂMARA",
+      "sumario": "PESSOAL. APOSENTADORIA. INCLUSÃO NOS PROVENTOS DE PARCELAS DE \"QUINTOS/DÉCIMOS\", SENDO UMA DELAS EM CONSONÂNCIA COM A LEGISLAÇÃO DE REGÊNCIA E A OUTRA DECORRENTE DO EXERCÍCIO DE FUNÇÕES COMISSIONADAS EM PERÍODOS POSTERIORES AO ADVENTO DA LEI 9.624/1998, ESTA COM O AMPARO DE DECISÃO JUDICIAL TRANSITADA EM JULGADO. INCLUSÃO NOS PROVENTOS, TAMBÉM, DA PARCELA REMUNERATÓRIA \"OPÇÃO\", PARA INTERESSADA QUE SOMENTE IMPLEMENTOU O DIREITO À APOSENTADORIA APÓS A PUBLICAÇÃO DA EC 20/1998. DECISÃO JUDICIAL DE PRIMEIRO GRAU, QUE HAVIA DADO PROVIMENTO AO PEDIDO DE DESCONSIDERAR O ENTENDIMENTO DO ACÓRDÃO 1599/2019 - TCU - PLENÁRIO, REVERTIDA POR DELIBERAÇÃO DO SEGUNDO GRAU. INTERPOSIÇÃO DE RECURSOS ESPECIAL E EXTRAORDINÁRIO, CUJO EFEITO SUSPENSIVO AINDA NÃO FOI RECONHECIDO. IMPOSSIBILIDADE, DE QUALQUER FORMA, DO PAGAMENTO CONCOMITANTE DE \"OPÇÃO\" E \"QUINTOS/DÉCIMOS\". NEGATIVA DE REGISTRO. DETERMINAÇÕES. CIÊNCIA.",
+      "urlAcordao": "https://contas.tcu.gov.br/pesquisaJurisprudencia/#/detalhamento/11/*/KEY:%22ACORDAO-COMPLETO-2739911%22/DTRELEVANCIA%2520desc%252C%2520NUMACORDAOINT%2520desc/false/1/false",
+      "urlArquivoPDF": null,
+      "strong_keywords": [
+        "aposentadoria",
+        "quintos_anuenios_ats"
+      ],
+      "weak_keywords": [],
+      "trt17_hits": [],
+      "score": 10
+    },
+    {
+      "key": "ACORDAO-COMPLETO-2780935",
+      "tipo": "ACÓRDÃO",
+      "numeroAcordao": "6076",
+      "anoAcordao": "2026",
+      "colegiado": "Primeira Câmara",
+      "dataSessao": "24/11/2026",
+      "relator": "AUGUSTO SHERMAN",
+      "situacao": "OFICIALIZADO",
+      "titulo": "ACÓRDÃO 6076/2026 ATA 41/2026 - PRIMEIRA CÂMARA",
+      "sumario": "PESSOAL. APOSENTADORIA. INCLUSÃO NOS PROVENTOS DAS PARCELAS ALUSIVAS A ANUÊNIOS E GRATIFICAÇÃO DE ATIVIDADE EXTERNA CALCULADAS COM BASE NO VALOR DA GRATIFICAÇÃO DE ATIVIDADE JUDICIAL - GAJ - EM DESCOMPASSO COM OS NORMATIVOS DE REGÊNCIA E COM A JURISPRUDÊNCIA DESTA CORTE DE CONTAS, NA ESPÉCIE, CUJO PAGAMENTO ESTÁ ANCORADO EM DECISÃO JUDICIAL OUTORGADA NO MANDADO DE SEGURANÇA COLETIVO 1017089-02.2020.4.01.3800/MG. ILEGALIDADE E NEGATIVA DE REGISTRO DO RESPECTIVO ATO CONCESSÓRIO. DETERMINAÇÕES. CIÊNCIA.",
+      "urlAcordao": "https://contas.tcu.gov.br/pesquisaJurisprudencia/#/detalhamento/11/*/KEY:%22ACORDAO-COMPLETO-2780935%22/DTRELEVANCIA%2520desc%252C%2520NUMACORDAOINT%2520desc/false/1/false",
+      "urlArquivoPDF": null,
+      "strong_keywords": [
+        "aposentadoria",
+        "quintos_anuenios_ats"
+      ],
+      "weak_keywords": [],
+      "trt17_hits": [],
+      "score": 10
+    },
+    {
+      "key": "ACORDAO-COMPLETO-2781208",
+      "tipo": "ACÓRDÃO",
+      "numeroAcordao": "6075",
+      "anoAcordao": "2026",
+      "colegiado": "Primeira Câmara",
+      "dataSessao": "24/11/2026",
+      "relator": "AUGUSTO SHERMAN",
+      "situacao": "OFICIALIZADO",
+      "titulo": "ACÓRDÃO 6075/2026 ATA 41/2026 - PRIMEIRA CÂMARA",
+      "sumario": "PESSOAL. APOSENTADORIA. INCLUSÃO NOS PROVENTOS DE PARCELAS DE \"QUINTOS/DÉCIMOS\", SENDO UMA DELAS EM CONSONÂNCIA COM A LEGISLAÇÃO DE REGÊNCIA E A OUTRA DECORRENTE DO EXERCÍCIO DE FUNÇÕES COMISSIONADAS EM PERÍODOS POSTERIORES AO ADVENTO DA LEI 9.624/1998, ESTA SEM O AMPARO DE DECISÃO JUDICIAL TRANSITADA EM JULGADO E SOBRE A QUAL JÁ SE APLICOU A MODULAÇÃO DE EFEITOS CONFERIDA NO JULGAMENTO DO RE 638.115/CE, MEDIANTE A CONVERSÃO DO VERBETE EM \"PARCELA COMPENSATÓRIA\". IDENTIFICAÇÃO, NO ENTANTO, DA NÃO ABSORÇÃO DA REFERIDA PARCELA PELO REAJUSTE OCORRIDO EM 1º/2/2023. INCLUSÃO NOS PROVENTOS, TAMBÉM, DA PARCELA REMUNERATÓRIA \"OPÇÃO\", PARA INTERESSADA QUE SOMENTE IMPLEMENTOU O DIREITO À APOSENTADORIA APÓS A PUBLICAÇÃO DA EC 20/1998. DECISÃO JUDICIAL DE PRIMEIRO GRAU, QUE HAVIA DADO PROVIMENTO AO PEDIDO DE DESCONSIDERAR O ENTENDIMENTO DO ACÓRDÃO 1599/2019 - TCU - PLENÁRIO, REVERTIDA POR DELIBERAÇÃO DO SEGUNDO GRAU. INTERPOSIÇÃO DE RECURSOS ESPECIAL E EXTRAORDINÁRIO, CUJO EFEITO SUSPENSIVO AINDA NÃO FOI RECONHECIDO. IMPOSSIBILIDADE, DE QUALQUER FORMA, DO PAGAMENTO CONCOMITANTE DE \"OPÇÃO\" E \"QUINTOS/DÉCIMOS\". NEGATIVA DE REGISTRO. DETERMINAÇÕES. CIÊNCIA.",
+      "urlAcordao": "https://contas.tcu.gov.br/pesquisaJurisprudencia/#/detalhamento/11/*/KEY:%22ACORDAO-COMPLETO-2781208%22/DTRELEVANCIA%2520desc%252C%2520NUMACORDAOINT%2520desc/false/1/false",
+      "urlArquivoPDF": null,
+      "strong_keywords": [
+        "aposentadoria",
+        "quintos_anuenios_ats"
+      ],
+      "weak_keywords": [],
+      "trt17_hits": [],
+      "score": 10
+    },
+    {
+      "key": "ACORDAO-COMPLETO-2785291",
+      "tipo": "ACÓRDÃO",
+      "numeroAcordao": "6070",
+      "anoAcordao": "2026",
+      "colegiado": "Primeira Câmara",
+      "dataSessao": "24/11/2026",
+      "relator": "ODAIR CUNHA",
+      "situacao": "OFICIALIZADO",
+      "titulo": "ACÓRDÃO 6070/2026 ATA 41/2026 - PRIMEIRA CÂMARA",
+      "sumario": "PEDIDO DE REEXAME. APOSENTADORIA. NEGATIVA DE REGISTRO. INCLUSÃO CUMULATIVA NOS PROVENTOS DE \"QUINTOS\" E \"OPÇÃO\", EM DESACORDO COM A LEGISLAÇÃO. CONHECIMENTO. ARGUMENTOS INSUFICIENTES PARA DESCONSTITUIR A DECISÃO RECORRIDA. NEGATIVA DE PROVIMENTO.",
+      "urlAcordao": "https://contas.tcu.gov.br/pesquisaJurisprudencia/#/detalhamento/11/*/KEY:%22ACORDAO-COMPLETO-2785291%22/DTRELEVANCIA%2520desc%252C%2520NUMACORDAOINT%2520desc/false/1/false",
+      "urlArquivoPDF": null,
+      "strong_keywords": [
+        "aposentadoria",
+        "quintos_anuenios_ats"
+      ],
+      "weak_keywords": [],
+      "trt17_hits": [],
+      "score": 10
+    },
+    {
+      "key": "ACORDAO-COMPLETO-2785274",
+      "tipo": "ACÓRDÃO",
+      "numeroAcordao": "6064",
+      "anoAcordao": "2026",
+      "colegiado": "Primeira Câmara",
+      "dataSessao": "24/11/2026",
+      "relator": "ODAIR CUNHA",
+      "situacao": "OFICIALIZADO",
+      "titulo": "ACÓRDÃO 6064/2026 ATA 41/2026 - PRIMEIRA CÂMARA",
+      "sumario": "PEDIDO DE REEXAME. APOSENTADORIA. SERVIDOR NÃO OPTANTE PELO REGIME DE PREVIDÊNCIA COMPLEMENTAR INVESTIDO EM CARGO PÚBLICO EFETIVO ANTERIORMENTE A 31/12/2003. INTEGRALIDADE E PARIDADE DE REMUNERAÇÃO. PROVENTOS CALCULADOS PELA MÉDIA DAS REMUNERAÇÕES. IMPOSSIBILIDADE. NEGATIVA DE REGISTRO. CONHECIMENTO. ARGUMENTOS INSUFICIENTES PARA DESCONSTITUIR A DECISÃO RECORRIDA. NEGATIVA DE PROVIMENTO.",
+      "urlAcordao": "https://contas.tcu.gov.br/pesquisaJurisprudencia/#/detalhamento/11/*/KEY:%22ACORDAO-COMPLETO-2785274%22/DTRELEVANCIA%2520desc%252C%2520NUMACORDAOINT%2520desc/false/1/false",
+      "urlArquivoPDF": null,
+      "strong_keywords": [
+        "aposentadoria",
+        "funpresp"
+      ],
+      "weak_keywords": [],
+      "trt17_hits": [],
+      "score": 10
+    },
+    {
+      "key": "ACORDAO-COMPLETO-2785496",
+      "tipo": "ACÓRDÃO",
+      "numeroAcordao": "6063",
+      "anoAcordao": "2026",
+      "colegiado": "Primeira Câmara",
+      "dataSessao": "24/11/2026",
+      "relator": "ODAIR CUNHA",
+      "situacao": "OFICIALIZADO",
+      "titulo": "ACÓRDÃO 6063/2026 ATA 41/2026 - PRIMEIRA CÂMARA",
+      "sumario": "PEDIDO DE REEXAME. APOSENTADORIA. SERVIDOR NÃO OPTANTE PELO REGIME DE PREVIDÊNCIA COMPLEMENTAR INVESTIDO EM CARGO PÚBLICO EFETIVO ANTERIORMENTE A 31/12/2003. INTEGRALIDADE E PARIDADE DE REMUNERAÇÃO. PROVENTOS CALCULADOS PELA MÉDIA DAS REMUNERAÇÕES. IMPOSSIBILIDADE. NEGATIVA DE REGISTRO. CONHECIMENTO. ARGUMENTOS INSUFICIENTES PARA DESCONSTITUIR A DECISÃO RECORRIDA. NEGATIVA DE PROVIMENTO.",
+      "urlAcordao": "https://contas.tcu.gov.br/pesquisaJurisprudencia/#/detalhamento/11/*/KEY:%22ACORDAO-COMPLETO-2785496%22/DTRELEVANCIA%2520desc%252C%2520NUMACORDAOINT%2520desc/false/1/false",
+      "urlArquivoPDF": null,
+      "strong_keywords": [
+        "aposentadoria",
+        "funpresp"
+      ],
+      "weak_keywords": [],
+      "trt17_hits": [],
+      "score": 10
+    },
+    {
+      "key": "ACORDAO-COMPLETO-2784848",
+      "tipo": "ACÓRDÃO",
+      "numeroAcordao": "6060",
+      "anoAcordao": "2026",
+      "colegiado": "Primeira Câmara",
+      "dataSessao": "24/11/2026",
+      "relator": "ODAIR CUNHA",
+      "situacao": "OFICIALIZADO",
+      "titulo": "ACÓRDÃO 6060/2026 ATA 41/2026 - PRIMEIRA CÂMARA",
+      "sumario": "APOSENTADORIA. RECEBIMENTO DAS VANTAGENS \"QUINTOS\" E \"OPÇÃO\" CUMULATIVAMENTE. NEGATIVA DE REGISTRO. PEDIDO DE REEXAME. NÃO PROVIMENTO DO RECURSO. EMBARGOS DE DECLARAÇÃO. NÃO APRESENTAÇÃO DE VÍCIOS DE OMISSÃO, CONTRADIÇÃO OU OBSCURIDADE. REPETIÇÃO DE ARGUMENTOS OFERECIDOS NO PEDIDO DE REEXAME. CONHECIMENTO. REJEIÇÃO.",
+      "urlAcordao": "https://contas.tcu.gov.br/pesquisaJurisprudencia/#/detalhamento/11/*/KEY:%22ACORDAO-COMPLETO-2784848%22/DTRELEVANCIA%2520desc%252C%2520NUMACORDAOINT%2520desc/false/1/false",
+      "urlArquivoPDF": null,
+      "strong_keywords": [
+        "aposentadoria",
+        "quintos_anuenios_ats"
+      ],
+      "weak_keywords": [],
+      "trt17_hits": [],
+      "score": 10
+    },
+    {
+      "key": "ACORDAO-COMPLETO-2785166",
+      "tipo": "ACÓRDÃO",
+      "numeroAcordao": "6053",
+      "anoAcordao": "2026",
+      "colegiado": "Primeira Câmara",
+      "dataSessao": "24/11/2026",
+      "relator": "WEDER DE OLIVEIRA",
+      "situacao": "OFICIALIZADO",
+      "titulo": "ACÓRDÃO 6053/2026 ATA 41/2026 - PRIMEIRA CÂMARA",
+      "sumario": "APOSENTADORIA. ATO INICIAL SEM RUBRICAS NA FICHA FINANCEIRA. INÉPCIA. ATO DE ALTERAÇÃO COM PAGAMENTO EM CUMULATIVIDADE DA VANTAGEM OPÇÃO COM PARCELAS GARANTIDAS PELO ART. 2º DA LEI 6.732/1979 (QUINTOS). ILEGALIDADE. LONGO TEMPO DECORRIDO DESDE A VIGÊNCIA DO ATO ATÉ O SEU INGRESSO NESTA CORTE. SITUAÇÃO JURÍDICA E REMUNERATÓRIA IRREGULAR CONSOLIDADA. EXCEPCIONALIDADE DA SITUAÇÃO. PRINCÍPIOS DA SEGURANÇA JURÍDICA, DA RAZOABILIDADE, DA PROPORCIONALIDADE E DA PROTEÇÃO DA CONFIANÇA EM DETRIMENTO DO PRINCÍPIO DA LEGALIDADE. BOA-FÉ DO BENEFICIÁRIO. REGISTRO. COMUNICAÇÕES.",
+      "urlAcordao": "https://contas.tcu.gov.br/pesquisaJurisprudencia/#/detalhamento/11/*/KEY:%22ACORDAO-COMPLETO-2785166%22/DTRELEVANCIA%2520desc%252C%2520NUMACORDAOINT%2520desc/false/1/false",
+      "urlArquivoPDF": null,
+      "strong_keywords": [
+        "aposentadoria",
+        "quintos_anuenios_ats"
+      ],
+      "weak_keywords": [],
+      "trt17_hits": [],
+      "score": 10
+    },
+    {
+      "key": "ACORDAO-COMPLETO-2780913",
+      "tipo": "ACÓRDÃO",
+      "numeroAcordao": "6050",
+      "anoAcordao": "2026",
+      "colegiado": "Primeira Câmara",
+      "dataSessao": "24/11/2026",
+      "relator": "WEDER DE OLIVEIRA",
+      "situacao": "OFICIALIZADO",
+      "titulo": "ACÓRDÃO 6050/2026 ATA 41/2026 - PRIMEIRA CÂMARA",
+      "sumario": "APOSENTADORIA. NÃO ABSORÇÃO COMPLETA DO VENCIMENTO BÁSICO COMPLEMENTAR (VBC). IMPACTO NO INCENTIVO À QUALIFICAÇÃO. INDEVIDO PERCENTUAL FRACIONADO DO ADICIONAL POR TEMPO DE SERVIÇO (ATS). VALORES DE BAIXA MATERIALIDADE. IRRELEVÂNCIA. GRUPO DE TRABALHO EXAMINANDO A QUESTÃO. PROPOSTA DE REGISTRO. DIVERGÊNCIA. NEGATIVA DE REGISTRO. DETERMINAÇÃO.",
+      "urlAcordao": "https://contas.tcu.gov.br/pesquisaJurisprudencia/#/detalhamento/11/*/KEY:%22ACORDAO-COMPLETO-2780913%22/DTRELEVANCIA%2520desc%252C%2520NUMACORDAOINT%2520desc/false/1/false",
+      "urlArquivoPDF": null,
+      "strong_keywords": [
+        "aposentadoria",
+        "quintos_anuenios_ats"
+      ],
+      "weak_keywords": [],
+      "trt17_hits": [],
+      "score": 10
+    },
+    {
+      "key": "ACORDAO-COMPLETO-2777885",
+      "tipo": "ACÓRDÃO",
+      "numeroAcordao": "6048",
+      "anoAcordao": "2026",
+      "colegiado": "Primeira Câmara",
+      "dataSessao": "24/11/2026",
+      "relator": "WEDER DE OLIVEIRA",
+      "situacao": "OFICIALIZADO",
+      "titulo": "ACÓRDÃO 6048/2026 ATA 41/2026 - PRIMEIRA CÂMARA",
+      "sumario": "APOSENTADORIA. REGISTRO TÁCITO. REVISÃO DE OFÍCIO. INCLUSÃO DO VENCIMENTO BÁSICO COMPLEMENTAR (VBC) NA BASE DE CÁLCULO DO ADICIONAL POR TEMPO DE SERVIÇO (ATS). NEGATIVA DE REGISTRO. DETERMINAÇÃO.",
+      "urlAcordao": "https://contas.tcu.gov.br/pesquisaJurisprudencia/#/detalhamento/11/*/KEY:%22ACORDAO-COMPLETO-2777885%22/DTRELEVANCIA%2520desc%252C%2520NUMACORDAOINT%2520desc/false/1/false",
+      "urlArquivoPDF": null,
+      "strong_keywords": [
+        "aposentadoria",
+        "quintos_anuenios_ats"
+      ],
+      "weak_keywords": [],
+      "trt17_hits": [],
+      "score": 10
+    },
+    {
+      "key": "ACORDAO-COMPLETO-2778437",
+      "tipo": "ACÓRDÃO",
+      "numeroAcordao": "6046",
+      "anoAcordao": "2026",
+      "colegiado": "Primeira Câmara",
+      "dataSessao": "24/11/2026",
+      "relator": "RODRIGO PACHECO",
+      "situacao": "OFICIALIZADO",
+      "titulo": "ACÓRDÃO 6046/2026 ATA 41/2026 - PRIMEIRA CÂMARA",
+      "sumario": "APOSENTADORIA. VANTAGEM \"OPÇÃO\" AMPARADA POR SENTENÇA NÃO TRANSITADA EM JULGADO. PERCEPÇÃO CUMULATIVA COM QUINTOS/DÉCIMOS. VEDAÇÃO DO ART. 193, § 2º, DA LEI 8.112/1990. MATÉRIA NÃO ABRANGIDA PELA DECISÃO JUDICIAL. NEGATIVA DE REGISTRO. CONVOCAÇÃO DA INTERESSADA PARA ESCOLHA ENTRE AS VANTAGENS. PEDIDO DE REEXAME. ELEMENTOS INSUFICIENTES PARA ALTERAR A DELIBERAÇÃO RECORRIDA. CONHECIMENTO. NEGATIVA DE PROVIMENTO.",
+      "urlAcordao": "https://contas.tcu.gov.br/pesquisaJurisprudencia/#/detalhamento/11/*/KEY:%22ACORDAO-COMPLETO-2778437%22/DTRELEVANCIA%2520desc%252C%2520NUMACORDAOINT%2520desc/false/1/false",
+      "urlArquivoPDF": null,
+      "strong_keywords": [
+        "aposentadoria",
+        "quintos_anuenios_ats"
+      ],
+      "weak_keywords": [],
+      "trt17_hits": [],
+      "score": 10
+    },
+    {
+      "key": "ACORDAO-COMPLETO-2782289",
+      "tipo": "ACÓRDÃO",
+      "numeroAcordao": "6044",
+      "anoAcordao": "2026",
+      "colegiado": "Primeira Câmara",
+      "dataSessao": "24/11/2026",
+      "relator": "RODRIGO PACHECO",
+      "situacao": "OFICIALIZADO",
+      "titulo": "ACÓRDÃO 6044/2026 ATA 41/2026 - PRIMEIRA CÂMARA",
+      "sumario": "APOSENTADORIA. PARCELA COMPLEMENTAR AO VENCIMENTO BÁSICO, INSTITUÍDA PELO ART. 15 DA LEI 11.091/2005. VANTAGEM NÃO ABSORVIDA POR OCASIÃO DA REESTRUTURAÇÃO DA TABELA REMUNERATÓRIA. REFLEXOS INDEVIDOS DESSA PARCELA NA BASE DE CÁLCULO DO INCENTIVO À QUALIFICAÇÃO. INCLUSÃO INDEVIDA DESSA PARCELA NA BASE DE CÁLCULO DO ADICIONAL POR TEMPO DE SERVIÇO. BAIXO VALOR DA PARCELA. MODELO DECISÓRIO APLICÁVEL A PAGAMENTOS DE VALORES INSIGNIFICANTES OBJETO DE ESTUDO POR GRUPO DE TRABALHO. NEGATIVA DE REGISTRO. DETERMINAÇÕES. CIÊNCIA.",
+      "urlAcordao": "https://contas.tcu.gov.br/pesquisaJurisprudencia/#/detalhamento/11/*/KEY:%22ACORDAO-COMPLETO-2782289%22/DTRELEVANCIA%2520desc%252C%2520NUMACORDAOINT%2520desc/false/1/false",
+      "urlArquivoPDF": null,
+      "strong_keywords": [
+        "aposentadoria",
+        "quintos_anuenios_ats"
+      ],
+      "weak_keywords": [],
+      "trt17_hits": [],
+      "score": 10
+    },
+    {
+      "key": "ACORDAO-COMPLETO-2784659",
+      "tipo": "ACÓRDÃO",
+      "numeroAcordao": "6038",
+      "anoAcordao": "2026",
+      "colegiado": "Primeira Câmara",
+      "dataSessao": "24/11/2026",
+      "relator": "BENJAMIN ZYMLER",
+      "situacao": "OFICIALIZADO",
+      "titulo": "ACÓRDÃO 6038/2026 ATA 41/2026 - PRIMEIRA CÂMARA",
+      "sumario": "APOSENTADORIA. REGRA DE TRANSIÇÃO PREVISTA NO ART. 20 DA EMENDA CONSTITUCIONAL 103/2019. SERVIDOR INVESTIDO EM CARGO PÚBLICO EFETIVO ANTERIORMENTE A 31/12/2003, NÃO OPTANTE PELO REGIME DE PREVIDÊNCIA COMPLEMENTAR. PROVENTOS CALCULADOS PELA MÉDIA DAS REMUNERAÇÕES DE CONTRIBUIÇÃO. IMPOSSIBILIDADE. INCIDÊNCIA, NA ESPÉCIE, DA DISCIPLINA ESTABELECIDA NO ART. 20, § 2º, INCISO I, DA EMENDA CONSTITUCIONAL (INTEGRALIDADE E PARIDADE). NEGATIVA DE REGISTRO. PEDIDO DE REEXAME. NÃO APRESENTAÇÃO DE ELEMENTOS BASTANTES PARA ALTERAR A DELIBERAÇÃO RECORRIDA. CONHECIMENTO. NEGATIVA DE PROVIMENTO.",
+      "urlAcordao": "https://contas.tcu.gov.br/pesquisaJurisprudencia/#/detalhamento/11/*/KEY:%22ACORDAO-COMPLETO-2784659%22/DTRELEVANCIA%2520desc%252C%2520NUMACORDAOINT%2520desc/false/1/false",
+      "urlArquivoPDF": null,
+      "strong_keywords": [
+        "aposentadoria",
+        "funpresp"
+      ],
+      "weak_keywords": [],
+      "trt17_hits": [],
+      "score": 10
+    },
+    {
+      "key": "ACORDAO-COMPLETO-2785361",
+      "tipo": "ACÓRDÃO",
+      "numeroAcordao": "6029",
+      "anoAcordao": "2026",
+      "colegiado": "Primeira Câmara",
+      "dataSessao": "24/11/2026",
+      "relator": "BENJAMIN ZYMLER",
+      "situacao": "OFICIALIZADO",
+      "titulo": "ACÓRDÃO 6029/2026 ATA 41/2026 - PRIMEIRA CÂMARA",
+      "sumario": "APOSENTADORIA. INCLUSÃO CUMULATIVA NA BASE DE CÁLCULO DOS PROVENTOS DE \"QUINTOS\" E \"OPÇÃO\", EM DESACORDO COM A LEGISLAÇÃO DE REGÊNCIA. ILEGALIDADE. NEGATIVA DE REGISTRO. DETERMINAÇÕES.",
+      "urlAcordao": "https://contas.tcu.gov.br/pesquisaJurisprudencia/#/detalhamento/11/*/KEY:%22ACORDAO-COMPLETO-2785361%22/DTRELEVANCIA%2520desc%252C%2520NUMACORDAOINT%2520desc/false/1/false",
+      "urlArquivoPDF": null,
+      "strong_keywords": [
+        "aposentadoria",
+        "quintos_anuenios_ats"
+      ],
+      "weak_keywords": [],
+      "trt17_hits": [],
+      "score": 10
+    },
+    {
+      "key": "ACORDAO-COMPLETO-2785368",
+      "tipo": "ACÓRDÃO",
+      "numeroAcordao": "6026",
+      "anoAcordao": "2026",
+      "colegiado": "Primeira Câmara",
+      "dataSessao": "24/11/2026",
+      "relator": "BENJAMIN ZYMLER",
+      "situacao": "OFICIALIZADO",
+      "titulo": "ACÓRDÃO 6026/2026 ATA 41/2026 - PRIMEIRA CÂMARA",
+      "sumario": "APOSENTADORIA. INCLUSÃO CUMULATIVA NA BASE DE CÁLCULO DOS PROVENTOS DE \"QUINTOS\" E \"OPÇÃO\", EM DESACORDO COM A LEGISLAÇÃO DE REGÊNCIA. ILEGALIDADE. NEGATIVA DE REGISTRO. DETERMINAÇÕES.",
+      "urlAcordao": "https://contas.tcu.gov.br/pesquisaJurisprudencia/#/detalhamento/11/*/KEY:%22ACORDAO-COMPLETO-2785368%22/DTRELEVANCIA%2520desc%252C%2520NUMACORDAOINT%2520desc/false/1/false",
+      "urlArquivoPDF": null,
+      "strong_keywords": [
+        "aposentadoria",
+        "quintos_anuenios_ats"
+      ],
+      "weak_keywords": [],
+      "trt17_hits": [],
+      "score": 10
+    },
+    {
+      "key": "ACORDAO-COMPLETO-2784535",
+      "tipo": "ACÓRDÃO",
+      "numeroAcordao": "5576",
+      "anoAcordao": "2026",
+      "colegiado": "Segunda Câmara",
+      "dataSessao": "24/11/2026",
+      "relator": "JORGE OLIVEIRA",
+      "situacao": "OFICIALIZADO",
+      "titulo": "ACÓRDÃO 5576/2026 ATA 41/2026 - SEGUNDA CÂMARA",
+      "sumario": "PEDIDO DE REEXAME. APOSENTADORIA. AUSÊNCIA DE COMPROVAÇÃO DE QUE OS \"QUINTOS\" ESTÃO AMPARADOS EM DECISÃO JUDICIAL TRANSITADA EM JULGADO. NECESSIDADE DE TRANSFORMAR A VANTAGEM EM PARCELA COMPENSATÓRIA A SER ABSORVIDA POR REAJUSTES SUBSEQUENTES. PAGAMENTO DE \"OPÇÃO\" A SERVIDOR APOSENTADO APÓS A EC 20/1998. IMPOSSIBILIDADE. NEGATIVA DE REGISTRO. CONHECIMENTO DO RECURSO. INSUFICIÊNCIA DOS ARGUMENTOS APRESENTADOS PARA ALTERAR O JUÍZO ANTERIOR. NEGATIVA DE PROVIMENTO.",
+      "urlAcordao": "https://contas.tcu.gov.br/pesquisaJurisprudencia/#/detalhamento/11/*/KEY:%22ACORDAO-COMPLETO-2784535%22/DTRELEVANCIA%2520desc%252C%2520NUMACORDAOINT%2520desc/false/1/false",
+      "urlArquivoPDF": null,
+      "strong_keywords": [
+        "aposentadoria",
+        "quintos_anuenios_ats"
+      ],
+      "weak_keywords": [],
+      "trt17_hits": [],
+      "score": 10
+    },
+    {
+      "key": "ACORDAO-COMPLETO-2785841",
+      "tipo": "ACÓRDÃO",
+      "numeroAcordao": "5572",
+      "anoAcordao": "2026",
+      "colegiado": "Segunda Câmara",
+      "dataSessao": "24/11/2026",
+      "relator": "ANTONIO ANASTASIA",
+      "situacao": "OFICIALIZADO",
+      "titulo": "ACÓRDÃO 5572/2026 ATA 41/2026 - SEGUNDA CÂMARA",
+      "sumario": "APOSENTADORIA. MINISTERIO DA SAUDE. REGRA DE TRANSIÇÃO PREVISTA NO ART. 20 DA EC103/2019. SERVIDOR INVESTIDO EM CARGO PÚBLICO EFETIVO ANTES DE 31/12/2003, NÃO OPTANTE PELO REGIME DE PREVIDÊNCIA COMPLEMENTAR. PROVENTOS CALCULADOS PELA MÉDIA DAS REMUNERAÇÕES DE CONTRIBUIÇÃO. IMPOSSIBILIDADE. INCIDÊNCIA DO ART. 20, § 2º, I, DA EC 103/2019. PROVENTOS INTEGRAIS E INCIDÊNCIA DA PARIDADE. NEGATIVA DE REGISTRO DO ATO. DETERMINAÇÕES.",
+      "urlAcordao": "https://contas.tcu.gov.br/pesquisaJurisprudencia/#/detalhamento/11/*/KEY:%22ACORDAO-COMPLETO-2785841%22/DTRELEVANCIA%2520desc%252C%2520NUMACORDAOINT%2520desc/false/1/false",
+      "urlArquivoPDF": null,
+      "strong_keywords": [
+        "aposentadoria",
+        "funpresp"
+      ],
+      "weak_keywords": [],
+      "trt17_hits": [],
+      "score": 10
+    },
+    {
+      "key": "ACORDAO-COMPLETO-2785840",
+      "tipo": "ACÓRDÃO",
+      "numeroAcordao": "5571",
+      "anoAcordao": "2026",
+      "colegiado": "Segunda Câmara",
+      "dataSessao": "24/11/2026",
+      "relator": "ANTONIO ANASTASIA",
+      "situacao": "OFICIALIZADO",
+      "titulo": "ACÓRDÃO 5571/2026 ATA 41/2026 - SEGUNDA CÂMARA",
+      "sumario": "APOSENTADORIA. REGRA DE TRANSIÇÃO PREVISTA NO ART. 20 DA EMENDA CONSTITUCIONAL 103/2019. SERVIDOR INVESTIDO EM CARGO PÚBLICO EFETIVO ANTERIORMENTE A 31/12/2003, NÃO OPTANTE PELO REGIME DE PREVIDÊNCIA COMPLEMENTAR. PROVENTOS CALCULADOS PELA MÉDIA DAS REMUNERAÇÕES DE CONTRIBUIÇÃO. IMPOSSIBILIDADE. INCIDÊNCIA DO ART. 20, § 2º, INCISO I, DA REFERIDA EMENDA CONSTITUCIONAL. PROVENTOS INTEGRAIS E INCIDÊNCIA DA PARIDADE. NEGATIVA DE REGISTRO DO ATO. DETERMINAÇÕES.",
+      "urlAcordao": "https://contas.tcu.gov.br/pesquisaJurisprudencia/#/detalhamento/11/*/KEY:%22ACORDAO-COMPLETO-2785840%22/DTRELEVANCIA%2520desc%252C%2520NUMACORDAOINT%2520desc/false/1/false",
+      "urlArquivoPDF": null,
+      "strong_keywords": [
+        "aposentadoria",
+        "funpresp"
+      ],
+      "weak_keywords": [],
+      "trt17_hits": [],
+      "score": 10
+    },
+    {
+      "key": "ACORDAO-COMPLETO-2785481",
+      "tipo": "ACÓRDÃO",
+      "numeroAcordao": "5569",
+      "anoAcordao": "2026",
+      "colegiado": "Segunda Câmara",
+      "dataSessao": "24/11/2026",
+      "relator": "JHONATAN DE JESUS",
+      "situacao": "OFICIALIZADO",
+      "titulo": "ACÓRDÃO 5569/2026 ATA 41/2026 - SEGUNDA CÂMARA",
+      "sumario": "APOSENTADORIA. REGRA DE TRANSIÇÃO PREVISTA NO ART. 20 DA EMENDA CONSTITUCIONAL 103/2019. NÃO OPÇÃO PELO REGIME DE PREVIDÊNCIA COMPLEMENTAR POR PARTE DE SERVIDOR INVESTIDO EM CARGO PÚBLICO EFETIVO ANTERIORMENTE A 31/12/2003. CÁLCULO DOS PROVENTOS PELA MÉDIA DAS REMUNERAÇÕES DE CONTRIBUIÇÃO. RESPOSTA A CONSULTA FORMULADA PELO TST NO SENTIDO DA INCIDÊNCIA OBRIGATÓRIA DO ART. 20, §2º, INCISO I, DAQUELA EMENDA CONSTITUCIONAL (INTEGRALIDADE E PARIDADE). NEGATIVA DE REGISTRO. DETERMINAÇÕES.",
+      "urlAcordao": "https://contas.tcu.gov.br/pesquisaJurisprudencia/#/detalhamento/11/*/KEY:%22ACORDAO-COMPLETO-2785481%22/DTRELEVANCIA%2520desc%252C%2520NUMACORDAOINT%2520desc/false/1/false",
+      "urlArquivoPDF": null,
+      "strong_keywords": [
+        "aposentadoria",
+        "funpresp"
+      ],
+      "weak_keywords": [],
+      "trt17_hits": [],
+      "score": 10
+    },
+    {
+      "key": "ACORDAO-COMPLETO-2785154",
+      "tipo": "ACÓRDÃO",
+      "numeroAcordao": "5568",
+      "anoAcordao": "2026",
+      "colegiado": "Segunda Câmara",
+      "dataSessao": "24/11/2026",
+      "relator": "ANTONIO ANASTASIA",
+      "situacao": "OFICIALIZADO",
+      "titulo": "ACÓRDÃO 5568/2026 ATA 41/2026 - SEGUNDA CÂMARA",
+      "sumario": "APOSENTADORIA. INCORPORAÇÃO DE QUINTOS/DÉCIMOS APÓS A EDIÇÃO DA LEI 9.624/1998. AUSÊNCIA DE COMPROVAÇÃO DE QUE A INTERESSADA SEJA BENEFICIÁRIA DA AÇÃO JUDICIAL INDICADA. APLICAÇÃO DO ACÓRDÃO 2266/2024-TCU-PLENÁRIO. NEGATIVA DE REGISTRO. DETERMINAÇÕES.",
+      "urlAcordao": "https://contas.tcu.gov.br/pesquisaJurisprudencia/#/detalhamento/11/*/KEY:%22ACORDAO-COMPLETO-2785154%22/DTRELEVANCIA%2520desc%252C%2520NUMACORDAOINT%2520desc/false/1/false",
+      "urlArquivoPDF": null,
+      "strong_keywords": [
+        "aposentadoria",
+        "quintos_anuenios_ats"
+      ],
+      "weak_keywords": [],
+      "trt17_hits": [],
+      "score": 10
+    },
+    {
+      "key": "ACORDAO-COMPLETO-2785480",
+      "tipo": "ACÓRDÃO",
+      "numeroAcordao": "5567",
+      "anoAcordao": "2026",
+      "colegiado": "Segunda Câmara",
+      "dataSessao": "24/11/2026",
+      "relator": "JHONATAN DE JESUS",
+      "situacao": "OFICIALIZADO",
+      "titulo": "ACÓRDÃO 5567/2026 ATA 41/2026 - SEGUNDA CÂMARA",
+      "sumario": "APOSENTADORIA. REGRA DE TRANSIÇÃO PREVISTA NO ART. 20 DA EMENDA CONSTITUCIONAL 103/2019. NÃO OPÇÃO PELO REGIME DE PREVIDÊNCIA COMPLEMENTAR POR PARTE DE SERVIDOR INVESTIDO EM CARGO PÚBLICO EFETIVO ANTERIORMENTE A 31/12/2003. CÁLCULO DOS PROVENTOS PELA MÉDIA DAS REMUNERAÇÕES DE CONTRIBUIÇÃO. RESPOSTA A CONSULTA FORMULADA PELO TST NO SENTIDO DA INCIDÊNCIA OBRIGATÓRIA DO ART. 20, §2º, INCISO I, DAQUELA EMENDA CONSTITUCIONAL (INTEGRALIDADE E PARIDADE). NEGATIVA DE REGISTRO. DETERMINAÇÕES.",
+      "urlAcordao": "https://contas.tcu.gov.br/pesquisaJurisprudencia/#/detalhamento/11/*/KEY:%22ACORDAO-COMPLETO-2785480%22/DTRELEVANCIA%2520desc%252C%2520NUMACORDAOINT%2520desc/false/1/false",
+      "urlArquivoPDF": null,
+      "strong_keywords": [
+        "aposentadoria",
+        "funpresp"
+      ],
+      "weak_keywords": [],
+      "trt17_hits": [],
+      "score": 10
+    },
+    {
+      "key": "ACORDAO-COMPLETO-2784564",
+      "tipo": "ACÓRDÃO",
+      "numeroAcordao": "5564",
+      "anoAcordao": "2026",
+      "colegiado": "Segunda Câmara",
+      "dataSessao": "24/11/2026",
+      "relator": "ANTONIO ANASTASIA",
+      "situacao": "OFICIALIZADO",
+      "titulo": "ACÓRDÃO 5564/2026 ATA 41/2026 - SEGUNDA CÂMARA",
+      "sumario": "APOSENTADORIA. TRT-3. INCLUSÃO INDEVIDA DA GRATIFICAÇÃO JUDICIÁRIA (GAJ) NA BASE DE CÁLCULO DO ADICIONAL POR TEMPO DE SERVIÇO (ATS) E DO ADICIONAL DE QUALIFICAÇÃO (AQ), COM AMPARO EM DECISÃO JUDICIAL SEM TRÂNSITO EM JULGADO. SUPERVENIENTE ALTERAÇÃO LEGISLATIVA QUE AFASTOU OS EFEITOS DA DECISÃO JUDICIAL SOBRE O CÁLCULO DO AQ. NEGATIVA DE REGISTRO SEM DETERMINAÇÃO CORRETIVA DE PROVENTOS ENQUANTO SUBSISTIR O PROVIMENTO JUDICIAL. CESSAÇÃO DOS PAGAMENTOS INQUINADOS CONDICIONADA À EVENTUAL DESCONSTITUIÇÃO DO PROVIMENTO JUDICIAL FAVORÁVEL À INATIVA. CIÊNCIA.",
+      "urlAcordao": "https://contas.tcu.gov.br/pesquisaJurisprudencia/#/detalhamento/11/*/KEY:%22ACORDAO-COMPLETO-2784564%22/DTRELEVANCIA%2520desc%252C%2520NUMACORDAOINT%2520desc/false/1/false",
+      "urlArquivoPDF": null,
+      "strong_keywords": [
+        "aposentadoria",
+        "quintos_anuenios_ats"
+      ],
+      "weak_keywords": [],
+      "trt17_hits": [],
+      "score": 10
+    },
+    {
+      "key": "ACORDAO-COMPLETO-2785574",
+      "tipo": "ACÓRDÃO",
+      "numeroAcordao": "5554",
+      "anoAcordao": "2026",
+      "colegiado": "Segunda Câmara",
+      "dataSessao": "24/11/2026",
+      "relator": "AUGUSTO NARDES",
+      "situacao": "OFICIALIZADO",
+      "titulo": "ACÓRDÃO 5554/2026 ATA 41/2026 - SEGUNDA CÂMARA",
+      "sumario": "APOSENTADORIA. ILEGALIDADE PELA CONCESSÃO DE QUINTOS APÓS O ADVENTO DA LEI 9.624/1998. NEGATIVA DE REGISTRO. PEDIDO DE REEXAME. CONHECIMENTO. NEGATIVA DE PROVIMENTO. EMBARGOS DE DECLARAÇÃO. CONHECIMENTO. AUSÊNCIA DA OMISSÃO ALEGADA. TENTATIVA DE REDISCUSSÃO DO MÉRITO. REJEIÇÃO.",
+      "urlAcordao": "https://contas.tcu.gov.br/pesquisaJurisprudencia/#/detalhamento/11/*/KEY:%22ACORDAO-COMPLETO-2785574%22/DTRELEVANCIA%2520desc%252C%2520NUMACORDAOINT%2520desc/false/1/false",
+      "urlArquivoPDF": null,
+      "strong_keywords": [
+        "aposentadoria",
+        "quintos_anuenios_ats"
+      ],
+      "weak_keywords": [],
+      "trt17_hits": [],
+      "score": 10
+    },
+    {
+      "key": "ACORDAO-COMPLETO-2785778",
+      "tipo": "ACÓRDÃO",
+      "numeroAcordao": "5579",
+      "anoAcordao": "2026",
+      "colegiado": "Segunda Câmara",
+      "dataSessao": "24/11/2026",
+      "relator": "JORGE OLIVEIRA",
+      "situacao": "OFICIALIZADO",
+      "titulo": "ACÓRDÃO 5579/2026 ATA 41/2026 - SEGUNDA CÂMARA",
+      "sumario": "APOSENTADORIA. MINISTÉRIO DA SAÚDE. CONCESSÃO FUNDAMENTADA NO ART. 20 DA EMENDA CONSTITUCIONAL (EC) 103/2019. PROVENTOS CALCULADOS COM BASE NA MÉDIA DAS REMUNERAÇÕES. IMPOSSIBILIDADE. INGRESSO NO SERVIÇO PÚBLICO FEDERAL ANTES DE 31/12/2003. APLICAÇÃO DA INTEGRALIDADE E DA PARIDADE. NEGATIVA DE REGISTRO DO ATO. POSSÍVEL ACUMULAÇÃO IRREGULAR DE CARGOS A SER APRECIADA NO ÂMBITO DE FISCALIZAÇÃO CONTÍNUA DA FOLHA DE PAGAMENTO.",
+      "urlAcordao": "https://contas.tcu.gov.br/pesquisaJurisprudencia/#/detalhamento/11/*/KEY:%22ACORDAO-COMPLETO-2785778%22/DTRELEVANCIA%2520desc%252C%2520NUMACORDAOINT%2520desc/false/1/false",
+      "urlArquivoPDF": null,
+      "strong_keywords": [
+        "aposentadoria"
+      ],
+      "weak_keywords": [
+        "folha_esocial"
+      ],
+      "trt17_hits": [],
+      "score": 6
+    },
+    {
+      "key": "ACORDAO-COMPLETO-2766588",
+      "tipo": "ACÓRDÃO",
+      "numeroAcordao": "5951",
+      "anoAcordao": "2026",
+      "colegiado": "Primeira Câmara",
+      "dataSessao": "17/11/2026",
+      "relator": "WEDER DE OLIVEIRA",
+      "situacao": "OFICIALIZADO",
+      "titulo": "ACÓRDÃO 5951/2026 ATA 40/2026 - PRIMEIRA CÂMARA",
+      "sumario": "PESSOAL. APOSENTADORIA. EMENDA CONSTITUCIONAL 103/209. CÁLCULO DOS PROVENTOS PELA MÉDIA DAS REMUNERAÇÕES. IDENTIFICAÇÃO DE ERRO, A MAIOR, NO CÁLCULO DOS PROVENTOS PELA MÉDIA DAS REMUNERAÇÕES E NO REAJUSTE DOS BENEFÍCIOS. NEGATIVA DE REGISTRO. DETERMINAÇÕES.",
+      "urlAcordao": "https://contas.tcu.gov.br/pesquisaJurisprudencia/#/detalhamento/11/*/KEY:%22ACORDAO-COMPLETO-2766588%22/DTRELEVANCIA%2520desc%252C%2520NUMACORDAOINT%2520desc/false/1/false",
+      "urlArquivoPDF": null,
+      "strong_keywords": [
+        "aposentadoria"
+      ],
+      "weak_keywords": [],
+      "trt17_hits": [],
+      "score": 5
+    },
+    {
+      "key": "ACORDAO-COMPLETO-2783461",
+      "tipo": "ACÓRDÃO",
+      "numeroAcordao": "5466",
+      "anoAcordao": "2026",
+      "colegiado": "Segunda Câmara",
+      "dataSessao": "17/11/2026",
+      "relator": "JHONATAN DE JESUS",
+      "situacao": "OFICIALIZADO",
+      "titulo": "ACÓRDÃO 5466/2026 ATA 40/2026 - SEGUNDA CÂMARA",
+      "sumario": "PESSOAL. APOSENTADORIA. CÁLCULO DOS PROVENTOS PELA MÉDIA DAS REMUNERAÇÕES. INGRESSO DA INATIVA NO SERVIÇO PÚBLICO ANTERIOR A 31/12/2003. ART. 20, § 2º, INCISO I, DA EC 103/2019. SERVIDOR COM DIREITO A PROVENTOS PELA INTEGRALIDADE E PARIDADE. INEXISTÊNCIA DE DIREITO DE OPÇÃO. NEGATIVA DE REGISTRO. PEDIDO DE REEXAME. CONHECIMENTO. IMPOSSIBILIDADE DE MODIFICAÇÃO DO JUÍZO FORMULADO PELOS ELEMENTOS APRESENTADOS PELA DEFESA. NÃO PROVIMENTO.",
+      "urlAcordao": "https://contas.tcu.gov.br/pesquisaJurisprudencia/#/detalhamento/11/*/KEY:%22ACORDAO-COMPLETO-2783461%22/DTRELEVANCIA%2520desc%252C%2520NUMACORDAOINT%2520desc/false/1/false",
+      "urlArquivoPDF": null,
+      "strong_keywords": [
+        "aposentadoria"
+      ],
+      "weak_keywords": [],
+      "trt17_hits": [],
+      "score": 5
+    },
+    {
+      "key": "ACORDAO-COMPLETO-2783540",
+      "tipo": "ACÓRDÃO",
+      "numeroAcordao": "3141",
+      "anoAcordao": "2026",
+      "colegiado": "Plenário",
+      "dataSessao": "18/11/2026",
+      "relator": "BENJAMIN ZYMLER",
+      "situacao": "OFICIALIZADO",
+      "titulo": "ACÓRDÃO 3141/2026 ATA 46/2026 - PLENÁRIO",
+      "sumario": "RECURSO ADMINISTRATIVO. APOSENTADORIA POR INVALIDEZ. PEDIDO DE REVERSÃO. AUSÊNCIA DE LAUDO DE JUNTA MÉDICA OFICIAL DECLARANDO INSUBSISTENTES OS MOTIVOS DA APOSENTADORIA. INCIDÊNCIA DO ART. 25, INCISO I, DA LEI 8.112/1990. A POSTERIOR CLASSIFICAÇÃO DA INTERESSADA COMO DEFICIENTE LEVE NÃO TEM O CONDÃO DE DESCONSTITUIR OS LAUDOS MÉDICOS ANTERIORES QUE CONSTATARAM A PERSISTÊNCIA DOS MOTIVOS ENSEJADORES DA APOSENTADORIA POR INVALIDEZ. RECURSO CONHECIDO E IMPROVIDO.",
+      "urlAcordao": "https://contas.tcu.gov.br/pesquisaJurisprudencia/#/detalhamento/11/*/KEY:%22ACORDAO-COMPLETO-2783540%22/DTRELEVANCIA%2520desc%252C%2520NUMACORDAOINT%2520desc/false/1/false",
+      "urlArquivoPDF": null,
+      "strong_keywords": [
+        "aposentadoria"
+      ],
+      "weak_keywords": [],
+      "trt17_hits": [],
+      "score": 5
+    },
+    {
+      "key": "ACORDAO-COMPLETO-2739367",
+      "tipo": "ACÓRDÃO",
+      "numeroAcordao": "6087",
+      "anoAcordao": "2026",
+      "colegiado": "Primeira Câmara",
+      "dataSessao": "24/11/2026",
+      "relator": "AUGUSTO SHERMAN",
+      "situacao": "OFICIALIZADO",
+      "titulo": "ACÓRDÃO 6087/2026 ATA 41/2026 - PRIMEIRA CÂMARA",
+      "sumario": "PESSOAL. APOSENTADORIA. INCONSISTÊNCIA DE INFORMAÇÕES NECESSÁRIAS AO CÁLCULO DOS PROVENTOS PELA MÉDIA, NÃO SANADA MESMO APÓS DILIGÊNCIA. INÉPCIA. DETERMINAÇÃO PARA EMISSÃO DE NOVO ATO. CIÊNCIA.",
+      "urlAcordao": "https://contas.tcu.gov.br/pesquisaJurisprudencia/#/detalhamento/11/*/KEY:%22ACORDAO-COMPLETO-2739367%22/DTRELEVANCIA%2520desc%252C%2520NUMACORDAOINT%2520desc/false/1/false",
+      "urlArquivoPDF": null,
+      "strong_keywords": [
+        "aposentadoria"
+      ],
+      "weak_keywords": [],
+      "trt17_hits": [],
+      "score": 5
+    },
+    {
+      "key": "ACORDAO-COMPLETO-2739366",
+      "tipo": "ACÓRDÃO",
+      "numeroAcordao": "6086",
+      "anoAcordao": "2026",
+      "colegiado": "Primeira Câmara",
+      "dataSessao": "24/11/2026",
+      "relator": "AUGUSTO SHERMAN",
+      "situacao": "OFICIALIZADO",
+      "titulo": "ACÓRDÃO 6086/2026 ATA 41/2026 - PRIMEIRA CÂMARA",
+      "sumario": "PESSOAL. APOSENTADORIA. INCONSISTÊNCIA DE INFORMAÇÕES NECESSÁRIAS AO CÁLCULO DOS PROVENTOS PELA MÉDIA, NÃO SANADA MESMO APÓS DILIGÊNCIA. INÉPCIA. DETERMINAÇÃO PARA EMISSÃO DE NOVO ATO. CIÊNCIA.",
+      "urlAcordao": "https://contas.tcu.gov.br/pesquisaJurisprudencia/#/detalhamento/11/*/KEY:%22ACORDAO-COMPLETO-2739366%22/DTRELEVANCIA%2520desc%252C%2520NUMACORDAOINT%2520desc/false/1/false",
+      "urlArquivoPDF": null,
+      "strong_keywords": [
+        "aposentadoria"
+      ],
+      "weak_keywords": [],
+      "trt17_hits": [],
+      "score": 5
+    },
+    {
+      "key": "ACORDAO-COMPLETO-2739617",
+      "tipo": "ACÓRDÃO",
+      "numeroAcordao": "6085",
+      "anoAcordao": "2026",
+      "colegiado": "Primeira Câmara",
+      "dataSessao": "24/11/2026",
+      "relator": "AUGUSTO SHERMAN",
+      "situacao": "OFICIALIZADO",
+      "titulo": "ACÓRDÃO 6085/2026 ATA 41/2026 - PRIMEIRA CÂMARA",
+      "sumario": "PESSOAL. APOSENTADORIA. APRESENTAÇÃO DUPLICADA DE ATO JÁ ANTERIORMENTE INSERIDO NA BASE DO E-PESSOAL. ATO ANTERIOR JÁ OBJETO DE APRECIAÇÃO PELO TRIBUNAL. EXCLUSÃO POR DUPLICIDADE DO NOVO ATO. CIÊNCIA.",
+      "urlAcordao": "https://contas.tcu.gov.br/pesquisaJurisprudencia/#/detalhamento/11/*/KEY:%22ACORDAO-COMPLETO-2739617%22/DTRELEVANCIA%2520desc%252C%2520NUMACORDAOINT%2520desc/false/1/false",
+      "urlArquivoPDF": null,
+      "strong_keywords": [
+        "aposentadoria"
+      ],
+      "weak_keywords": [],
+      "trt17_hits": [],
+      "score": 5
+    },
+    {
+      "key": "ACORDAO-COMPLETO-2738085",
+      "tipo": "ACÓRDÃO",
+      "numeroAcordao": "6084",
+      "anoAcordao": "2026",
+      "colegiado": "Primeira Câmara",
+      "dataSessao": "24/11/2026",
+      "relator": "AUGUSTO SHERMAN",
+      "situacao": "OFICIALIZADO",
+      "titulo": "ACÓRDÃO 6084/2026 ATA 41/2026 - PRIMEIRA CÂMARA",
+      "sumario": "PESSOAL. PENSÃO MILITAR. AUSÊNCIA DA IDENTIFICAÇÃO DE IRREGULARIDADES. AUTORIZAÇÃO PARA O REGISTRO DOS ATOS.",
+      "urlAcordao": "https://contas.tcu.gov.br/pesquisaJurisprudencia/#/detalhamento/11/*/KEY:%22ACORDAO-COMPLETO-2738085%22/DTRELEVANCIA%2520desc%252C%2520NUMACORDAOINT%2520desc/false/1/false",
+      "urlArquivoPDF": null,
+      "strong_keywords": [
+        "pensao"
+      ],
+      "weak_keywords": [],
+      "trt17_hits": [],
+      "score": 5
+    },
+    {
+      "key": "ACORDAO-COMPLETO-2735959",
+      "tipo": "ACÓRDÃO",
+      "numeroAcordao": "6083",
+      "anoAcordao": "2026",
+      "colegiado": "Primeira Câmara",
+      "dataSessao": "24/11/2026",
+      "relator": "AUGUSTO SHERMAN",
+      "situacao": "OFICIALIZADO",
+      "titulo": "ACÓRDÃO 6083/2026 ATA 41/2026 - PRIMEIRA CÂMARA",
+      "sumario": "PESSOAL. APOSENTADORIA. TRÊS ATOS SEM IRREGULARIDADES. REGISTRO DAS CONCESSÕES. UTILIZAÇÃO INDEVIDA, EM UM ATO, DA REGRA DE TRANSIÇÃO PREVISTA NO ART. 20 DA EMENDA CONSTITUCIONAL 103/2019, POR SERVIDORA INVESTIDA EM CARGO PÚBLICO EFETIVO APÓS 31/12/2003. OUTORGA DE PROVENTOS INTEGRAIS E COM PARIDADE, QUANDO ELES DEVERIAM HAVER SIDO CALCULADOS PELA MÉDIA DAS REMUNERAÇÕES DE CONTRIBUIÇÃO. INCIDÊNCIA, NA ESPÉCIE, DA DISCIPLINA ESTABELECIDA NO ART. 4º, § 6º, INCISO II, DA MENCIONADA EMENDA CONSTITUCIONAL. NEGATIVA DE REGISTRO. DETERMINAÇÕES.",
+      "urlAcordao": "https://contas.tcu.gov.br/pesquisaJurisprudencia/#/detalhamento/11/*/KEY:%22ACORDAO-COMPLETO-2735959%22/DTRELEVANCIA%2520desc%252C%2520NUMACORDAOINT%2520desc/false/1/false",
+      "urlArquivoPDF": null,
+      "strong_keywords": [
+        "aposentadoria"
+      ],
+      "weak_keywords": [],
+      "trt17_hits": [],
+      "score": 5
+    },
+    {
+      "key": "ACORDAO-COMPLETO-2739525",
+      "tipo": "ACÓRDÃO",
+      "numeroAcordao": "6079",
+      "anoAcordao": "2026",
+      "colegiado": "Primeira Câmara",
+      "dataSessao": "24/11/2026",
+      "relator": "AUGUSTO SHERMAN",
+      "situacao": "OFICIALIZADO",
+      "titulo": "ACÓRDÃO 6079/2026 ATA 41/2026 - PRIMEIRA CÂMARA",
+      "sumario": "PESSOAL. APOSENTADORIA. INCIDÊNCIA DO ART. 260, § 4º, DO REGIMENTO INTERNO. AUTORIZAÇÃO PARA O REGISTRO DO ATO.",
+      "urlAcordao": "https://contas.tcu.gov.br/pesquisaJurisprudencia/#/detalhamento/11/*/KEY:%22ACORDAO-COMPLETO-2739525%22/DTRELEVANCIA%2520desc%252C%2520NUMACORDAOINT%2520desc/false/1/false",
+      "urlArquivoPDF": null,
+      "strong_keywords": [
+        "aposentadoria"
+      ],
+      "weak_keywords": [],
+      "trt17_hits": [],
+      "score": 5
+    },
+    {
+      "key": "ACORDAO-COMPLETO-2730258",
+      "tipo": "ACÓRDÃO",
+      "numeroAcordao": "6074",
+      "anoAcordao": "2026",
+      "colegiado": "Primeira Câmara",
+      "dataSessao": "24/11/2026",
+      "relator": "AUGUSTO SHERMAN",
+      "situacao": "OFICIALIZADO",
+      "titulo": "ACÓRDÃO 6074/2026 ATA 41/2026 - PRIMEIRA CÂMARA",
+      "sumario": "PESSOAL. APOSENTADORIA. PARCELA JUDICIAL RELATIVA A PLANOS ECONÔMICOS. URP DE FEVEREIRO DE 1989 (26,05%). EXISTÊNCIA DE DECISÃO JUDICIAL NÃO TRANSITADA EM JULGADO PROFERIDA SOBRE O MS 26.156 SUSTENTANDO A MANUTENÇÃO DA PARCELA IMPUGNADA. SUPRESSÃO DA PARCELA CONDICIONADA À DECISÃO DE MÉRITO. IDENTIFICAÇÃO, PORÉM, DA NECESSIDADE DE AJUSTE DA PARCELA EM QUESTÃO, CUJO VALOR SUPEROU EXPRESSIVAMENTE AQUELE ASSEGURADO PELA DECISÃO JUDICIAL LIMINAR. NEGATIVA DE REGISTRO. DETERMINAÇÕES.",
+      "urlAcordao": "https://contas.tcu.gov.br/pesquisaJurisprudencia/#/detalhamento/11/*/KEY:%22ACORDAO-COMPLETO-2730258%22/DTRELEVANCIA%2520desc%252C%2520NUMACORDAOINT%2520desc/false/1/false",
+      "urlArquivoPDF": null,
+      "strong_keywords": [
+        "aposentadoria"
+      ],
+      "weak_keywords": [],
+      "trt17_hits": [],
+      "score": 5
+    },
+    {
+      "key": "ACORDAO-COMPLETO-2778520",
+      "tipo": "ACÓRDÃO",
+      "numeroAcordao": "6072",
+      "anoAcordao": "2026",
+      "colegiado": "Primeira Câmara",
+      "dataSessao": "24/11/2026",
+      "relator": "AUGUSTO SHERMAN",
+      "situacao": "OFICIALIZADO",
+      "titulo": "ACÓRDÃO 6072/2026 ATA 41/2026 - PRIMEIRA CÂMARA",
+      "sumario": "PESSOAL. APOSENTADORIA. INCIDÊNCIA DO ART. 260, § 4º, DO REGIMENTO INTERNO. AUTORIZAÇÃO PARA O REGISTRO DO ATO.",
+      "urlAcordao": "https://contas.tcu.gov.br/pesquisaJurisprudencia/#/detalhamento/11/*/KEY:%22ACORDAO-COMPLETO-2778520%22/DTRELEVANCIA%2520desc%252C%2520NUMACORDAOINT%2520desc/false/1/false",
+      "urlArquivoPDF": null,
+      "strong_keywords": [
+        "aposentadoria"
+      ],
+      "weak_keywords": [],
+      "trt17_hits": [],
+      "score": 5
+    },
+    {
+      "key": "ACORDAO-COMPLETO-2782640",
+      "tipo": "ACÓRDÃO",
+      "numeroAcordao": "6069",
+      "anoAcordao": "2026",
+      "colegiado": "Primeira Câmara",
+      "dataSessao": "24/11/2026",
+      "relator": "ODAIR CUNHA",
+      "situacao": "OFICIALIZADO",
+      "titulo": "ACÓRDÃO 6069/2026 ATA 41/2026 - PRIMEIRA CÂMARA",
+      "sumario": "PENSÃO CIVIL. DNOCS. PERMANÊNCIA INDEVIDA NO BENEFÍCIO DE RUBRICAS CONCEDIDAS POR FORÇA DE DECISÕES JUDICIAIS QUE DEVERIAM TER SIDO ABSORVIDAS POR REAJUSTES REMUNERATÓRIOS. NEGATIVA DE REGISTRO.",
+      "urlAcordao": "https://contas.tcu.gov.br/pesquisaJurisprudencia/#/detalhamento/11/*/KEY:%22ACORDAO-COMPLETO-2782640%22/DTRELEVANCIA%2520desc%252C%2520NUMACORDAOINT%2520desc/false/1/false",
+      "urlArquivoPDF": null,
+      "strong_keywords": [
+        "pensao"
+      ],
+      "weak_keywords": [],
+      "trt17_hits": [],
+      "score": 5
+    },
+    {
+      "key": "ACORDAO-COMPLETO-2780314",
+      "tipo": "ACÓRDÃO",
+      "numeroAcordao": "6068",
+      "anoAcordao": "2026",
+      "colegiado": "Primeira Câmara",
+      "dataSessao": "24/11/2026",
+      "relator": "ODAIR CUNHA",
+      "situacao": "OFICIALIZADO",
+      "titulo": "ACÓRDÃO 6068/2026 ATA 41/2026 - PRIMEIRA CÂMARA",
+      "sumario": "PENSÃO MILITAR. CINCO ATOS. EM UM ATO, ACUMULAÇÃO DE DUAS PENSÕES MILITARES. VEDAÇÃO LEGAL. NEGATIVA DE REGISTRO. REGISTRO DOS ATOS REMANESCENTES.",
+      "urlAcordao": "https://contas.tcu.gov.br/pesquisaJurisprudencia/#/detalhamento/11/*/KEY:%22ACORDAO-COMPLETO-2780314%22/DTRELEVANCIA%2520desc%252C%2520NUMACORDAOINT%2520desc/false/1/false",
+      "urlArquivoPDF": null,
+      "strong_keywords": [
+        "pensao"
+      ],
+      "weak_keywords": [],
+      "trt17_hits": [],
+      "score": 5
+    },
+    {
+      "key": "ACORDAO-COMPLETO-2775023",
+      "tipo": "ACÓRDÃO",
+      "numeroAcordao": "6066",
+      "anoAcordao": "2026",
+      "colegiado": "Primeira Câmara",
+      "dataSessao": "24/11/2026",
+      "relator": "ODAIR CUNHA",
+      "situacao": "OFICIALIZADO",
+      "titulo": "ACÓRDÃO 6066/2026 ATA 41/2026 - PRIMEIRA CÂMARA",
+      "sumario": "PENSÃO CIVIL. DNOCS. PERMANÊNCIA INDEVIDA NO BENEFÍCIO DE RUBRICAS CONCEDIDAS POR FORÇA DE DECISÃO JUDICIAL QUE DEVERIAM TER SIDO ABSORVIDAS POR REAJUSTES REMUNERATÓRIOS. NEGATIVA DE REGISTRO.",
+      "urlAcordao": "https://contas.tcu.gov.br/pesquisaJurisprudencia/#/detalhamento/11/*/KEY:%22ACORDAO-COMPLETO-2775023%22/DTRELEVANCIA%2520desc%252C%2520NUMACORDAOINT%2520desc/false/1/false",
+      "urlArquivoPDF": null,
+      "strong_keywords": [
+        "pensao"
+      ],
+      "weak_keywords": [],
+      "trt17_hits": [],
+      "score": 5
+    },
+    {
+      "key": "ACORDAO-COMPLETO-2784421",
+      "tipo": "ACÓRDÃO",
+      "numeroAcordao": "6065",
+      "anoAcordao": "2026",
+      "colegiado": "Primeira Câmara",
+      "dataSessao": "24/11/2026",
+      "relator": "ODAIR CUNHA",
+      "situacao": "OFICIALIZADO",
+      "titulo": "ACÓRDÃO 6065/2026 ATA 41/2026 - PRIMEIRA CÂMARA",
+      "sumario": "APOSENTADORIA. CÁLCULO DO VALOR DOS PROVENTOS PELA MÉDIA DAS REMUNERAÇÕES EM DESACORDO COM A LEGISLAÇÃO APLICÁVEL. NEGATIVA DE REGISTRO. PEDIDO DE REEXAME. CONHECIMENTO. ARGUMENTOS INCAPAZES DE ALTERAR O ACÓRDÃO RECORRIDO. NEGATIVA DE PROVIMENTO.",
+      "urlAcordao": "https://contas.tcu.gov.br/pesquisaJurisprudencia/#/detalhamento/11/*/KEY:%22ACORDAO-COMPLETO-2784421%22/DTRELEVANCIA%2520desc%252C%2520NUMACORDAOINT%2520desc/false/1/false",
+      "urlArquivoPDF": null,
+      "strong_keywords": [
+        "aposentadoria"
+      ],
+      "weak_keywords": [],
+      "trt17_hits": [],
+      "score": 5
+    },
+    {
+      "key": "ACORDAO-COMPLETO-2776200",
+      "tipo": "ACÓRDÃO",
+      "numeroAcordao": "6061",
+      "anoAcordao": "2026",
+      "colegiado": "Primeira Câmara",
+      "dataSessao": "24/11/2026",
+      "relator": "ODAIR CUNHA",
+      "situacao": "OFICIALIZADO",
+      "titulo": "ACÓRDÃO 6061/2026 ATA 41/2026 - PRIMEIRA CÂMARA",
+      "sumario": "PENSÃO CIVIL. DNOCS. PERMANÊNCIA INDEVIDA NO BENEFÍCIO DE RUBRICAS CONCEDIDAS POR FORÇA DE DECISÕES JUDICIAIS QUE DEVERIAM TER SIDO ABSORVIDAS POR REAJUSTES REMUNERATÓRIOS. NEGATIVA DE REGISTRO.",
+      "urlAcordao": "https://contas.tcu.gov.br/pesquisaJurisprudencia/#/detalhamento/11/*/KEY:%22ACORDAO-COMPLETO-2776200%22/DTRELEVANCIA%2520desc%252C%2520NUMACORDAOINT%2520desc/false/1/false",
+      "urlArquivoPDF": null,
+      "strong_keywords": [
+        "pensao"
+      ],
+      "weak_keywords": [],
+      "trt17_hits": [],
+      "score": 5
+    },
+    {
+      "key": "ACORDAO-COMPLETO-2785494",
+      "tipo": "ACÓRDÃO",
+      "numeroAcordao": "6059",
+      "anoAcordao": "2026",
+      "colegiado": "Primeira Câmara",
+      "dataSessao": "24/11/2026",
+      "relator": "ODAIR CUNHA",
+      "situacao": "OFICIALIZADO",
+      "titulo": "ACÓRDÃO 6059/2026 ATA 41/2026 - PRIMEIRA CÂMARA",
+      "sumario": "PENSÃO MILITAR. ACUMULAÇÃO DE DUAS PENSÕES MILITARES. INSTITUIDOR FALECIDO APÓS A VIGÊNCIA DA MP 2.215-10/2001. VEDAÇÃO LEGAL. NEGATIVA DE REGISTRO. PEDIDO DE REEXAME. RAZÕES RECURSAIS INSUFICIENTES. NÃO PROVIMENTO.",
+      "urlAcordao": "https://contas.tcu.gov.br/pesquisaJurisprudencia/#/detalhamento/11/*/KEY:%22ACORDAO-COMPLETO-2785494%22/DTRELEVANCIA%2520desc%252C%2520NUMACORDAOINT%2520desc/false/1/false",
+      "urlArquivoPDF": null,
+      "strong_keywords": [
+        "pensao"
+      ],
+      "weak_keywords": [],
+      "trt17_hits": [],
+      "score": 5
+    },
+    {
+      "key": "ACORDAO-COMPLETO-2777020",
+      "tipo": "ACÓRDÃO",
+      "numeroAcordao": "6058",
+      "anoAcordao": "2026",
+      "colegiado": "Primeira Câmara",
+      "dataSessao": "24/11/2026",
+      "relator": "ODAIR CUNHA",
+      "situacao": "OFICIALIZADO",
+      "titulo": "ACÓRDÃO 6058/2026 ATA 41/2026 - PRIMEIRA CÂMARA",
+      "sumario": "PENSÃO MILITAR. DOIS ATOS. EM UM ATO, ACUMULAÇÃO DE BENEFÍCIOS PREVIDENCIÁRIOS COM INOBSERVÂNCIA DO ART. 24 DA EC 103/2019. EM OUTRO ATO, ACUMULAÇÃO DE DUAS PENSÕES MILITARES. VEDAÇÃO LEGAL. NEGATIVA DE REGISTRO. DETERMINAÇÕES. PEDIDO DE REEXAME. CONHECIMENTO. PRECEDENTES DESTA CORTE. PROVIMENTO PARCIAL. REGISTRO DO PRIMEIRO ATO E NEGATIVA DE REGISTRO DO SEGUNDO. CIÊNCIA AO INSS.",
+      "urlAcordao": "https://contas.tcu.gov.br/pesquisaJurisprudencia/#/detalhamento/11/*/KEY:%22ACORDAO-COMPLETO-2777020%22/DTRELEVANCIA%2520desc%252C%2520NUMACORDAOINT%2520desc/false/1/false",
+      "urlArquivoPDF": null,
+      "strong_keywords": [
+        "pensao"
+      ],
+      "weak_keywords": [],
+      "trt17_hits": [],
+      "score": 5
+    },
+    {
+      "key": "ACORDAO-COMPLETO-2777600",
+      "tipo": "ACÓRDÃO",
+      "numeroAcordao": "6057",
+      "anoAcordao": "2026",
+      "colegiado": "Primeira Câmara",
+      "dataSessao": "24/11/2026",
+      "relator": "ODAIR CUNHA",
+      "situacao": "OFICIALIZADO",
+      "titulo": "ACÓRDÃO 6057/2026 ATA 41/2026 - PRIMEIRA CÂMARA",
+      "sumario": "PENSÃO MILITAR. TRÊS ATOS COM NEGATIVA DE REGISTRO. EM DOIS ATOS, ACUMULAÇÃO DE BENEFÍCIOS PREVIDENCIÁRIOS. INOBSERVÂNCIA DO ART. 24 DA EC 103/2019. EM OUTRO ATO, ACUMULAÇÃO DE DUAS PENSÕES MILITARES. VEDAÇÃO LEGAL. DETERMINAÇÕES. PEDIDO DE REEXAME. CONHECIMENTO. PRECEDENTES DESTA CORTE. PROVIMENTO PARCIAL. REGISTRO DOS DOIS PRIMEIROS ATOS E NEGATIVA DE REGISTRO DO TERCEIRO. CIÊNCIA AO INSS.",
+      "urlAcordao": "https://contas.tcu.gov.br/pesquisaJurisprudencia/#/detalhamento/11/*/KEY:%22ACORDAO-COMPLETO-2777600%22/DTRELEVANCIA%2520desc%252C%2520NUMACORDAOINT%2520desc/false/1/false",
+      "urlArquivoPDF": null,
+      "strong_keywords": [
+        "pensao"
+      ],
+      "weak_keywords": [],
+      "trt17_hits": [],
+      "score": 5
+    },
+    {
+      "key": "ACORDAO-COMPLETO-2777971",
+      "tipo": "ACÓRDÃO",
+      "numeroAcordao": "6056",
+      "anoAcordao": "2026",
+      "colegiado": "Primeira Câmara",
+      "dataSessao": "24/11/2026",
+      "relator": "ODAIR CUNHA",
+      "situacao": "OFICIALIZADO",
+      "titulo": "ACÓRDÃO 6056/2026 ATA 41/2026 - PRIMEIRA CÂMARA",
+      "sumario": "PENSÃO MILITAR. ACUMULAÇÃO DE BENEFÍCIOS PREVIDENCIÁRIOS. INOBSERVÂNCIA DO ART. 24 DA EC 103/2019. NEGATIVA DE REGISTRO. DETERMINAÇÕES. PEDIDO DE REEXAME. CONHECIMENTO. PRECEDENTES DESTA CORTE. PROVIMENTO. REGISTRO DOS ATOS. CIÊNCIA AO INSS.",
+      "urlAcordao": "https://contas.tcu.gov.br/pesquisaJurisprudencia/#/detalhamento/11/*/KEY:%22ACORDAO-COMPLETO-2777971%22/DTRELEVANCIA%2520desc%252C%2520NUMACORDAOINT%2520desc/false/1/false",
+      "urlArquivoPDF": null,
+      "strong_keywords": [
+        "pensao"
+      ],
+      "weak_keywords": [],
+      "trt17_hits": [],
+      "score": 5
+    },
+    {
+      "key": "ACORDAO-COMPLETO-2778286",
+      "tipo": "ACÓRDÃO",
+      "numeroAcordao": "6055",
+      "anoAcordao": "2026",
+      "colegiado": "Primeira Câmara",
+      "dataSessao": "24/11/2026",
+      "relator": "ODAIR CUNHA",
+      "situacao": "OFICIALIZADO",
+      "titulo": "ACÓRDÃO 6055/2026 ATA 41/2026 - PRIMEIRA CÂMARA",
+      "sumario": "PENSÃO MILITAR. CINCO ATOS. REGISTRO DE UM ATO. ACUMULAÇÃO DE BENEFÍCIOS PREVIDENCIÁRIOS. INOBSERVÂNCIA DO ART. 24 DA EC 103/2019. NEGATIVA DE REGISTRO DE QUATRO ATOS. DETERMINAÇÕES. PEDIDO DE REEXAME. CONHECIMENTO. PRECEDENTES DESTA CORTE. PROVIMENTO. REGISTRO DOS ATOS. CIÊNCIA AO INSS.",
+      "urlAcordao": "https://contas.tcu.gov.br/pesquisaJurisprudencia/#/detalhamento/11/*/KEY:%22ACORDAO-COMPLETO-2778286%22/DTRELEVANCIA%2520desc%252C%2520NUMACORDAOINT%2520desc/false/1/false",
+      "urlArquivoPDF": null,
+      "strong_keywords": [
+        "pensao"
+      ],
+      "weak_keywords": [],
+      "trt17_hits": [],
+      "score": 5
+    },
+    {
+      "key": "ACORDAO-COMPLETO-2785850",
+      "tipo": "ACÓRDÃO",
+      "numeroAcordao": "6054",
+      "anoAcordao": "2026",
+      "colegiado": "Primeira Câmara",
+      "dataSessao": "24/11/2026",
+      "relator": "WEDER DE OLIVEIRA",
+      "situacao": "OFICIALIZADO",
+      "titulo": "ACÓRDÃO 6054/2026 ATA 41/2026 - PRIMEIRA CÂMARA",
+      "sumario": "APOSENTADORIA. ATENDIMENTO DAS REGRAS DE INTEGRALIDADE. IMPOSSIBILIDADE DE CONCESSÃO POR MÉDIA COM FUNDAMENTO NO ART. 4º, 6º, II, DA EC 103/2019. NEGATIVA DE REGISTRO. DETERMINAÇÕES. ARQUIVAMENTO.",
+      "urlAcordao": "https://contas.tcu.gov.br/pesquisaJurisprudencia/#/detalhamento/11/*/KEY:%22ACORDAO-COMPLETO-2785850%22/DTRELEVANCIA%2520desc%252C%2520NUMACORDAOINT%2520desc/false/1/false",
+      "urlArquivoPDF": null,
+      "strong_keywords": [
+        "aposentadoria"
+      ],
+      "weak_keywords": [],
+      "trt17_hits": [],
+      "score": 5
+    },
+    {
+      "key": "ACORDAO-COMPLETO-2785342",
+      "tipo": "ACÓRDÃO",
+      "numeroAcordao": "6049",
+      "anoAcordao": "2026",
+      "colegiado": "Primeira Câmara",
+      "dataSessao": "24/11/2026",
+      "relator": "WEDER DE OLIVEIRA",
+      "situacao": "OFICIALIZADO",
+      "titulo": "ACÓRDÃO 6049/2026 ATA 41/2026 - PRIMEIRA CÂMARA",
+      "sumario": "APOSENTADORIA. MINISTÉRIO DA SAÚDE. VALORES RESIDUAIS DE PCCS/DPNI NÃO ABSORVIDOS POR REAJUSTES REMUNERATÓRIOS SUPERVENIENTES. NEGATIVA DE REGISTRO. DETERMINAÇÕES.",
+      "urlAcordao": "https://contas.tcu.gov.br/pesquisaJurisprudencia/#/detalhamento/11/*/KEY:%22ACORDAO-COMPLETO-2785342%22/DTRELEVANCIA%2520desc%252C%2520NUMACORDAOINT%2520desc/false/1/false",
+      "urlArquivoPDF": null,
+      "strong_keywords": [
+        "aposentadoria"
+      ],
+      "weak_keywords": [],
+      "trt17_hits": [],
+      "score": 5
+    },
+    {
+      "key": "ACORDAO-COMPLETO-2784209",
+      "tipo": "ACÓRDÃO",
+      "numeroAcordao": "6047",
+      "anoAcordao": "2026",
+      "colegiado": "Primeira Câmara",
+      "dataSessao": "24/11/2026",
+      "relator": "WEDER DE OLIVEIRA",
+      "situacao": "OFICIALIZADO",
+      "titulo": "ACÓRDÃO 6047/2026 ATA 41/2026 - PRIMEIRA CÂMARA",
+      "sumario": "PESSOAL. APOSENTADORIA. REGISTRO TÁCITO DE UM ATO. IMPOSSIBILIDADE DE REVISÃO DE OFÍCIO. PERDA DE OBJETO DE OUTRO ATO. DETERMINAÇÃO. CIÊNCIA. ARQUIVAMENTO.",
+      "urlAcordao": "https://contas.tcu.gov.br/pesquisaJurisprudencia/#/detalhamento/11/*/KEY:%22ACORDAO-COMPLETO-2784209%22/DTRELEVANCIA%2520desc%252C%2520NUMACORDAOINT%2520desc/false/1/false",
+      "urlArquivoPDF": null,
+      "strong_keywords": [
+        "aposentadoria"
+      ],
+      "weak_keywords": [],
+      "trt17_hits": [],
+      "score": 5
+    },
+    {
+      "key": "ACORDAO-COMPLETO-2785627",
+      "tipo": "ACÓRDÃO",
+      "numeroAcordao": "6037",
+      "anoAcordao": "2026",
+      "colegiado": "Primeira Câmara",
+      "dataSessao": "24/11/2026",
+      "relator": "BENJAMIN ZYMLER",
+      "situacao": "OFICIALIZADO",
+      "titulo": "ACÓRDÃO 6037/2026 ATA 41/2026 - PRIMEIRA CÂMARA",
+      "sumario": "APOSENTADORIA. ATO EDITADO COM FUNDAMENTO NO ART. 20 DA EMENDA CONSTITUCIONAL (EC) 103/2019. IRREGULARIDADE NA FORMA DE CÁLCULO DOS PROVENTOS. PREENCHIDOS OS REQUISITOS PREVISTOS NO INCISO I DO § 2º DO ART. 20 DA EC 103/2019, OS PROVENTOS DEVERÃO SER CONCEDIDOS COM BASE NA INTEGRALIDADE E NA PARIDADE. ILEGALIDADE DO ATO. NEGATIVA DE REGISTRO.",
+      "urlAcordao": "https://contas.tcu.gov.br/pesquisaJurisprudencia/#/detalhamento/11/*/KEY:%22ACORDAO-COMPLETO-2785627%22/DTRELEVANCIA%2520desc%252C%2520NUMACORDAOINT%2520desc/false/1/false",
+      "urlArquivoPDF": null,
+      "strong_keywords": [
+        "aposentadoria"
+      ],
+      "weak_keywords": [],
+      "trt17_hits": [],
+      "score": 5
+    },
+    {
+      "key": "ACORDAO-COMPLETO-2785626",
+      "tipo": "ACÓRDÃO",
+      "numeroAcordao": "6036",
+      "anoAcordao": "2026",
+      "colegiado": "Primeira Câmara",
+      "dataSessao": "24/11/2026",
+      "relator": "BENJAMIN ZYMLER",
+      "situacao": "OFICIALIZADO",
+      "titulo": "ACÓRDÃO 6036/2026 ATA 41/2026 - PRIMEIRA CÂMARA",
+      "sumario": "APOSENTADORIA. ATO EDITADO COM FUNDAMENTO NO ART. 20 DA EMENDA CONSTITUCIONAL (EC) 103/2019. IRREGULARIDADE NA FORMA DE CÁLCULO DOS PROVENTOS. PREENCHIDOS OS REQUISITOS PREVISTOS NO INCISO I DO § 2º DO ART. 20 DA EC 103/2019, OS PROVENTOS DEVERÃO SER CONCEDIDOS COM BASE NA INTEGRALIDADE E NA PARIDADE. ILEGALIDADE DO ATO. NEGATIVA DE REGISTRO.",
+      "urlAcordao": "https://contas.tcu.gov.br/pesquisaJurisprudencia/#/detalhamento/11/*/KEY:%22ACORDAO-COMPLETO-2785626%22/DTRELEVANCIA%2520desc%252C%2520NUMACORDAOINT%2520desc/false/1/false",
+      "urlArquivoPDF": null,
+      "strong_keywords": [
+        "aposentadoria"
+      ],
+      "weak_keywords": [],
+      "trt17_hits": [],
+      "score": 5
+    },
+    {
+      "key": "ACORDAO-COMPLETO-2785624",
+      "tipo": "ACÓRDÃO",
+      "numeroAcordao": "6035",
+      "anoAcordao": "2026",
+      "colegiado": "Primeira Câmara",
+      "dataSessao": "24/11/2026",
+      "relator": "BENJAMIN ZYMLER",
+      "situacao": "OFICIALIZADO",
+      "titulo": "ACÓRDÃO 6035/2026 ATA 41/2026 - PRIMEIRA CÂMARA",
+      "sumario": "APOSENTADORIA. ATO EDITADO COM FUNDAMENTO NO ART. 20 DA EMENDA CONSTITUCIONAL (EC) 103/2019. IRREGULARIDADE NA FORMA DE CÁLCULO DOS PROVENTOS. PREENCHIDOS OS REQUISITOS PREVISTOS NO INCISO I DO § 2º DO ART. 20 DA EC 103/2019, OS PROVENTOS DEVERÃO SER CONCEDIDOS COM BASE NA INTEGRALIDADE E NA PARIDADE. ILEGALIDADE DO ATO. NEGATIVA DE REGISTRO.",
+      "urlAcordao": "https://contas.tcu.gov.br/pesquisaJurisprudencia/#/detalhamento/11/*/KEY:%22ACORDAO-COMPLETO-2785624%22/DTRELEVANCIA%2520desc%252C%2520NUMACORDAOINT%2520desc/false/1/false",
+      "urlArquivoPDF": null,
+      "strong_keywords": [
+        "aposentadoria"
+      ],
+      "weak_keywords": [],
+      "trt17_hits": [],
+      "score": 5
+    },
+    {
+      "key": "ACORDAO-COMPLETO-2785623",
+      "tipo": "ACÓRDÃO",
+      "numeroAcordao": "6033",
+      "anoAcordao": "2026",
+      "colegiado": "Primeira Câmara",
+      "dataSessao": "24/11/2026",
+      "relator": "BENJAMIN ZYMLER",
+      "situacao": "OFICIALIZADO",
+      "titulo": "ACÓRDÃO 6033/2026 ATA 41/2026 - PRIMEIRA CÂMARA",
+      "sumario": "APOSENTADORIA. ATO EDITADO COM FUNDAMENTO NO ART. 20 DA EMENDA CONSTITUCIONAL (EC) 103/2019. IRREGULARIDADE NA FORMA DE CÁLCULO DOS PROVENTOS. PREENCHIDOS OS REQUISITOS PREVISTOS NO INCISO I DO § 2º DO ART. 20 DA EC 103/2019, OS PROVENTOS DEVERÃO SER CONCEDIDOS COM BASE NA INTEGRALIDADE E NA PARIDADE. ILEGALIDADE DO ATO. NEGATIVA DE REGISTRO.",
+      "urlAcordao": "https://contas.tcu.gov.br/pesquisaJurisprudencia/#/detalhamento/11/*/KEY:%22ACORDAO-COMPLETO-2785623%22/DTRELEVANCIA%2520desc%252C%2520NUMACORDAOINT%2520desc/false/1/false",
+      "urlArquivoPDF": null,
+      "strong_keywords": [
+        "aposentadoria"
+      ],
+      "weak_keywords": [],
+      "trt17_hits": [],
+      "score": 5
+    },
+    {
+      "key": "ACORDAO-COMPLETO-2785622",
+      "tipo": "ACÓRDÃO",
+      "numeroAcordao": "6031",
+      "anoAcordao": "2026",
+      "colegiado": "Primeira Câmara",
+      "dataSessao": "24/11/2026",
+      "relator": "BENJAMIN ZYMLER",
+      "situacao": "OFICIALIZADO",
+      "titulo": "ACÓRDÃO 6031/2026 ATA 41/2026 - PRIMEIRA CÂMARA",
+      "sumario": "APOSENTADORIA. ATO EDITADO COM FUNDAMENTO NO ART. 20 DA EMENDA CONSTITUCIONAL (EC) 103/2019. IRREGULARIDADE NA FORMA DE CÁLCULO DOS PROVENTOS. PREENCHIDOS OS REQUISITOS PREVISTOS NO INCISO I DO § 2º DO ART. 20 DA EC 103/2019, OS PROVENTOS DEVERÃO SER CONCEDIDOS COM BASE NA INTEGRALIDADE E NA PARIDADE. ILEGALIDADE DO ATO. NEGATIVA DE REGISTRO.",
+      "urlAcordao": "https://contas.tcu.gov.br/pesquisaJurisprudencia/#/detalhamento/11/*/KEY:%22ACORDAO-COMPLETO-2785622%22/DTRELEVANCIA%2520desc%252C%2520NUMACORDAOINT%2520desc/false/1/false",
+      "urlArquivoPDF": null,
+      "strong_keywords": [
+        "aposentadoria"
+      ],
+      "weak_keywords": [],
+      "trt17_hits": [],
+      "score": 5
+    },
+    {
+      "key": "ACORDAO-COMPLETO-2785927",
+      "tipo": "ACÓRDÃO",
+      "numeroAcordao": "5578",
+      "anoAcordao": "2026",
+      "colegiado": "Segunda Câmara",
+      "dataSessao": "24/11/2026",
+      "relator": "JORGE OLIVEIRA",
+      "situacao": "OFICIALIZADO",
+      "titulo": "ACÓRDÃO 5578/2026 ATA 41/2026 - SEGUNDA CÂMARA",
+      "sumario": "APOSENTADORIA. MINISTÉRIO DA SAÚDE. CONCESSÃO FUNDAMENTADA NO ART. 20 DA EMENDA CONSTITUCIONAL 103/2019. PROVENTOS CALCULADOS COM BASE NA MÉDIA DAS REMUNERAÇÕES. IMPOSSIBILIDADE. INGRESSO NO SERVIÇO PÚBLICO FEDERAL ANTES DE 31/12/2003. APLICAÇÃO DA INTEGRALIDADE E DA PARIDADE. NEGATIVA DE REGISTRO DO ATO. DETERMINAÇÕES.",
+      "urlAcordao": "https://contas.tcu.gov.br/pesquisaJurisprudencia/#/detalhamento/11/*/KEY:%22ACORDAO-COMPLETO-2785927%22/DTRELEVANCIA%2520desc%252C%2520NUMACORDAOINT%2520desc/false/1/false",
+      "urlArquivoPDF": null,
+      "strong_keywords": [
+        "aposentadoria"
+      ],
+      "weak_keywords": [],
+      "trt17_hits": [],
+      "score": 5
+    },
+    {
+      "key": "ACORDAO-COMPLETO-2785779",
+      "tipo": "ACÓRDÃO",
+      "numeroAcordao": "5577",
+      "anoAcordao": "2026",
+      "colegiado": "Segunda Câmara",
+      "dataSessao": "24/11/2026",
+      "relator": "JORGE OLIVEIRA",
+      "situacao": "OFICIALIZADO",
+      "titulo": "ACÓRDÃO 5577/2026 ATA 41/2026 - SEGUNDA CÂMARA",
+      "sumario": "APOSENTADORIA. MINISTÉRIO DA FAZENDA. CONCESSÃO FUNDAMENTADA NO ART. 20 DA EMENDA CONSTITUCIONAL (EC) 103/2019. PROVENTOS CALCULADOS COM BASE NA MÉDIA DE REMUNERAÇÕES. IMPOSSIBILIDADE. INGRESSO NO SERVIÇO PÚBLICO FEDERAL ANTES DE 31/12/2003. APLICAÇÃO DA INTEGRALIDADE E PARIDADE. NEGATIVA DE REGISTRO DO ATO.",
+      "urlAcordao": "https://contas.tcu.gov.br/pesquisaJurisprudencia/#/detalhamento/11/*/KEY:%22ACORDAO-COMPLETO-2785779%22/DTRELEVANCIA%2520desc%252C%2520NUMACORDAOINT%2520desc/false/1/false",
+      "urlArquivoPDF": null,
+      "strong_keywords": [
+        "aposentadoria"
+      ],
+      "weak_keywords": [],
+      "trt17_hits": [],
+      "score": 5
+    },
+    {
+      "key": "ACORDAO-COMPLETO-2785517",
+      "tipo": "ACÓRDÃO",
+      "numeroAcordao": "5570",
+      "anoAcordao": "2026",
+      "colegiado": "Segunda Câmara",
+      "dataSessao": "24/11/2026",
+      "relator": "ANTONIO ANASTASIA",
+      "situacao": "OFICIALIZADO",
+      "titulo": "ACÓRDÃO 5570/2026 ATA 41/2026 - SEGUNDA CÂMARA",
+      "sumario": "PROVENTOS INDEVIDAMENTE CALCULADOS COM BASE NA MÉDIA DE REMUNERAÇÕES PRETÉRITAS, EM DESACORDO COM AS DISPOSIÇÕES DO ART. 20, § 2º, INCISO I, DA EC 103/2019, QUE, PARA A SITUAÇÃO DO INTERESSADO (APOSENTADORIA APÓS A EC 103/2019 E INGRESSO NO SERVIÇO PÚBLICO EM CARGO EFETIVO ATÉ 31/12/2003), ESTABELECE PARIDADE DE PROVENTOS COM A REMUNERAÇÃO DO CARGO EFETIVO. NEGATIVA DE REGISTRO. DETERMINAÇÕES. CIÊNCIA.",
+      "urlAcordao": "https://contas.tcu.gov.br/pesquisaJurisprudencia/#/detalhamento/11/*/KEY:%22ACORDAO-COMPLETO-2785517%22/DTRELEVANCIA%2520desc%252C%2520NUMACORDAOINT%2520desc/false/1/false",
+      "urlArquivoPDF": null,
+      "strong_keywords": [
+        "aposentadoria"
+      ],
+      "weak_keywords": [],
+      "trt17_hits": [],
+      "score": 5
+    },
+    {
+      "key": "ACORDAO-COMPLETO-2785198",
+      "tipo": "ACÓRDÃO",
+      "numeroAcordao": "5557",
+      "anoAcordao": "2026",
+      "colegiado": "Segunda Câmara",
+      "dataSessao": "24/11/2026",
+      "relator": "ANTONIO ANASTASIA",
+      "situacao": "OFICIALIZADO",
+      "titulo": "ACÓRDÃO 5557/2026 ATA 41/2026 - SEGUNDA CÂMARA",
+      "sumario": "ATOS DE CONCESSÃO INICIAL E DE ALTERAÇÃO DE APOSENTADORIA. CONFORMIDADE COM A LEGISLAÇÃO DO ATO INICIAL DE APOSENTADORIA. INCORPORAÇÃO INDEVIDA AOS PROVENTOS DE VENCIMENTO BÁSICO COMPLEMENTAR PREVISTO NO ART. 15 DA LEI 11.091/2005, QUE DEVERIA TER SIDO ABSORVIDO DURANTE A IMPLEMENTAÇÃO DA ESTRUTURA REMUNERATÓRIA INSTITUÍDA PELA NORMA LEGAL. REGISTRO DO ATO INICIAL DE APOSENTADORIA. NEGATIVA DE REGISTRO DO ATO DE ALTERAÇÃO DE APOSENTADORIA. DETERMINAÇÕES. CIÊNCIA.",
+      "urlAcordao": "https://contas.tcu.gov.br/pesquisaJurisprudencia/#/detalhamento/11/*/KEY:%22ACORDAO-COMPLETO-2785198%22/DTRELEVANCIA%2520desc%252C%2520NUMACORDAOINT%2520desc/false/1/false",
+      "urlArquivoPDF": null,
+      "strong_keywords": [
+        "aposentadoria"
+      ],
+      "weak_keywords": [],
+      "trt17_hits": [],
+      "score": 5
+    },
+    {
+      "key": "ACORDAO-COMPLETO-2783525",
+      "tipo": "ACÓRDÃO",
+      "numeroAcordao": "3204",
+      "anoAcordao": "2026",
+      "colegiado": "Plenário",
+      "dataSessao": "25/11/2026",
+      "relator": "JORGE OLIVEIRA",
+      "situacao": "OFICIALIZADO",
+      "titulo": "ACÓRDÃO 3204/2026 ATA 47/2026 - PLENÁRIO",
+      "sumario": "TOMADA DE CONTAS ESPECIAL. INSTITUTO NACIONAL DO SEGURO SOCIAL. HABILITAÇÃO E CONCESSÃO IRREGULAR DE BENEFÍCIO DE PENSÃO POR MORTE. INSERÇÃO DE DADOS FICTÍCIOS EM SISTEMA DA PREVIDÊNCIA SOCIAL. AÇÃO PENAL SOBRE OS MESMOS FATOS. PRAZO PRESCRICIONAL DA LEI PENAL, INCLUSIVE QUANTO À PRESCRIÇÃO INTERCORRENTE. INOCORRÊNCIA DE PRESCRIÇÃO. CITAÇÃO POR EDITAL. REVELIA. DOLO. CONTAS IRREGULARES. DÉBITO. MULTA. INABILITAÇÃO.",
+      "urlAcordao": "https://contas.tcu.gov.br/pesquisaJurisprudencia/#/detalhamento/11/*/KEY:%22ACORDAO-COMPLETO-2783525%22/DTRELEVANCIA%2520desc%252C%2520NUMACORDAOINT%2520desc/false/1/false",
+      "urlArquivoPDF": null,
+      "strong_keywords": [
+        "pensao"
+      ],
+      "weak_keywords": [],
+      "trt17_hits": [],
+      "score": 5
+    }
+  ]
+}
