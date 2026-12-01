@@ -1,0 +1,83 @@
+{
+  "date": "2026-12-01",
+  "sources": {
+    "trt17": {
+      "status": "ok",
+      "pdf_size_kb": 177,
+      "pdf_text_chars": 13557,
+      "total_atos_detectados": 2,
+      "matched_atos": 2,
+      "headers_sample": [
+        "Portaria PRESI/DIGER/SGP/CODOP/SELIR N° 681/2026",
+        "Portaria PRESI/DIGER/SGP/CODOP/SELIR N° 682/2026"
+      ]
+    },
+    "csjt": {
+      "status": "ok",
+      "pdf_size_kb": 793,
+      "pdf_text_chars": 5516,
+      "total_atos_detectados": 1,
+      "matched_atos": 0,
+      "headers_sample": [
+        "ATO CSJT.GP.SECAUDI N.º 159, de 27 de novembro de 2026."
+      ]
+    },
+    "tst": {
+      "status": "ok",
+      "pdf_size_kb": 109,
+      "pdf_text_chars": 12042,
+      "total_atos_detectados": 3,
+      "matched_atos": 0,
+      "headers_sample": [
+        "RESOLUÇÃO ADMINISTRATIVA Nº 3.031, DE 25 DE NOVEMBRO DE 2026.",
+        "Despacho nº 3887, proferido por esta Presidência em 6 de outubro de 2026, no pre",
+        "RESOLUÇÃO ADMINISTRATIVA Nº 3.032, DE 25 DE NOVEMBRO DE 2026."
+      ]
+    }
+  },
+  "total_matched": 2,
+  "strong_keyword_tags": [
+    "planejamento_estrategico",
+    "metas_nacionais",
+    "governanca",
+    "transparencia_integridade",
+    "gestao_riscos",
+    "gestao_projetos",
+    "estatistica_judiciaria",
+    "pesquisas_institucionais",
+    "sustentabilidade",
+    "acessibilidade_inclusao"
+  ],
+  "weak_keyword_tags": [
+    "estatistica_pesquisa",
+    "inovacao_processos",
+    "governanca_geral",
+    "riscos_projetos",
+    "sustentabilidade_geral",
+    "selos_premios",
+    "inclusao_diversidade",
+    "orcamento_estrategia"
+  ],
+  "articles": [
+    {
+      "source": "trt17",
+      "orgao": "Tribunal Regional do Trabalho da 17ª Região",
+      "identifica": "Portaria PRESI/DIGER/SGP/CODOP/SELIR N° 681/2026",
+      "text_resumo": "Portaria PRESI/DIGER/SGP/CODOP/SELIR N° 681/2026\n\n\n\n\n                                                                       PODER JUDICIÁRIO FEDERAL\n\n                                                                          JUSTIÇA DO TRABALHO\n\n                                                          TRIBUNAL REGIONAL DO TRABALHO DA 17ª REGIÃO\n\n\n\n\nCódigo para aferir autenticidade deste caderno: 242872\n\f    4596/2026                                             Tribunal Regional do Trabalho da 17ª Região                                            3\n    Data da Disponibilização: Segunda-feira, 30 de Novembro de 2026\n\n\n\n\n                                                                                  PORTARIA\n\n                                                                         0000438-79.2023.5.17.0500\n\n\n\n\n                       A DESEMBARGADORA-PRESIDENTE DO TRIBUNAL REGIONAL DO TRABALHO DA DÉCIMA SÉTIMA REGIÃO, no uso\n                       de suas atribuições legais e regimentais e à vista do constante do processo TRT-17.ª SEI n.º 0000438-79.2023.5.17.0500,\n\n\n\n\n                                                                                  RESOLVE\n\n\n\n\n                       tornar sem efeito a nomeação do candidato Marcelus Fontes Moreira, para ocupar o cargo de Técnico Judiciário, Área\n                       Administrativa, sem especialidade, Classe A, Padrão 1, por intermédio da Portaria PRESI/DIGER/SGP/CODOP/SELIR N°\n                       666/2026, publicada no Diário Eletrônico da Justiça do Trabalho (DEJT) - Caderno Administrativo do Tribunal Regional do\n                       Trabalho da 17ª Região e no Diário Oficial da União (DOU) - Seção 2 de 27/11/2026, em virtude de desistência expressa.\n\n\n\n\n                       Publique-se no Diário Eletrônico da Justiça do Trabalho (DEJT) - Caderno Administrativo do Tribunal Regional do Trabalho da\n                       17ª Região e no Diário Oficial da União (DOU).\n\n\n\n\n                                                               Desembargadora Alzenir Bollesi de Plá Loeffler\n\n                                                                         Desembargadora-Presidente\n\n\n\n\n                         Documento assinado eletronicamente por Alzenir Bollesi De Plá Loeffler, Desembargadora Presidente, em 27/11/2026,\n                         às 18:59, conforme art. 1º, III, \"b\", da Lei 11.419/2006.\n\n\n\n\n                         A autenticidade do documento pode ser conferida no site https://www.trt17.jus.br/principal/documentos/autenticidade\n                         informando o código verificador 1361813 e o código CRC E1D88119.\n\n\n\n\n                                                         Publicação DEJT SEI - Portaria",
+      "text_truncated": false,
+      "strong_keywords": [],
+      "weak_keywords": [],
+      "score": 10
+    },
+    {
+      "source": "trt17",
+      "orgao": "Tribunal Regional do Trabalho da 17ª Região",
+      "identifica": "Portaria PRESI/DIGER/SGP/CODOP/SELIR N° 682/2026",
+      "text_resumo": "Portaria PRESI/DIGER/SGP/CODOP/SELIR N° 682/2026\n\n\n\n\nCódigo para aferir autenticidade deste caderno: 242872\n\f    4596/2026                                             Tribunal Regional do Trabalho da 17ª Região                                            4\n    Data da Disponibilização: Segunda-feira, 30 de Novembro de 2026\n\n\n\n\n                                                                       PODER JUDICIÁRIO FEDERAL\n\n                                                                          JUSTIÇA DO TRABALHO\n\n                                                          TRIBUNAL REGIONAL DO TRABALHO DA 17ª REGIÃO\n\n\n\n\n                                                                                  PORTARIA\n\n                                                                         0000438-79.2023.5.17.0500\n\n\n\n\n                       A DESEMBARGADORA-PRESIDENTE DO TRIBUNAL REGIONAL DO TRABALHO DA DÉCIMA SÉTIMA REGIÃO, no uso\n                       de suas atribuições legais e regimentais e à vista do constante do processo TRT-17.ª SEI n.º 0000438-79.2023.5.17.0500,\n                       resolve\n\n\n\n\n                                                                                  NOMEAR\n\n\n\n\n                       o/a candidato(a) abaixo, aprovado(a) para a Categoria Funcional de Técnico Judiciário, Área Administrativa, Classe A, Padrão\n                       1, do Quadro Permanente de Pessoal deste Tribunal, respeitada a ordem classificatória observada no concurso público, cuja\n                       homologação foi publicada no Diário Oficial da União, Seção 1, de 25/4/2023, em vaga reservada a candidato negro, para\n                       ocupar o cargo criado pela Lei no 7.872/1989, vago em decorrência de aposentadoria de Silvana Maria Gonçalves Jacobina,\n                       considerando a desistência expressa do candidato aprovado em 18° na lista específica de negros (PPP).\n\n\n\n\n                         CLASSIFICAÇÃO                   NOME\n\n\n                         19º                             JORDAN RODRIGUES DE QUEIROZ\n\n\n\n\n                       Publique-se no Diário Eletrônico da Justiça do Trabalho (DEJT) - Caderno Administrativo do Tribunal Regional do Trabalho da\n                       17ª Região e no Diário Oficial da União (DOU).\n\n\n\n\n                                                                Desembargadora Alzenir Bollesi de Plá Loeffler\n\n                                                                         Desembargadora-Presidente\n\n\n\n\nCódigo para aferir autenticidade deste caderno: 242872\n\f    4596/2026                                             Tribunal Regional do Trabalho da 17ª Região                                          5\n    Data da Disponibilização: Segunda-feira, 30 de Novembro de 2026\n\n\n\n\n                         Documento assinado eletronicamente por Alzenir Bollesi De Plá Loeffler, Desembargadora Presidente, em 27/11/2026,\n                         às 18:59, conforme art. 1º, III, \"b\", da Lei 11.419/2006.\n\n\n\n\n                         A autenticidade do documento pode ser conferida no site https://www.trt17.jus.br/principal/documentos/autenticidade\n                         informando o código verificador 1361814 e o código CRC 24046CB2.\n\n\n\n\n                                                                         ÍNDICE\n\n\n   DIRETORIA GERAL                                                   1\n    Extrato                                                          1\n     EXTRATO DE CONCESSÃO DE DIÁRIAS                                 1\n   SEÇÃO DE INGRESSO, LOTAÇÃO E                                      2\n   REMOÇÃO\n    Portaria                                                         2\n     Portaria                                                        2\n\n\n\n\nCódigo para aferir autenticidade deste caderno: 242872",
+      "text_truncated": false,
+      "strong_keywords": [],
+      "weak_keywords": [],
+      "score": 10
+    }
+  ]
+}

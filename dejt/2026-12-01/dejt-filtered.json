@@ -1,0 +1,130 @@
+{
+  "date": "2026-12-01",
+  "sources": {
+    "trt17": {
+      "status": "ok",
+      "pdf_size_kb": 177,
+      "pdf_text_chars": 13557,
+      "total_atos_detectados": 2,
+      "matched_atos": 2,
+      "headers_sample": [
+        "Portaria PRESI/DIGER/SGP/CODOP/SELIR N° 681/2026",
+        "Portaria PRESI/DIGER/SGP/CODOP/SELIR N° 682/2026"
+      ]
+    },
+    "csjt": {
+      "status": "ok",
+      "pdf_size_kb": 793,
+      "pdf_text_chars": 5516,
+      "total_atos_detectados": 1,
+      "matched_atos": 0,
+      "headers_sample": [
+        "ATO CSJT.GP.SECAUDI N.º 159, de 27 de novembro de 2026."
+      ]
+    },
+    "tst": {
+      "status": "ok",
+      "pdf_size_kb": 109,
+      "pdf_text_chars": 12042,
+      "total_atos_detectados": 3,
+      "matched_atos": 3,
+      "headers_sample": [
+        "RESOLUÇÃO ADMINISTRATIVA Nº 3.031, DE 25 DE NOVEMBRO DE 2026.",
+        "Despacho nº 3887, proferido por esta Presidência em 6 de outubro de 2026, no pre",
+        "RESOLUÇÃO ADMINISTRATIVA Nº 3.032, DE 25 DE NOVEMBRO DE 2026."
+      ]
+    }
+  },
+  "total_matched": 5,
+  "strong_keyword_tags": [
+    "aposentadoria",
+    "pensao",
+    "abono_permanencia",
+    "reversao_aposentado",
+    "averbacao_tempo",
+    "acumulacao_cargos",
+    "teto_remuneratorio",
+    "isencao_ir",
+    "quintos_anuenios_ats",
+    "funpresp",
+    "auxilios_pessoal",
+    "licenca_saude",
+    "licencas_servidor",
+    "ajuda_custo_transporte",
+    "insalubridade_periculosidade",
+    "cessao_remocao_permuta",
+    "tributario_folha"
+  ],
+  "weak_keyword_tags": [
+    "substituicao_fc_cc",
+    "competencias_capacitacao",
+    "teletrabalho_jornada",
+    "estagio_aprendizagem",
+    "folha_esocial"
+  ],
+  "articles": [
+    {
+      "source": "trt17",
+      "orgao": "Tribunal Regional do Trabalho da 17ª Região",
+      "identifica": "Portaria PRESI/DIGER/SGP/CODOP/SELIR N° 682/2026",
+      "text_resumo": "Portaria PRESI/DIGER/SGP/CODOP/SELIR N° 682/2026\n\n\n\n\nCódigo para aferir autenticidade deste caderno: 242872\n\f    4596/2026                                             Tribunal Regional do Trabalho da 17ª Região                                            4\n    Data da Disponibilização: Segunda-feira, 30 de Novembro de 2026\n\n\n\n\n                                                                       PODER JUDICIÁRIO FEDERAL\n\n                                                                          JUSTIÇA DO TRABALHO\n\n                                                          TRIBUNAL REGIONAL DO TRABALHO DA 17ª REGIÃO\n\n\n\n\n                                                                                  PORTARIA\n\n                                                                         0000438-79.2023.5.17.0500\n\n\n\n\n                       A DESEMBARGADORA-PRESIDENTE DO TRIBUNAL REGIONAL DO TRABALHO DA DÉCIMA SÉTIMA REGIÃO, no uso\n                       de suas atribuições legais e regimentais e à vista do constante do processo TRT-17.ª SEI n.º 0000438-79.2023.5.17.0500,\n                       resolve\n\n\n\n\n                                                                                  NOMEAR\n\n\n\n\n                       o/a candidato(a) abaixo, aprovado(a) para a Categoria Funcional de Técnico Judiciário, Área Administrativa, Classe A, Padrão\n                       1, do Quadro Permanente de Pessoal deste Tribunal, respeitada a ordem classificatória observada no concurso público, cuja\n                       homologação foi publicada no Diário Oficial da União, Seção 1, de 25/4/2023, em vaga reservada a candidato negro, para\n                       ocupar o cargo criado pela Lei no 7.872/1989, vago em decorrência de aposentadoria de Silvana Maria Gonçalves Jacobina,\n                       considerando a desistência expressa do candidato aprovado em 18° na lista específica de negros (PPP).\n\n\n\n\n                         CLASSIFICAÇÃO                   NOME\n\n\n                         19º                             JORDAN RODRIGUES DE QUEIROZ\n\n\n\n\n                       Publique-se no Diário Eletrônico da Justiça do Trabalho (DEJT) - Caderno Administrativo do Tribunal Regional do Trabalho da\n                       17ª Região e no Diário Oficial da União (DOU).\n\n\n\n\n                                                                Desembargadora Alzenir Bollesi de Plá Loeffler\n\n                                                                         Desembargadora-Presidente\n\n\n\n\nCódigo para aferir autenticidade deste caderno: 242872\n\f    4596/2026                                             Tribunal Regional do Trabalho da 17ª Região                                          5\n    Data da Disponibilização: Segunda-feira, 30 de Novembro de 2026\n\n\n\n\n                         Documento assinado eletronicamente por Alzenir Bollesi De Plá Loeffler, Desembargadora Presidente, em 27/11/2026,\n                         às 18:59, conforme art. 1º, III, \"b\", da Lei 11.419/2006.\n\n\n\n\n                         A autenticidade do documento pode ser conferida no site https://www.trt17.jus.br/principal/documentos/autenticidade\n                         informando o código verificador 1361814 e o código CRC 24046CB2.\n\n\n\n\n                                                                         ÍNDICE\n\n\n   DIRETORIA GERAL                                                   1\n    Extrato                                                          1\n     EXTRATO DE CONCESSÃO DE DIÁRIAS                                 1\n   SEÇÃO DE INGRESSO, LOTAÇÃO E                                      2\n   REMOÇÃO\n    Portaria                                                         2\n     Portaria                                                        2\n\n\n\n\nCódigo para aferir autenticidade deste caderno: 242872",
+      "text_truncated": false,
+      "strong_keywords": [
+        "aposentadoria",
+        "cessao_remocao_permuta"
+      ],
+      "weak_keywords": [],
+      "score": 20
+    },
+    {
+      "source": "tst",
+      "orgao": "Tribunal Superior do Trabalho",
+      "identifica": "Despacho nº 3887, proferido por esta Presidência em 6 de outubro de 2026, no presente feito e determino, ad referendum do",
+      "text_resumo": "Despacho nº 3887, proferido por esta Presidência em 6 de outubro de 2026, no presente feito e determino, ad referendum do\n                      Tribunal Pleno, que as unidades técnicas competentes adotem as seguintes providências:\n\n                            I - promovam os ajustes necessários nos sistemas do Tribunal para viabilizar a segregação do tempo computado para\n                      fins de Adicional por Tempo de Serviço (ATS/VPNI) e da Parcela de Valorização por Tempo de Antiguidade na Carreira\n                      (PVTAC), de modo que a vedação de utilização do mesmo tempo de atividade jurídica para fins de cálculo dessas duas\n                      parcelas seja implementada a partir da folha de pagamento da competência de março de 2027;\n\n                            II - mantenham, nas folhas de pagamento das competências de dezembro de 2026 a fevereiro de 2027, inclusive na\n                      folha da gratificação natalina, os critérios de contagem adotados nas folhas dos meses de agosto e setembro de 2026, nos\n                      termos do Ofício Circular nº 10/2026/COGI, tal como autorizado pela Corregedoria Nacional para as competências de outubro\n                      e novembro de 2026;\n\n\nCódigo para aferir autenticidade deste caderno: 242880\n\f    4596/2026                                                     Tribunal Superior do Trabalho                                                    2\n    Data da Disponibilização: Segunda-feira, 30 de Novembro de 2026\n\n\n\n                              III - observem a dispensa excepcional concedida pelo Corregedor Nacional de Justiça, no Ofício Circular nº 63/2026/CN,\n                       de 12 de setembro de 2026, e mantida para as competências de outubro e novembro de 2026, mediante os Ofícios n.os 65,\n                       66, 67 e 68/2026/COGI, de informar no SISTETO os valores pagos a título de diárias e de pró-labore de magistério, mantendo-\n                       se tais registros para posterior envio à Corregedoria Nacional de Justiça, quando solicitado.\n\n                             Às Coordenadorias de Legislação de Pessoal, de Preparação de Pagamento de Pessoal e de Orçamento e Finanças,\n                       para adoção das providências pertinentes.”\n\n  Publique-se.\n\n\n\n\n                                                       LUIZ PHILIPPE VIEIRA DE MELLO FILHO\n\n                                                Ministro Presidente do Tribunal Superior do Trabalho",
+      "text_truncated": false,
+      "strong_keywords": [
+        "quintos_anuenios_ats"
+      ],
+      "weak_keywords": [
+        "folha_esocial"
+      ],
+      "score": 16
+    },
+    {
+      "source": "tst",
+      "orgao": "Tribunal Superior do Trabalho",
+      "identifica": "RESOLUÇÃO ADMINISTRATIVA Nº 3.031, DE 25 DE NOVEMBRO DE 2026.",
+      "text_resumo": "RESOLUÇÃO ADMINISTRATIVA Nº 3.031, DE 25 DE NOVEMBRO DE 2026.\n\n                                                                    Referenda o despacho proferido no Processo Administrativo SEI nº\n                                                                    6008730/2026-00, que estabelece providências relativas à segregação do\n                                                                    tempo computado para fins de Adicional por Tempo de Serviço (ATS/VPNI) e\n                                                                    da Parcela de Valorização por Tempo de Antiguidade na Carreira (PVTAC), a\n                                                                    ser implementada a partir da folha de pagamento de março de 2027, à\n                                                                    manutenção dos critérios de contagem nas folhas de dezembro de 2026 a\n                                                                    fevereiro de 2027 e à dispensa excepcional de informações no SISTETO.\n\n\n  O EGRÉGIO PLENO DO TRIBUNAL SUPERIOR DO TRABALHO, em Sessão Ordinária hoje realizada, sob a Presidência do Excelentíssimo\n  Senhor Ministro Luiz Philippe Vieira de Mello Filho, Presidente do Tribunal, presentes os Excelentíssimos Senhores Ministros José Roberto Freire\n  Pimenta, Corregedor-Geral da Justiça do Trabalho, Ives Gandra da Silva Martins Filho, Maria Cristina Irigoyen Peduzzi, Mauricio José Godinho\n  Delgado, Kátia Magalhães Arruda, Augusto César Leite de Carvalho, Delaíde Alves Miranda Arantes, Hugo Carlos Scheuermann, Alexandre de\n  Souza Agra Belmonte, Douglas Alencar Rodrigues, Maria Helena Mallmann, Breno Medeiros, Alexandre Luiz Ramos, Evandro Pereira Valadão\n  Lopes, Amaury Rodrigues Pinto Junior, Alberto Bastos Balazeiro, Sergio Pinto Martins, Liana Chaib, Antônio Fabrício de Matos Gonçalves e\n  Margareth Rodrigues Costa e o Excelentíssimo Senhor João Batista Machado Júnior, Subprocurador-Geral do Trabalho,\n\n  RESOLVE\n\n  Referendar o despacho proferido pelo Excelentíssimo Senhor Ministro Presidente do Tribunal, em 6 de novembro de 2026, no Processo\n  Administrativo SEI nº 6008730/2026-00, nos seguintes termos:\n\n                            “Considerando as decisões proferidas pelo Supremo Tribunal Federal, no julgamento conjunto da ADI n.º 6.606 e ações\n                      correlatas, e especialmente o constante do Ofício nº 24/2026/DIGI, de 29 de outubro de 2026, da Corregedoria Nacional de\n                      Justiça, que prorrogou o prazo para a implementação da segregação do tempo computado para fins de Adicional por Tempo\n                      de Serviço (VPNI/ATS) e da Parcela de Valorização por Tempo de Antiguidade na Carreira (PVTAC), torno sem efeito o",
+      "text_truncated": false,
+      "strong_keywords": [
+        "quintos_anuenios_ats"
+      ],
+      "weak_keywords": [
+        "folha_esocial"
+      ],
+      "score": 16
+    },
+    {
+      "source": "tst",
+      "orgao": "Tribunal Superior do Trabalho",
+      "identifica": "RESOLUÇÃO ADMINISTRATIVA Nº 3.032, DE 25 DE NOVEMBRO DE 2026.",
+      "text_resumo": "RESOLUÇÃO ADMINISTRATIVA Nº 3.032, DE 25 DE NOVEMBRO DE 2026.\n\n                                                                         Referenda o Ato TST.SEGPES.GDGSET.GP nº 661, de 5 de novembro de\n                                                                         2026, que altera a Resolução Administrativa nº 2.921, de 20 de maio de 2026.\n\n\n  O EGRÉGIO PLENO DO TRIBUNAL SUPERIOR DO TRABALHO, em Sessão Ordinária hoje realizada, sob a Presidência do Excelentíssimo\n  Senhor Ministro Luiz Philippe Vieira de Mello Filho, Presidente do Tribunal, presentes os Excelentíssimos Senhores Ministros José Roberto Freire\n  Pimenta, Corregedor-Geral da Justiça do Trabalho, Ives Gandra da Silva Martins Filho, Maria Cristina Irigoyen Peduzzi, Mauricio José Godinho\n  Delgado, Kátia Magalhães Arruda, Augusto César Leite de Carvalho, Delaíde Alves Miranda Arantes, Hugo Carlos Scheuermann, Alexandre de\n  Souza Agra Belmonte, Douglas Alencar Rodrigues, Maria Helena Mallmann, Breno Medeiros, Alexandre Luiz Ramos, Evandro Pereira Valadão\n  Lopes, Amaury Rodrigues Pinto Junior, Alberto Bastos Balazeiro, Sergio Pinto Martins, Liana Chaib, Antônio Fabrício de Matos Gonçalves e\n  Margareth Rodrigues Costa e o Excelentíssimo Senhor João Batista Machado Júnior, Subprocurador-Geral do Trabalho,\n\n  RESOLVE\n\n  Referendar o Ato TST.SEGPES.GDGSET.GP nº 661, de 5 de novembro de 2026, editado pelo Excelentíssimo Senhor Ministro Presidente do\n  Tribunal, nos seguintes termos:\n\n                       “ATO TST.SEGPES.GDGSET.GP Nº 661, DE 5 DE NOVEMBRO DE 2026\n\n                                                        Altera a Resolução Administrativa nº 2.921, de 20 de maio de 2026, que dispõe sobre a\n                                                        Gratificação pelo Exercício de Atividades de Alta Complexidade, Técnica e Administrativa, em\n                                                        Tribunais e Conselhos Superiores – GAACTA, no âmbito do Tribunal Superior do Trabalho\n                                                        (TST), do Conselho Superior da Justiça do Trabalho (CSJT) e da Escola Nacional de\n                                                        Formação e Aperfeiçoamento de Magistrados do Trabalho (ENAMAT).\n\n                             O PRESIDENTE DO TRIBUNAL SUPERIOR DO TRABALHO, no uso de suas atribuições legais e regimentais, ad\n                       referendum do Tribunal Pleno,\n\n                             considerando o teor da Resolução nº 919, de 21 de agosto de 2026, do Supremo Tribunal Federal;\n\n                             considerando o disposto na Resolução nº 694, de 19 de agosto de 2026, do Conselho Nacional de Justiça;\n\n                            considerando o disposto no ATO GP.SG.SEJUR nº 95, de 25 de agosto de 2026, do Conselho Superior da Justiça do\n                       Trabalho;\n\n                             considerando a recente alteração da Resolução STJ/GP n. 30, de 14 de maio de 2026, pela Resolução STJ/GP n. 61 de\n                       27 de outubro de 2026; e\n\n                             considerando o constante do processo administrativo TST nº 6019298/2026-00,\n\n                             RESOLVE\n\n                            Art. 1º Os arts. 4º e 5º da Resolução Administrativa nº 2.921, de 20 de maio de 2026, passam a vigorar com as seguintes\n                       redações:\n\n                                 ‘Art. 4º A GAACTA possui natureza indenizatória, não se incorpora à remuneração ou aos proventos e não constitui\n                             base de cálculo para fins previdenciários, tributários ou para a apuração de adicionais, gratificações ou outras\n                             vantagens, ressalvado o disposto no art. 5º desta Resolução Administrativa.’ (NR)\n\n                                 ‘Art. 5º A GAACTA será devida durante os afastamentos e as licenças considerados como de efetivo exercício pela\n                             legislação aplicável, excetuada a licença para capacitação, e integrará a base de cálculo da gratificação natalina.’\n\n\nCódigo para aferir autenticidade deste caderno: 242880\n\f    4596/2026                                                     Tribunal Superior do Trabalho                                                3\n    Data da Disponibilização: Segunda-feira, 30 de Novembro de 2026\n\n\n\n                             Art. 2º Fica revogado o parágrafo único do art. 2º da Resolução Administrativa nº 2.921, de 20 de maio de 2026.\n\n                             Art. 3º Este Ato entra em vigor na data da sua publicação.”\n\n\n  Publique-se.\n\n\n\n\n                                                       LUIZ PHILIPPE VIEIRA DE MELLO FILHO\n\n                                                Ministro Presidente do Tribunal Superior do Trabalho\n\n\n\n\n                                                                           ÍNDICE\n\n\n   Secretaria do Tribunal Pleno, do Órgão                              1\n   Especial e da Seção Especializada em\n   Dissídios Coletivos\n    Resolução                                                          1\n     Resolução Administrativa                                          1\n\n\n\n\nCódigo para aferir autenticidade deste caderno: 242880",
+      "text_truncated": false,
+      "strong_keywords": [
+        "licencas_servidor"
+      ],
+      "weak_keywords": [],
+      "score": 15
+    },
+    {
+      "source": "trt17",
+      "orgao": "Tribunal Regional do Trabalho da 17ª Região",
+      "identifica": "Portaria PRESI/DIGER/SGP/CODOP/SELIR N° 681/2026",
+      "text_resumo": "Portaria PRESI/DIGER/SGP/CODOP/SELIR N° 681/2026\n\n\n\n\n                                                                       PODER JUDICIÁRIO FEDERAL\n\n                                                                          JUSTIÇA DO TRABALHO\n\n                                                          TRIBUNAL REGIONAL DO TRABALHO DA 17ª REGIÃO\n\n\n\n\nCódigo para aferir autenticidade deste caderno: 242872\n\f    4596/2026                                             Tribunal Regional do Trabalho da 17ª Região                                            3\n    Data da Disponibilização: Segunda-feira, 30 de Novembro de 2026\n\n\n\n\n                                                                                  PORTARIA\n\n                                                                         0000438-79.2023.5.17.0500\n\n\n\n\n                       A DESEMBARGADORA-PRESIDENTE DO TRIBUNAL REGIONAL DO TRABALHO DA DÉCIMA SÉTIMA REGIÃO, no uso\n                       de suas atribuições legais e regimentais e à vista do constante do processo TRT-17.ª SEI n.º 0000438-79.2023.5.17.0500,\n\n\n\n\n                                                                                  RESOLVE\n\n\n\n\n                       tornar sem efeito a nomeação do candidato Marcelus Fontes Moreira, para ocupar o cargo de Técnico Judiciário, Área\n                       Administrativa, sem especialidade, Classe A, Padrão 1, por intermédio da Portaria PRESI/DIGER/SGP/CODOP/SELIR N°\n                       666/2026, publicada no Diário Eletrônico da Justiça do Trabalho (DEJT) - Caderno Administrativo do Tribunal Regional do\n                       Trabalho da 17ª Região e no Diário Oficial da União (DOU) - Seção 2 de 27/11/2026, em virtude de desistência expressa.\n\n\n\n\n                       Publique-se no Diário Eletrônico da Justiça do Trabalho (DEJT) - Caderno Administrativo do Tribunal Regional do Trabalho da\n                       17ª Região e no Diário Oficial da União (DOU).\n\n\n\n\n                                                               Desembargadora Alzenir Bollesi de Plá Loeffler\n\n                                                                         Desembargadora-Presidente\n\n\n\n\n                         Documento assinado eletronicamente por Alzenir Bollesi De Plá Loeffler, Desembargadora Presidente, em 27/11/2026,\n                         às 18:59, conforme art. 1º, III, \"b\", da Lei 11.419/2006.\n\n\n\n\n                         A autenticidade do documento pode ser conferida no site https://www.trt17.jus.br/principal/documentos/autenticidade\n                         informando o código verificador 1361813 e o código CRC E1D88119.\n\n\n\n\n                                                         Publicação DEJT SEI - Portaria",
+      "text_truncated": false,
+      "strong_keywords": [],
+      "weak_keywords": [],
+      "score": 10
+    }
+  ]
+}

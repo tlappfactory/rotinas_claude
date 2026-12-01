@@ -1,0 +1,118 @@
+{
+  "run_utc": "2026-12-01T03:45:53Z",
+  "lookback_days": 14,
+  "cutoff_date": "2026-11-17",
+  "endpoint": "https://dados-abertos.apps.tcu.gov.br/api/acordao/recupera-acordaos",
+  "pages_fetched": 4,
+  "items_seen": 2000,
+  "min_date_seen": "2026-10-06",
+  "max_date_seen": "2026-11-25",
+  "total_matched": 5,
+  "articles": [
+    {
+      "key": "ACORDAO-COMPLETO-2772482",
+      "tipo": "ACÓRDÃO",
+      "numeroAcordao": "3224",
+      "anoAcordao": "2026",
+      "colegiado": "Plenário",
+      "dataSessao": "25/11/2026",
+      "relator": "JHONATAN DE JESUS",
+      "situacao": "OFICIALIZADO",
+      "titulo": "ACÓRDÃO 3224/2026 ATA 47/2026 - PLENÁRIO",
+      "sumario": "AUDITORIA DE CONFORMIDADE. PETRÓLEO BRASILEIRO S.A. CONTRATOS DE AFRETAMENTO E DE PRESTAÇÃO DE SERVIÇOS DE OPERAÇÃO DO FPSO ALMIRANTE TAMANDARÉ. CAMPO DE BÚZIOS. AUSÊNCIA DE MATRIZ DE RISCOS NOS CONTRATOS. VIOLAÇÃO AO ART. 69, INCISO X, DA LEI 13.303/2016. RECOMENDAÇÃO DE REVISÃO DE NORMATIVO INTERNO DA COMPANHIA. RECOMENDAÇÃO DE INCLUSÃO DE MATRIZ DE RISCOS NOS CONTRATOS EM EXECUÇÃO. MONITORAMENTO.",
+      "urlAcordao": "https://contas.tcu.gov.br/pesquisaJurisprudencia/#/detalhamento/11/*/KEY:%22ACORDAO-COMPLETO-2772482%22/DTRELEVANCIA%2520desc%252C%2520NUMACORDAOINT%2520desc/false/1/false",
+      "urlArquivoPDF": null,
+      "strong_keywords": [
+        "gestao_riscos"
+      ],
+      "weak_keywords": [
+        "inclusao_diversidade",
+        "riscos_projetos"
+      ],
+      "trt17_hits": [],
+      "score": 7
+    },
+    {
+      "key": "ACORDAO-COMPLETO-2782107",
+      "tipo": "ACÓRDÃO",
+      "numeroAcordao": "3134",
+      "anoAcordao": "2026",
+      "colegiado": "Plenário",
+      "dataSessao": "18/11/2026",
+      "relator": "WALTON ALENCAR RODRIGUES",
+      "situacao": "OFICIALIZADO",
+      "titulo": "ACÓRDÃO 3134/2026 ATA 46/2026 - PLENÁRIO",
+      "sumario": "AUDITORIA OPERACIONAL. CENSO ESCOLAR DA EDUCAÇÃO BÁSICA. INEP. CRITÉRIO DE REPARTIÇÃO DOS RECURSOS DO FUNDEB. AUSÊNCIA DE GESTÃO DE RISCOS FORMALIZADA. FRAGILIDADE METODOLÓGICA DO MAPA DE RISCOS. AUSÊNCIA DE COMUNICAÇÃO DE INDÍCIOS DE FRAUDE AOS ÓRGÃOS DE CONTROLE. COOPERAÇÃO COM ÓRGÃOS DE CONTROLE. DETERMINAÇÕES. RECOMENDAÇÕES. ENVIO AO MINISTÉRIO PÚBLICO FEDERAL. CIÊNCIA.",
+      "urlAcordao": "https://contas.tcu.gov.br/pesquisaJurisprudencia/#/detalhamento/11/*/KEY:%22ACORDAO-COMPLETO-2782107%22/DTRELEVANCIA%2520desc%252C%2520NUMACORDAOINT%2520desc/false/1/false",
+      "urlArquivoPDF": null,
+      "strong_keywords": [
+        "gestao_riscos"
+      ],
+      "weak_keywords": [
+        "riscos_projetos"
+      ],
+      "trt17_hits": [],
+      "score": 6
+    },
+    {
+      "key": "ACORDAO-COMPLETO-2784407",
+      "tipo": "ACÓRDÃO",
+      "numeroAcordao": "5482",
+      "anoAcordao": "2026",
+      "colegiado": "Segunda Câmara",
+      "dataSessao": "17/11/2026",
+      "relator": "JORGE OLIVEIRA",
+      "situacao": "OFICIALIZADO",
+      "titulo": "ACÓRDÃO 5482/2026 ATA 40/2026 - SEGUNDA CÂMARA",
+      "sumario": "EMBARGOS DE DECLARAÇÃO EM RECURSO DE RECONSIDERAÇÃO. TOMADA DE CONTAS ESPECIAL. TRANSFERÊNCIAS DE RECURSOS PARA EXECUÇÃO DE AÇÕES DE RESPOSTA EM ÁREAS ATINGIDAS POR INUNDAÇÃO. AUSÊNCIA PARCIAL DE DOCUMENTAÇÃO DE PRESTAÇÃO DE CONTAS. CITAÇÃO. NÃO COMPROVAÇÃO DE QUE A QUANTIA REPASSADA TENHA SIDO EFETIVAMENTE USADA NO OBJETO DA TRANSFERÊNCIA. REJEIÇÃO DAS ALEGAÇÕES DE DEFESA. CONTAS IRREGULARES. DÉBITO. MULTA. CIÊNCIA. CONHECIMENTO DO RECURSO DE RECONSIDERAÇÃO. ARGUMENTOS INSUFICIENTES PARA DEMONSTRAR O EFETIVO CUMPRIMENTO DO OBJETO. NÃO PROVIMENTO. CONHECIMENTO DOS EMBARGOS. NECESSIDADE TÃO SOMENTE DE PRESTAR ESCLARECIMENTOS QUANTO À DATA DO BLOQUEIO JUDICIAL. INEXISTÊNCIA DOS DEMAIS VÍCIOS. ACOLHIMENTO PARCIAL, SEM EFEITOS INFRINGENTES.",
+      "urlAcordao": "https://contas.tcu.gov.br/pesquisaJurisprudencia/#/detalhamento/11/*/KEY:%22ACORDAO-COMPLETO-2784407%22/DTRELEVANCIA%2520desc%252C%2520NUMACORDAOINT%2520desc/false/1/false",
+      "urlArquivoPDF": null,
+      "strong_keywords": [
+        "transparencia_integridade"
+      ],
+      "weak_keywords": [],
+      "trt17_hits": [],
+      "score": 5
+    },
+    {
+      "key": "ACORDAO-COMPLETO-2780557",
+      "tipo": "ACÓRDÃO",
+      "numeroAcordao": "6089",
+      "anoAcordao": "2026",
+      "colegiado": "Primeira Câmara",
+      "dataSessao": "24/11/2026",
+      "relator": "AUGUSTO SHERMAN",
+      "situacao": "OFICIALIZADO",
+      "titulo": "ACÓRDÃO 6089/2026 ATA 41/2026 - PRIMEIRA CÂMARA",
+      "sumario": "PRESTAÇÃO DE CONTAS. INEXISTÊNCIA DE INDÍCIOS DE IRREGULARIDADES. ACOMPANHAMENTO ANTERIOR PELO TCU. CONTAS REGULARES. QUITAÇÃO PLENA.",
+      "urlAcordao": "https://contas.tcu.gov.br/pesquisaJurisprudencia/#/detalhamento/11/*/KEY:%22ACORDAO-COMPLETO-2780557%22/DTRELEVANCIA%2520desc%252C%2520NUMACORDAOINT%2520desc/false/1/false",
+      "urlArquivoPDF": null,
+      "strong_keywords": [
+        "transparencia_integridade"
+      ],
+      "weak_keywords": [],
+      "trt17_hits": [],
+      "score": 5
+    },
+    {
+      "key": "ACORDAO-COMPLETO-2772691",
+      "tipo": "ACÓRDÃO",
+      "numeroAcordao": "3228",
+      "anoAcordao": "2026",
+      "colegiado": "Plenário",
+      "dataSessao": "25/11/2026",
+      "relator": "RODRIGO PACHECO",
+      "situacao": "OFICIALIZADO",
+      "titulo": "ACÓRDÃO 3228/2026 ATA 47/2026 - PLENÁRIO",
+      "sumario": "TOMADA DE CONTAS ESPECIAL. CONVÊNIO MTUR 720/2007 (SIAFI 620043). MUNICÍPIO DE SORRISO/MT. MINISTÉRIO DO TURISMO. ELABORAÇÃO DO PLANO ESTRATÉGICO DE TURISMO DO MUNICÍPIO. SUPOSTA FRAUDE À LICITAÇÃO E DANO DECORRENTE DA CONTRATAÇÃO E DA EXECUÇÃO DO OBJETO. CONTAS IRREGULARES. DÉBITO. MULTA. DECLARAÇÃO DE INIDONEIDADE. RECURSOS DE RECONSIDERAÇÃO. PROVIMENTO PARCIAL DO RECURSO DE UM DOS RESPONSÁVEIS. EXCLUSÃO DA RELAÇÃO PROCESSUAL. EMBARGOS DE DECLARAÇÃO. ACOLHIMENTO PARCIAL DOS EMBARGOS DE OUTRO RESPONSÁVEL, COM EFEITOS INFRINGENTES. CONTAS REGULARES COM RESSALVA. MANUTENÇÃO DA CONDENAÇÃO DOS ATUAIS RECORRENTES. RECURSO DE REVISÃO. INOCORRÊNCIA DA PRESCRIÇÃO. DOCUMENTO NOVO. REEXAME DO CONJUNTO PROBATÓRIO. AUSÊNCIA DE ELEMENTOS SUFICIENTES PARA MANTER O DÉBITO E A IMPUTAÇÃO DE FRAUDE. INAPLICABILIDADE DA MULTA DO ART. 58 DA LEI 8.443/1992 AOS PARTICULARES CONTRATADOS QUE NÃO EXERCEM GESTÃO DE RECURSOS PÚBLICOS. CONHECIMENTO E PROVIMENTO. ARQUIVAMENTO.",
+      "urlAcordao": "https://contas.tcu.gov.br/pesquisaJurisprudencia/#/detalhamento/11/*/KEY:%22ACORDAO-COMPLETO-2772691%22/DTRELEVANCIA%2520desc%252C%2520NUMACORDAOINT%2520desc/false/1/false",
+      "urlArquivoPDF": null,
+      "strong_keywords": [
+        "planejamento_estrategico"
+      ],
+      "weak_keywords": [],
+      "trt17_hits": [],
+      "score": 5
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 {
   "date": "2026-11-24",
-  "total_xml_files": 1056,
-  "matched_articles": 25,
+  "total_xml_files": 1109,
+  "matched_articles": 37,
   "discarded_individual_acts": {
     "total": 11,
     "by_section": {
@@ -43,13 +43,263 @@
   ],
   "articles": [
     {
-      "id": "portaria-sav/minc-n-64-de-23-de-novembro-de-2026-745810086",
+      "id": "52319032",
+      "section": "DO1E",
+      "pub_date": "24/11/2026",
+      "art_type": "Portaria",
+      "art_category": "Ministério da Educação/Fundação Coordenação de Aperfeiçoamento de Pessoal de Nível Superior/Gabinete",
+      "identifica": "PORTARIA CAPES Nº 472, DE 19 DE NOVEMBRO DE 2026",
+      "orgao": "",
+      "ementa": "Institui a Política de Governança de Dados da Coordenação de Aperfeiçoamento de Pessoal de Nível Superior - CAPES e dá outras providências.",
+      "titulo": "",
+      "subtitulo": "",
+      "texto_resumo": "PORTARIA CAPES Nº 472, DE 19 DE NOVEMBRO DE 2026 Institui a Política de Governança de Dados da Coordenação de Aperfeiçoamento de Pessoal de Nível Superior - CAPES e dá outras providências. O PRESIDENTE SUBTITUTO DA COORDENAÇÃO DE APERFEIÇOAMENTO DE PESSOAL DE NÍVEL SUPERIOR - CAPES, no uso das atribuições que lhe foram conferidas pelo art. 39 do Anexo I do Estatuto aprovado pelo Decreto nº 12.802, de 26 de dezembro de 2025, e nos termos do Decreto nº 9.203, de 22 de novembro de 2017, do Decreto nº 10.046, de 9 de outubro de 2019, da Lei nº 12.527, de 18 de novembro de 2011, da Lei nº 13.709, de 14 de agosto de 2018, da Lei nº 14.129, de 29 de março de 2021, da Portaria CAPES nº 81, de 11 de março de 2024, e considerando o constante dos autos do processo nº 23038.006431/2026-03, resolve: CAPÍTULO I DAS DISPOSIÇÕES GERAIS Art. 1º Ficam instituídos a Política de Governança de Dados, o papel do Executivo de Dados e o Fórum de Curadoria de Dados - FCD da Coordenação de Aperfeiçoamento de Pessoal de Nível Superior - CAPES. Parágrafo único. A Política de Governança de Dados a que se refere o caput estabelece diretrizes para o exercício da autoridade sobre a governança de dados, a gestão de riscos de dados e a orientação de uso estratégico dos dados. Art. 2º A Política de Governança de Dados aplica-se a todas as unidades organizacionais, agentes públicos e sistemas que produzam, custodiem ou tratem dados no âmbito da CAPES. Seção I Da Natureza e da Finalidade Art. 3º A Política de Governança de Dados é de natureza estratégica, normativa e estruturante, com foco na regulamentação, na gestão, na proteção, no compartilhamento e na utilização dos dados no âmbito da CAPES. Art. 4º São finalidades da Política de Governança de Dados: I - assegurar que os dados sejam tratados como ativos estratégicos, de forma a criar e proteger seu valor institucional; II - estabelecer diretrizes para que os dados sejam acessíveis, confiáveis, seguros e estejam em conformidade com a legislação vigente; III - promover a interoperabilidade, o compartilhamento de dados e a adoção de registros de referência no âmbito da CAPES; IV - apoiar a gestão estratégica, o aprimoramento de processos institucionais e o fortalecimento dos mecanismos de controle interno, de modo que os dados sejam localizáveis, acessíveis, interoperáveis e reutilizáveis; e V - incentivar o desenvolvimento de soluções de tecnologia da informação e comunicação integradas e inovadoras, alinhadas ao planejamento estratégico da CAPES. Seção II Dos Princípios Art. 5º A governança de dados observará, além dos princípios específicos estabelecidos na política de governança da administração pública federal direta, autárquica e fundacional, os seguintes princípios: I - tratamento dos dados como ativos organizacionais estratégicos para a criação, a proteção e a valorização institucional; II - transparência no processo de governança integral dos dados, desde a coleta até o descarte ou preservação, salvo disposição em contrário; III - segurança e proteção de dados; IV - tratamento ético dos dados, observando preceitos como não discriminação, promoção da cidadania e inclusão social, digital e econômica, responsabilidade, equidade, confiança e autenticidade; V - estímulo à descrição clara e suficiente dos dados, para que sejam bem compreendidos, visando ao aumento da eficiência; VI - alinhamento com as metas institucionais para que seu uso contribua para o alcance dos objetivos da instituição; e VII - garantia do atendimento aos requisitos de conformidade regulamentar técnicos e normativos relacionados a dados. Seção III Dos Objetivos Art. 6º A Política de Governança de Dados tem como objetivos: I - fomentar o desenvolvimento de metodologias para organização do acervo de dados institucionais, de forma estruturada para apoiar a tomada de decisão; II - otimizar a criação, o tratamento, a disseminação e o uso de dados, incluído o descarte, de forma a impulsionar a produtividade e a eficiência de serviços e processos; III - aumentar a efetividade da governança de dados por meio da atribuição de acesso e responsabilidades pelo dado; IV - definir padrões claros na interpretação e na utilização dos dados, e na elaboração de métricas e indicadores de monitoramento; V - zelar pela transparência, pelo bom uso de recursos e pela racionalização de processos para captação, armazenamento e transformação de dados; VI - fomentar o avanço de políticas e ações baseadas em evidências; VII - adotar, além dos normativos relacionados a dados, padrões nacionais e internacionais, regras e diretrizes exigidos em relação a dados; VIII - promover o aprimoramento das práticas de gerenciamento de dados, especialmente no estabelecimento de padrões, políticas e procedimentos de governança de dados; IX - preservar a imagem, a segurança e a privacidade da instituição e das pessoas; X - prestar informações confiáveis, relevantes e tempestivas sobre dados governados; e XI - apoiar a interoperabilidade de dados. Seção IV Das Diretrizes Art. 7º A Política de Governança de Dados tem como diretrizes: I - integrar-se ao planejamento estratégico, às políticas, às ações, aos projetos, aos processos e à cultura organizacional; II - formalizar o processo de governança de dados, por meio de metodologias, normas, manuais e procedimentos; III - avaliar o ciclo de vida dos dados e monitorar o desempenho dos resultados das políticas e das ações prioritárias no âmbito da governança de dados; IV - mapear ativos de dados e avaliar vulnerabilidades para subsidiar o alcance de resultados da missão institucional; V - promover a disseminação do conhecimento, de forma contínua, no âmbito da governança de dados institucional; VI - promover a comunicação aberta, voluntária e transparente das atividades e dos resultados da instituição, de maneira a fortalecer o acesso público à informação; VII - monitorar o compartilhamento de dados entre as partes interessadas no âmbito da governança de dados; VIII - adotar uma fonte de dados ",
+      "texto_truncated": true,
+      "assina": "",
+      "cargo": "",
+      "page": "13",
+      "edition": "220-B",
+      "url": "https://www.in.gov.br/web/dou/-/Portaria 472_Institui Politica d-12295052",
+      "url_pagina_pesquisa": "https://www.in.gov.br/leiturajornal?data=24-11-2026&secao=do1e",
+      "orgao_emissor_hits": [],
+      "strong_keywords": [
+        "acessibilidade_inclusao",
+        "gestao_riscos",
+        "governanca",
+        "planejamento_estrategico",
+        "transparencia_integridade"
+      ],
+      "weak_keywords": [
+        "estatistica_pesquisa",
+        "governanca_geral",
+        "inclusao_diversidade",
+        "inovacao_processos",
+        "orcamento_estrategia",
+        "riscos_projetos",
+        "selos_premios",
+        "sustentabilidade_geral"
+      ],
+      "score": 33,
+      "xml_file": "601_20261124_24656389.xml"
+    },
+    {
+      "id": "52316098",
+      "section": "DO1E",
+      "pub_date": "24/11/2026",
+      "art_type": "Portaria",
+      "art_category": "Ministério do Esporte/Gabinete do Ministro",
+      "identifica": "PORTARIA Nº 121, DE 23 DE NOVEMBRO DE 2026",
+      "orgao": "",
+      "ementa": "Institui o Plano Setorial de Prevenção e Enfrentamento do Assédio e da Discriminação do Ministério do Esporte - PSPEAD/MESP.",
+      "titulo": "",
+      "subtitulo": "",
+      "texto_resumo": "PORTARIA Nº 121, DE 23 DE NOVEMBRO DE 2026 Institui o Plano Setorial de Prevenção e Enfrentamento do Assédio e da Discriminação do Ministério do Esporte - PSPEAD/MESP. O MINISTRO DE ESTADO DO ESPORTE SUBSTITUTO, no uso da atribuição que lhe confere o art. 87, parágrafo único, inciso II, da Constituição Federal, tendo em vista o disposto no Decreto nº 12.122, de 30 de julho de 2024, na Portaria MGI nº 6.719, de 13 de setembro de 2024, e na Portaria MESP nº 113, de 12 de novembro de 2026, e o que consta do Processo nº 71000.089358/2024-05, resolve: CAPÍTULO I DAS DISPOSIÇÕES GERAIS Art. 1º Fica instituído o Plano Setorial de Prevenção e Enfrentamento do Assédio e da Discriminação do Ministério do Esporte - PSPEAD/MESP, com a finalidade de estabelecer diretrizes e ações de prevenção, acolhimento e tratamento de denúncias de assédio e discriminação no ambiente de trabalho. Art. 2º Para os fins desta Portaria, consideram-se: I - assédio moral: conduta praticada no ambiente de trabalho, por meio de gestos, palavras faladas ou escritas ou comportamentos que exponham a pessoa a situações humilhantes e constrangedoras, capazes de lhe causar ofensa à personalidade, à dignidade e à integridade psíquica ou física, degradando o clima de trabalho e colocando em risco sua vida profissional; II - assédio moral organizacional: processo de condutas abusivas ou hostis, amparado por estratégias organizacionais ou métodos gerenciais que visem a obter engajamento intensivo ou a excluir pessoas que exercem a atividade pública as quais a instituição não deseja manter em seus quadros, por meio do desrespeito aos seus direitos fundamentais; III - assédio sexual: conduta de conotação sexual praticada no exercício profissional ou em razão dele, manifestada fisicamente ou por palavras, gestos ou outros meios, proposta ou imposta à pessoa contra sua vontade, causando-lhe constrangimento e violando a sua liberdade sexual; IV - comunicação não violenta: utilização de linguagem positiva, inclusiva e não estigmatizante, manifestada pelo compartilhamento da observação de um fato e pela expressão de sentimentos e necessidades; V - discriminação: compreende toda distinção, exclusão, restrição ou preferência fundada na raça, etnia, cor, sexo, religião, deficiência, opinião política, ascendência nacional, origem social, idade, orientação sexual, identidade e expressão de gênero, ou qualquer outra que atente contra o reconhecimento ou exercício em condições de igualdade de direitos e liberdades fundamentais nos campos econômico, social, cultural, laboral ou em qualquer campo da vida pública; VI - organização do trabalho: conjunto de normas, instruções, práticas e processos que modulam as relações hierárquicas e as competências das pessoas envolvidas, os mecanismos de deliberação, a divisão do trabalho, o conteúdo das tarefas, os modos operatórios, os critérios de qualidade e de desempenho; VII - Rede de Acolhimento: espaço institucional responsável por realizar a primeira escuta da situação, prestar informações e esclarecimentos, orientar e acolher as vítimas, informando os princípios deste Plano, composto pela Coordenação-Geral de Gestão e Administração da Subsecretaria de Assuntos Administrativos da Secretaria-Executiva, pela Ouvidoria e pela Comissão de Ética Setorial; e VIII - saúde no trabalho: dinâmica de construção contínua, em que estejam assegurados os meios e condições para a construção de uma trajetória em direção ao bem-estar físico, mental e social, considerada em sua relação específica e relevante com o trabalho. CAPÍTULO II DOS PRINCÍPIOS Art. 3º O Plano será orientado pelos seguintes princípios: I - respeito à dignidade humana; II - igualdade e equidade; III - promoção da diversidade; IV - transparência nas ações e processos; V - integridade; e VI - responsabilidade e comprometimento de todas as pessoas que exerçam atividade pública no âmbito do Ministério do Esporte. CAPÍTULO III DAS DIRETRIZES Art. 4º São diretrizes que orientam a implementação do Plano Setorial de Prevenção e Enfrentamento do Assédio e da Discriminação no Ministério do Esporte: I - acolhimento: as vítimas de assédio ou discriminação receberão apoio adequado, com medidas de proteção e suporte emocional, assegurando um ambiente de escuta ativa e sensível às suas necessidades; II - comunicação não violenta: incentiva-se o uso de uma comunicação respeitosa e construtiva, visando a redução de conflitos e a promoção de um ambiente de trabalho colaborativo e harmônico; III - compromisso institucional: o Ministério do Esporte assume a responsabilidade de promover e garantir a aplicação efetiva deste Plano em todas as suas atividades, envolvendo todas as áreas e colaboradores; IV - confidencialidade: o sigilo das informações relativas às denúncias e apurações será garantido, protegendo a identidade e integridade das partes envolvidas; V - integralização: a prevenção e o combate ao assédio e discriminação são integrados às demais políticas e práticas organizacionais, garantindo uma abordagem sistêmica e contínua; VI - resolutividade: as medidas adotadas para o enfrentamento de situações de assédio e discriminação devem ser ágeis e eficazes, assegurando a solução dos problemas de forma satisfatória; VII - transversalidade: o Plano será implementado de forma transversal, envolvendo todas as áreas do órgão, promovendo uma cultura institucional de prevenção e combate ao assédio e discriminação; e VIII - universalidade: o Plano é aplicável a todos/as os/as servidores/as, empregados públicos, estagiários, terceirizados e demais pessoas vinculadas ao Ministério do Esporte, sem distinção de hierarquia ou função. CAPÍTULO IV DOS OBJETIVOS ESPECÍFICOS Art. 5º São objetivos específicos do Plano Setorial de Prevenção e Enfrentamento do Assédio e da Discriminação no Ministério do Esporte: I - promover a cultura de respeito e igualdade: incentivar um ambiente de trabalho onde todos os indivíduos sejam tratados com dignidade, independentemente de sua origem, gênero,",
+      "texto_truncated": true,
+      "assina": "",
+      "cargo": "",
+      "page": "19",
+      "edition": "220-B",
+      "url": "https://www.in.gov.br/web/dou/-/Portaria_Institui o Plano Setori-12294149",
+      "url_pagina_pesquisa": "https://www.in.gov.br/leiturajornal?data=24-11-2026&secao=do1e",
+      "orgao_emissor_hits": [],
+      "strong_keywords": [
+        "acessibilidade_inclusao",
+        "governanca",
+        "planejamento_estrategico"
+      ],
+      "weak_keywords": [
+        "governanca_geral",
+        "inclusao_diversidade",
+        "inovacao_processos",
+        "riscos_projetos",
+        "selos_premios"
+      ],
+      "score": 20,
+      "xml_file": "601_20261124_24655253.xml"
+    },
+    {
+      "id": "52315681",
+      "section": "DO1E",
+      "pub_date": "24/11/2026",
+      "art_type": "Portaria",
+      "art_category": "Ministério da Gestão e da Inovação em Serviços Públicos/Instituto Nacional de Tecnologia da Informação",
+      "identifica": "PORTARIA ITI Nº 142, DE 18 DE NOVEMBRO DE 2026",
+      "orgao": "",
+      "ementa": "Aprova a Política de Propriedade Intelectual e Transferência de Tecnologia no âmbito do Instituto Nacional de Tecnologia da Informação - ITI.",
+      "titulo": "",
+      "subtitulo": "",
+      "texto_resumo": "PORTARIA ITI Nº 142, DE 18 DE NOVEMBRO DE 2026 Aprova a Política de Propriedade Intelectual e Transferência de Tecnologia no âmbito do Instituto Nacional de Tecnologia da Informação - ITI. O DIRETOR-PRESIDENTE DO INSTITUTO NACIONAL DE TECNOLOGIA DA INFORMAÇÃO - ITI, autarquia vinculada ao Ministério da Gestão e da Inovação em Serviços Públicos, no uso da atribuição que lhe confere o art. 13 do Decreto nº 12.103, de 8 de julho de 2024, e tendo em vista o disposto no art. 5º, incisos XXVII, XXVIII e XXIX, da Constituição Federalde 5 de outubro de 1988; na Lei nº 9.279, de 14 de maio de 1996; na Lei nº 9.609, de 19 de fevereiro de 1998; na Lei nº 9.610, de 19 de fevereiro de 1998; na Lei nº 10.973, de 2 de dezembro de 2004; na Lei nº 12.527, de 18 de novembro de 2011; na Lei nº 13.243, de 11 de janeiro de 2016; na Lei nº 13.709, de 14 de agosto de 2018; na Portaria ITI nº 47, de 1º de outubro de 2024; e na Portaria ITI nº 28, de 2 de junho de 2025, resolve: Art. 1º Fica instituída a Política de Propriedade Intelectual e Transferência de Tecnologia do Instituto Nacional de Tecnologia da Informação - ITI, na forma do Anexo. Art. 2º Esta Portaria entra em vigor na data de sua publicação. ENYLSON FLÁVIO MARTINEZ CAMOLESI ANEXOPOLÍTICA DE PROPRIEDADE INTELECTUAL E TRANSFERÊNCIA DE TECNOLOGIA DO INSTITUTO NACIONAL DE TECNOLOGIA DA INFORMAÇÃO - ITI CAPÍTULO I DAS DISPOSIÇÕES GERAIS Art. 1º A Política de Propriedade Intelectual e Transferência de Tecnologia do Instituto Nacional de Tecnologia da Informação - ITI dispõe sobre a proteção, a gestão, a transferência e o licenciamento da propriedade intelectual criada ou desenvolvida pelo ITI, diretamente ou em parceria com instituições públicas ou privadas, nacionais ou estrangeiras. Parágrafo único. Esta Política complementa a Política de Inovação do ITI, observadas as competências institucionais, a legislação aplicável a cada modalidade de criação, os direitos de terceiros e os instrumentos jurídicos validamente celebrados, especialmente quanto aos ativos preexistentes. Art. 2º Para os efeitos desta Portaria, considera-se: I - autor: pessoa natural criadora de obra literária, artística ou científica, observadas a legislação específica e as hipóteses legais de titularidade patrimonial; II - cessão dos direitos de propriedade intelectual: transferência, total ou parcial, da titularidade dos direitos patrimoniais de propriedade intelectual do titular original (cedente) a terceiro (cessionário); III - criação: invenção, modelo de utilidade, desenho industrial, programa de computador, topografia de circuito integrado, nova cultivar ou cultivar essencialmente derivada e qualquer outro desenvolvimento tecnológico que acarrete ou possa acarretar o surgimento de novo produto, processo ou aperfeiçoamento incremental, obtida por um ou mais criadores; IV - criador: pessoa física inventora, obtentora ou autora de criação; V - direito autoral: ramo da propriedade intelectual que compreende os direitos do autor sobre suas obras literárias, artísticas e científicas e os que lhes são conexos, incluindo os programas de computador, nos termos da Lei nº 9.610, de 1998, e da Lei nº 9.609, de 1998; VI - inovação: introdução de novidade ou aperfeiçoamento no ambiente produtivo e social que resulte em novos produtos, serviços ou processos ou que compreenda a agregação de novas funcionalidades ou características a produto, serviço ou processo já existente que possa resultar em melhorias e em efetivo ganho de qualidade ou desempenho; VII - inventor: autor de invenção ou modelo de utilidade; VIII - know-how: conjunto identificável de conhecimentos técnicos e práticos, suscetível de transmissão e aplicação, cuja proteção e confidencialidade observarão a legislação e os instrumentos aplicáveis; IX - licenciamento: autorização de uso ou exploração de ativo, sem transferência de titularidade, nos limites expressamente definidos no instrumento, inclusive quanto ao sublicenciamento; X - patente: título concedido pelo Estado para proteção de invenção ou modelo de utilidade que satisfaça os requisitos legais, pelo prazo previsto em lei; XI - pessoas com vínculo funcional ou institucional com o ITI: servidores públicos, empregados públicos, bolsistas, estagiários, pesquisadores visitantes, e profissionais vinculados a empresas contratadas pelo Instituto que atuem em atividades inventivas ou no desenvolvimento de soluções tecnológicas no âmbito da execução contratual; XII - portfólio de propriedade intelectual: conjunto organizado de ativos intelectuais do ITI; XIII - propriedade intelectual: conjunto de direitos sobre criações intelectuais, sujeito ao regime, aos limites e à duração próprios de cada modalidade de proteção; XIV - propriedade industrial: ramo da propriedade intelectual que compreende as patentes de invenção e de modelo de utilidade, os desenhos industriais, as marcas e as indicações geográficas, nos termos da Lei nº 9.279, de 1996; XV - programa de computador: é a expressão de um conjunto organizado de instruções em linguagem natural ou codificada, contida em suporte físico de qualquer natureza, de emprego necessário em máquinas automáticas de tratamento da informação, dispositivos, instrumentos ou equipamentos periféricos, baseados em técnica digital ou análoga, para fazê-los funcionar de modo e para fins determinados; XVI - repositório institucional seguro: ambiente digital controlado, com gestão de acesso, trilha de auditoria, preservação de versões, mecanismos de integridade, autenticidade e confidencialidade, destinado à guarda dos ativos, evidências e documentos de propriedade intelectual; XVII - titular: pessoa física ou jurídica que detém, nos limites da lei, o direito de usar, gozar e dispor da criação, de reavê-la de quem injustamente a possua ou detenha e de impedir que terceiros a utilizem ou explorem sem seu consentimento; e XVIII - transferência de tecnologia: processo de compartilhamento e adoção de conhecimentos, métodos ou técnicas, protegidos ou não, en",
+      "texto_truncated": true,
+      "assina": "",
+      "cargo": "",
+      "page": "23",
+      "edition": "220-B",
+      "url": "https://www.in.gov.br/web/dou/-/Portaria ITI 142 (SEI nA 0823725-12293988",
+      "url_pagina_pesquisa": "https://www.in.gov.br/leiturajornal?data=24-11-2026&secao=do1e",
+      "orgao_emissor_hits": [],
+      "strong_keywords": [
+        "gestao_riscos",
+        "planejamento_estrategico",
+        "transparencia_integridade"
+      ],
+      "weak_keywords": [
+        "estatistica_pesquisa",
+        "governanca_geral",
+        "inovacao_processos",
+        "riscos_projetos"
+      ],
+      "score": 19,
+      "xml_file": "601_20261124_24655045.xml"
+    },
+    {
+      "id": "52156751",
+      "section": "DO1E",
+      "pub_date": "24/11/2026",
+      "art_type": "Resolução",
+      "art_category": "Ministério da Educação/Conselho Nacional de Educação/Secretaria Executiva",
+      "identifica": "RESOLUÇÃO CNE/CP Nº 2, DE 11 DE NOVEMBRO DE 2026",
+      "orgao": "",
+      "ementa": "Define Diretrizes Curriculares Nacionais para a Educação Profissional e Tecnológica.",
+      "titulo": "",
+      "subtitulo": "",
+      "texto_resumo": "RESOLUÇÃO CNE/CP Nº 2, DE 11 DE NOVEMBRO DE 2026 Define Diretrizes Curriculares Nacionais para a Educação Profissional e Tecnológica. O PRESIDENTE DO CONSELHO NACIONAL DE EDUCAÇÃO, em conformidade com o disposto na Lei nº 4.024, de 20 de dezembro de 1961, com a redação dada pela Lei nº 9.131, de 24 de novembro de 1995; e nos termos da Lei nº 9.394, de 20 de dezembro de 1996; no Decreto nº 5.154, de 23 de julho de 2004; na Lei nº 14.645, de 2 de agosto de 2023; no Decreto nº 12.603, de 28 de agosto de 2025; na Lei Complementar nº 220, de 31 de outubro de 2025; na Lei nº 15.388, de 14 de abril de 2026, bem como com fundamento no Parecer CNE/CP nº 21, de 6 de outubro de 2026, homologado por Despacho do Senhor Ministro de Estado da Educação, publicado no Diário Oficial da União - DOU, de 11 de novembro de 2026, Seção 1, pág. 141, resolve: CAPÍTULO I DISPOSIÇÕES PRELIMINARES Art. 1º A presente Resolução define as Diretrizes Curriculares Nacionais - DCNs para a Educação Profissional e Tecnológica - EPT. § 1º A Educação Profissional e Tecnológica - EPT é modalidade educacional que se integra aos níveis e aos formatos de ensino, articulando-se especialmente com o Ensino Médio, incluindo a Educação de Jovens e Adultos - EJA, com a Educação Superior, com estratégias para a formação continuada ao longo da vida e com as dimensões do trabalho, da ciência, da cultura e da tecnologia. § 2º A EPT é organizada por eixos e áreas tecnológicas e por itinerários formativos profissionais. Art. 2º Para fins desta Resolução, entende-se por: I - Ambientes Formais de Aprendizagem: os espaços nos quais se desenvolvem atividades por meio de instituições educacionais credenciadas nos sistemas de ensino; II - Ambientes Informais de Aprendizagem: os espaços que, sem apresentar intencionalidade educacional, permitem aquisição de conhecimentos e habilidades para o trabalho; III - Ambientes Não Formais de Aprendizagem: os espaços em que se realizam atividades educacionais organizadas e planejadas, fora do sistema regular de ensino; IV - Aperfeiçoamento Profissional: os cursos, no âmbito da formação continuada, vinculados a um determinado perfil profissional, com carga horária definida nos respectivos planejamentos, com o objetivo de atualizar e aprofundar competências técnicas, científicas, socioemocionais e gerenciais, em resposta às transformações tecnológicas, produtivas e organizacionais do mundo do trabalho, ampliando ou complementando competências desenvolvidas na EPT; V - Aprendizagem Profissional: o processo educativo, em regime especial de contratação, destinado a jovens de quatorze a vinte e quatro anos e a pessoas com deficiência sem limite de idade, que associa formação profissional metódica à prática do trabalho em empresas, com matrícula e frequência em curso de EPT ofertado por instituição formadora sem custos para o estudante, nos termos da legislação própria; VI - Aproveitamento de Estudos e Experiências: o processo de reconhecimento formal de saberes e competências previamente adquiridos pelo estudante em contextos escolares ou de trabalho, para fins de dispensa de estudos e progressão no itinerário formativo, desde que diretamente relacionados com o perfil profissional de conclusão do curso pretendido, mediante processo de avaliação especificado no respectivo Projeto Pedagógico de Curso - PPC; VII - Área Tecnológica: a segmentação dos eixos tecnológicos, de acordo com as peculiaridades e singularidades técnicas, científicas e tecnológicas que caracterizam determinados processos de produção ou de prestação de serviços comuns aos Cursos Técnicos e Cursos Superiores de Tecnologia - CST ofertados, que lhes conferem uma identidade própria e distintiva de outros cursos que compõem o mesmo Eixo Tecnológico; VIII - Arranjos Produtivos Locais: a reunião de empresas, os produtores e as instituições de uma mesma região que trabalham em um mesmo setor produtivo e cooperam entre si, dividem conhecimentos e fortalecem a economia e o emprego em todo o território local; IX - Catálogo Nacional de Cursos Técnicos - CNCT e Catálogo Nacional de Cursos Superiores de Tecnologia - CNCST: os documentos construídos e atualizados pelo Ministério da Educação - MEC e aprovados pelo Conselho Nacional de Educação - CNE, que apresentam, respectivamente, a organização e a regulação para os Cursos Técnicos e para os Cursos Superiores de Tecnologia, com a especificação e as normas para cada Eixo Tecnológico, e de suas respectivas áreas tecnológicas, de acordo com o mundo do trabalho, sendo ambos referências para as instituições de ensino, para o setor produtivo, para o estudante e para a sociedade em geral; X - Certificação Específica: o processo de reconhecimento dos conhecimentos e habilidades desenvolvidas pelos estudantes com deficiência, com Transtorno do Espectro Autista - TEA, assegurando condições para o exercício de atividade profissional, mediante acompanhamento pedagógico adequado; XI - Certificação Intermediária: a certificação de Qualificação Profissional Técnica ou Tecnológica, quando a formação do Curso Técnico ou do Curso Superior de Tecnologia for estruturada e organizada em unidades curriculares, módulos ou etapas com saídas intermediárias que concedam certificação ao concluí-las com êxito; XII - Certificação Profissional: o processo institucional e sistematizado no qual são avaliadas, reconhecidas e certificadas as competências profissionais desenvolvidas em ambientes formais, não-formais e informais, constituídas no percurso de profissionalização, na trajetória de vida e de trabalho; XIII - Competência Profissional: o conjunto integrado de conhecimentos e habilidades desenvolvidos para atuar no contexto profissional, que permitam responder intencionalmente, com suficiente autonomia intelectual, flexibilidade responsável e consciência crítica, aos desafios do mundo do trabalho e da sociedade; XIV - Curso Experimental: o curso com perfil profissional de conclusão distinto dos perfis constantes dos correspondentes Catá",
+      "texto_truncated": true,
+      "assina": "",
+      "cargo": "",
+      "page": "6",
+      "edition": "220-B",
+      "url": "https://www.in.gov.br/web/dou/-/RES CP 2_2026 - EPT completa-for-12259657",
+      "url_pagina_pesquisa": "https://www.in.gov.br/leiturajornal?data=24-11-2026&secao=do1e",
+      "orgao_emissor_hits": [],
+      "strong_keywords": [
+        "acessibilidade_inclusao",
+        "planejamento_estrategico"
+      ],
+      "weak_keywords": [
+        "governanca_geral",
+        "inclusao_diversidade",
+        "inovacao_processos",
+        "orcamento_estrategia",
+        "riscos_projetos",
+        "selos_premios",
+        "sustentabilidade_geral"
+      ],
+      "score": 17,
+      "xml_file": "601_20261124_24612075-1.xml"
+    },
+    {
+      "id": "52314058",
+      "section": "DO1E",
+      "pub_date": "24/11/2026",
+      "art_type": "Portaria",
+      "art_category": "Ministério do Esporte/Gabinete do Ministro",
+      "identifica": "PORTARIA Nº 120, DE 23 DE NOVEMBRO DE 2026",
+      "orgao": "",
+      "ementa": "Institui a Política de Segurança da Informação do Ministério do Esporte - POSIN/MESP.",
+      "titulo": "",
+      "subtitulo": "",
+      "texto_resumo": "PORTARIA Nº 120, DE 23 DE NOVEMBRO DE 2026 Institui a Política de Segurança da Informação do Ministério do Esporte - POSIN/MESP. O MINISTRO DE ESTADO DO ESPORTE SUBSTITUTO, no uso das atribuições que lhe confere o art. 87, parágrafo único, incisos I e II, da Constituição Federal, e tendo em vista o disposto na Lei nº 13.709, de 14 de agosto de 2018, na Lei nº 14.129, de 29 de março de 2021, no Decreto nº 11.343, de 1º de janeiro de 2023, no Decreto nº 11.856, de 26 de dezembro de 2023, no Decreto nº 12.572, de 4 de agosto de 2025, no Decreto nº 12.573, de 4 de agosto de 2025, no art. 9º da Instrução Normativa GSI/PR nº 1, de 27 de maio de 2020, e o que consta nos autos do processo SEI nº 71000.024029/2026-72, resolve: Art. 1º Fica instituída, na forma do Anexo I, a Política de Segurança da Informação do Ministério do Esporte - POSIN/MESP. Art. 2º Esta Portaria entra em vigor na data de sua publicação. IVO DE ALMEIDA ICÓ FILHO ANEXO IPOLÍTICA DE SEGURANÇA DA INFORMAÇÃO DO MINISTÉRIO DO ESPORTE - POSIN/MESP CAPÍTULO I DAS DISPOSIÇÕES PRELIMINARES Art. 1º A Política de Segurança da Informação do Ministério do Esporte - POSIN/MESP dispõe sobre os princípios, as diretrizes, as responsabilidades, práticas e vedações relacionadas à Segurança da Informação e Privacidade, a fim de diminuir a exposição a riscos a níveis que garantam a disponibilidade, a integridade, a confidencialidade e a autenticidade das informações que suportem os objetivos estratégicos e as atividades precípuas do Ministério, bem como o cumprimento da Lei nº 13.709, de 14 de agosto de 2018, e das demais normas vigentes. Art. 2º Esta Política abrange todos os ativos de informação gerenciados pelo Ministério do Esporte, compreendendo dados, sistemas, aplicativos, dispositivos e redes, sejam eles de sua propriedade ou sob sua custódia. Parágrafo único. Suas disposições aplicam-se a todas as unidades organizacionais do Ministério do Esporte e devem ser observadas por todos os agentes públicos, colaboradores, contratados e terceiros que utilizem ou gerenciem ativos de informação em nome do Ministério. Art. 3º Esta Política constitui um dos instrumentos de implementação do Programa de Privacidade e Segurança da Informação, disposto na Portaria SGD/MGI nº 9.511, de 28 de outubro de 2025. Art. 4º A POSIN/MESP deverá ser implementada por atos normativos decorrentes, conforme princípios e diretrizes definidos nesta Política. Parágrafo único. As normas, os procedimentos, os manuais e as metodologias de segurança da informação do Ministério deverão considerar, como referência, além dos normativos vigentes, as melhores práticas de segurança da informação e privacidade. CAPÍTULO II DOS CONCEITOS E DAS DEFINIÇÕES Art. 5º Para fins desta Política e de suas regulamentações, considera-se: I - alta administração: o Ministro, o Secretário-Executivo, os Secretários Nacionais e o Presidente da Autoridade Brasileira de Controle de Dopagem, no âmbito do Ministério do Esporte; II - gestor do ativo de informação: agente público titular da unidade organizacional do Ministério do Esporte responsável pelo ativo de informação, a quem compete seguir seus requisitos de segurança da informação e de privacidade, autorizar o acesso e zelar por sua proteção, conforme os princípios e diretrizes definidos nesta Política; III - gestor de segurança da informação: responsável pelas ações de segurança da informação no âmbito do Ministério do Esporte; IV - gestor de segurança e credenciamento: responsável pela segurança da informação classificada, em qualquer grau de sigilo, nos órgãos de registro e postos de controle; V - controlador: pessoa natural ou jurídica, de direito público ou privado, a quem competem as decisões referentes ao tratamento de dados pessoais; VI - encarregado pelo tratamento de dados pessoais: pessoa indicada pelo controlador, para atuar como canal de comunicação entre o controlador, os titulares dos dados e a Autoridade Nacional de Proteção de Dados - ANPD; VII - usuário: pessoa física ou jurídica que se beneficia ou utiliza, efetiva ou potencialmente, dos serviços públicos prestados pelo Ministério do Esporte, nos termos do art. 2º, caput, inciso I, da Lei nº 13.460, de 26 de junho de 2017, não se confundindo com o usuário de informação; VIII - usuário de informação: pessoa física, seja servidor ou equiparado, empregado, estagiário, bolsista, consultor, colaborador eventual, prestador de serviços, habilitada pela administração para acessar os ativos de informação sob responsabilidade do Ministério do Esporte, formalizada por meio da assinatura do Termo de Responsabilidade, Confidencialidade e Sigilo constante do Anexo II; IX - ativos de informação: meios de armazenamento, transmissão e processamento da informação, equipamentos necessários a isso, sistemas utilizados para tal, locais onde se encontram esses meios, recursos humanos que a eles têm acesso e conhecimento ou dado que tem valor para um indivíduo ou organização; X - gestão de riscos em segurança da informação e privacidade: processo de natureza permanente, estabelecido, direcionado e monitorado pela alta administração do Ministério do Esporte, que contempla as atividades de identificação, avaliação e gerenciamento de potenciais eventos que possam afetar a organização, destinado a fornecer segurança razoável quanto à realização de seus objetivos; XI - recursos de tecnologia da informação: equipamentos, sistemas, aplicativos, serviços de rede, de comunicação e de computação em nuvem, contas de acesso e demais meios tecnológicos disponibilizados ou custodiados pelo Ministério do Esporte para o tratamento de informações; e XII - ataque: ação que constitui tentativa deliberada e não autorizada para acessar ou manipular informações, ou tornar um sistema inacessível, não íntegro, ou indisponível. Parágrafo único. Os termos e as definições desta Política observam o disposto na Lei nº 13.709, de 14 de agosto de 2018, nas normas editadas pela ANPD e no Glossário de Segurança da Informação do Gab",
+      "texto_truncated": true,
+      "assina": "",
+      "cargo": "",
+      "page": "16",
+      "edition": "220-B",
+      "url": "https://www.in.gov.br/web/dou/-/Portaria 120 Institui a Politica-12293346",
+      "url_pagina_pesquisa": "https://www.in.gov.br/leiturajornal?data=24-11-2026&secao=do1e",
+      "orgao_emissor_hits": [],
+      "strong_keywords": [
+        "gestao_riscos",
+        "planejamento_estrategico"
+      ],
+      "weak_keywords": [
+        "governanca_geral",
+        "inclusao_diversidade",
+        "inovacao_processos",
+        "orcamento_estrategia",
+        "riscos_projetos",
+        "selos_premios"
+      ],
+      "score": 16,
+      "xml_file": "601_20261124_24654321.xml"
+    },
+    {
+      "id": "52340971",
+      "section": "DO1E",
+      "pub_date": "24/11/2026",
+      "art_type": "Portaria",
+      "art_category": "Ministério da Pesca e Aquicultura/Gabinete do Ministro",
+      "identifica": "PORTARIA MPA Nº 794, DE 24 DE NOVEMBRO DE 2026",
+      "orgao": "",
+      "ementa": "Estabelece os projetos e as ações prioritárias, estruturantes e de interesse nacional ou regional passíveis de financiamento por emendas individuais (RP 6), de bancada estadual (RP 7) e de comissão (RP 8), bem como os critérios e as orientações para a execução dessas programações no exercício de 2027, nas ações orçamentárias sob gestão do Ministério da Pesca e Aquicultura e de suas entidades vinculadas.",
+      "titulo": "",
+      "subtitulo": "",
+      "texto_resumo": "PORTARIA MPA Nº 794, DE 24 DE NOVEMBRO DE 2026 Estabelece os projetos e as ações prioritárias, estruturantes e de interesse nacional ou regional passíveis de financiamento por emendas individuais (RP 6), de bancada estadual (RP 7) e de comissão (RP 8), bem como os critérios e as orientações para a execução dessas programações no exercício de 2027, nas ações orçamentárias sob gestão do Ministério da Pesca e Aquicultura e de suas entidades vinculadas. O MINISTRO DE ESTADO DA PESCA E AQUICULTURA, no uso das atribuições que lhe conferem o art. 87, parágrafo único, incisos I e II, da Constituição, e o art. 39 da Lei nº 14.600, de 19 de junho de 2023, e tendo em vista o disposto na Lei Complementar nº 210, de 25 de novembro de 2024, na Lei nº 11.959, de 29 de junho de 2009, e na Portaria Conjunta nº 2, de 15 de janeiro de 2026, do Ministério do Planejamento e Orçamento, do Ministério da Gestão e da Inovação em Serviços Públicos e da Secretaria de Relações Institucionais da Presidência da República, alterada pela Portaria Conjunta nº 3, de 21 de setembro de 2026, dos mesmos órgãos, resolve: CAPÍTULO I - DAS DISPOSIÇÕES GERAIS Art. 1º Esta Portaria estabelece os projetos e as ações prioritárias, passíveis de financiamento por emendas individuais - RP 6, os projetos e as ações estruturantes, passíveis de financiamento por emendas de bancada estadual - RP 7, e os projetos e as ações de interesse nacional ou regional, passíveis de financiamento por emendas de comissão - RP 8, bem como os critérios e as orientações para a execução dessas programações no exercício de 2027, nas ações orçamentárias sob gestão do Ministério da Pesca e Aquicultura e de suas entidades vinculadas, observadas as regras gerais previstas na Portaria Conjunta nº 2, de 15 de janeiro de 2026, do Ministério do Planejamento e Orçamento, do Ministério da Gestão e da Inovação em Serviços Públicos e da Secretaria de Relações Institucionais da Presidência da República. § 1º Para fins do disposto no art. 2º, § 1º, da Portaria Conjunta nº 2, de 15 de janeiro de 2026, do Ministério do Planejamento e Orçamento, do Ministério da Gestão e da Inovação em Serviços Públicos e da Secretaria de Relações Institucionais da Presidência da República, esta Portaria e seus Anexos estabelecem: I - o rol de ações orçamentárias elegíveis, com a indicação, para cada uma, das modalidades de emenda admitidas (RP 6, RP 7 e RP 8); II - os critérios e as orientações de execução e de elegibilidade dos projetos, das ações e dos objetos aptos a serem financiados por emendas parlamentares, inclusive os valores de referência, quando aplicáveis; III - a relação de equipamentos públicos passíveis de destinação por emendas parlamentares; e IV - as obrigações decorrentes de legislação específica aplicável ao setor ou à política pública. § 2º Não há, para fins desta Portaria, projetos na carteira do Ministério da Pesca e Aquicultura localizados em região metropolitana ou em região integrada de desenvolvimento - RIDE, nem obras plurianuais iniciadas e não concluídas, objeto de emendas de bancada estadual ou de comissão em exercícios anteriores. Art. 2º Aplicam-se, para os fins desta Portaria, os conceitos previstos no art. 2º da Portaria Conjunta nº 2, de 15 de janeiro de 2026, do Ministério do Planejamento e Orçamento, do Ministério da Gestão e da Inovação em Serviços Públicos e da Secretaria de Relações Institucionais da Presidência da República. Art. 3º São critérios para a execução dos projetos e das ações de que trata esta Portaria, observados em todas as programações discricionárias das ações orçamentárias relacionadas nos Anexos I, II e III: I - alinhamento a, no mínimo, um dos objetivos específicos do programa do Plano Plurianual 2024-2027 ao qual esteja vinculada a ação orçamentária, conforme identificado nos Anexos I, II e III; II - compatibilidade, quando aplicável à natureza do projeto ou da ação, com o Programa Nacional de Desenvolvimento Sustentável da Aquicultura - ProAqui, instituído pelo Decreto nº 11.852, de 26 de dezembro de 2023, e com o Plano Nacional de Desenvolvimento Sustentável da Aquicultura - PNSDA, instituído pela Portaria nº 713, de 8 de junho de 2026, do Ministério da Pesca e Aquicultura; III - compatibilidade com a finalidade e os atributos da ação orçamentária e do respectivo subtítulo, bem como com os demais classificadores da despesa; IV - compatibilidade, quando aplicável à natureza do projeto ou da ação, com o Programa Povos da Pesca Artesanal, instituído pelo Decreto nº 11.626, de 2 de agosto de 2023; V - na hipótese de execução direta, previsão das contratações no plano de contratações anual do Ministério da Pesca e Aquicultura ou da entidade vinculada, observada a legislação aplicável à sua elaboração e revisão; e VI - apoio e desenvolvimento da participação social e manutenção de colegiados, compatibilidade com as competências da Assessoria de Participação Social e Diversidade previstas no art. 7º do Decreto nº 11.624, de 1º de agosto de 2023. Art. 4º A execução de projetos de investimento em obras ou serviços de engenharia financiados, total ou parcialmente, com recursos de emendas parlamentares, inclusive a elaboração dos respectivos projetos, fica condicionada ao prévio registro no Cadastro Integrado de Projetos de Investimento - Obrasgov.br, nos termos do art. 2º-B da Portaria Conjunta nº 2, de 15 de janeiro de 2026, do Ministério do Planejamento e Orçamento, do Ministério da Gestão e da Inovação em Serviços Públicos e da Secretaria de Relações Institucionais da Presidência da República. § 1º As informações dos projetos de investimento em infraestrutura classificados como estruturantes estarão disponíveis no Painel Obrasgov.br e no sítio eletrônico oficial do Ministério da Pesca e Aquicultura, para consulta pelos parlamentares e apoio à indicação de emendas parlamentares. § 2º Na indicação de obra ainda não registrada no Obrasgov.br, o autor identificará o projeto agregado a que se vincula, conforme o código de registro indicad",
+      "texto_truncated": true,
+      "assina": "",
+      "cargo": "",
+      "page": "28",
+      "edition": "220-B",
+      "url": "https://www.in.gov.br/web/dou/-/PORTARIA MPA NA 794 DE 24 DE NOV-12299738",
+      "url_pagina_pesquisa": "https://www.in.gov.br/leiturajornal?data=24-11-2026&secao=do1e",
+      "orgao_emissor_hits": [],
+      "strong_keywords": [
+        "acessibilidade_inclusao"
+      ],
+      "weak_keywords": [
+        "estatistica_pesquisa",
+        "inclusao_diversidade",
+        "inovacao_processos",
+        "orcamento_estrategia",
+        "riscos_projetos",
+        "selos_premios",
+        "sustentabilidade_geral"
+      ],
+      "score": 12,
+      "xml_file": "601_20261124_24662240.xml"
+    },
+    {
+      "id": "52160253",
+      "section": "DO1E",
+      "pub_date": "24/11/2026",
+      "art_type": "Resolução",
+      "art_category": "Ministério da Educação/Conselho Nacional de Educação/Câmara de Educação Superior",
+      "identifica": "RESOLUÇÃO CNE/CES Nº 2, DE 11 DE NOVEMBRO DE 2026",
+      "orgao": "",
+      "ementa": "Institui as Diretrizes Curriculares Nacionais dos cursos de Graduação em Estatística, bacharelado, e em Estatística e Ciência de Dados, bacharelado.",
+      "titulo": "",
+      "subtitulo": "",
+      "texto_resumo": "RESOLUÇÃO CNE/CES Nº 2, DE 11 DE NOVEMBRO DE 2026 Institui as Diretrizes Curriculares Nacionais dos cursos de Graduação em Estatística, bacharelado, e em Estatística e Ciência de Dados, bacharelado. A PRESIDENTA DA CÂMARA DE EDUCAÇÃO SUPERIOR DO CONSELHO NACIONAL DE EDUCAÇÃO, no uso de suas atribuições legais, tendo em vista o disposto no art. 9º, § 2º, alínea \"c\", da Lei nº 4.024, de 20 de dezembro de 1961, com fundamento no Parecer CNE/CES nº 1, de 28 de janeiro de 2026, homologado por Despacho do Senhor Ministro de Estado da Educação, publicado no Diário Oficial da União de 11 de novembro de 2026, Seção 1, pág. 141, resolve: CAPÍTULO I DISPOSIÇÕES PRELIMINARES Art. 1º Ficam instituídas as Diretrizes Curriculares Nacionais - DCNs dos cursos de graduação em Estatística, bacharelado, e em Estatística e Ciência de Dados, bacharelado, a serem observadas pelas Instituições de Educação Superior - IES. CAPÍTULO II DO PERFIL DO EGRESSO Art. 2º Os cursos de graduação em Estatística, bacharelado, e em Estatística e Ciência de Dados, bacharelado, devem garantir uma formação que permita ao egresso compreender e atuar, de forma crítica, técnica e socialmente responsável, diante de questões científicas, metodológicas, tecnológicas, sociais, ambientais e éticas próprias da área. Parágrafo único. A formação referida no caput deverá assegurar coerência entre o perfil do egresso e o Projeto Pedagógico do Curso - PPC, e a IES explicitará, quando for o caso, a aderência da formação às atribuições profissionais regulamentadas. Art. 3º Em consonância com as demandas da profissão, o curso superior deverá promover o desenvolvimento de um perfil profissional que contemple, no mínimo, as seguintes características: I - evolução da atitude crítica, da capacidade reflexiva, da criatividade e do senso ético; II - aptidão para a pesquisa, a inovação e o uso responsável de tecnologias, de modo que seja capaz de desenvolver, adaptar e utilizar novas tecnologias; III - habilidade de reconhecer as necessidades dos usuários e do meio de atuação profissional, analisando problemas e formulando questões a partir dessas necessidades, bem como as oportunidades de melhoria de projetos e de adoção de soluções criativas; IV - capacidade de atuação em equipes interdisciplinares e multidisciplinares, considerados os aspectos globais, políticos, econômicos, sociais e ambientais de sua prática; V - habilidade para comunicar-se de forma clara, precisa e adequada a públicos diversos; VI - atuação ética, social e ambientalmente responsável, de forma não discriminatória, comprometida com o desenvolvimento sustentável; e VII - compromisso com a aprendizagem contínua e a atualização profissional. CAPÍTULO III DAS COMPETÊNCIAS ESPERADAS DO EGRESSO Art. 4º Os cursos superiores em Estatística, bacharelado, e em Estatística e Ciência de Dados, bacharelado, devem possibilitar a formação profissional do egresso, por meio do desenvolvimento das seguintes competências: básicas, pessoais e profissionais: I - as competências básicas, que contemplam: a) ter comunicação clara e precisa, tanto na forma oral quanto escrita; b) conseguir atuar em um mundo globalizado do trabalho, com domínio de idiomas estrangeiros, em especial o inglês; c) identificar novos desafios, necessidades, oportunidades e desenvolver soluções inovadoras; d) ter capacidade de organização e síntese, para reunir ordenadamente as informações relevantes para fornecer subsídios à tomada de decisão; e) ter habilidade de dialogar com profissionais da área de conhecimento na qual estiver atuando; f) manter-se atualizado em relação aos fatos contemporâneos, aos avanços da ciência e da tecnologia, com abertura permanente ao aprendizado e à incorporação de novas técnicas, métodos e inovações; e g) exercitar aprendizagem autônoma e contínua; II - as competências pessoais, que deverão contemplar: a) uma visão crítica e criativa na identificação e resolução de problemas, com vistas ao desenvolvimento da área; b) a atuação de forma cooperativa e orientada ao interesse público, conectando demandas sociais e institucionais a soluções tecnicamente justificadas e avaliáveis; c) a produtividade com responsabilidade; d) a postura íntegra diante dos fatos e prática da profissão em conformidade com os princípios da ética e da cidadania; e) a capacidade de trabalhar em equipe; f) a capacidade de compreender a importância e a relação de conceitos e tecnologias que viabilizam ou impedem aplicação de técnicas estatísticas; g) o reconhecimento, o respeito e o acolhimento da diversidade sociocultural, étnica, política, corporal e neurodiversa, de forma a promover a inclusão, com responsabilidade, empatia, capacidade analítica e em respeito às diferentes formas de expressão, linguagem e modos de vida em contextos locais e globais; h) a compreensão da legislação, a ética e a responsabilidade profissional, com a avaliação dos impactos das atividades na sociedade e no meio ambiente; e i) a observância aos princípios de uma Estatística e Ciência de Dados justas, transparentes, sem viés, em respeito à privacidade e com o atendimento aos requisitos das legislações vigentes; e III - as competências profissionais, que deverão contemplar, entre outros aspectos: a) a utilização racional dos recursos disponíveis de forma transdisciplinar; b) o planejamento e a execução de estudos, pesquisas e análises estatísticas; c) o planejamento e a direção de trabalhos estatísticos e de ciência de dados em diferentes contextos; d) a elaboração de padronizações estatísticas; e) o exercício de atividades técnicas no campo da estatística, incluindo a realização de perícias, a emissão de pareceres, a assinatura de laudos, e a escrituração de livros de registro ou controle estatístico previstos em lei; f) o assessoramento e a direção de órgãos e seções de estatística; e g) a definição e implementação de estratégias de gerenciamento de dados para curadoria, coleta, integração, armazenamento, visualização, preservação e disponibilização,",
+      "texto_truncated": true,
+      "assina": "",
+      "cargo": "",
+      "page": "2",
+      "edition": "220-B",
+      "url": "https://www.in.gov.br/web/dou/-/Resoluacao CES 2-2026 - Estatist-12261489",
+      "url_pagina_pesquisa": "https://www.in.gov.br/leiturajornal?data=24-11-2026&secao=do1e",
+      "orgao_emissor_hits": [],
+      "strong_keywords": [
+        "acessibilidade_inclusao"
+      ],
+      "weak_keywords": [
+        "estatistica_pesquisa",
+        "governanca_geral",
+        "inclusao_diversidade",
+        "inovacao_processos",
+        "orcamento_estrategia",
+        "riscos_projetos",
+        "sustentabilidade_geral"
+      ],
+      "score": 12,
+      "xml_file": "601_20261124_24614117-1.xml"
+    },
+    {
+      "id": "52317767",
       "section": "DO1",
       "pub_date": "24/11/2026",
       "art_type": "Portaria",
       "art_category": "Ministério da Cultura/Secretaria do Audiovisual",
       "identifica": "PORTARIA SAV/MINC Nº 64, DE 23 DE NOVEMBRO DE 2026",
-      "orgao": "Ministério da Cultura/Secretaria do Audiovisual",
+      "orgao": "",
       "ementa": "",
       "titulo": "",
       "subtitulo": "",
@@ -59,7 +309,7 @@
       "cargo": "",
       "page": "17",
       "edition": "220",
-      "url": "https://www.in.gov.br/web/dou/-/portaria-sav/minc-n-64-de-23-de-novembro-de-2026-745810086",
+      "url": "https://www.in.gov.br/web/dou/-/portaria 64 SAV-12294625",
       "url_pagina_pesquisa": "https://www.in.gov.br/leiturajornal?data=24-11-2026&secao=do1",
       "orgao_emissor_hits": [],
       "strong_keywords": [
@@ -74,16 +324,83 @@
         "sustentabilidade_geral"
       ],
       "score": 11,
-      "xml_file": "DO1_0250.xml"
+      "xml_file": "515_20261124_24655846.xml"
     },
     {
-      "id": "portaria-n-3.089-de-23-de-novembro-de-2026-745974878",
+      "id": "52156754",
+      "section": "DO1E",
+      "pub_date": "24/11/2026",
+      "art_type": "Resolução",
+      "art_category": "Ministério da Educação/Conselho Nacional de Educação/Secretaria Executiva",
+      "identifica": "",
+      "orgao": "",
+      "ementa": "",
+      "titulo": "",
+      "subtitulo": "",
+      "texto_resumo": "CAPÍTULO VII DA PRÁTICA PROFISSIONAL E DO ESTÁGIO PROFISSIONAL SUPERVISIONADOS Seção I Da Prática Profissional Supervisionada Art. 36. A prática profissional supervisionada constitui dimensão formativa obrigatória dos Cursos Técnicos de Nível Médio e dos Cursos Superiores de Tecnologia, inerente à sua organização curricular e articulada aos fundamentos técnicos, científicos e tecnológicos, sociais e profissionais do curso, ao trabalho como princípio educativo e à pesquisa como princípio pedagógico. § 1º A prática profissional supervisionada integrará a carga horária mínima do curso e será desenvolvida de forma transversal ao currículo ou mediante atividades e componentes curriculares específicos, conforme definido no PPC. § 2º A atividade de prática profissional supervisionada pode ser desenvolvida com o apoio de diferentes recursos tecnológicos e digitais em oficinas, laboratórios ou salas e ambientes na própria instituição de ensino ou em entidade parceira do mundo do trabalho, devendo ser assegurada a acessibilidade completa aos estudantes caracterizados como público da Educação Especial. Seção II Do Estágio Profissional Supervisionado Art. 37. O Estágio Profissional Supervisionado é ato educativo de responsabilidade e orientação da instituição de ensino, desenvolvido no ambiente de trabalho, supervisionado pela parte concedente, que visa à preparação para a vida cidadã e para o trabalho. § 1º O Estágio Profissional Supervisionado pode ser obrigatório ou não obrigatório. § 2º O Estágio Profissional Supervisionado será obrigatório quando assim determinado por lei, exigido pela natureza da ocupação ou definido pela instituição educacional em razão do perfil profissional de conclusão do curso. § 3º A carga horária do estágio, obrigatório ou não obrigatório, deve ser acrescida à carga horária mínima do curso estabelecida no Catálogo Nacional de Cursos Técnicos ou no Catálogo Nacional de Cursos Superiores de Tecnologia. § 4º A obrigatoriedade de que trata o § 2º deverá ser devidamente justificada e explicitada no PPC. § 5º O Estágio Profissional Supervisionado deve ter acompanhamento efetivo por professor orientador da instituição de ensino ofertante e por supervisor da parte concedente, comprovado por relatório com reflexões críticas e sua relação com a base teórica. § 6º A carga horária destinada ao Estágio Profissional Supervisionado, quando obrigatório, em cursos de Educação Profissional Técnica de Nível Médio, em quaisquer das formas de oferta, não poderá ultrapassar a um terço da carga horária mínima prevista para a Habilitação Profissional estabelecida no Catálogo Nacional de Cursos Técnicos. § 7º Para a realização do Estágio Profissional Supervisionado, a parte concedente deve assegurar acessibilidade completa ao estudante do público da Educação Especial. CAPÍTULO VIII DA AVALIAÇÃO Seção I Da Avaliação da Aprendizagem Art. 38. A avaliação da aprendizagem dos estudantes da EPT constitui processo contínuo, cumulativo, diagnóstico, formativo e somativo, orientado à progressão dos estudantes, ao desenvolvimento das competências previstas no PPC e ao alcance do perfil profissional de conclusão, nos termos da legislação própria. § 1º A avaliação da aprendizagem deve observar a prevalência dos aspectos qualitativos sobre os quantitativos e considerará os conhecimentos, as habilidades, os fundamentos científicos e tecnológicos, as práticas profissionais e as demais dimensões formativas pertinentes ao curso ou programa. § 2º Os critérios, os procedimentos, os instrumentos e as formas de registro da avaliação da aprendizagem devem estar explicitados no PPC e serem coerentes com o perfil profissional de conclusão, os resultados de aprendizagem esperados, a organização curricular, as práticas profissionais e as condições de oferta do curso. § 3º Os resultados da avaliação, expressos por conceitos, notas, registros descritivos ou outros signos adotados pela instituição ou rede de ensino, devem indicar os níveis de desenvolvimento das aprendizagens e das competências previstas no PPC, de modo a orientar a progressão, a recomposição, o aprofundamento e, quando couber, a certificação intermediária e final. § 4º As instituições, em seus projetos pedagógicos, devem dispor sobre formas e meios de oferecer aos estudantes devolutivas pedagógicas e oportunidades de recomposição, recuperação, aprofundamento ou complementação das aprendizagens, ao longo do processo formativo, de modo a possibilitar a intervenção pedagógica oportuna. § 5º A avaliação da aprendizagem deve contemplar situações teóricas e práticas, podendo envolver atividades em ambientes escolares, laboratórios, oficinas, ambientes simulados ou reais de trabalho, projetos integradores, práticas profissionais supervisionadas, atividades de pesquisa, extensão, inovação e demais estratégias previstas no PPC. § 6º Aos estudantes da Educação Especial devem ser assegurados acessibilidade, recursos de tecnologia assistiva, Atendimento Educacional Especializado - AEE, adaptações razoáveis, instrumentos e procedimentos avaliativos adequados às suas características e necessidades, com redução de barreiras e individualização dos meios de participação, vedada qualquer forma de discriminação ou redução prévia das expectativas formativas em razão de deficiência, TEA, altas habilidades ou superdotação. § 7º Na Educação Profissional Técnica de Nível Médio articulada ao Ensino Médio, inclusive na modalidade de EJA, a avaliação da aprendizagem deve considerar a integração curricular entre a Formação Geral Básica e a Formação Técnica e Profissional, observadas as normas aplicáveis à etapa, à modalidade e ao curso. § 8º As unidades curriculares ofertadas de forma parcial ou integral em educação a distância deverão ter avaliação de aprendizagem obrigatoriamente presencial. § 9º A avaliação da aprendizagem deve assegurar a supervisão humana significativa e o direito à contestação, vedando-se avaliações de aprendizagens automatizadas para progressão. Seção II Da A",
+      "texto_truncated": true,
+      "assina": "",
+      "cargo": "",
+      "page": "10",
+      "edition": "220-B",
+      "url": "https://www.in.gov.br/web/dou/-/RES CP 2_2026 - EPT completa-for-12259657",
+      "url_pagina_pesquisa": "https://www.in.gov.br/leiturajornal?data=24-11-2026&secao=do1e",
+      "orgao_emissor_hits": [],
+      "strong_keywords": [
+        "acessibilidade_inclusao"
+      ],
+      "weak_keywords": [
+        "estatistica_pesquisa",
+        "inclusao_diversidade",
+        "inovacao_processos",
+        "orcamento_estrategia",
+        "riscos_projetos",
+        "selos_premios"
+      ],
+      "score": 11,
+      "xml_file": "601_20261124_24612075-2.xml"
+    },
+    {
+      "id": "52310274",
+      "section": "DO1",
+      "pub_date": "24/11/2026",
+      "art_type": "Ata",
+      "art_category": "Tribunal de Contas da União/2ª Câmara",
+      "identifica": "",
+      "orgao": "",
+      "ementa": "",
+      "titulo": "",
+      "subtitulo": "",
+      "texto_resumo": "1.5. Representação legal: não há. 1.6. Determinações/Recomendações/Orientações: não há. ACÓRDÃO Nº 5526/2026 - TCU - 2ª Câmara Trata-se de representação, com pedido de medida cautelar, a respeito de possíveis irregularidades no Pregão Eletrônico 90077/2026, conduzido pela Universidade Federal de São Paulo (Unifesp), visando à eventual contratação de empresa para prestação de serviços de laudo de avaliação de imóveis, com valor estimado de R$ 197.837,09. Considerando que a representação aponta suposta restrição indevida à competitividade, decorrente da exigência de registro profissional exclusivamente no Conselho Regional de Engenharia e Agronomia (Crea) ou no Conselho de Arquitetura e Urbanismo (CAU), bem como da exigência de atestados de capacidade técnica vinculados a essas entidades, o que excluiria os corretores de imóveis inscritos no Conselho Regional de Corretores de Imóveis (Creci); considerando que, em exame sumário, a unidade técnica constatou a efetiva ocorrência de ampla disputa no certame, com a participação de dezenas de licitantes e adjudicação do objeto por valor 63,32% inferior ao estimado, sem demonstração de que as exigências questionadas tenham comprometido a seleção da proposta mais vantajosa ou a finalidade da contratação; considerando o baixo risco, a baixa materialidade e a baixa relevância dos fatos noticiados para fins de atuação direta desta Corte, o que atrai a incidência do art. 106, § 4º, inciso II, da Resolução-TCU 259/2014, revelando-se suficiente o encaminhamento da questão à Unifesp para adoção das providências internas de sua alçada; e considerando os pareceres uniformes da Unidade de Auditoria Especializada em Contratações (AudContratações); os ministros do Tribunal de Contas da União, reunidos em sessão de 2ª Câmara, ACORDAM, por unanimidade, com fundamento nos arts. 170, § 4º, da Lei 14.133/2021, 143, incisos III e V, alínea \"a\", 169, inciso V, 235 e 237, inciso VII, do Regimento Interno do TCU, 103, § 1º, e 106, § 4º, inciso II, da Resolução-TCU 259/2014, em: a) conhecer da representação e considerar prejudicada a continuidade do seu exame pelo Tribunal; b) comunicar os fatos à Unifesp para a adoção das providências internas de sua alçada e armazenamento em base de dados acessível ao Tribunal, com cópia para a Controladoria-Geral da União, encaminhando-lhes cópia da representação (peça 1), da instrução da AudContratações (peça 8) e desta deliberação; c) informar ao representante o teor desta deliberação; e d) arquivar o processo. 1. Processo TC-021.586/2026-8 (REPRESENTAÇÃO) 1.1. Unidade: Universidade Federal de São Paulo. 1.2. Relator: Ministro Jhonatan de Jesus. 1.3. Representante do Ministério Público: não atuou. 1.4. Unidade Técnica: Unidade de Auditoria Especializada em Contratações (AudContratações). 1.5. Representação legal: Luiz Paulo Busquim Braga (75271/OAB-PR), representando O Z Atividades Imobiliárias Ltda. 1.6. Determinações/Recomendações/Orientações: não há. ACÓRDÃO Nº 5527/2026 - TCU - 2ª Câmara Trata-se de representação com pedido de medida cautelar a respeito de possíveis irregularidades na Concorrência Eletrônica 1/2026-0005, conduzida pela Prefeitura Municipal de Pau dos Ferros/RN para construção de quarenta unidades habitacionais, no valor estimado de R$ 5.516.430,16. Considerando que a representação aponta, em síntese: i) a desclassificação indevida da licitante por divergência quantitativa em um único item da planilha (rampa de acessibilidade); ii) a desclassificação indevida por suposta inexequibilidade de proposta que ofertou desconto em torno de 11%; e iii) o cerceamento de defesa na concessão de prazo de apenas dez minutos para intenção de recurso, sem o acesso tempestivo a pareceres técnicos; considerando que a representação preenche os requisitos de admissibilidade constantes do art. 235 do Regimento Interno do TCU, e que se trata de empreendimento custeado com recursos federais oriundos do Programa Minha Casa, Minha Vida; considerando a análise da Unidade de Auditoria Especializada em Contratações (AudContratações), que concluiu pela procedência das alegações referentes às desclassificações, uma vez que a Administração não demonstrou a impossibilidade de saneamento da divergência na planilha (item que representava 0,15% da proposta) e não concedeu oportunidade de esclarecimento específico sobre a exequibilidade da oferta antes de rejeitá-la; considerando, por outro lado, que a alegação de cerceamento de defesa não se sustenta, visto que o prazo concedido se refere tão somente à manifestação imediata da intenção de recorrer (distinto do prazo para razões) e que a exclusão da licitante e o respectivo parecer ocorreram meses antes da abertura das janelas recursais, não restando comprovado impedimento ao exercício do contraditório; considerando que, apesar das impropriedades constatadas, o contrato já se encontra assinado e não se evidencia interesse público suficiente para seu desfazimento, dada a pequena diferença econômica potencial (0,55%) e a finalidade social da obra (construção de habitações para população em situação de vulnerabilidade), revelando-se oportuno e suficiente expedir ciência preventiva ao ente municipal; e considerando os pareceres uniformes da unidade técnica; os ministros do Tribunal de Contas da União, reunidos em sessão da 2ª Câmara, ACORDAM, por unanimidade, com fundamento nos arts. 170, § 4º, da Lei 14.133/2021, 143, inciso V, alínea \"a\", 169, inciso V, 235 e 237, inciso VII, do Regimento Interno do TCU, 103, § 1º, da Resolução-TCU 259/2014, e 9º, inciso I, da Resolução-TCU 315/2020, em: a) conhecer da representação para, no mérito, considerá-la parcialmente procedente; b) dar ciência à Prefeitura Municipal de Pau dos Ferros/RN sobre as seguintes impropriedades identificadas na Concorrência Eletrônica 1/2026-0005, para que sejam adotadas medidas internas com vistas à prevenção de ocorrências semelhantes: b.1) desclassificação de proposta por divergência no quantitativo do item relativo à rampa de a",
+      "texto_truncated": true,
+      "assina": "",
+      "cargo": "",
+      "page": "137",
+      "edition": "220",
+      "url": "https://www.in.gov.br/web/dou/-/Ata nA 40 - 2C_005-12290682",
+      "url_pagina_pesquisa": "https://www.in.gov.br/leiturajornal?data=24-11-2026&secao=do1",
+      "orgao_emissor_hits": [],
+      "strong_keywords": [
+        "acessibilidade_inclusao"
+      ],
+      "weak_keywords": [
+        "estatistica_pesquisa",
+        "inclusao_diversidade",
+        "inovacao_processos",
+        "orcamento_estrategia",
+        "riscos_projetos"
+      ],
+      "score": 10,
+      "xml_file": "515_20261124_24650969-5.xml"
+    },
+    {
+      "id": "52313764",
       "section": "DO2",
       "pub_date": "24/11/2026",
       "art_type": "Portaria",
       "art_category": "Controladoria-Geral da União/Corregedoria-Geral da União",
       "identifica": "PORTARIA Nº 3.089, DE 23 DE NOVEMBRO DE 2026",
-      "orgao": "Controladoria-Geral da União/Corregedoria-Geral da União",
+      "orgao": "",
       "ementa": "",
       "titulo": "",
       "subtitulo": "",
@@ -93,7 +410,7 @@
       "cargo": "",
       "page": "62",
       "edition": "220",
-      "url": "https://www.in.gov.br/web/dou/-/portaria-n-3.089-de-23-de-novembro-de-2026-745974878",
+      "url": "https://www.in.gov.br/web/dou/-/PORTARIA N 3.089_24654149-12293165",
       "url_pagina_pesquisa": "https://www.in.gov.br/leiturajornal?data=24-11-2026&secao=do2",
       "orgao_emissor_hits": [
         "controladoria-geral da uniao"
@@ -101,16 +418,16 @@
       "strong_keywords": [],
       "weak_keywords": [],
       "score": 10,
-      "xml_file": "DO2_0589.xml"
+      "xml_file": "529_20261124_24654149.xml"
     },
     {
-      "id": "portaria-n-3.090-de-23-de-novembro-de-2026-745988721",
+      "id": "52313710",
       "section": "DO2",
       "pub_date": "24/11/2026",
       "art_type": "Portaria",
       "art_category": "Controladoria-Geral da União/Corregedoria-Geral da União",
       "identifica": "PORTARIA Nº 3.090, DE 23 DE NOVEMBRO DE 2026",
-      "orgao": "Controladoria-Geral da União/Corregedoria-Geral da União",
+      "orgao": "",
       "ementa": "",
       "titulo": "",
       "subtitulo": "",
@@ -120,7 +437,7 @@
       "cargo": "",
       "page": "62",
       "edition": "220",
-      "url": "https://www.in.gov.br/web/dou/-/portaria-n-3.090-de-23-de-novembro-de-2026-745988721",
+      "url": "https://www.in.gov.br/web/dou/-/PORTARIA N 3.090_24654115-12293152",
       "url_pagina_pesquisa": "https://www.in.gov.br/leiturajornal?data=24-11-2026&secao=do2",
       "orgao_emissor_hits": [
         "controladoria-geral da uniao"
@@ -128,16 +445,16 @@
       "strong_keywords": [],
       "weak_keywords": [],
       "score": 10,
-      "xml_file": "DO2_0393.xml"
+      "xml_file": "529_20261124_24654115.xml"
     },
     {
-      "id": "portaria-n-3.091-de-23-de-novembro-de-2026-746042634",
+      "id": "52313836",
       "section": "DO2",
       "pub_date": "24/11/2026",
       "art_type": "Portaria",
       "art_category": "Controladoria-Geral da União/Corregedoria-Geral da União",
       "identifica": "PORTARIA Nº 3.091, DE 23 DE NOVEMBRO DE 2026",
-      "orgao": "Controladoria-Geral da União/Corregedoria-Geral da União",
+      "orgao": "",
       "ementa": "",
       "titulo": "",
       "subtitulo": "",
@@ -147,7 +464,7 @@
       "cargo": "",
       "page": "62",
       "edition": "220",
-      "url": "https://www.in.gov.br/web/dou/-/portaria-n-3.091-de-23-de-novembro-de-2026-746042634",
+      "url": "https://www.in.gov.br/web/dou/-/PORTARIA N 3.091_24654162-12293214",
       "url_pagina_pesquisa": "https://www.in.gov.br/leiturajornal?data=24-11-2026&secao=do2",
       "orgao_emissor_hits": [
         "controladoria-geral da uniao"
@@ -155,17 +472,49 @@
       "strong_keywords": [],
       "weak_keywords": [],
       "score": 10,
-      "xml_file": "DO2_0213.xml"
+      "xml_file": "529_20261124_24654162.xml"
     },
     {
-      "id": "portaria-sg/mpu-n-207-de-23-de-novembro-de-2026-745802004",
+      "id": "52310283",
+      "section": "DO1",
+      "pub_date": "24/11/2026",
+      "art_type": "Ata",
+      "art_category": "Tribunal de Contas da União/2ª Câmara",
+      "identifica": "",
+      "orgao": "",
+      "ementa": "",
+      "titulo": "",
+      "subtitulo": "",
+      "texto_resumo": "Marcelo Daneres Vasconcellos (018.400.640-64); Marcelo Strozi Cilla (156.260.888-65); Marcelo de Oliveira Costa (005.639.971-50); Marcia Liana Monteiro Ramos Izumi (848.528.523-91); Marcia Nakazato Matos (024.431.151-00); Marcio Costa (623.914.453-34); Marcio Fraga de Araujo (058.268.084-03); Marcos Rodolfo Goetten (071.667.559-54); Marcos Santana de Cerqueira (789.001.315-91); Marcos Venicius Alves de Melo (997.734.301-20); Marcos Victor Pires Rodrigues (700.513.144-44); Marcos Vinicius Vieira Ribeiro (913.705.663-87); Marcus Leandro de Souza Santana (038.619.167-03); Marcus Matheus Bezerra dos Santos (117.443.134-23); Marcus Montello Franca (084.058.237-43); Maria Angelica Leite Pereira de Morais (955.030.991-68); Maria Clara Loesch Dias (116.759.406-14); Maria Clara Machado Breves (076.942.676-07); Maria Emilia Dantas Alves (072.749.695-60); Maria Isabel Seibel Reis (052.610.309-43); Maria Jose Araujo Santos (777.135.402-53); Maria de Fatima Teles Paes Landim Lopes (042.742.831-94); Maria de Lourdes Pereira Barbosa (621.951.150-68); Maria do Socorro Bezerra da Silva (070.587.544-03); Mariana Cardoso Fonseca (130.889.336-12); Mariana Carmona Bernardo (034.793.081-63); Mariana Dias Lula (114.681.666-97); Mariana Ferreira dos Santos (097.671.274-10); Mariana Guilhem Gabriel da Silva (283.185.838-09); Mariana Oliveira Ramalho Cariman (065.506.591-16); Mariana Socol Farias (171.220.647-86); Mariana de Carvalho Ferreira (130.218.717-12); Marianna dos Santos Rodrigues Nunes (133.431.867-08); Mariano Jose da Silva Filho (076.327.084-99); Marielly Nogueira Lopes (045.286.571-98); Marilia Marinho Banhos Dias (604.581.873-30); Marilia Medeiros Fernandes de Negreiros (096.357.914-29); Marilia de Brito Ramos (051.215.693-00); Marina Pereira Queiroz dos Santos (023.793.582-14); Marina de Freitas Genari Severino (427.468.118-12); Marina de Paula Silva Mello (411.439.938-02); Marinez Walney Goncalves Ferreira dos Santos (094.850.257-69); Mario Vieira de Lima Cardoso (463.846.422-04); Marise da Silva (057.028.626-35); Marko Polo Maciel de Lacerda (058.307.594-03); Marlise Ribeiro de Melo Duarte (008.606.930-66); Marlusa Nascimento Silva (858.172.205-98); Marly Fernandes (984.835.011-04); Marx Oliveira de Lima (072.645.074-08); Marysol Dantas de Medeiros (080.412.044-73); Mateus Cosso Faria Queiroz Pacheco (042.103.781-43); Mateus Junio Bezerra de Oliveira (055.251.671-66); Mateus Schembri Nogueira de Almeida (130.736.236-20); Mateus Schwanz Kuhn (023.284.170-51); Matheus Bruno de Araujo (084.744.311-66); Matheus Liduino Moreira (150.571.177-00); Matheus Luis Teixeira Rosa (037.156.671-17); Matheus Mendonca Lima de Oliveira (188.785.277-85); Matheus Silva Bandeira (067.513.011-54); Matheus Yukishigue Cabral Ueda (523.033.618-85); Matheus de Brito Correa (390.081.798-73); Matheus de Oliveira e Carvalho (098.921.516-40); Mauricio Fiore (176.944.438-63); Mauricio Nunes Aniceto (039.066.941-51); Mauro de Paula Correa (052.950.027-21); Max Oliveira da Silva (057.171.622-94); Mayara Batista Padilha Santos (140.704.597-07); Mayara Garcia Martins (047.101.701-93); Mayara Kennia Vieira Barroso (048.940.503-74); Mayk da Silva Sales (012.373.582-30); Maykon Douglas Lansana (017.347.881-60); Mayra Batista da Cruz Ledo Ferreira (135.919.127-51); Mayra de Carvalho Luiz (039.937.550-30); Meissane Andressa Souto Leao (057.928.186-81); Michael Jackson Rodrigues (074.858.049-28); Michael Pessoni Pereira (022.495.621-30); Michele Machinez Zenatti (912.162.650-20); Michele Mendes Alves (816.013.520-34); Michele de Araujo Alves Soares (085.116.097-25); Michelle Guitton Cotta (022.849.261-00); Michelle Katiusse dos Santos (973.979.110-72); Michelle Pinto de Araujo (118.601.147-50); Miguel Assuncao Linhares (172.144.097-63); Miguel Felipe de Souza Lima (004.082.372-52); Miguel Felisardo Pires Camilo (062.367.041-04); Miguel Fonseca Nogueira (073.462.645-25); Miguel Francisco Chagas Lopes Figueiredo Leite (138.155.847-01); Miguel Gastao da Matta Carvalho (140.286.249-08); Milena Karina Freita Verissimo de Souza (450.052.918-73); Milena Menezes Correa Pederiva (050.191.651-23); Miriam de Oliveira de Souza (829.788.910-68); Moara Barbosa de Souza (037.382.266-99); Moises Ferreira da Costa (033.115.643-16); Moises Lima Vilpert (052.902.553-11); Monalisa Moreira Queiroga (359.627.528-80); Monica Andrea Rebolledo Seguel (059.821.917-01); Monique Pires Gravina de Oliveira (056.089.577-17); Morgana Fernandes Pereira Lima (023.155.601-28); Muhamad Mustafa Atieh (029.971.870-01); Murilo de Freitas Lima Moraes (080.952.731-63); Nader Jorge Fernandes Chelala (017.387.172-08); Naiara Medeiros de Oliveira (065.861.004-02); Naiara do Vale Almeida (042.502.921-26); Natalia Ferreira Babilonia (070.366.566-97); Natalia Ferreira Candian (067.432.876-01); Natalia Kelmer da Silva (100.505.736-24); Natalia Marques Reis Paixao (064.377.194-86); Natalia Mendonca Lopes (065.908.461-97); Natalia Regina de Oliveira (417.686.998-44); Natalia Silva de Souza Baia (846.277.602-30); Natalia Tavares Ferme (057.312.357-83); Nathalia Marchewka Valente (058.621.147-00); Nathalia Reinehr Fernandes (011.427.291-33); Nathalia Santos Naumko (864.729.090-91); Nathan Lucas Batista (110.253.824-80); Nathan Vitor Correa Carneiro (149.280.047-36); Nayane Fernandes Gama (047.805.721-00); Nayara Aparecida de Oliveira Silva (345.672.188-92); Neemias Santana da Conceicao Oliveira (020.477.515-94); Nely Vitoria Santana da Frota (485.975.688-60); Nycolas Ferreira Fernandes (033.596.102-96); Orjana Carrilho de Barros (036.533.257-73); Oscar Cordeiro de Albuquerque Junior (108.773.884-90); Osvaldo Noroes Neto (028.680.603-74); Otavio Henrique Bezerra Pinto (042.303.091-47); Paloma Amora Carmona Barchini (052.062.181-62); Pamella Holanda Marra (053.378.471-98); Paola Braga de Oliveira Micena (125.751.587-02); Paola Palauro Spasiani Caiero (341.827.118-90); Patricia Bongiovani (009.815.129-09); Patricia Londero Lima (590.953.180-87); Patricia Quadros Gomez (952.580.190-04); Paul",
+      "texto_truncated": true,
+      "assina": "",
+      "cargo": "",
+      "page": "145",
+      "edition": "220",
+      "url": "https://www.in.gov.br/web/dou/-/Ata nA 40 - 2C_008-12290682",
+      "url_pagina_pesquisa": "https://www.in.gov.br/leiturajornal?data=24-11-2026&secao=do1",
+      "orgao_emissor_hits": [],
+      "strong_keywords": [
+        "transparencia_integridade"
+      ],
+      "weak_keywords": [
+        "estatistica_pesquisa",
+        "inovacao_processos",
+        "riscos_projetos",
+        "sustentabilidade_geral"
+      ],
+      "score": 9,
+      "xml_file": "515_20261124_24650969-8.xml"
+    },
+    {
+      "id": "52317416",
       "section": "DO1",
       "pub_date": "24/11/2026",
       "art_type": "Portaria",
       "art_category": "Ministério Público da União/Secretaria-Geral",
       "identifica": "PORTARIA SG/MPU Nº 207, DE 23 DE NOVEMBRO DE 2026",
-      "orgao": "Ministério Público da União/Secretaria-Geral",
-      "ementa": "",
+      "orgao": "",
+      "ementa": "Aprova a Norma de Execução SG/MPU nº 1/2026, que disciplina o processo contábil de encerramento do exercício de 2026 e de abertura do exercício de 2027, no âmbito do Ministério Público da União.",
       "titulo": "",
       "subtitulo": "",
       "texto_resumo": "PORTARIA SG/MPU Nº 207, DE 23 DE NOVEMBRO DE 2026 Aprova a Norma de Execução SG/MPU nº 1/2026, que disciplina o processo contábil de encerramento do exercício de 2026 e de abertura do exercício de 2027, no âmbito do Ministério Público da União. A SECRETÁRIA-GERAL DO MINISTÉRIO PÚBLICO DA UNIÃO, no uso das atribuições que lhe confere o art. 1º, caput, e incisos XII, XVI e XVII, da Portaria PGR/MPU nº 683, de 26 de setembro de 2013, e tendo em vista o contido no Procedimento de Gestão Administrativa nº 1.00.000.011445/2026-15, resolve: Art. 1º Fica aprovada a Norma de Execução SG/MPU nº 1/2026, na forma do Anexo desta Portaria. Art. 2º Esta Portaria entra em vigor na data de sua publicação. ELIANA PERES TORELLY DE CARVALHO ANEXO NORMA DE EXECUÇÃO SG/MPU N 1/2026 1 - OBJETIVO Esta Norma de Execução tem por objetivo disciplinar o processo contábil de encerramento do exercício de 2026 e de abertura do exercício de 2027 no âmbito do Ministério Público da União. O processo deve observar as disposições contidas nas Macrofunções 02.03.17 (Restos a Pagar) e 02.03.18 (Encerramento do Exercício) do Manual Siafi. 2 - CALENDÁRIO DOS PRAZOS DATA LIMITE PROCESSO UNIDADE RESPONSÁVEL 31/12/2026 Fechamento do Siafi 2026 para registros pela Unidade Gestora. Unidade Gestora 31/12/2026 Transferência de saldos dos Restos a Pagar Não Processados (RPNP) que serão excetuados do cancelamento automático, nos termos do art. 105, parágrafo único, da Lei nº 14.133, de 1º de abril de 2021 (Lei de Licitações e Contratos Administrativos) Unidade Gestora 31/12/2026 Cancelamento dos saldos das Contas 63151.00.00 (RPNP a liquidar bloqueados por Decreto) e/ou 63152.00.00 (RPNP em liquidação bloqueados por Decreto), cujas notas de empenho foram emitidas no exercício de 2024. (Artigo 68, § 6º, do Decreto nº 93.872, de 1986) STN 31/12/2026 Cancelamento dos saldos das Contas 63110.00.00 (RPNP a Liquidar) e/ou 63120.00.00 (RPNP em Liquidação), cujas notas de empenho foram emitidas até o exercício de 2023 e que não foram liquidados até 31/12/2026. (Artigo 68, § 7º, do Decreto nº 93.872/1986) STN 01/12/2026 a 06/01/2027 Indicação das notas de empenho de 2026, pelo Ordenador de Despesas, para inscrição em Restos a Pagar Não Processados (RPNP) a liquidar e/ou em liquidação. Unidade Gestora 07/01/2027 Fechamento do Siafi 2026 para registros pela Setorial de Contabilidade do MPU. SUBCON/SPOC 07/01/2027 Inscrição em Restos a Pagar: - Não processados a liquidar (Não Exigível) - Não processados em liquidação (Exigível) - Processados (será executado processo diariamente de inscrição em RPP no período de 31/12/2026 até 07/01/2027) STN 08/01/2027 Conferência do processo de inscrição de Restos a Pagar. Unidade Gestora 08/01/2027 Anulação automática das notas de empenho de 2026 não indicadas pelo gestor para inscrição em Restos a Pagar não processados, com base no saldo das contas 62292.01.01 (Empenhos a Liquidar) e 62292.01.02 (Empenhos em Liquidação). STN 09/01/2027 Migração do cadastro de empenho. STN 12/01/2027 Inscrição de Recursos Diferidos e a Receber/a Liberar para Pagamento de Restos a Pagar. STN 13/01/2027 Conferência do processo de inscrição de Recursos Diferidos e a Receber/a Liberar pela Setorial Financeira do MPU. SUBCEOF/SPOC 15/01/2027 Apuração do resultado do exercício. STN 15/01/2027 Conformidade de Registro de Gestão. Unidade Gestora 20/01/2027 Conformidade Contábil de UG. SUBCON/SPOC 21/01/2027 Conformidade Contábil de Órgão. SUBCON/SPOC 22/01/2027 Conformidade Contábil de Órgão Superior. SUBCON/SPOC 25/01/2027 Conformidade Contábil de BGU. STN 29/01/2027 Inclusão do Relatório Contábil do MPU (Declaração Anual do Contador, Demonstrações Contábeis e notas explicativas do exercício de 2026) no SiafiWeb 2026. SUBCON/SPOC 03/02/2027 Baixa dos Recursos Diferidos (Siafi 2027). STN 11/02/2027 Envio do Relatório de Inconsistências Contábeis do MPU à CCONT/STN. SUBCON/SPOC 31/03/2027 Publicação do Relatório de Gestão, da Declaração Anual do Contador, das Demonstrações Contábeis do MPU e das respectivas Notas Explicativas. SUBCON/SPOC 3 - PROCEDIMENTOS DA UNIDADE GESTORA 3.1 - Registro dos documentos no Siafi 2026 No Siafi devem ser registrados todos os atos e fatos da gestão orçamentária, financeira e patrimonial, em observância ao disposto no art. 89 da Lei nº 4.320, de 1964, no art. 179 da Lei nº 15.321, de 2025 (Lei de Diretrizes Orçamentárias para 2026) e no art. 5º do Decreto nº 6.976, de 2009. Dessa forma, as unidades gestoras devem registrar, no Siafi e até 31/12/2026, os documentos comprobatórios dos atos de gestão orçamentária, financeira, patrimonial e de pessoal. Essa obrigação decorre do disposto no § 1º do art. 179 da LDO para 2026 e do inciso XXII do art. 1º da Portaria SG/MPU nº 202, de 30 de dezembro de 2025. Embora 31/12/2026 seja o prazo limite, é altamente recomendável que o registro ocorra de forma antecipada, garantindo-se tempo hábil para a regularização de eventuais inconsistências detectadas. Em conformidade com o art. 63 da Lei nº 4.320, de 1964, o registro de despesa liquidada está condicionado ao prévio reconhecimento do direito adquirido pelo credor. 3.2 - Inscrição de Restos a Pagar Não Processados Para a correta e bem-sucedida execução do processo automático de inscrição de Restos a Pagar não processados, que ocorrerá no Siafi 2026 em 07/01/2027, é imprescindível que os gestores do Ministério Público da União atentem-se às seguintes etapas: 1ª Etapa: Ajustar o saldo da Conta 62292.01.01 - Empenhos a Liquidar. A emissão de empenho (original, reforço ou anulação) poderá ser realizada até 31/12/2026, em observância ao disposto no § 1º do art. 179 da Lei nº 15.321/2025 - LDO para 2026. As despesas relativas a diárias, ajuda de custo e suprimento de fundos são consideradas liquidadas no ato da autorização formal do instrumento de concessão. Por essa razão, os empenhos correspondentes não podem ser inscritos em Restos a Pagar Não Processados, em observância ao estabelecido no item 3.3 da Macrofunção 02.03.17 ",
@@ -174,7 +523,7 @@
       "cargo": "",
       "page": "124",
       "edition": "220",
-      "url": "https://www.in.gov.br/web/dou/-/portaria-sg/mpu-n-207-de-23-de-novembro-de-2026-745802004",
+      "url": "https://www.in.gov.br/web/dou/-/DOU1-SG_MPU-PGR-1-PT-207-UNI-PGR-12294286",
       "url_pagina_pesquisa": "https://www.in.gov.br/leiturajornal?data=24-11-2026&secao=do1",
       "orgao_emissor_hits": [],
       "strong_keywords": [
@@ -187,26 +536,26 @@
         "selos_premios"
       ],
       "score": 9,
-      "xml_file": "DO1_0353.xml"
+      "xml_file": "515_20261124_24655403.xml"
     },
     {
-      "id": "resolucao-cep-n-25-de-10-de-novembro-de-2026-745823488",
+      "id": "52326127",
       "section": "DO1",
       "pub_date": "24/11/2026",
       "art_type": "Resolução",
       "art_category": "Presidência da República/Comissão de Ética Pública",
       "identifica": "RESOLUÇÃO CEP Nº 25, DE 10 DE NOVEMBRO DE 2026",
-      "orgao": "Presidência da República/Comissão de Ética Pública",
-      "ementa": "",
+      "orgao": "",
+      "ementa": "Dispõe sobre os procedimentos de apuração ética no âmbito das Comissões de Ética do Poder Executivo Federal e altera o Regimento Interno da Comissão de Ética Pública.",
       "titulo": "",
       "subtitulo": "",
-      "texto_resumo": "RESOLUÇÃO CEP Nº 25, DE 10 DE NOVEMBRO DE 2026 Dispõe sobre os procedimentos de apuração ética no âmbito das Comissões de Ética do Poder Executivo Federal e altera o Regimento Interno da Comissão de Ética Pública. A COMISSÃO DE ÉTICA PÚBLICA, no uso das atribuições que lhe conferem o art. 1º do Decreto de 26 de maio de 1999 e o art. 4º, incisos III e IV, do Decreto nº 6.029, de 1º de fevereiro de 2007, e tendo em vista o disposto no Decreto nº 1.171, de 22 de junho de 1994, na Lei nº 9.784, de 29 de janeiro de 1999, na Lei nº 12.527, de 18 de novembro de 2011, no Decreto nº 7.724, de 16 de maio de 2012, e na Lei nº 13.709, de 14 de agosto de 2018, resolve: TÍTULO I DAS NORMAS GERAIS DE APURAÇÃO ÉTICA CAPÍTULO I DA FINALIDADE E DA ABRANGÊNCIA Art. 1º Esta Resolução dispõe sobre os procedimentos de apuração ética no âmbito: I - da Comissão de Ética Pública (CEP); II - das Comissões de Ética de que trata o Decreto nº 1.171, de 22 de junho de 1994; e III - das demais Comissões de Ética e equivalentes dos órgãos e entidades do Poder Executivo Federal, a que se refere o inciso III docaputdo art. 2º do Decreto nº 6.029, de 1º de fevereiro de 2007. Parágrafo único. Aplicam-se subsidiariamente ao processo ético, no que couber, as normas que regem o processo administrativo no âmbito da Administração Pública Federal, o acesso à informação e a proteção de dados pessoais. Art. 2º A apuração ética tem por finalidade verificar a ocorrência de conduta em desacordo com o Código de Ética Profissional do Servidor Público Civil do Poder Executivo Federal, com o Código de Conduta da Alta Administração Federal, com os códigos de ética ou de conduta dos respectivos órgãos e entidades e com as demais normas aplicáveis, bem como prevenir práticas incompatíveis com o padrão ético esperado no serviço público. TÍTULO II DOS PRINCÍPIOS E DAS DEFINIÇÕES CAPÍTULO I DOS PRINCÍPIOS Art. 3º São princípios aplicáveis ao processo ético: I - devido processo legal; II - contraditório e ampla defesa; III - razoabilidade e proporcionalidade; IV - dignidade da pessoa humana; V - proteção da honra e da imagem do interessado e da identidade do denunciante; VI - proteção de dados pessoais; VII - interesse público; VIII - celeridade e eficiência; IX - equilíbrio entre o sigilo processual e a transparência administrativa; X - formalismo moderado, mediante a adoção de formas simples e suficientes para assegurar segurança jurídica e efetividade processual; XI - independência funcional e imparcialidade; XII - motivação das decisões; e XIII - impessoalidade e moralidade. CAPÍTULO II DAS DEFINIÇÕES Art. 4º Para os fins desta Resolução, considera-se: I - Comissão de Ética: o órgão colegiado integrante do Sistema de Gestão da Ética do Poder Executivo Federal, responsável pela orientação, pela promoção da ética pública e pela prevenção e apuração de infrações éticas, compreendendo: a) a CEP, órgão central do Sistema; e b) as Comissões de Ética Setoriais, de que tratam os incisos II e III docaputdo art. 2º do Decreto nº 6.029, de 2007; II - Colegiado: órgão deliberativo composto pelos membros da Comissão de Ética, que se reúne na forma do art. 29 e de seu regimento interno; III - Presidente: o membro que preside a Comissão de Ética, na forma do regimento interno; IV - Relator: o membro da Comissão de Ética a quem o processo ético é distribuído, responsável por sua condução e pelo voto; V - Secretaria-Executiva: a unidade de apoio técnico e administrativo da Comissão de Ética, de que tratam o art. 4º, parágrafo único, e o art. 7º, §§ 1º e 2º, do Decreto nº 6.029, de 2007; VI - agente público: todo aquele que, por força de lei, contrato ou qualquer ato jurídico, preste serviços de natureza permanente, temporária, excepcional ou eventual, ainda que sem retribuição financeira, a órgão ou entidade da Administração Pública Federal direta e indireta; VII - interessado: o agente público a quem é atribuída, em tese, a prática de infração ética; VIII - denunciante: a pessoa física ou jurídica, identificada ou não, que comunica a existência de fato que, em tese, constitui infração ética, esteja ou não diretamente envolvida ou afetada pelo fato comunicado; IX - denúncia: a comunicação, identificada ou anônima, apresentada por qualquer pessoa, que aponta suposta infração ética envolvendo conduta de agente público, independentemente de formalidade específica; X - representação: o instrumento formal por meio do qual agente público, autoridade ou unidade administrativa comunica fato supostamente irregular; XI - vítima: a pessoa diretamente atingida pela conduta objeto da apuração, seja ou não denunciante; XII - representante legal: o advogado ou o procurador regularmente constituído pelo interessado; XIII - processo ético: o conjunto de atos e procedimentos destinados à apuração de conduta de agente público quanto à observância das normas éticas referidas no art. 2º, compreendendo o juízo de admissibilidade, o Procedimento Preliminar e o Processo de Apuração Ética; XIV - Procedimento Preliminar (PP): a fase investigativa do processo ético, de natureza preparatória, não contraditória e não sancionatória, destinada à coleta de elementos sobre a autoria, a materialidade e o nexo de causalidade; XV - Processo de Apuração Ética (PAE): a fase do processo ético destinada à instrução contraditória e ao julgamento da imputação, assegurada a ampla defesa; XVI - manifestação preliminar: a primeira manifestação do interessado no Procedimento Preliminar; XVII - defesa prévia: a primeira manifestação do interessado no Processo de Apuração Ética, com a defesa e a indicação das provas que pretende produzir; XVIII - alegações finais: a manifestação conclusiva apresentada pelo interessado ou por seu representante legal após o encerramento da instrução do PAE; XIX - despacho: o ato ordinatório do Relator destinado a impulsionar a tramitação, ordenar providências, determinar diligências e decidir requerimentos incidentais, mediante registro nos autos; XX - decisão: o ato que r",
+      "texto_resumo": "RESOLUÇÃO CEP Nº 25, DE 10 DE NOVEMBRO DE 2026 Dispõe sobre os procedimentos de apuração ética no âmbito das Comissões de Ética do Poder Executivo Federal e altera o Regimento Interno da Comissão de Ética Pública. A COMISSÃO DE ÉTICA PÚBLICA , no uso das atribuições que lhe conferem o art. 1º do Decreto de 26 de maio de 1999 e o art. 4º, incisos III e IV, do Decreto nº 6.029, de 1º de fevereiro de 2007, e tendo em vista o disposto no Decreto nº 1.171, de 22 de junho de 1994, na Lei nº 9.784, de 29 de janeiro de 1999, na Lei nº 12.527, de 18 de novembro de 2011, no Decreto nº 7.724, de 16 de maio de 2012, e na Lei nº 13.709, de 14 de agosto de 2018, resolve: TÍTULO I DAS NORMAS GERAIS DE APURAÇÃO ÉTICA CAPÍTULO I DA FINALIDADE E DA ABRANGÊNCIA Art. 1º Esta Resolução dispõe sobre os procedimentos de apuração ética no âmbito: I - da Comissão de Ética Pública (CEP); II - das Comissões de Ética de que trata o Decreto nº 1.171, de 22 de junho de 1994; e III - das demais Comissões de Ética e equivalentes dos órgãos e entidades do Poder Executivo Federal, a que se refere o inciso III do caput do art. 2º do Decreto nº 6.029, de 1º de fevereiro de 2007. Parágrafo único. Aplicam-se subsidiariamente ao processo ético, no que couber, as normas que regem o processo administrativo no âmbito da Administração Pública Federal, o acesso à informação e a proteção de dados pessoais. Art. 2º A apuração ética tem por finalidade verificar a ocorrência de conduta em desacordo com o Código de Ética Profissional do Servidor Público Civil do Poder Executivo Federal, com o Código de Conduta da Alta Administração Federal, com os códigos de ética ou de conduta dos respectivos órgãos e entidades e com as demais normas aplicáveis, bem como prevenir práticas incompatíveis com o padrão ético esperado no serviço público. TÍTULO II DOS PRINCÍPIOS E DAS DEFINIÇÕES CAPÍTULO I DOS PRINCÍPIOS Art. 3º São princípios aplicáveis ao processo ético: I - devido processo legal; II - contraditório e ampla defesa; III - razoabilidade e proporcionalidade; IV - dignidade da pessoa humana; V - proteção da honra e da imagem do interessado e da identidade do denunciante; VI - proteção de dados pessoais; VII - interesse público; VIII - celeridade e eficiência; IX - equilíbrio entre o sigilo processual e a transparência administrativa; X - formalismo moderado, mediante a adoção de formas simples e suficientes para assegurar segurança jurídica e efetividade processual; XI - independência funcional e imparcialidade; XII - motivação das decisões; e XIII - impessoalidade e moralidade. CAPÍTULO II DAS DEFINIÇÕES Art. 4º Para os fins desta Resolução, considera-se: I - Comissão de Ética: o órgão colegiado integrante do Sistema de Gestão da Ética do Poder Executivo Federal, responsável pela orientação, pela promoção da ética pública e pela prevenção e apuração de infrações éticas, compreendendo: a) a CEP, órgão central do Sistema; e b) as Comissões de Ética Setoriais, de que tratam os incisos II e III do caput do art. 2º do Decreto nº 6.029, de 2007; II - Colegiado: órgão deliberativo composto pelos membros da Comissão de Ética, que se reúne na forma do art. 29 e de seu regimento interno; III - Presidente: o membro que preside a Comissão de Ética, na forma do regimento interno; IV - Relator: o membro da Comissão de Ética a quem o processo ético é distribuído, responsável por sua condução e pelo voto; V - Secretaria-Executiva: a unidade de apoio técnico e administrativo da Comissão de Ética, de que tratam o art. 4º, parágrafo único, e o art. 7º, §§ 1º e 2º, do Decreto nº 6.029, de 2007; VI - agente público: todo aquele que, por força de lei, contrato ou qualquer ato jurídico, preste serviços de natureza permanente, temporária, excepcional ou eventual, ainda que sem retribuição financeira, a órgão ou entidade da Administração Pública Federal direta e indireta; VII - interessado: o agente público a quem é atribuída, em tese, a prática de infração ética; VIII - denunciante: a pessoa física ou jurídica, identificada ou não, que comunica a existência de fato que, em tese, constitui infração ética, esteja ou não diretamente envolvida ou afetada pelo fato comunicado; IX - denúncia: a comunicação, identificada ou anônima, apresentada por qualquer pessoa, que aponta suposta infração ética envolvendo conduta de agente público, independentemente de formalidade específica; X - representação: o instrumento formal por meio do qual agente público, autoridade ou unidade administrativa comunica fato supostamente irregular; XI - vítima: a pessoa diretamente atingida pela conduta objeto da apuração, seja ou não denunciante; XII - representante legal: o advogado ou o procurador regularmente constituído pelo interessado; XIII - processo ético: o conjunto de atos e procedimentos destinados à apuração de conduta de agente público quanto à observância das normas éticas referidas no art. 2º, compreendendo o juízo de admissibilidade, o Procedimento Preliminar e o Processo de Apuração Ética; XIV - Procedimento Preliminar (PP): a fase investigativa do processo ético, de natureza preparatória, não contraditória e não sancionatória, destinada à coleta de elementos sobre a autoria, a materialidade e o nexo de causalidade; XV - Processo de Apuração Ética (PAE): a fase do processo ético destinada à instrução contraditória e ao julgamento da imputação, assegurada a ampla defesa; XVI - manifestação preliminar: a primeira manifestação do interessado no Procedimento Preliminar; XVII - defesa prévia: a primeira manifestação do interessado no Processo de Apuração Ética, com a defesa e a indicação das provas que pretende produzir; XVIII - alegações finais: a manifestação conclusiva apresentada pelo interessado ou por seu representante legal após o encerramento da instrução do PAE; XIX - despacho: o ato ordinatório do Relator destinado a impulsionar a tramitação, ordenar providências, determinar diligências e decidir requerimentos incidentais, mediante registro nos autos; XX - decisão: o ato ",
       "texto_truncated": true,
       "assina": "",
       "cargo": "",
-      "page": "5",
+      "page": "2",
       "edition": "220",
-      "url": "https://www.in.gov.br/web/dou/-/resolucao-cep-n-25-de-10-de-novembro-de-2026-745823488",
+      "url": "https://www.in.gov.br/web/dou/-/2311_RES_CEP_25_S1_OK-12295524",
       "url_pagina_pesquisa": "https://www.in.gov.br/leiturajornal?data=24-11-2026&secao=do1",
       "orgao_emissor_hits": [],
       "strong_keywords": [
@@ -219,26 +568,26 @@
         "selos_premios"
       ],
       "score": 9,
-      "xml_file": "DO1_0391.xml"
+      "xml_file": "515_20261124_24657035.xml"
     },
     {
-      "id": "lei-complementar-n-239-de-24-de-novembro-de-2026-745996277",
+      "id": "52330287",
       "section": "DO1E",
       "pub_date": "24/11/2026",
       "art_type": "Lei Complementar",
       "art_category": "Atos do Poder Legislativo",
       "identifica": "LEI COMPLEMENTAR Nº 239, DE 24 DE NOVEMBRO DE 2026",
-      "orgao": "Atos do Poder Legislativo",
-      "ementa": "",
+      "orgao": "",
+      "ementa": "Altera a Lei Complementar nº 200, de 30 de agosto de 2023, a Lei Complementar nº 176, de 29 de dezembro de 2020, a Lei Complementar nº 235, de 27 de agosto de 2026, a Lei Complementar nº 224, de 26 de dezembro de 2025, a Lei nº 11.540, de 12 de novembro de 2007, e a Lei nº 9.796, de 5 de maio de 1999, para conferir ao Poder Executivo federal novos instrumentos de gestão, com vistas a garantir a estabilidade macroeconômica do País e criar as condições adequadas ao desenvolvimento socioeconômico; e dá outras providências.",
       "titulo": "",
       "subtitulo": "",
-      "texto_resumo": "LEI COMPLEMENTAR Nº 239, DE 24 DE NOVEMBRO DE 2026 Altera a Lei Complementar nº 200, de 30 de agosto de 2023, a Lei Complementar nº 176, de 29 de dezembro de 2020, a Lei Complementar nº 235, de 27 de agosto de 2026, a Lei Complementar nº 224, de 26 de dezembro de 2025, a Lei nº 11.540, de 12 de novembro de 2007, e a Lei nº 9.796, de 5 de maio de 1999, para conferir ao Poder Executivo federal novos instrumentos de gestão, com vistas a garantir a estabilidade macroeconômica do País e criar as condições adequadas ao desenvolvimento socioeconômico; e dá outras providências. OP R E S I D E N T E D A R E P Ú B L I C A Faço saber que o Congresso Nacional decreta e eu sanciono a seguinte Lei Complementar: Art. 1º A Lei Complementar nº 200, de 30 de agosto de 2023, passa a vigorar com as seguintes alterações: \"Art. 2º .............................................................................................................. .............................................................................................................................. § 5º Quando o resultado primário do Governo Central, apurado na forma do § 4º deste artigo, relativo ao exercício anterior, for inferior a 0,5% (cinco décimos por cento) do PIB, o Poder Executivo apresentará, na audiência pública de que trata o § 4º do art. 9º da Lei Complementar nº 101, de 4 de maio de 2000 (Lei de Responsabilidade Fiscal), as causas do resultado e as medidas previstas para a sua melhoria.\" (NR) \"Art. 5º ............................................................................................................. .............................................................................................................................. § 5º A partir de 2027, no exercício em que forem adotadas as medidas de que tratam o art. 9º da Lei Complementar nº 101, de 4 de maio de 2000 (Lei de Responsabilidade Fiscal), e o art. 6º-C desta Lei Complementar, o crescimento real de que trata o § 1º não será superior a 2% a.a. (dois inteiros por cento ao ano). § 6º A limitação do crescimento real da despesa de que trata o § 5º será promovida mediante contingenciamento de despesas, inclusive, podendo-se aplicar o disposto no art. 6º-D.\" (NR) \"Art. 6º-C. É o Poder Executivo federal autorizado, com fundamento na alínea \"d\" do inciso VIII do art. 163 da Constituição Federal, a estabelecer limitação de empenho e movimentação financeira quando o Relatório de Avaliação de Receitas e Despesas Primárias (RARDP) apurar que o resultado primário, para efeito de cumprimento da meta, situa-se dentro do intervalo inferior de tolerância de que trata o inciso IV do § 5º do art. 4º da Lei Complementar nº 101, de 4 de maio de 2000 (Lei de Responsabilidade Fiscal), desde que mantido o resultado dentro do referido intervalo. Parágrafo único. Na hipótese de adoção das medidas de contingenciamento de que trata o art. 9º da Lei Complementar nº 101, de 4 maio de 2000 (Lei de Responsabilidade Fiscal), fica autorizada, adicionalmente, a adoção das medidas de que trata ocaputdeste artigo.\" \"Art. 6º-D. Para efeito do art. 6º-C desta Lei Complementar e do art. 9º da Lei Complementar nº 101, de 4 de maio de 2000 (Lei de Responsabilidade Fiscal), as despesas primárias do Poder Executivo que estejam legalmente sujeitas à disponibilidade orçamentária e financeira ou a limite de dotação orçamentária estabelecido em legislação específica ou na lei orçamentária anual poderão ser objeto de limitação de empenho e movimentação financeira, ressalvadas as obrigações constitucionais e as despesas destinadas ao pagamento do serviço da dívida, as relativas à inovação e ao desenvolvimento científico e tecnológico custeadas por fundo criado para tal finalidade e as ressalvadas pela lei de diretrizes orçamentárias para este fim. Parágrafo único. A redução ou o cancelamento de dotações de que trata ocaput, para os fins deste artigo, ocorrerá nos termos da lei orçamentária anual, sendo indicadas as dotações alcançadas e os respectivos valores.\" \"Art. 6º-E. Na hipótese em que a adoção das medidas de que trata o art. 6º-C superar o contingenciamento de despesa necessário para o cumprimento do § 5º do art. 5º, o montante excedente será reduzido do limite individualizado de que trata o inciso I docaputdo art. 3º desta Lei Complementar, no respectivo exercício. § 1º A redução de limite de que tratam este artigo e o § 5º do art. 5º não se incorporará à base de cálculo dos exercícios seguintes, para os fins de que trata o art. 4º. § 2º A redução de limite referida no § 1º deste artigo não será utilizada para a recomposição de dotação orçamentária no mesmo exercício financeiro, sendo operacionalizada na forma do § 6º do art. 5º.\" \"Art. 6º-F. Fica o Poder Executivo federal autorizado, com fundamento na alínea \"d\" do inciso VIII, do art. 163 da Constituição Federal, a reduzir a compensação de débitos de tributos administrados pela Secretaria da Receita Federal do Brasil com créditos relativos a outros tributos administrados por aquele órgão, de que trata o art. 74 da Lei nº 9.430, de 27 de dezembro de 1996, até o montante equivalente àquele decorrente da redução de limite total de que trata o § 1º do art. 6º-E somado à limitação de empenho e movimentação financeira a que se refere o art. 9º da Lei Complementar nº 101, de 4 maio de 2000 (Lei de Responsabilidade Fiscal), desde que adotadas as medidas de que trata o art. 6º-C. § 1º Ato do Poder Executivo federal definirá os percentuais de redução da compensação tributária de que trata ocaputdeste artigo, que poderão ser diferenciados em função do valor total ou do tipo de crédito utilizado para compensação. § 2º O disposto nocaputdeste artigo não se aplica à compensação de créditos da Contribuição para os Programas de Integração Social e de Formação do Patrimônio do Servidor Público (Contribuição para o PIS/Pasep) e da Contribuição para o Financiamento da Seguridade Social (Cofins), de que tratam os incisos I, alínea \"b\", e IV do art. 195 da Constituição Fed",
+      "texto_resumo": "LEI COMPLEMENTAR Nº 239, DE 24 DE NOVEMBRO DE 2026 Altera a Lei Complementar nº 200, de 30 de agosto de 2023, a Lei Complementar nº 176, de 29 de dezembro de 2020, a Lei Complementar nº 235, de 27 de agosto de 2026, a Lei Complementar nº 224, de 26 de dezembro de 2025, a Lei nº 11.540, de 12 de novembro de 2007, e a Lei nº 9.796, de 5 de maio de 1999, para conferir ao Poder Executivo federal novos instrumentos de gestão, com vistas a garantir a estabilidade macroeconômica do País e criar as condições adequadas ao desenvolvimento socioeconômico; e dá outras providências. OP R E S I D E N T E D A R E P Ú B L I C A Faço saber que o Congresso Nacional decreta e eu sanciono a seguinte Lei Complementar: Art. 1º A Lei Complementar nº 200, de 30 de agosto de 2023, passa a vigorar com as seguintes alterações: \"Art. 2º .............................................................................................................. .............................................................................................................................. § 5º Quando o resultado primário do Governo Central, apurado na forma do § 4º deste artigo, relativo ao exercício anterior, for inferior a 0,5% (cinco décimos por cento) do PIB, o Poder Executivo apresentará, na audiência pública de que trata o § 4º do art. 9º da Lei Complementar nº 101, de 4 de maio de 2000 (Lei de Responsabilidade Fiscal), as causas do resultado e as medidas previstas para a sua melhoria.\" (NR) \"Art. 5º ............................................................................................................. .............................................................................................................................. § 5º A partir de 2027, no exercício em que forem adotadas as medidas de que tratam o art. 9º da Lei Complementar nº 101, de 4 de maio de 2000 (Lei de Responsabilidade Fiscal), e o art. 6º-C desta Lei Complementar, o crescimento real de que trata o § 1º não será superior a 2% a.a. (dois inteiros por cento ao ano). § 6º A limitação do crescimento real da despesa de que trata o § 5º será promovida mediante contingenciamento de despesas, inclusive, podendo-se aplicar o disposto no art. 6º-D.\" (NR) \"Art. 6º-C. É o Poder Executivo federal autorizado, com fundamento na alínea \"d\" do inciso VIII do art. 163 da Constituição Federal, a estabelecer limitação de empenho e movimentação financeira quando o Relatório de Avaliação de Receitas e Despesas Primárias (RARDP) apurar que o resultado primário, para efeito de cumprimento da meta, situa-se dentro do intervalo inferior de tolerância de que trata o inciso IV do § 5º do art. 4º da Lei Complementar nº 101, de 4 de maio de 2000 (Lei de Responsabilidade Fiscal), desde que mantido o resultado dentro do referido intervalo. Parágrafo único. Na hipótese de adoção das medidas de contingenciamento de que trata o art. 9º da Lei Complementar nº 101, de 4 maio de 2000 (Lei de Responsabilidade Fiscal), fica autorizada, adicionalmente, a adoção das medidas de que trata o caput deste artigo.\" \"Art. 6º-D. Para efeito do art. 6º-C desta Lei Complementar e do art. 9º da Lei Complementar nº 101, de 4 de maio de 2000 (Lei de Responsabilidade Fiscal), as despesas primárias do Poder Executivo que estejam legalmente sujeitas à disponibilidade orçamentária e financeira ou a limite de dotação orçamentária estabelecido em legislação específica ou na lei orçamentária anual poderão ser objeto de limitação de empenho e movimentação financeira, ressalvadas as obrigações constitucionais e as despesas destinadas ao pagamento do serviço da dívida, as relativas à inovação e ao desenvolvimento científico e tecnológico custeadas por fundo criado para tal finalidade e as ressalvadas pela lei de diretrizes orçamentárias para este fim. Parágrafo único. A redução ou o cancelamento de dotações de que trata o caput , para os fins deste artigo, ocorrerá nos termos da lei orçamentária anual, sendo indicadas as dotações alcançadas e os respectivos valores.\" \"Art. 6º-E. Na hipótese em que a adoção das medidas de que trata o art. 6º-C superar o contingenciamento de despesa necessário para o cumprimento do § 5º do art. 5º, o montante excedente será reduzido do limite individualizado de que trata o inciso I do caput do art. 3º desta Lei Complementar, no respectivo exercício. § 1º A redução de limite de que tratam este artigo e o § 5º do art. 5º não se incorporará à base de cálculo dos exercícios seguintes, para os fins de que trata o art. 4º. § 2º A redução de limite referida no § 1º deste artigo não será utilizada para a recomposição de dotação orçamentária no mesmo exercício financeiro, sendo operacionalizada na forma do § 6º do art. 5º.\" \"Art. 6º-F. Fica o Poder Executivo federal autorizado, com fundamento na alínea \"d\" do inciso VIII, do art. 163 da Constituição Federal, a reduzir a compensação de débitos de tributos administrados pela Secretaria da Receita Federal do Brasil com créditos relativos a outros tributos administrados por aquele órgão, de que trata o art. 74 da Lei nº 9.430, de 27 de dezembro de 1996, até o montante equivalente àquele decorrente da redução de limite total de que trata o § 1º do art. 6º-E somado à limitação de empenho e movimentação financeira a que se refere o art. 9º da Lei Complementar nº 101, de 4 maio de 2000 (Lei de Responsabilidade Fiscal), desde que adotadas as medidas de que trata o art. 6º-C. § 1º Ato do Poder Executivo federal definirá os percentuais de redução da compensação tributária de que trata o caput deste artigo, que poderão ser diferenciados em função do valor total ou do tipo de crédito utilizado para compensação. § 2º O disposto no caput deste artigo não se aplica à compensação de créditos da Contribuição para os Programas de Integração Social e de Formação do Patrimônio do Servidor Público (Contribuição para o PIS/Pasep) e da Contribuição para o Financiamento da Seguridade Social (Cofins), de que tratam os incisos I, alínea \"b\", e IV do art. 195 da Consti",
       "texto_truncated": true,
       "assina": "",
       "cargo": "",
       "page": "1",
       "edition": "220-A",
-      "url": "https://www.in.gov.br/web/dou/-/lei-complementar-n-239-de-24-de-novembro-de-2026-745996277",
+      "url": "https://www.in.gov.br/web/dou/-/2411_LCP_PR_239_S1_EXTRA_-12296216",
       "url_pagina_pesquisa": "https://www.in.gov.br/leiturajornal?data=24-11-2026&secao=do1e",
       "orgao_emissor_hits": [],
       "strong_keywords": [
@@ -251,26 +600,26 @@
         "riscos_projetos"
       ],
       "score": 9,
-      "xml_file": "DO1E_0001.xml"
+      "xml_file": "600_20261124_24657907.xml"
     },
     {
-      "id": "decretos-de-23-de-novembro-de-2026-746066314",
+      "id": "52326121",
       "section": "DO2",
       "pub_date": "24/11/2026",
       "art_type": "Decreto de Pessoal",
       "art_category": "Atos do Poder Executivo",
       "identifica": "DECRETOS DE 23 DE NOVEMBRO DE 2026",
-      "orgao": "Atos do Poder Executivo",
+      "orgao": "",
       "ementa": "MINISTÉRIO DA DEFESA",
       "titulo": "MINISTÉRIO DA DEFESA",
       "subtitulo": "",
-      "texto_resumo": "MINISTÉRIO DA DEFESA DECRETOS DE 23 DE NOVEMBRO DE 2026 O PRESIDENTE DA REPÚBLICA, no uso da atribuição que lhe confere o art. 84,caput, inciso XIII, da Constituição, resolve: EXONERAR,ex officio, a partir de 25 de novembro de 2026, por necessidade do serviço, no âmbito do Comando da Marinha, os seguintes Oficiais-Generais: Almirante de Esquadra ARTHUR FERNANDO BETTEGA CORRÊA do cargo de Chefe do Estado-Maior da Armada; Almirante de Esquadra (FN) CARLOS CHAGAS VIANNA BRAGA do cargo de Comandante-Geral do Corpo de Fuzileiros Navais; Almirante de Esquadra ALEXANDRE RABELLO DE FARIA do cargo de Diretor-Geral de Desenvolvimento Nuclear e Tecnológico da Marinha; Vice-Almirante (FN) PEDRO LUIZ GUEIROS TAULOIS do cargo de Comandante da Força de Fuzileiros da Esquadra; Contra-Almirante (FN) LUÍS MANUEL DE CAMPOS MELLO do cargo de Comandante da Divisão Anfíbia; Contra-Almirante (FN) MARCELO DA COSTA REIS do cargo de Comandante da Divisão Litorânea; Contra-Almirante ALEXANDRE VERAS VASCONCELOS do cargo de Diretor de Aeronáutica da Marinha; Contra-Almirante HUMBERTO LUIS RIBEIRO BASTOS CARMO do cargo de Chefe do Estado-Maior do Comando de Operações Navais; Contra-Almirante RICARDO LHAMAS GUASTINI do cargo de Comandante do Centro de Instrução Almirante Wandenkolk; Contra-Almirante JOÃO CANDIDO MARQUES DIAS do cargo de Diretor de Comunicações e Tecnologia da Informação da Marinha; Contra-Almirante (FN) MAX GUILHERME DE ANDRADE E SILVA do cargo de Comandante do Centro de Educação Física Almirante Adalberto Nunes e do cargo de Presidente da Comissão de Desportos da Marinha; Contra-Almirante ALVARO VALENTIM LEMOS do cargo de Comandante Naval de Operações Especiais; Contra-Almirante SÉRGIO TADEU LEÃO ROSÁRIO do cargo de Chefe do Estado-Maior do Comando do 9º Distrito Naval; Contra-Almirante ANDRÉ RICARDO ARAUJO SILVA do cargo de Subchefe de Logística do Estado-Maior da Armada; Contra-Almirante (EN) YURI BARWICK LANNES DE CAMARGO do cargo de Diretor do Centro de Projetos de Sistemas Navais; e Contra-Almirante (FN) ADAUTO BUNHEIRÃO do cargo de Chefe do Estado-Maior do Comando da Força de Fuzileiros da Esquadra e do cargo de Comandante da Divisão Ribeirinha. Brasília, 23 de novembro de 2026; 205º da Independência e 138º da República. LUIZ INÁCIO LULA DA SILVA José Múcio Monteiro Filho O PRESIDENTE DA REPÚBLICA, no uso da atribuição que lhe confere o art. 84,caput, inciso XIII, da Constituição, resolve: EXONERAR,ex officio, a partir de 26 de novembro de 2026, por necessidade do serviço, no âmbito do Ministério da Defesa, os seguintes Oficiais-Generais do Comando da Marinha: Vice-Almirante AUGUSTO JOSÉ DA SILVA FONSECA JUNIOR do cargo de Vice-Chefe de Assuntos Estratégicos do Estado-Maior Conjunto das Forças Armadas; Vice-Almirante (FN) CLAUDIO EDUARDO SILVA DIAS do cargo de Chefe da Assessoria de Inteligência de Defesa do Estado-Maior Conjunto das Forças Armadas; e Contra-Almirante CHARLES WILSON GOMES CONTI do cargo de Diretor do Departamento de Ciência, Tecnologia e Inovação da Secretaria de Produtos de Defesa. Brasília, 23 de novembro de 2026; 205º da Independência e 138º da República. LUIZ INÁCIO LULA DA SILVA José Múcio Monteiro Filho O PRESIDENTE DA REPÚBLICA, no uso da atribuição que lhe confere o art. 84,caput, inciso XIII, da Constituição, resolve: EXONERAR,ex officio, a partir de 26 de novembro de 2026, por necessidade do serviço, no âmbito do Comando do Exército, o Contra-Almirante ALEXANDRE AMENDOEIRA NUNES, do Comando da Marinha, do cargo de Chefe do Centro de Coordenação de Operações Cibernéticas. Brasília, 23 de novembro de 2026; 205º da Independência e 138º da República. LUIZ INÁCIO LULA DA SILVA José Múcio Monteiro Filho O PRESIDENTE DA REPÚBLICA, no uso da atribuição que lhe confere o art. 84,caput, inciso XIII, da Constituição, resolve: EXONERAR,ex officio, a partir de 7 de dezembro de 2026, por necessidade do serviço, no âmbito do Comando da Marinha, o Vice-Almirante VAGNER BELARMINO DE OLIVEIRA do cargo de Diretor do Centro de Comunicação Estratégica da Marinha. Brasília, 23 de novembro de 2026; 205º da Independência e 138º da República. LUIZ INÁCIO LULA DA SILVA José Múcio Monteiro Filho O PRESIDENTE DA REPÚBLICA, no uso da atribuição que lhe confere o art. 84,caput, inciso XIII, da Constituição, resolve: EXONERAR,ex officio, por necessidade do serviço, no âmbito do Comando da Aeronáutica, o Brigadeiro do Ar CLÁUDIO DA COSTA SILVA do cargo de Chefe do Escritório de Governança Institucional do Estado-Maior da Aeronáutica. Brasília, 23 de novembro de 2026; 205º da Independência e 138º da República. LUIZ INÁCIO LULA DA SILVA José Múcio Monteiro Filho O PRESIDENTE DA REPÚBLICA, no uso da atribuição que lhe confere o art. 84,caput, inciso XIII, da Constituição, resolve: EXONERAR,ex officio, a partir de 25 de novembro de 2026, por necessidade do serviço, no âmbito do Comando da Aeronáutica, o Major-Brigadeiro Intendente MARCELO BRASIL CARVALHO DA FONSECA do cargo de Chefe do Centro de Controle Interno da Aeronáutica. Brasília, 23 de novembro de 2026; 205º da Independência e 138º da República. LUIZ INÁCIO LULA DA SILVA José Múcio Monteiro Filho O PRESIDENTE DA REPÚBLICA, no uso da atribuição que lhe confere o art. 84,caput, inciso XIII, da Constituição, resolve: EXONERAR,ex officio, a partir de 24 de novembro de 2026, no âmbito do Ministério da Defesa, o Major-Brigadeiro Intendente ALCIDES ROBERTO NUNES do cargo de Subchefe de Logística Estratégica do Estado-Maior Conjunto das Forças Armadas. Brasília, 23 de novembro de 2026; 205º da Independência e 138º da República. LUIZ INÁCIO LULA DA SILVA José Múcio Monteiro Filho O PRESIDENTE DA REPÚBLICA, no uso da atribuição que lhe confere o art. 84,caput, inciso XIII, da Constituição, resolve: EXONERAR,ex officio, a partir de 25 de novembro de 2026, por necessidade do serviço, no âmbito do Comando do Exército, os seguintes Oficiais-Generais: General de Exército LUCIANO GUILHERME CABRAL PINHEIRO do cargo de Secretário de Economia e Finanças; General d",
+      "texto_resumo": "MINISTÉRIO DA DEFESA DECRETOS DE 23 DE NOVEMBRO DE 2026 O PRESIDENTE DA REPÚBLICA, no uso da atribuição que lhe confere o art. 84, caput , inciso XIII, da Constituição, resolve: EXONERAR , ex officio , a partir de 25 de novembro de 2026, por necessidade do serviço, no âmbito do Comando da Marinha, os seguintes Oficiais-Generais: Almirante de Esquadra ARTHUR FERNANDO BETTEGA CORRÊA do cargo de Chefe do Estado-Maior da Armada; Almirante de Esquadra (FN) CARLOS CHAGAS VIANNA BRAGA do cargo de Comandante-Geral do Corpo de Fuzileiros Navais; Almirante de Esquadra ALEXANDRE RABELLO DE FARIA do cargo de Diretor-Geral de Desenvolvimento Nuclear e Tecnológico da Marinha; Vice-Almirante (FN) PEDRO LUIZ GUEIROS TAULOIS do cargo de Comandante da Força de Fuzileiros da Esquadra; Contra-Almirante (FN) LUÍS MANUEL DE CAMPOS MELLO do cargo de Comandante da Divisão Anfíbia; Contra-Almirante (FN) MARCELO DA COSTA REIS do cargo de Comandante da Divisão Litorânea; Contra-Almirante ALEXANDRE VERAS VASCONCELOS do cargo de Diretor de Aeronáutica da Marinha; Contra-Almirante HUMBERTO LUIS RIBEIRO BASTOS CARMO do cargo de Chefe do Estado-Maior do Comando de Operações Navais; Contra-Almirante RICARDO LHAMAS GUASTINI do cargo de Comandante do Centro de Instrução Almirante Wandenkolk; Contra-Almirante JOÃO CANDIDO MARQUES DIAS do cargo de Diretor de Comunicações e Tecnologia da Informação da Marinha; Contra-Almirante (FN) MAX GUILHERME DE ANDRADE E SILVA do cargo de Comandante do Centro de Educação Física Almirante Adalberto Nunes e do cargo de Presidente da Comissão de Desportos da Marinha; Contra-Almirante ALVARO VALENTIM LEMOS do cargo de Comandante Naval de Operações Especiais; Contra-Almirante SÉRGIO TADEU LEÃO ROSÁRIO do cargo de Chefe do Estado-Maior do Comando do 9º Distrito Naval; Contra-Almirante ANDRÉ RICARDO ARAUJO SILVA do cargo de Subchefe de Logística do Estado-Maior da Armada; Contra-Almirante (EN) YURI BARWICK LANNES DE CAMARGO do cargo de Diretor do Centro de Projetos de Sistemas Navais; e Contra-Almirante (FN) ADAUTO BUNHEIRÃO do cargo de Chefe do Estado-Maior do Comando da Força de Fuzileiros da Esquadra e do cargo de Comandante da Divisão Ribeirinha. Brasília, 23 de novembro de 2026; 205º da Independência e 138º da República. LUIZ INÁCIO LULA DA SILVA José Múcio Monteiro Filho O PRESIDENTE DA REPÚBLICA , no uso da atribuição que lhe confere o art. 84, caput , inciso XIII, da Constituição, resolve: EXONERAR , ex officio , a partir de 26 de novembro de 2026, por necessidade do serviço, no âmbito do Ministério da Defesa, os seguintes Oficiais-Generais do Comando da Marinha: Vice-Almirante AUGUSTO JOSÉ DA SILVA FONSECA JUNIOR do cargo de Vice-Chefe de Assuntos Estratégicos do Estado-Maior Conjunto das Forças Armadas; Vice-Almirante (FN) CLAUDIO EDUARDO SILVA DIAS do cargo de Chefe da Assessoria de Inteligência de Defesa do Estado-Maior Conjunto das Forças Armadas; e Contra-Almirante CHARLES WILSON GOMES CONTI do cargo de Diretor do Departamento de Ciência, Tecnologia e Inovação da Secretaria de Produtos de Defesa. Brasília, 23 de novembro de 2026; 205º da Independência e 138º da República. LUIZ INÁCIO LULA DA SILVA José Múcio Monteiro Filho O PRESIDENTE DA REPÚBLICA , no uso da atribuição que lhe confere o art. 84, caput , inciso XIII, da Constituição, resolve: EXONERAR , ex officio , a partir de 26 de novembro de 2026, por necessidade do serviço, no âmbito do Comando do Exército, o Contra-Almirante ALEXANDRE AMENDOEIRA NUNES, do Comando da Marinha, do cargo de Chefe do Centro de Coordenação de Operações Cibernéticas. Brasília, 23 de novembro de 2026; 205º da Independência e 138º da República. LUIZ INÁCIO LULA DA SILVA José Múcio Monteiro Filho O PRESIDENTE DA REPÚBLICA , no uso da atribuição que lhe confere o art. 84, caput , inciso XIII, da Constituição, resolve: EXONERAR , ex officio, a partir de 7 de dezembro de 2026, por necessidade do serviço, no âmbito do Comando da Marinha, o Vice-Almirante VAGNER BELARMINO DE OLIVEIRA do cargo de Diretor do Centro de Comunicação Estratégica da Marinha. Brasília, 23 de novembro de 2026; 205º da Independência e 138º da República. LUIZ INÁCIO LULA DA SILVA José Múcio Monteiro Filho O PRESIDENTE DA REPÚBLICA , no uso da atribuição que lhe confere o art. 84, caput , inciso XIII, da Constituição, resolve: EXONERAR , ex officio , por necessidade do serviço, no âmbito do Comando da Aeronáutica, o Brigadeiro do Ar CLÁUDIO DA COSTA SILVA do cargo de Chefe do Escritório de Governança Institucional do Estado-Maior da Aeronáutica. Brasília, 23 de novembro de 2026; 205º da Independência e 138º da República. LUIZ INÁCIO LULA DA SILVA José Múcio Monteiro Filho O PRESIDENTE DA REPÚBLICA , no uso da atribuição que lhe confere o art. 84, caput , inciso XIII, da Constituição, resolve: EXONERAR , ex officio , a partir de 25 de novembro de 2026, por necessidade do serviço, no âmbito do Comando da Aeronáutica, o Major-Brigadeiro Intendente MARCELO BRASIL CARVALHO DA FONSECA do cargo de Chefe do Centro de Controle Interno da Aeronáutica. Brasília, 23 de novembro de 2026; 205º da Independência e 138º da República. LUIZ INÁCIO LULA DA SILVA José Múcio Monteiro Filho O PRESIDENTE DA REPÚBLICA , no uso da atribuição que lhe confere o art. 84, caput , inciso XIII, da Constituição, resolve: EXONERAR , ex officio , a partir de 24 de novembro de 2026, no âmbito do Ministério da Defesa, o Major-Brigadeiro Intendente ALCIDES ROBERTO NUNES do cargo de Subchefe de Logística Estratégica do Estado-Maior Conjunto das Forças Armadas. Brasília, 23 de novembro de 2026; 205º da Independência e 138º da República. LUIZ INÁCIO LULA DA SILVA José Múcio Monteiro Filho O PRESIDENTE DA REPÚBLICA , no uso da atribuição que lhe confere o art. 84, caput , inciso XIII, da Constituição, resolve: EXONERAR , ex officio , a partir de 25 de novembro de 2026, por necessidade do serviço, no âmbito do Comando do Exército, os seguintes Oficiais-Generais: General de Exército LUCIANO GUILHERME CABRAL PINHEIRO do cargo d",
       "texto_truncated": true,
       "assina": "",
       "cargo": "",
       "page": "1",
       "edition": "220",
-      "url": "https://www.in.gov.br/web/dou/-/decretos-de-23-de-novembro-de-2026-746066314",
+      "url": "https://www.in.gov.br/web/dou/-/2311_DEP_PR_MD_S2_OK-12295525",
       "url_pagina_pesquisa": "https://www.in.gov.br/leiturajornal?data=24-11-2026&secao=do2",
       "orgao_emissor_hits": [],
       "strong_keywords": [
@@ -283,16 +632,77 @@
         "riscos_projetos"
       ],
       "score": 9,
-      "xml_file": "DO2_0223.xml"
+      "xml_file": "529_20261124_24657037.xml"
     },
     {
-      "id": "pauta-da-308-sessao-ordinaria-745812329",
+      "id": "52160256",
+      "section": "DO1E",
+      "pub_date": "24/11/2026",
+      "art_type": "Resolução",
+      "art_category": "Ministério da Educação/Conselho Nacional de Educação/Câmara de Educação Superior",
+      "identifica": "",
+      "orgao": "",
+      "ementa": "",
+      "titulo": "",
+      "subtitulo": "",
+      "texto_resumo": "CAPÍTULO XII DO CORPO DOCENTE Art. 23. O corpo docente deverá ser constituído por profissionais qualificados, com formação acadêmica e científica compatíveis e com experiência adequada às competências do curso. Art. 24. A coordenação do curso superior deve atuar no sentido do desenvolvimento profissional dos docentes, especialmente com os seguintes objetivos: I - valorização da atividade de aprendizagem; II - participação permanente e ativa no desenvolvimento das políticas de organização curricular e do PPC; e III - aplicação de metodologias de aprendizagem ativas centradas no estudante, que se pautem em práticas reais, interdisciplinares, de pesquisa e extensão, consideradas a interdisciplinaridade e a transversalidade do curso superior, de modo que assumam maior compromisso com o desenvolvimento das competências desejadas para os egressos. CAPÍTULO XIII DISPOSIÇÕES FINAIS Art. 25. As IES deverão organizar um processo de acompanhamento dos egressos de forma contínua e articulada, com o propósito de obter informações para o aprimoramento do curso. Art. 26. As DCNs desta Resolução devem ser implementadas pelas IES, no prazo máximo de dois anos, aos estudantes ingressantes a partir da publicação deste ato normativo. Parágrafo único. As IES poderão promover a adaptação gradual dos currículos vigentes, assegurados os direitos acadêmicos dos estudantes em curso superior. Art. 27. Fica revogada a Resolução CNE/CES nº 8, de 28 de novembro de 2008. Art. 28. Esta Resolução entra em vigor na data de sua publicação. MARIA PAULA DALLARI BUCCI ANEXO 1. EIXO DE FORMAÇÃO: FUNDAMENTOS DE MATEMÁTICA, ESTATÍSTICA E COMPUTAÇÃO Para que o egresso possa desenvolver as habilidades específicas da profissão, é necessário que tenha forte formação nos fundamentos teóricos que permitam o desenvolvimento de raciocínio matemático e capacidade de enfrentar e resolver problemas. COMPETÊNCIA: Ter formação sólida nas áreas de Matemática, Estatística e Computação, compreendendo suas teorias, métodos, técnicas e aplicações na resolução de problemas. Essa competência engloba: - ter a capacidade de formular modelos matemáticos adequados para representar fenômenos aleatórios e utilizar esses modelos na análise e tomada de decisão; - conhecer a teoria estatística e de probabilidades para poder compreender modelos de análise estatística; e - dominar técnicas de programação e uso de software estatístico e computacional para implementar modelos, simulações e análises de dados de forma eficiente. Competências derivadas Classificação Conteúdos C.1.1. Compreender e saber usar os principais conceitos de matemática. Aplicar Cálculo Diferencial e Integral. Geometria Analítica. Álgebra Linear e Matricial. Cálculo Numérico. C.1.2. Compreender e saber usar os conceitos básicos de Estatística e Probabilidade. Aplicar Análises Descritiva e Exploratória. Probabilidade e Processos Estocásticos. Amostragem. Inferência Estatística. C.1.3. Compreender e saber aplicar os principais conceitos de computação. Aplicar Algoritmos. Linguagem de Programação. Manipulação de Bancos de Dados. Simulações. 2. EIXO DE FORMAÇÃO: ABORDAGENS EXPLORATÓRIAS E VISUALIZAÇÃO DE DADOS Os egressos do curso de Bacharelado em Estatística ou Estatística e Ciência de Dados devem estar preparados para enfrentar os desafios de comunicação em diversos tipos de aplicações. Devem ter sólidos conhecimentos na construção e interpretação de visualização de dados. COMPETÊNCIA: construir visualizações de dados dinâmicas e eficientes, considerando: - compreender o contexto do problema e as fontes de variabilidade; - identificar os tipos de variáveis e suas representações gráficas; - selecionar e aplicar as metodologias estatísticas adequadas para visualização de dados e redução de dimensionalidade para visualização; - criar visualizações de dados claras e informativas, utilizando gráficos e técnicas de visualização para comunicar o entendimento e padrões identificados nas análises; e - comunicar as soluções propostas por meio de painéis ( dashboards ) e relatórios dinâmicos dos resultados obtidos para públicos diversos. Competências derivadas Classificação C.2.1. Compreender, extrair e explicar as fontes de variabilidade de um problema. Aplicar C.2.2. Identificar os tipos de variáveis e suas representações gráficas. Identificar C.2.3. Conhecer técnicas multivariadas de visualização de dados. Aplicar C.2.4. Conhecer as principais ferramentas para a construção de visualização de dados. Aplicar C.2.5 Construir e avaliar painéis (dashboards) e relatórios dinâmicos. Desenvolver C.2.6 Preparar e apresentar resultados com foco na narrativa oral e escrita, transformando os dados em informações para o apoio no processo de tomada de decisão. Aplicar 3. EIXO DE FORMAÇÃO: CIÊNCIAS DE DADOS E GRANDES BASES DE DADOS No exercício da profissão, são necessárias a preparação e a análise de grandes massas de dados, oriundos de diferentes fontes e com foco na extração de conhecimento. Em suma, corresponde à extração, transformação e carga de grandes bases de dados, modelagem, construção e avaliação de algoritmos descritivos e preditivos, bem como à implementação e atualização de modelos em ambientes de produção para a tomada de decisão. COMPETÊNCIA: analisar grandes bases de dados estruturados e não estruturados, considerando: - compreender bancos de dados estruturados e não estruturados; - saber como consultar, modificar tais bases; - conhecer ambientes computacionais específicos para análise de grandes bases de dados; - conhecer métodos de estimação, inferência e modelagem para dados de alta dimensionalidade; - selecionar métodos de aprendizado de máquina, supervisionados e não supervisionados, para tais bases; e - gerenciar projetos de análise, incluindo a definição de escopo, coleta e preparação de dados, modelagem, avaliação e implementação de soluções. Competências derivadas Classificação Conteúdos C.3.1. Conhecer base de dados estruturados e não estruturados. Conhecer Banco de Dados. C.3.2. Comp",
+      "texto_truncated": true,
+      "assina": "",
+      "cargo": "",
+      "page": "4",
+      "edition": "220-B",
+      "url": "https://www.in.gov.br/web/dou/-/Resoluacao CES 2-2026 - Estatist-12261489",
+      "url_pagina_pesquisa": "https://www.in.gov.br/leiturajornal?data=24-11-2026&secao=do1e",
+      "orgao_emissor_hits": [],
+      "strong_keywords": [
+        "gestao_projetos"
+      ],
+      "weak_keywords": [
+        "estatistica_pesquisa",
+        "orcamento_estrategia",
+        "riscos_projetos"
+      ],
+      "score": 8,
+      "xml_file": "601_20261124_24614117-2.xml"
+    },
+    {
+      "id": "52310265",
+      "section": "DO1",
+      "pub_date": "24/11/2026",
+      "art_type": "Ata",
+      "art_category": "Tribunal de Contas da União/2ª Câmara",
+      "identifica": "",
+      "orgao": "",
+      "ementa": "",
+      "titulo": "",
+      "subtitulo": "",
+      "texto_resumo": "9.4. autorizar, desde logo, a cobrança judicial das dívidas, caso não atendida a notificação, com base no art. 28, inciso II, da Lei 8.443/1992; e 9.5. enviar cópia deste Acórdão ao Instituto Nacional do Seguro Social, para ciência, e à Procuradoria da República no Estado de Goiás, com base no art. 16, § 3º, da Lei 8.443/1992 e no art. 209, § 7º, do Regimento Interno/TCU. 10. Ata n° 40/2026 - 2ª Câmara. 11. Data da Sessão: 17/11/2026 - Ordinária. 12. Código eletrônico para localização na página do TCU na Internet: AC-5474-40/26-2. 13. Especificação do quórum: 13.1. Ministros presentes: Jorge Oliveira (Presidente), Augusto Nardes e Jhonatan de Jesus. 13.2. Ministro-Substituto convocado: Marcos Bemquerer Costa (Relator). ACÓRDÃO Nº 5475/2026 - TCU - 2ª Câmara 1. Processo: TC 025.043/2025-0. 2. Grupo: I; Classe de Assunto: II - Tomada de Contas Especial. 3. Responsável: Shirley Valeria da Costa Barata Souza (631.395.452-15). 4. Entidade: Instituto Nacional do Seguro Social (INSS). 5. Relator: Ministro-Substituto Marcos Bemquerer Costa. 6. Representante do Ministério Público: Subprocurador-Geral Lucas Rocha Furtado. 7. Unidade Técnica: Unidade de Auditoria Especializada em Tomada de Contas Especial (AudTCE). 8. Representação legal: não há. 9. Acórdão: VISTOS, relatados e discutidos estes autos da Tomada de Contas Especial instaurada pelo Instituto Nacional do Seguro Social em função da concessão irregular de benefício previdenciário. ACORDAM os Ministros do Tribunal de Contas da União, reunidos em sessão da Segunda Câmara, por unanimidade, ante as razões expostas pelo Relator, em: 9.1. com fulcro nos arts. 1º, inciso I, 16, inciso III, alíneas \"b\" e \"c\", 19, caput, e 23, inciso III, da Lei 8.443/1992, julgar irregulares as contas da Sra. Shirley Valeria da Costa Barata Souza e condená-la ao pagamento das quantias a seguir indicadas, acrescidas da atualização monetária e dos juros de mora, calculados a partir das datas especificadas até a efetiva quitação, fixando-lhe o prazo de 15 (quinze) dias, a contar do recebimento da notificação, para que comprove, perante o Tribunal (art. 214, inciso III, alínea \"a\", do Regimento Interno/TCU), o recolhimento da dívida ao Instituto Nacional do Seguro Social, nos termos da legislação em vigor: Data de ocorrência Valor histórico (R$) 5/8/2021 0,57 29/7/2021 1.427,64 29/7/2021 36.588,75 6/10/2021 3.434,85 6/12/2021 3.434,85 6/12/2021 3.434,85 5/8/2021 3.434,85 6/1/2022 3.434,85 6/9/2021 3.434,85 29/7/2021 1.094,50 6/9/2021 0,57 5/11/2021 3.434,85 9.2. aplicar à Sra. Shirley Valeria da Costa Barata Souza a multa prevista no art. 57 da Lei 8.443/1992, no valor de R$ 10.000,00 (dez mil reais), fixando-lhe o prazo de 15 (quinze) dias, a contar da notificação, para que comprove, perante o Tribunal (art. 214, inciso III, alínea \"a\", do Regimento Interno/TCU), o recolhimento da dívida aos cofres do Tesouro Nacional, atualizada monetariamente desde a data deste Acórdão até a do efetivo recolhimento, se for paga após o vencimento, na forma da legislação em vigor; 9.3. autorizar, caso requerido, nos termos do art. 26 da Lei 8.443/1992, o parcelamento das dívidas em até 36 (trinta e seis) parcelas mensais e sucessivas, sobre as quais incidirão os correspondentes acréscimos legais (débito: atualização monetária e juros de mora; multa: atualização monetária), esclarecendo à responsável que a falta de pagamento de qualquer parcela importará no vencimento antecipado do saldo devedor (art. 217, § 2º, inciso II, do Regimento Interno/TCU) , sem prejuízo das demais medidas legais; 9.4. autorizar, desde logo, a cobrança judicial das dívidas, caso não atendida a notificação, com base no art. 28, inciso II, da Lei 8.443/1992; e 9.5. enviar cópia deste Acórdão ao Instituto Nacional do Seguro Social, para ciência, e à Procuradoria da República no Estado de Goiás, com base no art. 16, § 3º, da Lei 8.443/1992 e no art. 209, § 7º, do Regimento Interno/TCU. 10. Ata n° 40/2026 - 2ª Câmara. 11. Data da Sessão: 17/11/2026 - Ordinária. 12. Código eletrônico para localização na página do TCU na Internet: AC-5475-40/26-2. 13. Especificação do quórum: 13.1. Ministros presentes: Jorge Oliveira (Presidente), Augusto Nardes e Jhonatan de Jesus. 13.2. Ministro-Substituto convocado: Marcos Bemquerer Costa (Relator). ACÓRDÃO Nº 5476/2026 - TCU - 2ª Câmara 1. Processo nº TC 000.637/2025-4. 2. Grupo I - Classe de Assunto: I - Recurso de Reconsideração (em Tomada de Contas Especial) 3. Recorrente: Analice Turski Silva (008.212.370-55) 4. Unidade: Conselho Nacional de Desenvolvimento Científico e Tecnológico (CNPq) 5. Relator: Ministro Jorge Oliveira 5.1. Relator da deliberação recorrida: Ministro Augusto Nardes 6. Representante do Ministério Público: Procurador Sérgio Ricardo Costa Caribé 7. Unidade Técnica: Unidade de Auditoria Especializada em Recursos (AudRecursos) 8. Representação legal: Rosana dos Santos Martins (OAB/MG 181.269) e outros, representando Analice Turski Silva 9. Acórdão: VISTOS, relatados e discutidos estes autos de recurso de reconsideração interposto por Analice Turski Silva contra o Acórdão 2.744/2026-2ª Câmara, que julgou irregulares as suas contas e a condenou ao recolhimento de débito, em razão da não comprovação da regular aplicação dos recursos federais concedidos para a realização de doutorado no exterior, ante o descumprimento da obrigação de retornar ao Brasil e de permanecer no país por período não inferior ao da vigência da bolsa, ACORDAM os ministros do Tribunal de Contas da União, reunidos em sessão da Segunda Câmara, por unanimidade, ante as razões expostas pelo relator e com fundamento nos arts. 32, inciso I, e 33 da Lei 8.443/1992, em: 9.1. conhecer do recurso de reconsideração para, no mérito, negar-lhe provimento; e 9.2. comunicar esta deliberação à recorrente, ao Conselho Nacional de Desenvolvimento Científico e Tecnológico e à Procuradoria da República no Estado do Rio Grande do Sul. 10. Ata n° 40/2026 - 2ª Câmara. 11. Data da Sessão: 17/11/2026 - Ordinária. ",
+      "texto_truncated": true,
+      "assina": "",
+      "cargo": "",
+      "page": "129",
+      "edition": "220",
+      "url": "https://www.in.gov.br/web/dou/-/Ata nA 40 - 2C_002-12290682",
+      "url_pagina_pesquisa": "https://www.in.gov.br/leiturajornal?data=24-11-2026&secao=do1",
+      "orgao_emissor_hits": [],
+      "strong_keywords": [
+        "transparencia_integridade"
+      ],
+      "weak_keywords": [
+        "riscos_projetos",
+        "sustentabilidade_geral"
+      ],
+      "score": 7,
+      "xml_file": "515_20261124_24650969-2.xml"
+    },
+    {
+      "id": "52315138",
       "section": "DO1",
       "pub_date": "24/11/2026",
       "art_type": "Pauta",
       "art_category": "Ministério Público da União/Ministério Público do Trabalho/Procuradoria-Geral/Conselho Superior",
       "identifica": "PAUTA DA 308ª SESSÃO ORDINÁRIA",
-      "orgao": "Ministério Público da União/Ministério Público do Trabalho/Procuradoria-Geral/Conselho Superior",
+      "orgao": "",
       "ementa": "",
       "titulo": "",
       "subtitulo": "",
@@ -302,7 +712,7 @@
       "cargo": "",
       "page": "112",
       "edition": "220",
-      "url": "https://www.in.gov.br/web/dou/-/pauta-da-308-sessao-ordinaria-745812329",
+      "url": "https://www.in.gov.br/web/dou/-/Pauta da 308A Sessao Ordinaria_2-12293813",
       "url_pagina_pesquisa": "https://www.in.gov.br/leiturajornal?data=24-11-2026&secao=do1",
       "orgao_emissor_hits": [],
       "strong_keywords": [
@@ -313,16 +723,16 @@
         "selos_premios"
       ],
       "score": 7,
-      "xml_file": "DO1_0131.xml"
+      "xml_file": "515_20261124_24654855.xml"
     },
     {
-      "id": "pauta-da-95-sessao-ordinaria-745805935",
+      "id": "52317062",
       "section": "DO1",
       "pub_date": "24/11/2026",
       "art_type": "Pauta",
       "art_category": "Ministério Público da União/Ministério Público do Trabalho/Procuradoria-Geral/Câmara de Coordenação e Revisão",
       "identifica": "PAUTA DA 95ª SESSÃO ORDINÁRIA",
-      "orgao": "Ministério Público da União/Ministério Público do Trabalho/Procuradoria-Geral/Câmara de Coordenação e Revisão",
+      "orgao": "",
       "ementa": "",
       "titulo": "",
       "subtitulo": "3ª SUBCÂMARA DE COORDENAÇÃO E REVISÃO",
@@ -332,7 +742,7 @@
       "cargo": "",
       "page": "113",
       "edition": "220",
-      "url": "https://www.in.gov.br/web/dou/-/pauta-da-95-sessao-ordinaria-745805935",
+      "url": "https://www.in.gov.br/web/dou/-/Pauta - 95A Sessao Ordinaria - 3-12294388",
       "url_pagina_pesquisa": "https://www.in.gov.br/leiturajornal?data=24-11-2026&secao=do1",
       "orgao_emissor_hits": [],
       "strong_keywords": [
@@ -343,17 +753,17 @@
         "selos_premios"
       ],
       "score": 7,
-      "xml_file": "DO1_0360.xml"
+      "xml_file": "515_20261124_24655553.xml"
     },
     {
-      "id": "portaria-se/ms-n-1.000-de-19-de-novembro-de-2026-745802531",
+      "id": "52317983",
       "section": "DO1",
       "pub_date": "24/11/2026",
       "art_type": "Portaria",
       "art_category": "Ministério da Saúde/Secretaria Executiva",
       "identifica": "PORTARIA SE/MS Nº 1.000, DE 19 DE NOVEMBRO DE 2026",
-      "orgao": "Ministério da Saúde/Secretaria Executiva",
-      "ementa": "",
+      "orgao": "",
+      "ementa": "Dá publicidade ao resultado de análise de pedido de readequação de projeto executado no âmbito do Programa Nacional de Apoio à Atenção da Saúde da Pessoa com Deficiência (Pronas/PCD)",
       "titulo": "",
       "subtitulo": "",
       "texto_resumo": "PORTARIA SE/MS Nº 1.000, DE 19 DE NOVEMBRO DE 2026 Dá publicidade ao resultado de análise de pedido de readequação de projeto executado no âmbito do Programa Nacional de Apoio à Atenção da Saúde da Pessoa com Deficiência (Pronas/PCD) O SECRETÁRIO-EXECUTIVO DO MINISTÉRIO DA SAÚDE, no uso das atribuições legais que lhe confere o art. 13 do Anexo I do Decreto nº 11.798, de 28 de novembro de 2023, considerando os arts. 1º ao 14 da Lei nº 12.715, de 17 de setembro de 2012, que institui o Programa Nacional de Apoio à Atenção Oncológica (PRONON) e o Programa Nacional de Apoio à Atenção da Saúde da Pessoa com Deficiência (PRONAS/PCD), bem como a regulamentação estabelecida pelo Decreto nº 7.988, de 17 de abril de 2013, resolve: Art. 1º Publicar o seguinte resultado de pedido de readequação de projeto executado no âmbito do Programa Nacional de Apoio à Atenção da Saúde da Pessoa com Deficiência (Pronas/PCD): DADOS DA INSTITUIÇÃO NUP: 25000.191373/2025-78 PARCERIA: 2025-00034401 Razão Social: Associação de Pais e Amigos dos Excepcionais de Nova Iguaçu CNPJ: 36.065.894/0001-45 Município/UF: Nova Iguaçu/RJ DADOS DO PROJETO Título do Projeto: Centro de Atendimento Especializado em Deficiência Intelectual e Múltipla Extrato do Projeto (Resumo): Implantação de Centro de Atendimento Especializado em Deficiência Intelectual e Múltipla, para pessoas com idade entre 0 e 70 anos, e apoio familiar, com oferta de avaliação biopsicossocial e atendimento terapêutico para deficiências intelectuais e/ou múltiplas, inclusive com ações intersetoriais para cuidado das pessoas com Transtorno do Espectro Autista (TEA) e Transtorno do Déficit de Atenção com Hiperatividade (TDAH), com atividades voltadas à educação, assistência social, esporte, cultura e lazer, na cidade de Nova Iguaçu/RJ. Prazo de execução inicialmente aprovado: 24 meses Valor inicialmente aprovado: R$ 2.628.587,74 (dois milhões, seiscentos e vinte e oito mil, quinhentos e oitenta e sete reais e setenta e quatro centavos) DADOS DO PEDIDO Valor de readequação solicitado: R$ 2.697.019,95 (dois milhões, seiscentos e noventa e sete mil, dezenove reais e noventa e cinco centavos) Fundamento Legal: Art. 59 (captação maior que 100%) do Anexo LXXXVI - A à Portaria de Consolidação GM/MS nº 5, de 28 de setembro de 2017. DADOS DA ANÁLISE DO PROJETO Órgão responsável pela análise: Secretaria de Atenção Especializada à Saúde (SAES/MS). Tipo de análise: Mérito. Parecer conclusivo: Parecer de Mérito nº 255/2026-CGSPD/DAET/SAES/MS (0058569794) e Despacho SAES/MS (0058710663). Resultado: APROVADO Valor aprovado da readequação: R$ 2.697.019,95 (dois milhões, seiscentos e noventa e sete mil, dezenove reais e noventa e cinco centavos) Art. 2º Revogar o inciso XLVII, do art. 1º, da Portaria SE/MS nº 909, de 19 de dezembro de 2025, publicada no DOU nº 245, na data de 24 de Dezembro de 2025, Seção 1, páginas 953 a 965. Art. 3º Esta Portaria entra em vigor na data de sua publicação. ADRIANO MASSUDA",
@@ -362,7 +772,7 @@
       "cargo": "",
       "page": "89",
       "edition": "220",
-      "url": "https://www.in.gov.br/web/dou/-/portaria-se/ms-n-1.000-de-19-de-novembro-de-2026-745802531",
+      "url": "https://www.in.gov.br/web/dou/-/PT SE 1000 - PRONAS_PCD APAENI-12294761",
       "url_pagina_pesquisa": "https://www.in.gov.br/leiturajornal?data=24-11-2026&secao=do1",
       "orgao_emissor_hits": [],
       "strong_keywords": [
@@ -373,17 +783,17 @@
         "riscos_projetos"
       ],
       "score": 7,
-      "xml_file": "DO1_0322.xml"
+      "xml_file": "515_20261124_24655999.xml"
     },
     {
-      "id": "portaria-se/ms-n-999-de-19-de-novembro-de-2026-745802612",
+      "id": "52317980",
       "section": "DO1",
       "pub_date": "24/11/2026",
       "art_type": "Portaria",
       "art_category": "Ministério da Saúde/Secretaria Executiva",
       "identifica": "PORTARIA SE/MS Nº 999, DE 19 DE NOVEMBRO DE 2026",
-      "orgao": "Ministério da Saúde/Secretaria Executiva",
-      "ementa": "",
+      "orgao": "",
+      "ementa": "Dá publicidade ao resultado de análise de pedido de readequação de projeto executado no âmbito do Programa Nacional de Apoio à Atenção da Saúde da Pessoa com Deficiência (Pronas/PCD)",
       "titulo": "",
       "subtitulo": "",
       "texto_resumo": "PORTARIA SE/MS Nº 999, DE 19 DE NOVEMBRO DE 2026 Dá publicidade ao resultado de análise de pedido de readequação de projeto executado no âmbito do Programa Nacional de Apoio à Atenção da Saúde da Pessoa com Deficiência (Pronas/PCD) O SECRETÁRIO EXECUTIVO DO MINISTÉRIO DA SAÚDE, no uso das atribuições legais que lhe confere o art. 13 do Anexo I do Decreto nº 11.798, de 28 de novembro de 2023, considerando os arts. 1º ao 14 da Lei nº 12.715, de 17 de setembro de 2012, que institui o Programa Nacional de Apoio à Atenção Oncológica (PRONON) e o Programa Nacional de Apoio à Atenção da Saúde da Pessoa com Deficiência (PRONAS/PCD), bem como a regulamentação estabelecida pelo Decreto nº 7.988, de 17 de abril de 2013, resolve: Art. 1º Publicar o seguinte resultado de pedido de readequação de projeto executado no âmbito do Programa Nacional de Apoio à Atenção da Saúde da Pessoa com Deficiência (Pronas/PCD): DADOS DA INSTITUIÇÃO NUP: 25000.196087/2025-07 PARCERIA: 2025-00035875 Razão Social: Associação de Pais e Amigos dos Excepcionais de Bom Retiro do Sul CNPJ: 89.356.505/0001-05 Município/UF: Bom Retiro do Sul/RS DADOS DO PROJETO Título do Projeto: Linha de cuidado: Reabilitação e Qualidade de Vida à Saúde da Pessoa com Deficiência - APAE de Bom Retiro do Sul Extrato do Projeto (Resumo): Ampliar o acesso à saúde de 100 pessoas com deficiência intelectual, múltiplas deficiências e Transtorno do Espectro Autista (TEA), com idades entre 0 meses e 60 anos, por meio da oferta integrada de atendimentos especializados nas áreas de fonoaudiologia, fisioterapia, estimulação precoce, psicologia, psicopedagogia, assistência social, clínica médica, psiquiatria, neurologia e neuropsicologia. A iniciativa tem como foco a reabilitação/habilitação das pessoas com deficiência, em conformidade com os princípios da Política Nacional de Atenção Integral à Saúde da Pessoa com Deficiência (PNAISPD) e as diretrizes da Portaria GM/MS nº 8.031/2025. Prazo de execução inicialmente aprovado: 22 meses Valor inicialmente aprovado: R$ 789.809,74 (setecentos e oitenta e nove mil, oitocentos e nove reais e setenta e quatro centavos). DADOS DO PEDIDO Valor de readequação solicitado: R$ 950.443,06 (novecentos e cinquenta mil, quatrocentos e quarenta e três reais e seis centavos). Prazo de execução solicitado: 20 meses Fundamento Legal: Art. 59 do Anexo LXXXVI - A à Portaria de Consolidação GM/MS nº 5, de 28 de setembro de 2017. DADOS DA ANÁLISE DO PROJETO Órgão responsável pela análise: Secretaria de Atenção Especializada à Saúde (SAES/MS). Tipo de análise: Mérito. Parecer conclusivo: Parecer de Mérito nº 189/2026-CGSPD/DAET/SAES/MS (0057807029) e Despacho (0058220848). Resultado: APROVADO. Prazo de execução aprovado da readequação: 20 meses. Valor aprovado da readequação: R$ 950.443,06 (novecentos e cinquenta mil, quatrocentos e quarenta e três reais e seis centavos) Art. 2º Revogar o inciso LXVII, do art. 1º, da Portaria SE/MS nº 909, de 19 de dezembro de 2025(*), publicada no DOU nº 245, na data de 24 de dezembro de 2025, Seção 1, páginas 953 a 965. Art. 3º Esta Portaria entra em vigor na data de sua publicação. ADRIANO MASSUDA",
@@ -392,7 +802,7 @@
       "cargo": "",
       "page": "89",
       "edition": "220",
-      "url": "https://www.in.gov.br/web/dou/-/portaria-se/ms-n-999-de-19-de-novembro-de-2026-745802612",
+      "url": "https://www.in.gov.br/web/dou/-/PT SE 999 - PRONAS_PCD APAEBRS-12294761",
       "url_pagina_pesquisa": "https://www.in.gov.br/leiturajornal?data=24-11-2026&secao=do1",
       "orgao_emissor_hits": [],
       "strong_keywords": [
@@ -403,16 +813,16 @@
         "riscos_projetos"
       ],
       "score": 7,
-      "xml_file": "DO1_0323.xml"
+      "xml_file": "515_20261124_24655998.xml"
     },
     {
-      "id": "portaria-n-1.585/ddp-de-23-de-novembro-de-2026-745803111",
+      "id": "52313187",
       "section": "DO1",
       "pub_date": "24/11/2026",
       "art_type": "Portaria",
       "art_category": "Ministério da Educação/Universidade Federal de Santa Catarina/Pró-Reitoria de Desenvolvimento e Gestão de Pessoas/Departamento de Desenvolvimento de Pessoas",
       "identifica": "PORTARIA N° 1.585/DDP, de 23 de novembro de 2026",
-      "orgao": "Ministério da Educação/Universidade Federal de Santa Catarina/Pró-Reitoria de Desenvolvimento e Gestão de Pessoas/Departamento de Desenvolvimento de Pessoas",
+      "orgao": "",
       "ementa": "",
       "titulo": "",
       "subtitulo": "",
@@ -422,7 +832,7 @@
       "cargo": "",
       "page": "36",
       "edition": "220",
-      "url": "https://www.in.gov.br/web/dou/-/portaria-n-1.585/ddp-de-23-de-novembro-de-2026-745803111",
+      "url": "https://www.in.gov.br/web/dou/-/PORT 1585 2026 DDP - CCR-BSU - M-12292957",
       "url_pagina_pesquisa": "https://www.in.gov.br/leiturajornal?data=24-11-2026&secao=do1",
       "orgao_emissor_hits": [],
       "strong_keywords": [
@@ -432,45 +842,45 @@
         "inclusao_diversidade"
       ],
       "score": 6,
-      "xml_file": "DO1_0017.xml"
+      "xml_file": "515_20261124_24653843.xml"
     },
     {
-      "id": "resolucao-cer/proagro-n-353-de-19-de-novembro-de-2026-745811939",
-      "section": "DO1",
+      "id": "52319615",
+      "section": "DO1E",
       "pub_date": "24/11/2026",
-      "art_type": "Resolução",
-      "art_category": "Ministério da Agricultura e Pecuária/Secretaria de Política Agrícola/Departamento de Gestão de Riscos/Coordenação-Geral da CER-Proagro",
-      "identifica": "RESOLUÇÃO CER/PROAGRO Nº 353, DE 19 DE NOVEMBRO DE 2026",
-      "orgao": "Ministério da Agricultura e Pecuária/Secretaria de Política Agrícola/Departamento de Gestão de Riscos/Coordenação-Geral da CER-Proagro",
-      "ementa": "",
+      "art_type": "Portaria",
+      "art_category": "Ministério da Agricultura e Pecuária/Secretaria Executiva",
+      "identifica": "PORTARIA SE/MAPA Nº 77, DE 23 DE NOVEMBRO DE 2026",
+      "orgao": "",
+      "ementa": "Estabelece os procedimentos para atendimento às demandas judiciais que envolvam pesquisa, consulta, extração, interpretação, validação, consolidação e disponibilização de informações de natureza negocial.",
       "titulo": "",
       "subtitulo": "",
-      "texto_resumo": "RESOLUÇÃO CER/PROAGRO Nº 353, DE 19 DE NOVEMBRO DE 2026 Divulga resultado do julgamento de recursos da Comissão Especial de Recursos (CER) do Programa de Garantia da Atividade Agropecuária (PROAGRO). A Comissão Especial de Recursos do Programa de Garantia da Atividade Agropecuária (CER/PROAGRO), no uso de suas competências conferidas pelo disposto no Decreto nº 10.124, de 21 de novembro de 2019, em julgamento remoto realizado em Brasília/DF, por força dos Mandados de Segurança nº 5005508-95.2026.4.04.7010/PR e nº 5018176-98.2026.4.04.7107/RS, entre os dias 13 e 17 de novembro de 2026, resolve: Art 1º Negar, por unanimidade na votação, os recursos abaixo relacionados: Item Proc Mutuário Ref Bac Proagro 1 21066.043768/2026-21 Ana Carolina Mattei 20230990499 Mais 2 21066.044438/2026-52 Cristian Vergani 20250807246 Mais Art. 2º Esta Resolução entra em vigor na data de sua publicação. ERNI CRISTIANO GERMENDORFF Presidente da Comissão Suplente",
-      "texto_truncated": false,
+      "texto_resumo": "PORTARIA SE/MAPA Nº 77, DE 23 DE NOVEMBRO DE 2026 Estabelece os procedimentos para atendimento às demandas judiciais que envolvam pesquisa, consulta, extração, interpretação, validação, consolidação e disponibilização de informações de natureza negocial. O SECRETÁRIO-EXECUTIVO DO MINISTÉRIO DA AGRICULTURA E PECUÁRIA, no uso das atribuições que lhe confere o art. 47 do Anexo I ao Decreto nº 12.642 de 1º de outubro de 2025, e tendo em vista o disposto na Lei nº 13.709, de 14 de agosto de 2018, Decreto nº 12.198, de 24 de setembro de 2024, e o que consta do Processo SEI nº 21000.060597/2026-69, resolve: Art. 1º Ficam estabelecidos os procedimentos para atendimento às demandas judiciais que envolvam pesquisa, consulta, extração, interpretação, validação, consolidação e disponibilização de informações de natureza negocial constantes dos sistemas corporativos do Ministério da Agricultura e Pecuária, observado: I - as diretrizes da Estratégia Federal de Governo Digital, de acordo com a legislação vigente; II - os princípios da finalidade, da necessidade e da segurança de acordo com a legislação vigente; e III - o modelo de governança institucional adotado pelo Ministério da Agricultura e Pecuária. Art. 2º As demandas judiciais que envolvam pesquisa, consulta, extração, interpretação, validação, consolidação e disponibilização de informações de natureza negocial constantes dos sistemas corporativos do Ministério deverão ser atendidas pelas unidades responsáveis pelos respectivos processos de negócio. § 1º As unidades responsáveis pelos processos de negócio serão gestoras das informações produzidas no âmbito de suas competências, e ficará a cargo delas o atendimento das demandas judiciais de que trata o caput. § 2º A responsabilidade pelo conteúdo, consistência, atualização, interpretação, validação e fornecimento institucional das informações compete exclusivamente à unidade gestora do respectivo processo de negócio. Art. 3º Compete às unidades responsáveis pelos processos de negócio: I - receber e analisar as demandas judiciais relacionadas às informações sob sua responsabilidade; II - realizar pesquisas e consultas diretamente nos sistemas corporativos e demais soluções tecnológicas disponibilizadas pelo Ministério da Agricultura e Pecuária; III - extrair, interpretar, validar e consolidar as informações necessárias ao atendimento da demanda; IV - responder institucionalmente pela veracidade, integridade, consistência e atualização das informações fornecidas; V - elaborar as manifestações e os documentos destinados ao atendimento das demandas judiciais; VI - observar a legislação aplicável, especialmente o disposto na Lei nº 13.709, de 14 de agosto de 2018, garantindo que o tratamento de dados pessoais ocorra em conformidade com os princípios da finalidade, necessidade e segurança; e VII - solicitar apoio da Subsecretaria de Tecnologia da Informação da Secretaria-Executiva do Ministério da Agricultura e Pecuária exclusivamente quando houver necessidade de intervenção técnica que impeça ou dificulte o acesso, a consulta ou a extração das informações pelos meios ordinariamente disponibilizados nos sistemas corporativos. Art. 4º Compete à Subsecretaria de Tecnologia da Informação: I - garantir, no âmbito de suas competências, a disponibilidade, integridade, segurança e funcionamento dos sistemas corporativos; II - prestar suporte técnico às unidades responsáveis pelos processos de negócio; e III - atuar exclusivamente nas demandas que exijam intervenção de natureza tecnológica, tais como indisponibilidade sistêmica, necessidade de criação de consulta técnica específica não disponível nas funcionalidades ordinárias dos sistemas, desenvolvimento ou adequação de relatórios, correção de falhas ou inconsistências de natureza técnica ou sistêmica, concessão ou adequação de acessos, tratamento de incidentes e demais atividades de natureza estritamente tecnológica. § 1º Não se caracterizam como intervenção técnica de competência da Subsecretaria de Tecnologia da Informação as atividades de pesquisa, consulta, levantamento, seleção, filtragem, extração rotineira, interpretação, validação, consolidação ou análise de informações de natureza negocial necessárias ao atendimento de demandas judiciais, as quais permanecem sob responsabilidade da unidade gestora do respectivo processo de negócio. § 2º Nas hipóteses em que seja necessária consulta técnica específica, extração extraordinária de dados ou desenvolvimento ou adequação de relatório pela Subsecretaria de Tecnologia da Informação, caberá à unidade gestora do processo de negócio: I - definir os critérios, parâmetros, escopo e demais requisitos relacionados às informações requeridas; II - esclarecer o significado e o contexto negocial dos dados solicitados; III - validar os resultados obtidos após a intervenção técnica da Subsecretaria de Tecnologia da Informação; e IV - responder institucionalmente pelo conteúdo das informações disponibilizadas em atendimento à demanda judicial. § 3º A atuação técnica da Subsecretaria de Tecnologia da Informação prevista no § 2º não transfere à Subsecretaria a responsabilidade pela interpretação, validação, consistência ou fornecimento institucional das informações de natureza negocial. § 4º A correção de dados, registros, cadastros ou outras informações de natureza negocial constantes dos sistemas corporativos compete à unidade gestora do respectivo processo de negócio, cabendo à Subsecretaria de Tecnologia da Informação exclusivamente a correção de falhas decorrentes do funcionamento da solução tecnológica ou o suporte técnico necessário à implementação da alteração devidamente definida e autorizada pela área competente. Art. 5º As unidades responsáveis pelos processos de negócio deverão manter perfis de acesso aos sistemas corporativos compatíveis com suas atribuições institucionais e suficientes para a realização das atividades previstas nesta Portaria, observados os princípios da necessidade, do menor privilégio e d",
+      "texto_truncated": true,
       "assina": "",
       "cargo": "",
-      "page": "10",
-      "edition": "220",
-      "url": "https://www.in.gov.br/web/dou/-/resolucao-cer/proagro-n-353-de-19-de-novembro-de-2026-745811939",
-      "url_pagina_pesquisa": "https://www.in.gov.br/leiturajornal?data=24-11-2026&secao=do1",
+      "page": "1",
+      "edition": "220-B",
+      "url": "https://www.in.gov.br/web/dou/-/Portaria SE.rtf.docx-12295158",
+      "url_pagina_pesquisa": "https://www.in.gov.br/leiturajornal?data=24-11-2026&secao=do1e",
       "orgao_emissor_hits": [],
       "strong_keywords": [
-        "gestao_riscos"
+        "governanca"
       ],
       "weak_keywords": [
-        "riscos_projetos"
+        "governanca_geral"
       ],
       "score": 6,
-      "xml_file": "DO1_0268.xml"
+      "xml_file": "601_20261124_24656502.xml"
     },
     {
-      "id": "portaria-gp-n-1.504-de-23-de-novembro-de-2026-746061681",
+      "id": "52316945",
       "section": "DO2",
       "pub_date": "24/11/2026",
       "art_type": "Portaria",
-      "art_category": "Poder Judiciário/Tribunal Regional do Trabalho da 14ª Região/Diretoria-Geral",
+      "art_category": "Poder Judiciário/Tribunal Regional do Trabalho da 14ª Região/Tribunal Pleno/Presidência/Diretoria-Geral",
       "identifica": "PORTARIA GP Nº 1.504, DE 23 DE NOVEMBRO DE 2026",
-      "orgao": "Poder Judiciário/Tribunal Regional do Trabalho da 14ª Região/Diretoria-Geral",
+      "orgao": "",
       "ementa": "",
       "titulo": "",
       "subtitulo": "",
@@ -480,7 +890,7 @@
       "cargo": "",
       "page": "70",
       "edition": "220",
-      "url": "https://www.in.gov.br/web/dou/-/portaria-gp-n-1.504-de-23-de-novembro-de-2026-746061681",
+      "url": "https://www.in.gov.br/web/dou/-/Port 1504-26-12294334",
       "url_pagina_pesquisa": "https://www.in.gov.br/leiturajornal?data=24-11-2026&secao=do2",
       "orgao_emissor_hits": [],
       "strong_keywords": [
@@ -490,17 +900,17 @@
         "governanca_geral"
       ],
       "score": 6,
-      "xml_file": "DO2_0093.xml"
+      "xml_file": "529_20261124_24655478.xml"
     },
     {
-      "id": "decisao-cfo-n-60-de-18-de-novembro-de-2026-745826272",
+      "id": "52304510",
       "section": "DO1",
       "pub_date": "24/11/2026",
       "art_type": "Decisão",
       "art_category": "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Federal de Odontologia",
       "identifica": "DECISÃO CFO nº 60, de 18 de novembro de 2026",
-      "orgao": "Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Federal de Odontologia",
-      "ementa": "",
+      "orgao": "",
+      "ementa": "Julga a Prestação de Contas do Conselho Regional de Odontologia do Rio de Janeiro referente ao exercício de 2025.",
       "titulo": "",
       "subtitulo": "",
       "texto_resumo": "DECISÃO CFO nº 60, de 18 de novembro de 2026 Julga a Prestação de Contas do Conselho Regional de Odontologia do Rio de Janeiro referente ao exercício de 2025. O Presidente do Conselho Federal de Odontologia, no uso das atribuições que lhe são conferidas pela Lei n. 4.324/1964 e pelo Decreto n. 68.704/1971, Considerando a decisão liminar proferida nos autos do Mandado de Segurança n. 1139256-81.2025.4.01.3400, em trâmite perante a Seção Judiciária do Distrito Federal, que determinou a assunção da gestão do Conselho Federal de Odontologia pelo signatário desta Decisão, na condição de Conselheiro Efetivo, bem como suspendeu todos os atos e efeitos decorrentes ou consequentes dos Ofícios Circulares n. 1698 e n. 1699/2025/CFO, da Ata de Posse dos impetrados e de quaisquer outros atos eventualmente praticados pelos impetrados, até o julgamento definitivo do writ; Considerando que a Decisão do Desembargador Relator da 13ª Turma do Tribunal Regional Federal da 1ª Região, no âmbito do agravo de instrumento número 100267892.2026.4.01.0000, ratificou a decisão liminar proferida no âmbito do Mandado de Segurança número 1139256-81.2025.4.01.3400, reconhecendo a ilegitimidade e incompetência dos Conselheiros Federais Suplentes; Considerando o dever de assegurar a continuidade administrativa e a regular condução dos atos de gestão do Conselho Federal de Odontologia, em estrita observância ao comando judicial vigente; Considerando a realização de análise da prestação de contas por parte da equipe de Auditoria Interna e de Auditoria Externa Independente; Considerando que foi oportunizada ampla defesa, contraditório e possibilidade de manifestação ao Conselho Regional de Odontologia do Rio de Janeiro ao relatório de análise das contas, antes do julgamento; e Considerando que, com base nos procedimentos realizados, não foram constatados erros, distorções ou falhas relevantes e generalizadas na prestação de contas do Conselho Regional de Odontologia de Rio de Janeiro, decide: Art. 1º Aprovar, sem ressalva, a prestação de Contas do Conselho Regional de Odontologia do Rio de Janeiro referente ao exercício de 2025. Art. 2º Esta Decisão entra em vigor na data de sua publicação. JAIRO SANTOS OLIVEIRA",
@@ -509,7 +919,7 @@
       "cargo": "",
       "page": "154",
       "edition": "220",
-      "url": "https://www.in.gov.br/web/dou/-/decisao-cfo-n-60-de-18-de-novembro-de-2026-745826272",
+      "url": "https://www.in.gov.br/web/dou/-/Decisao CFO-60-2026-12283188",
       "url_pagina_pesquisa": "https://www.in.gov.br/leiturajornal?data=24-11-2026&secao=do1",
       "orgao_emissor_hits": [],
       "strong_keywords": [
@@ -517,17 +927,17 @@
       ],
       "weak_keywords": [],
       "score": 5,
-      "xml_file": "DO1_0305.xml"
+      "xml_file": "515_20261124_24641342.xml"
     },
     {
-      "id": "portaria-n-4.047-de-18-de-novembro-de-2026-745822106",
+      "id": "52309575",
       "section": "DO1",
       "pub_date": "24/11/2026",
       "art_type": "Portaria",
       "art_category": "Ministério da Integração e do Desenvolvimento Regional/Secretaria Nacional de Proteção e Defesa Civil",
       "identifica": "PORTARIA Nº 4.047, DE 18 DE NOVEMBRO DE 2026",
-      "orgao": "Ministério da Integração e do Desenvolvimento Regional/Secretaria Nacional de Proteção e Defesa Civil",
-      "ementa": "",
+      "orgao": "",
+      "ementa": "Autoriza a transferência de recursos ao município de Rio Largo/AL, para execução de ações de Proteção e Defesa Civil.",
       "titulo": "",
       "subtitulo": "",
       "texto_resumo": "PORTARIA Nº 4.047, DE 18 DE NOVEMBRO DE 2026 Autoriza a transferência de recursos ao município de Rio Largo/AL, para execução de ações de Proteção e Defesa Civil. A UNIÃO, por intermédio do MINISTÉRIO DA INTEGRAÇÃO E DO DESENVOLVIMENTO REGIONAL, neste ato representado pelo SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, consoante a delegação de competência conferida pela Portaria n.º 1.184, de 15 de abril de 2024, publicada no DOU de 16 de abril de 2024, Seção 1, e tendo em vista o disposto na Lei n.º 12.340, de 01 de dezembro de 2010, na Lei n.º 12.608, de 10 de abril de 2012, e no Decreto n.º 11.219, de 5 de outubro de 2022, resolve: Art. 1º Autorizar a transferência de recursos ao município de Rio Largo/AL para a execução de ações de Recuperação descritas no Plano de Trabalho aprovado no Sistema Integrado de Informações sobre Desastres (S2iD) e contido no processo SEI n.º 59053.024571/2026-12, no valor de R$ 379.983,12 (trezentos e setenta e nove mil, novecentos e oitenta e três reais e doze centavos). Art. 2º Os recursos financeiros serão transferidos, a título de Transferência Legal, onerando a classificação orçamentária 06.182.2318.22BO - Ações de Proteção e Defesa Civil. Art. 3º A liberação dos recursos da União somente será efetuada após atendimento, pelo ente federado, do disposto no § 2º do art. 13 da Portaria n.º 3.033, de 4 de dezembro de 2020, acompanhado da comprovação, por meio de relatório fotográfico georreferenciado, da instalação de placa no local da obra, conforme o art. 4º desta Portaria e o modelo disponível no sítio eletrônico do Ministério da Integração e do Desenvolvimento Regional em \"Assuntos\", 'Proteção e Defesa Civil\", \"Solicitação de Recursos\". Art. 4º A utilização dos recursos transferidos está vinculada, exclusivamente, à execução das ações especificadas no art. 1º desta Portaria, devendo o ente beneficiário cumprir as disposições do Decreto n.º 7.983, de 8 de abril de 2013 e afixar em local visível a placa da obra elaborada conforme o Manual de Uso da Marca do Governo Federal - Obras, Portaria SECOM/PR n.º 31, de 28 de agosto de 2025 e a Instrução Normativa SECOM n.º 5, de 26 de fevereiro de 2024, mantendo-a em bom estado de conservação durante todo o período de execução das obras, sem prejuízo do disposto no art. 1º-A, §9º da Lei n.º 12.340, de 1º de dezembro de 2010. Art. 5º Considerando a natureza e o volume de ações a serem implementadas, o prazo de execução será de 365 dias, a partir da publicação desta Portaria no Diário Oficial da União (DOU). Art. 6º O ente beneficiário deverá apresentar a Prestação de Contas Final no prazo de 30 (trinta) dias, contado do término da vigência para a execução do objeto ou do último pagamento efetuado, quando este ocorrer em data anterior ao encerramento da vigência, nos termos do art. 21 da Portaria n.º 3.033, de 4 de dezembro de 2020. Art. 7º Esta Portaria entra em vigor na data de sua publicação. WOLNEI WOLFF BARREIROS",
@@ -536,7 +946,7 @@
       "cargo": "",
       "page": "55",
       "edition": "220",
-      "url": "https://www.in.gov.br/web/dou/-/portaria-n-4.047-de-18-de-novembro-de-2026-745822106",
+      "url": "https://www.in.gov.br/web/dou/-/Port. 4047_Rio Largo_AL_Rec-12290524",
       "url_pagina_pesquisa": "https://www.in.gov.br/leiturajornal?data=24-11-2026&secao=do1",
       "orgao_emissor_hits": [],
       "strong_keywords": [
@@ -544,17 +954,17 @@
       ],
       "weak_keywords": [],
       "score": 5,
-      "xml_file": "DO1_0115.xml"
+      "xml_file": "515_20261124_24650769.xml"
     },
     {
-      "id": "portaria-n-4.048-de-18-de-novembro-de-2026-745824358",
+      "id": "52309365",
       "section": "DO1",
       "pub_date": "24/11/2026",
       "art_type": "Portaria",
       "art_category": "Ministério da Integração e do Desenvolvimento Regional/Secretaria Nacional de Proteção e Defesa Civil",
       "identifica": "PORTARIA Nº 4.048, DE 18 DE NOVEMBRO DE 2026",
-      "orgao": "Ministério da Integração e do Desenvolvimento Regional/Secretaria Nacional de Proteção e Defesa Civil",
-      "ementa": "",
+      "orgao": "",
+      "ementa": "Autoriza a transferência de recursos ao município de Floriano Peixoto/RS, para execução de ações de Proteção e Defesa Civil.",
       "titulo": "",
       "subtitulo": "",
       "texto_resumo": "PORTARIA Nº 4.048, DE 18 DE NOVEMBRO DE 2026 Autoriza a transferência de recursos ao município de Floriano Peixoto/RS, para execução de ações de Proteção e Defesa Civil. A UNIÃO, por intermédio do MINISTÉRIO DA INTEGRAÇÃO E DO DESENVOLVIMENTO REGIONAL, neste ato representado pelo SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, consoante a delegação de competência conferida pela Portaria n.º 1.184, de 15 de abril de 2024, publicada no DOU de 16 de abril de 2024, Seção 1, e tendo em vista o disposto na Lei n.º 12.340, de 1º de dezembro de 2010, na Lei n.º 12.608, de 10 de abril de 2012, no Decreto n.º 11.219, de 5 de outubro de 2022, no Decreto n.º 11.655, de 23 de agosto de 2023, e no Decreto n.º 7.983, de 8 de abril de 2013, resolve: Art. 1º Autorizar a transferência de recursos ao município de Floriano Peixoto/RS para a execução de ações de Recuperação descritas no Plano de Trabalho aprovado no Sistema Integrado de Informações sobre Desastres (S2iD) e contido no processo SEI n.º 59053.024892/2026-17, no valor de R$ 751.950,31 (setecentos e cinquenta e um mil, novecentos e cinquenta reais e trinta e um centavos). Art. 2º Os recursos financeiros serão transferidos, a título de Transferência Legal, onerando a classificação orçamentária 06.182.2318.22BO - Ações de Proteção e Defesa Civil. Art. 3º A liberação dos recursos da União somente será efetuada após atendimento, pelo ente federado, do disposto no § 2º do art. 13 da Portaria n.º 3.033, de 4 de dezembro de 2020, acompanhado da comprovação, por meio de relatório fotográfico georreferenciado, da instalação de placa no local da obra, conforme o art. 4º desta Portaria e o modelo disponível no sítio eletrônico do Ministério da Integração e do Desenvolvimento Regional em \"Assuntos\", 'Proteção e Defesa Civil\", \"Solicitação de Recursos\". Art. 4º A utilização dos recursos transferidos está vinculada, exclusivamente, à execução das ações especificadas no art. 1º desta Portaria, devendo o ente beneficiário cumprir as disposições do Decreto n.º 7.983, de 8 de abril de 2013 e afixar em local visível a placa da obra elaborada conforme o Manual de Uso da Marca do Governo Federal - Obras, Portaria SECOM/PR n.º 31, de 28 de agosto de 2025 e a Instrução Normativa SECOM n.º 5, de 26 de fevereiro de 2024, mantendo-a em bom estado de conservação durante todo o período de execução das obras, sem prejuízo do disposto no art. 1 º -A, §9º da Lei n.º 12.340, de 1º de dezembro de 2010. Art. 5º Considerando a natureza e o volume de ações a serem implementadas, o prazo de execução será de 365 dias, a partir da publicação desta Portaria no Diário Oficial da União (DOU). Art. 6º O ente beneficiário deverá apresentar a Prestação de Contas Final no prazo de 30 (trinta) dias, contado do término da vigência para a execução do objeto ou do último pagamento efetuado, quando este ocorrer em data anterior ao encerramento da vigência, nos termos do art. 21 da Portaria n.º 3.033, de 4 de dezembro de 2020. Art. 7º Esta Portaria entra em vigor na data de sua publicação. WOLNEI WOLFF BARREIROS",
@@ -563,7 +973,7 @@
       "cargo": "",
       "page": "55",
       "edition": "220",
-      "url": "https://www.in.gov.br/web/dou/-/portaria-n-4.048-de-18-de-novembro-de-2026-745824358",
+      "url": "https://www.in.gov.br/web/dou/-/PORT_ N.4048_MUNICPIO DE FLORIAN-12290495",
       "url_pagina_pesquisa": "https://www.in.gov.br/leiturajornal?data=24-11-2026&secao=do1",
       "orgao_emissor_hits": [],
       "strong_keywords": [
@@ -571,17 +981,17 @@
       ],
       "weak_keywords": [],
       "score": 5,
-      "xml_file": "DO1_0087.xml"
+      "xml_file": "515_20261124_24650684.xml"
     },
     {
-      "id": "portaria-n-4.049-de-18-de-novembro-de-2026-745811376",
+      "id": "52309509",
       "section": "DO1",
       "pub_date": "24/11/2026",
       "art_type": "Portaria",
       "art_category": "Ministério da Integração e do Desenvolvimento Regional/Secretaria Nacional de Proteção e Defesa Civil",
       "identifica": "PORTARIA Nº 4.049, DE 18 DE NOVEMBRO DE 2026",
-      "orgao": "Ministério da Integração e do Desenvolvimento Regional/Secretaria Nacional de Proteção e Defesa Civil",
-      "ementa": "",
+      "orgao": "",
+      "ementa": "Autoriza a transferência de recursos ao município de Guarani/MG, para execução de ações de Proteção e Defesa Civil.",
       "titulo": "",
       "subtitulo": "",
       "texto_resumo": "PORTARIA Nº 4.049, DE 18 DE NOVEMBRO DE 2026 Autoriza a transferência de recursos ao município de Guarani/MG, para execução de ações de Proteção e Defesa Civil. A UNIÃO, por intermédio do MINISTÉRIO DA INTEGRAÇÃO E DO DESENVOLVIMENTO REGIONAL, neste ato representado pelo SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, consoante a delegação de competência conferida pela Portaria n.º 1.184, de 15 de abril de 2024, publicada no DOU de 16 de abril de 2024, Seção 1, e tendo em vista o disposto na Lei n.º 12.340, de 01 de dezembro de 2010, na Lei n.º 12.608, de 10 de abril de 2012, e no Decreto n.º 11.219, de 5 de outubro de 2022, resolve: Art. 1º Autorizar a transferência de recursos ao município de Guarani/MG para a execução de ações de Recuperação descritas no Plano de Trabalho aprovado no Sistema Integrado de Informações sobre Desastres (S2iD) e contido no processo SEI n.º 59053.024544/2026-31, no valor de R$ 655.036,52 (seiscentos e cinquenta e cinco mil, trinta e seis reais e cinquenta e dois centavos). Art. 2º Os recursos financeiros serão transferidos, a título de Transferência Legal, onerando a classificação orçamentária 06.182.2318.22BO - Ações de Proteção e Defesa Civil. Art. 3º A liberação dos recursos da União somente será efetuada após atendimento, pelo ente federado, do disposto no § 2º do art. 13 da Portaria n.º 3.033, de 4 de dezembro de 2020, acompanhado da comprovação, por meio de relatório fotográfico georreferenciado, da instalação de placa no local da obra, conforme o art. 4º desta Portaria e o modelo disponível no sítio eletrônico do Ministério da Integração e do Desenvolvimento Regional em \"Assuntos\", 'Proteção e Defesa Civil\", \"Solicitação de Recursos\". Art. 4º A utilização dos recursos transferidos está vinculada, exclusivamente, à execução das ações especificadas no art. 1º desta Portaria, devendo o ente beneficiário cumprir as disposições do Decreto n.º 7.983, de 8 de abril de 2013 e afixar em local visível a placa da obra elaborada conforme o Manual de Uso da Marca do Governo Federal - Obras, Portaria SECOM/PR n.º 31, de 28 de agosto de 2025 e a Instrução Normativa SECOM n.º 5, de 26 de fevereiro de 2024, mantendo-a em bom estado de conservação durante todo o período de execução das obras, sem prejuízo do disposto no art. 1º-A, §9º da Lei n.º 12.340, de 1º de dezembro de 2010. Art. 5º Considerando a natureza e o volume de ações a serem implementadas, o prazo de execução será de 365 dias, a partir da publicação desta Portaria no Diário Oficial da União (DOU). Art. 6º O ente beneficiário deverá apresentar a Prestação de Contas Final no prazo de 30 (trinta) dias, contado do término da vigência para a execução do objeto ou do último pagamento efetuado, quando este ocorrer em data anterior ao encerramento da vigência, nos termos do art. 21 da Portaria n.º 3.033, de 4 de dezembro de 2020. Art. 7º Esta Portaria entra em vigor na data de sua publicação. WOLNEI WOLFF BARREIROS",
@@ -590,7 +1000,7 @@
       "cargo": "",
       "page": "55",
       "edition": "220",
-      "url": "https://www.in.gov.br/web/dou/-/portaria-n-4.049-de-18-de-novembro-de-2026-745811376",
+      "url": "https://www.in.gov.br/web/dou/-/Port. 4049 Guarani_MG_Rec-12290522",
       "url_pagina_pesquisa": "https://www.in.gov.br/leiturajornal?data=24-11-2026&secao=do1",
       "orgao_emissor_hits": [],
       "strong_keywords": [
@@ -598,17 +1008,17 @@
       ],
       "weak_keywords": [],
       "score": 5,
-      "xml_file": "DO1_0260.xml"
+      "xml_file": "515_20261124_24650706.xml"
     },
     {
-      "id": "portaria-n-4.072-de-23-de-novembro-de-2026-745807593",
+      "id": "52309428",
       "section": "DO1",
       "pub_date": "24/11/2026",
       "art_type": "Portaria",
       "art_category": "Ministério da Integração e do Desenvolvimento Regional/Secretaria Nacional de Proteção e Defesa Civil",
       "identifica": "PORTARIA Nº 4.072, DE 23 DE NOVEMBRO DE 2026",
-      "orgao": "Ministério da Integração e do Desenvolvimento Regional/Secretaria Nacional de Proteção e Defesa Civil",
-      "ementa": "",
+      "orgao": "",
+      "ementa": "Autoriza o empenho e a transferência de recursos ao município de Tupanciretã/RS, para execução de ações de Proteção e Defesa Civil.",
       "titulo": "",
       "subtitulo": "",
       "texto_resumo": "PORTARIA Nº 4.072, DE 23 DE NOVEMBRO DE 2026 Autoriza o empenho e a transferência de recursos ao município de Tupanciretã/RS, para execução de ações de Proteção e Defesa Civil. A UNIÃO, por intermédio do MINISTÉRIO DA INTEGRAÇÃO E DO DESENVOLVIMENTO REGIONAL, neste ato representado pelo SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, consoante a delegação de competência conferida pela Portaria n.º 1.184, de 15 de abril de 2024, publicada no DOU de 16 de abril de 2024, Seção 1, e tendo em vista o disposto na Lei n.º 12.340, de 01 de dezembro de 2010, na Lei n.º 12.608, de 10 de abril de 2012, e no Decreto n.º 11.219, de 5 de outubro de 2022, resolve: Art. 1º Autorizar o empenho e a transferência de recursos ao município de Tupanciretã/RS para a execução de ações de Resposta, conforme o protocolo de solicitação registrado no Sistema Integrado de Informações sobre Desastres (S2iD) e contido no processo SEI n.º 59052.040935/2026-11, no valor de R$ 3.029.496,08 (três milhões, vinte e nove mil quatrocentos e noventa e seis reais e oito centavos). Art. 2º Os recursos financeiros serão transferidos em parcela única, a título de Transferência Legal, onerando a classificação orçamentária 06.182.2318.22BO - Ações de Proteção e Defesa Civil. Art. 3º Considerando a natureza emergencial e as ações a serem implementadas, o prazo para a execução será de 180 dias, a partir da publicação desta portaria no Diário Oficial da União (DOU). Art. 4º A utilização dos recursos transferidos, pelo ente beneficiário, está vinculada exclusivamente à execução das ações especificadas no art. 1º desta Portaria, devendo o ente beneficiário cumprir, nos casos de obra de restabelecimento de serviços essenciais, as disposições do Decreto n.º 7.983, de 8 de abril de 2013 e afixar em local visível a placa da obra elaborada conforme o Manual de Uso da Marca do Governo Federal - Obras, Portaria SECOM/PR n.º 31, de 28 de agosto de 2025 e a Instrução Normativa SECOM n.º 5, de 26 de fevereiro de 2024, sem prejuízo do disposto no art. 1 º -A, §9º da Lei n.º 12.340, de 1º de dezembro de 2010. A placa deve ser mantida em bom estado de conservação durante todo o período de execução da obra, conforme o modelo disponibilizado no sítio eletrônico do Ministério da Integração e do Desenvolvimento Regional em \"Assuntos\", \"Proteção e Defesa Civil\", \"Solicitação de Recursos\". Art. 5º O ente beneficiário deverá apresentar a Prestação de Contas Final no prazo de 30 dias, contado da data do término do prazo estabelecido para a execução das ações ou do último pagamento efetuado, quando este ocorrer em data anterior ao encerramento do prazo, nos termos do art. 32 do Decreto n.º 11.219, de 5 de outubro de 2022. Art. 6º Esta Portaria entra em vigor na data de sua publicação. WOLNEI WOLFF BARREIROS",
@@ -617,7 +1027,7 @@
       "cargo": "",
       "page": "56",
       "edition": "220",
-      "url": "https://www.in.gov.br/web/dou/-/portaria-n-4.072-de-23-de-novembro-de-2026-745807593",
+      "url": "https://www.in.gov.br/web/dou/-/PORT_ N.4072_MUNICPIO DE TUPANCI-12290516",
       "url_pagina_pesquisa": "https://www.in.gov.br/leiturajornal?data=24-11-2026&secao=do1",
       "orgao_emissor_hits": [],
       "strong_keywords": [
@@ -625,17 +1035,17 @@
       ],
       "weak_keywords": [],
       "score": 5,
-      "xml_file": "DO1_0331.xml"
+      "xml_file": "515_20261124_24650700.xml"
     },
     {
-      "id": "portaria-n-4.074-de-23-de-novembro-de-2026-745815547",
+      "id": "52309389",
       "section": "DO1",
       "pub_date": "24/11/2026",
       "art_type": "Portaria",
       "art_category": "Ministério da Integração e do Desenvolvimento Regional/Secretaria Nacional de Proteção e Defesa Civil",
       "identifica": "PORTARIA Nº 4.074, DE 23 DE NOVEMBRO DE 2026",
-      "orgao": "Ministério da Integração e do Desenvolvimento Regional/Secretaria Nacional de Proteção e Defesa Civil",
-      "ementa": "",
+      "orgao": "",
+      "ementa": "Autoriza o empenho e a transferência de recursos ao município de Tupanciretã/RS, para execução de ações de Proteção e Defesa Civil.",
       "titulo": "",
       "subtitulo": "",
       "texto_resumo": "PORTARIA Nº 4.074, DE 23 DE NOVEMBRO DE 2026 Autoriza o empenho e a transferência de recursos ao município de Tupanciretã/RS, para execução de ações de Proteção e Defesa Civil. A UNIÃO, por intermédio do MINISTÉRIO DA INTEGRAÇÃO E DO DESENVOLVIMENTO REGIONAL, neste ato representado pelo SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, consoante a delegação de competência conferida pela Portaria n.º 1.184, de 15 de abril de 2024, publicada no DOU de 16 de abril de 2024, Seção 1, e tendo em vista o disposto na Lei n.º 12.340, de 01 de dezembro de 2010, na Lei n.º 12.608, de 10 de abril de 2012, e no Decreto n.º 11.219, de 5 de outubro de 2022, resolve: Art. 1º Autorizar o empenho e a transferência de recursos ao município de Tupanciretã/RS para a execução de ações de Resposta, conforme o protocolo de solicitação registrado no Sistema Integrado de Informações sobre Desastres (S2iD) e contido no processo SEI n.º 59052.040936/2026-58, no valor de R$ 804.196,00 (oitocentos e quatro mil cento e noventa e seis reais). Art. 2º Os recursos financeiros serão transferidos em parcela única, a título de Transferência Legal, onerando a classificação orçamentária 06.182.2318.22BO - Ações de Proteção e Defesa Civil. Art. 3º Considerando a natureza emergencial e as ações a serem implementadas, o prazo para a execução será de 180 dias, a partir da publicação desta portaria no Diário Oficial da União (DOU). Art. 4º A utilização dos recursos transferidos, pelo ente beneficiário, está vinculada exclusivamente à execução das ações especificadas no art. 1º desta Portaria, devendo o ente beneficiário cumprir, nos casos de obra de restabelecimento de serviços essenciais, as disposições do Decreto n.º 7.983, de 8 de abril de 2013 e afixar em local visível a placa da obra elaborada conforme o Manual de Uso da Marca do Governo Federal - Obras, Portaria SECOM/PR n.º 31, de 28 de agosto de 2025 e a Instrução Normativa SECOM n.º 5, de 26 de fevereiro de 2024, sem prejuízo do disposto no art. 1 º -A, §9º da Lei n.º 12.340, de 1º de dezembro de 2010. A placa deve ser mantida em bom estado de conservação durante todo o período de execução da obra, conforme o modelo disponibilizado no sítio eletrônico do Ministério da Integração e do Desenvolvimento Regional em \"Assuntos\", \"Proteção e Defesa Civil\", \"Solicitação de Recursos\". Art. 5º O ente beneficiário deverá apresentar a Prestação de Contas Final no prazo de 30 dias, contado da data do término do prazo estabelecido para a execução das ações ou do último pagamento efetuado, quando este ocorrer em data anterior ao encerramento do prazo, nos termos do art. 32 do Decreto n.º 11.219, de 5 de outubro de 2022. Art. 6º Esta Portaria entra em vigor na data de sua publicação. WOLNEI WOLFF BARREIROS",
@@ -644,7 +1054,7 @@
       "cargo": "",
       "page": "56",
       "edition": "220",
-      "url": "https://www.in.gov.br/web/dou/-/portaria-n-4.074-de-23-de-novembro-de-2026-745815547",
+      "url": "https://www.in.gov.br/web/dou/-/PORT_ N.4074_MUNICPIO DE TUPANCI-12290526",
       "url_pagina_pesquisa": "https://www.in.gov.br/leiturajornal?data=24-11-2026&secao=do1",
       "orgao_emissor_hits": [],
       "strong_keywords": [
@@ -652,17 +1062,17 @@
       ],
       "weak_keywords": [],
       "score": 5,
-      "xml_file": "DO1_0026.xml"
+      "xml_file": "515_20261124_24650730.xml"
     },
     {
-      "id": "portaria-n-4.079-de-23-de-novembro-de-2026-745813597",
+      "id": "52316933",
       "section": "DO1",
       "pub_date": "24/11/2026",
       "art_type": "Portaria",
       "art_category": "Ministério da Integração e do Desenvolvimento Regional/Secretaria Nacional de Proteção e Defesa Civil",
       "identifica": "PORTARIA Nº 4.079, DE 23 DE NOVEMBRO DE 2026",
-      "orgao": "Ministério da Integração e do Desenvolvimento Regional/Secretaria Nacional de Proteção e Defesa Civil",
-      "ementa": "",
+      "orgao": "",
+      "ementa": "Autoriza o empenho e a transferência de recursos ao município de Tupanciretã/RS, para execução de ações de Proteção e Defesa Civil.",
       "titulo": "",
       "subtitulo": "",
       "texto_resumo": "PORTARIA Nº 4.079, DE 23 DE NOVEMBRO DE 2026 Autoriza o empenho e a transferência de recursos ao município de Tupanciretã/RS, para execução de ações de Proteção e Defesa Civil. A UNIÃO, por intermédio do MINISTÉRIO DA INTEGRAÇÃO E DO DESENVOLVIMENTO REGIONAL, neste ato representado pelo SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, consoante a delegação de competência conferida pela Portaria n.º 1.184, de 15 de abril de 2024, publicada no DOU de 16 de abril de 2024, Seção 1, e tendo em vista o disposto na Lei n.º 12.340, de 01 de dezembro de 2010, na Lei n.º 12.608, de 10 de abril de 2012, e no Decreto n.º 11.219, de 5 de outubro de 2022, resolve: Art. 1º Autorizar o empenho e a transferência de recursos ao município de Tupanciretã/RS para a execução de ações de Resposta, conforme o protocolo de solicitação registrado no Sistema Integrado de Informações sobre Desastres (S2iD) e contido no processo SEI n.º 59052.040940/2026-16, no valor de R$ 100.000,00 (cem mil reais). Art. 2º Os recursos financeiros serão transferidos em parcela única, a título de Transferência Legal, onerando a classificação orçamentária 06.182.2318.22BO - Ações de Proteção e Defesa Civil. Art. 3º Considerando a natureza emergencial e as ações a serem implementadas, o prazo para a execução será de 180 dias, a partir da publicação desta portaria no Diário Oficial da União (DOU). Art. 4º A utilização dos recursos transferidos, pelo ente beneficiário, está vinculada exclusivamente à execução das ações especificadas no art. 1º desta Portaria, devendo o ente beneficiário cumprir, nos casos de obra de restabelecimento de serviços essenciais, as disposições do Decreto n.º 7.983, de 8 de abril de 2013 e afixar em local visível a placa da obra elaborada conforme o Manual de Uso da Marca do Governo Federal - Obras, Portaria SECOM/PR n.º 31, de 28 de agosto de 2025 e a Instrução Normativa SECOM n.º 5, de 26 de fevereiro de 2024, sem prejuízo do disposto no art. 1 º -A, §9º da Lei n.º 12.340, de 1º de dezembro de 2010. A placa deve ser mantida em bom estado de conservação durante todo o período de execução da obra, conforme o modelo disponibilizado no sítio eletrônico do Ministério da Integração e do Desenvolvimento Regional em \"Assuntos\", \"Proteção e Defesa Civil\", \"Solicitação de Recursos\". Art. 5º O ente beneficiário deverá apresentar a Prestação de Contas Final no prazo de 30 dias, contado da data do término do prazo estabelecido para a execução das ações ou do último pagamento efetuado, quando este ocorrer em data anterior ao encerramento do prazo, nos termos do art. 32 do Decreto n.º 11.219, de 5 de outubro de 2022. Art. 6º Esta Portaria entra em vigor na data de sua publicação. WOLNEI WOLFF BARREIROS",
@@ -671,7 +1081,7 @@
       "cargo": "",
       "page": "56",
       "edition": "220",
-      "url": "https://www.in.gov.br/web/dou/-/portaria-n-4.079-de-23-de-novembro-de-2026-745813597",
+      "url": "https://www.in.gov.br/web/dou/-/PORT_ N.4079_MUNICPIO DE TUPANCI-12294329",
       "url_pagina_pesquisa": "https://www.in.gov.br/leiturajornal?data=24-11-2026&secao=do1",
       "orgao_emissor_hits": [],
       "strong_keywords": [
@@ -679,16 +1089,16 @@
       ],
       "weak_keywords": [],
       "score": 5,
-      "xml_file": "DO1_0067.xml"
+      "xml_file": "515_20261124_24655472.xml"
     },
     {
-      "id": "portaria-seres/mec-n-626-de-23-de-novembro-de-2026-745833371",
+      "id": "52319418",
       "section": "DO1",
       "pub_date": "24/11/2026",
       "art_type": "Portaria",
       "art_category": "Ministério da Educação/Secretaria de Regulação e Supervisão da Educação Superior",
       "identifica": "PORTARIA SERES/MEC Nº 626, DE 23 de novembro de 2026",
-      "orgao": "Ministério da Educação/Secretaria de Regulação e Supervisão da Educação Superior",
+      "orgao": "",
       "ementa": "",
       "titulo": "",
       "subtitulo": "",
@@ -698,7 +1108,7 @@
       "cargo": "",
       "page": "33",
       "edition": "220",
-      "url": "https://www.in.gov.br/web/dou/-/portaria-seres/mec-n-626-de-23-de-novembro-de-2026-745833371",
+      "url": "https://www.in.gov.br/web/dou/-/PORTARIA NA 626 - 23.11.2026-12295114",
       "url_pagina_pesquisa": "https://www.in.gov.br/leiturajornal?data=24-11-2026&secao=do1",
       "orgao_emissor_hits": [],
       "strong_keywords": [
@@ -706,17 +1116,17 @@
       ],
       "weak_keywords": [],
       "score": 5,
-      "xml_file": "DO1_0152.xml"
+      "xml_file": "515_20261124_24656471.xml"
     },
     {
-      "id": "portaria-se/mf-n-3.449-de-23-de-novembro-de-2026-745824518",
+      "id": "52318843",
       "section": "DO1",
       "pub_date": "24/11/2026",
       "art_type": "Portaria",
       "art_category": "Ministério da Fazenda/Secretaria Executiva",
       "identifica": "Portaria SE/MF Nº 3.449, DE 23 DE novembro DE 2026",
-      "orgao": "Ministério da Fazenda/Secretaria Executiva",
-      "ementa": "",
+      "orgao": "",
+      "ementa": "Altera a Portaria STN/MF nº 1.135, de 11 de julho de 2024, para dispor sobre os prazos e a asseguração dos relatórios de prestação de contas do Leilão Eco Invest Brasil nº 1/2024 e sobre a validade de pareceres e relatórios de verificação independente.",
       "titulo": "",
       "subtitulo": "",
       "texto_resumo": "Portaria SE/MF Nº 3.449, DE 23 DE novembro DE 2026 Altera a Portaria STN/MF nº 1.135, de 11 de julho de 2024, para dispor sobre os prazos e a asseguração dos relatórios de prestação de contas do Leilão Eco Invest Brasil nº 1/2024 e sobre a validade de pareceres e relatórios de verificação independente. O SECRETÁRIO EXECUTIVO DO MINISTÉRIO DA FAZENDA, no uso das atribuições que lhe conferem os arts. 5º e parágrafo único, 6º, 7º e parágrafo único, 9º, 10 e parágrafo único, 14, 21 e 27-A, todos da Portaria MF nº 964, de 11 de junho de 2024, e tendo em vista o disposto no art. 36, § 2º, da Lei nº 14.995, de 10 de outubro de 2024, resolve: Art. 1º A Portaria STN/MF nº 1.135, de 11 de julho de 2024, passa a vigorar com as seguintes alterações: \"Art. 13. A instituição financeira deverá enviar, até 30 de junho de 2027, o primeiro relatório de prestação de contas de que trata o Capítulo III da Portaria MF nº 964, de 11 de junho de 2024, acompanhado de: I - relatório de asseguração financeira, em nível limitado, emitido por auditor independente, sobre as informações financeiras e de alocação dos recursos, nos termos do art. 19, caput e § 1º, da Portaria MF nº 964, de 11 de junho de 2024; e II - relatório de asseguração não financeira (Second Party Opinion - SPO), em nível limitado, sobre as informações não financeiras, nos termos do art. 19, § 2º, da Portaria MF nº 964, de 11 de junho de 2024. ............................................................................................................................... § 4º O relatório de que trata o caput abrangerá o período compreendido entre a data de recebimento, pela instituição financeira, dos primeiros recursos da sublinha de financiamento parcial (blended finance) da Linha Eco Invest Brasil e 31 de dezembro de 2026. § 5º O relatório de que trata o caput e os relatórios de asseguração que o acompanham observarão o disposto nos arts. 17 a 19 da Portaria MF nº 964, de 11 de junho de 2024, e os requisitos e o formato previstos no Guia Técnico de Requisitos Mínimos de Verificação Independente do Programa Eco Invest Brasil - Guia Técnico, a ser divulgado no sítio eletrônico do Programa. § 6º A asseguração financeira de que trata o inciso I do caput deverá ser realizada, no mínimo, em nível limitado no primeiro relatório e no relatório subsequente, exigido o nível razoável a partir do terceiro relatório. § 7º Alternativamente ao disposto no caput, a instituição financeira que já iniciou o processo de prestação de contas poderá enviar, até 25 de novembro de 2026, o primeiro relatório de prestação de contas, acompanhado dos relatórios de asseguração de que tratam os incisos I e II do caput, no formato padrão estabelecido na versão do manual operacional do presente Leilão vigente antes da divulgação do Guia Técnico, dispensada a observância deste. § 8º Na hipótese do § 7º, a instituição financeira deverá enviar, até 30 de junho de 2027, informações complementares relativas ao período de que trata o § 4º, no formato previsto no Guia Técnico, dispensada a asseguração, as quais integrarão o primeiro relatório de prestação de contas.\" (NR) \"Art. 14. Além do relatório de que trata o art. 13, a instituição financeira deverá enviar, até 30 de junho de cada ano, a partir de 2028, relatórios subsequentes de prestação de contas, abrangendo o ano-calendário anterior, acompanhados dos relatórios de asseguração de que tratam o art. 13, caput, os incisos I e II, observado o disposto no art. 18, § 1º, da Portaria MF nº 964, de 11 de junho de 2024, e os requisitos e o formato previstos no Guia Técnico. Parágrafo único. O descumprimento do disposto nos art. 13 e no caput constitui infração, nos termos do art. 16-A da Portaria MF nº 964, de 11 de junho de 2024, e sujeita a instituição financeira às penalidades nele previstas.\" (NR) \"Art. 14-A. Os pareceres de elegibilidade, os relatórios de asseguração não financeira (Second Party Opinion - SPO) e os demais relatórios e atestados emitidos para fins de monitoramento, reporte e verificação até a data de 25 de novembro de 2026 permanecem válidos para os fins a que se destinam, dispensada a sua reemissão. Parágrafo único. Instituído o processo de credenciamento de asseguradores não financeiros e de verificadores técnicos no âmbito do Programa Eco Invest Brasil, os pareceres, relatórios e atestados emitidos até a data fixada no ato que o instituir serão aceitos independentemente de credenciamento, e, após essa data, somente serão aceitos os emitidos por prestadores credenciados.\" Art. 2º Esta Portaria entra em vigor na data de sua publicação. ROGÉRIO CERON DE OLIVEIRA",
@@ -725,7 +1135,7 @@
       "cargo": "",
       "page": "38",
       "edition": "220",
-      "url": "https://www.in.gov.br/web/dou/-/portaria-se/mf-n-3.449-de-23-de-novembro-de-2026-745824518",
+      "url": "https://www.in.gov.br/web/dou/-/ATO Portaria SE-12294979",
       "url_pagina_pesquisa": "https://www.in.gov.br/leiturajornal?data=24-11-2026&secao=do1",
       "orgao_emissor_hits": [],
       "strong_keywords": [
@@ -733,16 +1143,16 @@
       ],
       "weak_keywords": [],
       "score": 5,
-      "xml_file": "DO1_0361.xml"
+      "xml_file": "515_20261124_24656255.xml"
     },
     {
-      "id": "portaria-n-5.708-de-19-de-novembro-de-2026-746042792",
+      "id": "52319421",
       "section": "DO2",
       "pub_date": "24/11/2026",
       "art_type": "Portaria",
       "art_category": "Ministério dos Transportes/Departamento Nacional de Infraestrutura de Transportes",
       "identifica": "PORTARIA N° 5.708, DE 19 DE NOVEMBRO DE 2026",
-      "orgao": "Ministério dos Transportes/Departamento Nacional de Infraestrutura de Transportes",
+      "orgao": "",
       "ementa": "",
       "titulo": "",
       "subtitulo": "",
@@ -752,7 +1162,7 @@
       "cargo": "",
       "page": "60",
       "edition": "220",
-      "url": "https://www.in.gov.br/web/dou/-/portaria-n-5.708-de-19-de-novembro-de-2026-746042792",
+      "url": "https://www.in.gov.br/web/dou/-/PORTARIA N 5.708_24656472-12295115",
       "url_pagina_pesquisa": "https://www.in.gov.br/leiturajornal?data=24-11-2026&secao=do2",
       "orgao_emissor_hits": [],
       "strong_keywords": [
@@ -760,20 +1170,7 @@
       ],
       "weak_keywords": [],
       "score": 5,
-      "xml_file": "DO2_0246.xml"
+      "xml_file": "529_20261124_24656472.xml"
     }
-  ],
-  "origem": {
-    "origem": "in.gov.br/leiturajornal (índice público; INLabs indisponível)",
-    "coleta_alternativa": true,
-    "atos_por_secao": {
-      "DO1": 400,
-      "DO2": 653,
-      "DO1E": 2,
-      "DO2E": 1
-    },
-    "atos_com_texto_integral": 1056,
-    "secoes_com_falha": [],
-    "coletado_em": "2026-11-25T00:05:24Z"
-  }
+  ]
 }
