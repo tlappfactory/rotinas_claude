@@ -1,5 +1,5 @@
 {
-  "run_utc": "2026-12-02T11:46:40Z",
+  "run_utc": "2026-12-02T13:16:33Z",
   "lookback_days": 4,
   "desde": "2026-11-28",
   "ate": "2026-12-02",
@@ -21,25 +21,113 @@
       ]
     },
     "dje_cnj": {
-      "status": "error",
+      "status": "ok",
       "endpoint": "https://www.cnj.jus.br/dje/djeletronico?visaoId=tjdf.djeletronico.comum.internet.apresentacao.VisaoDiarioEletronicoInternetPorData",
-      "itens_vistos": 0,
+      "itens_vistos": 8,
       "fora_da_janela": 0,
-      "selecionados": 0,
+      "selecionados": 4,
       "probe": [
         {
           "url": "https://www.cnj.jus.br/dje/djeletronico?visaoId=tjdf.djeletronico.comum.internet.apresentacao.VisaoDiarioEletronicoInternetPorData",
           "http": 200,
           "content_type": "text/html;charset=ISO-8859-1",
-          "bytes": 9980,
+          "bytes": 13086,
           "inicio": "                   <!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Transitional//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd\">   <html lang=\"pt\"> <head> \t<title>CNJ - Conselho Nacional d"
         },
         {
-          "erro": "tabela da última edição não encontrada (layout mudou?)"
+          "edicao": {
+            "ano": "2026",
+            "numero": "286",
+            "data": "2026-12-02",
+            "pdf": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ286_2026-ASSINADO.PDF&statusDoDiario=ASSINADO"
+          }
+        },
+        {
+          "pdf_http": 200,
+          "bytes": 512985
+        },
+        {
+          "chars_texto": 132474,
+          "blocos_tematicos": 8
         }
-      ]
+      ],
+      "edicao": "286/2026",
+      "data_edicao": "2026-12-02"
     }
   },
-  "articles": [],
-  "total_matched": 0
+  "articles": [
+    {
+      "origem": "dje_cnj",
+      "fonte": "DJE_CNJ",
+      "id": "DJ286_2026#1",
+      "data": "2026-12-02",
+      "tipo": "Diário da Justiça Eletrônico do CNJ",
+      "classe": "",
+      "orgao": "CNJ",
+      "numero_processo": "",
+      "titulo": "DJe CNJ nº 286/2026",
+      "resumo": "N. 0007344-51.2026.2.00.0000 - PROCEDIMENTO DE CONTROLE ADMINISTRATIVO - A: VITOR DE SOUZA VIEIRA. Adv(s).: AM8254 - EVELLYN PRISCILLA OMENA GARCIA VIEIRA. R: TRIBUNAL DE JUSTICA DO ESTADO DE RORAIMA - TJRR. Adv(s).: Nao Consta Advogado. R: DESEMBARGADOR E PRESIDENTE DA COMISSÃO DO II CONCURSO PÚBLICO DE PROVAS E TÍTULOS PARA OUTORGA DE DELEGAÇÕES DE SERVENTIAS EXTRAJUDICIAIS DE NOTAS E DE REGISTRO DO ESTADO DE RORAIMA. Adv(s).: Nao Consta Advogado. R: CENTRO BRASILEIRO DE PESQUISA EM AVALIACAO E SELECAO E DE PROMOCAO DE EVENTOS - CEBRASPE. Adv(s).: Nao Consta Advogado. Conselho Nacional de Justiça Autos: PROCEDIMENTO DE CONTROLE ADMINISTRATIVO - 0007344-51.2026.2.00.0000 Requerente: VITOR DE SOUZA VIEIRA Requerido: TRIBUNAL DE JUSTICA DO ESTADO DE RORAIMA - TJRR e outros DIREITO ADMINISTRATIVO. RECURSO ADMINISTRATIVO EM PROCEDIMENTO DE CONTROLE ADMINISTRATIVO. CONCURSO PÚBLICO PARA OUTORGA DE DELEGAÇÕES DE SERVENTIAS EXTRAJUDICIAIS. PRETENSÃO DE NATUREZA INDIVIDUAL. MATÉRIA PREVIAMENTE JUDICIALIZADA. INOVAÇÃO RECURSAL. IMPOSSIBILIDADE DE INTERFERÊNCIA DO CNJ EM PROCESSO JUDICIAL. INCOMPETÊNCIA DO CNJ. RECURSO DESPROVIDO. I. CASO EM EXAME 1. Recurso administrativo interposto contra decisão monocrática que não conheceu de Procedimento de Controle Administrativo destinado a assegurar a permanência do Recorrente no II Concurso Público de Provas e Títulos para Outorga de Delegações de Serventias Extrajudiciais de Notas e de Registro do Estado de Roraima, com preservação provisóri",
+      "texto_truncated": true,
+      "url": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ286_2026-ASSINADO.PDF&statusDoDiario=ASSINADO",
+      "temas": [
+        "tema_servidor_remuneracao"
+      ],
+      "aviso": "tese não extraída: carece de leitura humana do texto integral"
+    },
+    {
+      "origem": "dje_cnj",
+      "fonte": "DJE_CNJ",
+      "id": "DJ286_2026#2",
+      "data": "2026-12-02",
+      "tipo": "Diário da Justiça Eletrônico do CNJ",
+      "classe": "",
+      "orgao": "CNJ",
+      "numero_processo": "",
+      "titulo": "DJe CNJ nº 286/2026",
+      "resumo": "interferência deste Conselho em controvérsia já submetida ao Poder Judiciário, e, portanto, deixou-se de conhecer do presente Procedimento de Controle Administrativo (Id. 6746606). Em suas razões recursais, o Recorrente alega que não é o único candidato atingido pela falha administrativa no procedimento de efetivação das inscrições dos candidatos isentos, o que, em sua opinião, caracteriza vício estrutural e repercussão institucional da matéria (Id. 6771994). Destaca que não pretende discutir se possui ou não direito a uma vaga. Ressalta que, na verdade, a controvérsia central consiste em saber se a banca examinadora poderia exigir ato de inscrição adicional de candidato já isento, em suposta contrariedade ao texto do instrumento convocatório, à luz do artigo 7º, §3º da Resolução CNJ nº 81/2009. O Recorrente sustenta, ainda, a existência de tratamento anti- isonômico entre candidatos em idêntica situação, tendo em vista que há decisões judiciais divergentes proferidas em mandado de segurança, no mesmo Tribunal, em relação ao Edital nº 01/2025 - TJRR Notários. Por fim, requer, subsidiariamente, o conhecimento parcial do presente PCA no que se refere aos atos supervenientes praticados a partir do Edital nº 18 ? TJRR Notários (após o acórdão denegatório de 19/5/2026) e à mora no julgamento dos recursos pendentes desde 16/6/2026 (embargos de declaração e agravo interno), pois não estão abrangidos pelo objeto do Mandado de Segurança nº 9003842-42.2025.8.23.0000, bem como a fixação",
+      "texto_truncated": true,
+      "url": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ286_2026-ASSINADO.PDF&statusDoDiario=ASSINADO",
+      "temas": [
+        "tema_servidor_remuneracao"
+      ],
+      "aviso": "tese não extraída: carece de leitura humana do texto integral"
+    },
+    {
+      "origem": "dje_cnj",
+      "fonte": "DJE_CNJ",
+      "id": "DJ286_2026#3",
+      "data": "2026-12-02",
+      "tipo": "Diário da Justiça Eletrônico do CNJ",
+      "classe": "",
+      "orgao": "CNJ",
+      "numero_processo": "",
+      "titulo": "DJe CNJ nº 286/2026",
+      "resumo": "de Justiça possui competência para revisar decisão judicial que condiciona a execução de honorários advocatícios ao recolhimento de custas processuais; e (ii) estabelecer se a tentativa de imputar infração disciplinar a magistrados com base em decisão jurisdicional se enquadra na competência correcional do CNJ. III. RAZÕES DE DECIDIR 3. O CNJ é órgão de controle administrativo e financeiro do Judiciário, conforme o art. 103-B, § 4º, da CF/88, sendo-lhe vedado intervir em decisões judiciais, mesmo quando suscitada suposta ilegalidade no conteúdo do ato jurisdicional. 4. A decisão impugnada foi proferida no exercício regular da atividade jurisdicional e se encontra protegida pela independência funcional dos magistrados. 5. A jurisprudência do CNJ é pacífica no sentido de que não cabe a este Conselho revisar decisões judiciais ou atuar em pleitos de interesse estritamente individual, consoante o Enunciado Administrativo CNJ nº 17. 6. A própria recorrente já havia interposto recurso judicial (agravo de instrumento), tendo inclusive sido retificada a decisão originária, o que configura perda superveniente do objeto. 7. Não é possível ampliar o escopo do processo recursal para incluir imputações disciplinares não deduzidas na petição inicial, sob pena de ofensa ao princípio da congruência processual. 8. O controle disciplinar exercido pelo CNJ não alcança o mérito de decisões judiciais, salvo indício concreto de desvio funcional, o que não se verifica no caso. IV. DISPOSITIVO E TES",
+      "texto_truncated": true,
+      "url": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ286_2026-ASSINADO.PDF&statusDoDiario=ASSINADO",
+      "temas": [
+        "tema_servidor_remuneracao"
+      ],
+      "aviso": "tese não extraída: carece de leitura humana do texto integral"
+    },
+    {
+      "origem": "dje_cnj",
+      "fonte": "DJE_CNJ",
+      "id": "DJ286_2026#5",
+      "data": "2026-12-02",
+      "tipo": "Diário da Justiça Eletrônico do CNJ",
+      "classe": "",
+      "orgao": "CNJ",
+      "numero_processo": "",
+      "titulo": "DJe CNJ nº 286/2026",
+      "resumo": "redação dada pela Resolução nº 481/2022, confere ao Magistrado competência para decidir sobre a forma de realização dos atos processuais, no exercício do poder de condução do processo. 9. Na hipótese, a designação de audiência presencial foi devidamente fundamentada com base em circunstâncias concretas, como limitações tecnológicas dos jurisdicionados, volume processual elevado e necessidade de garantir a duração razoável do processo, nos termos do art. 5º, LXXVIII, da Constituição. 10. Além disso, a ausência de impugnação específica dos fundamentos da decisão recorrida, em violação ao princípio da dialeticidade recursal, impede a reforma do julgado. IV. DISPOSITIVO E TESE 11. Recurso administrativo conhecido e desprovido. Teses de julgamento: \"1. Não compete ao CNJ revisar atos jurisdicionais tampouco conhecer de Pedido de Providências fundado em interesse meramente individual. 2. A adoção do Juízo 100% Digital não impede a realização de atos presenciais, quando justificada por circunstâncias concretas e no exercício da discricionariedade regrada do Magistrado. 3. A ausência de impugnação específica dos fundamentos da decisão recorrida configura violação ao princípio da dialeticidade recursal e impede a reforma do julgado.\" (CNJ - RA - Recurso Administrativo em PP - Pedido de Providências - Conselheiro - 0000902-69.2026.2.00.0000 - Rel. SILVIO AMORIM - 8ª Sessão Virtual de 2026 - julgado em 29/05/2026 ). (g.n.) Assim, diante da inexistência de elementos que justifiquem sua m",
+      "texto_truncated": true,
+      "url": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ286_2026-ASSINADO.PDF&statusDoDiario=ASSINADO",
+      "temas": [
+        "tema_servidor_remuneracao"
+      ],
+      "aviso": "tese não extraída: carece de leitura humana do texto integral"
+    }
+  ],
+  "total_matched": 4
 }

@@ -1,13 +1,13 @@
 {
-  "run_utc": "2026-12-02T11:46:21Z",
+  "run_utc": "2026-12-02T13:15:21Z",
   "lookback_days": 14,
   "cutoff_date": "2026-11-18",
   "endpoint": "https://dados-abertos.apps.tcu.gov.br/api/acordao/recupera-acordaos",
-  "pages_fetched": 3,
-  "items_seen": 1500,
-  "min_date_seen": "2026-10-20",
+  "pages_fetched": 4,
+  "items_seen": 2000,
+  "min_date_seen": "2026-10-06",
   "max_date_seen": "2026-12-01",
-  "total_matched": 104,
+  "total_matched": 106,
   "articles": [
     {
       "key": "ACORDAO-COMPLETO-2774964",
@@ -626,6 +626,27 @@
       "score": 10
     },
     {
+      "key": "ACORDAO-COMPLETO-2785838",
+      "tipo": "ACÓRDÃO",
+      "numeroAcordao": "5648",
+      "anoAcordao": "2026",
+      "colegiado": "Segunda Câmara",
+      "dataSessao": "01/12/2026",
+      "relator": "ANTONIO ANASTASIA",
+      "situacao": "OFICIALIZADO",
+      "titulo": "ACÓRDÃO 5648/2026 ATA 42/2026 - SEGUNDA CÂMARA",
+      "sumario": "APOSENTADORIA. REGRA DE TRANSIÇÃO PREVISTA NO ART. 20 DA EMENDA CONSTITUCIONAL 103/2019. SERVIDORA INVESTIDA EM CARGO PÚBLICO EFETIVO ANTERIORMENTE A 31/12/2003. NÃO OPTANTE PELO REGIME DE PREVIDÊNCIA COMPLEMENTAR. PROVENTOS CALCULADOS COM BASE NA MÉDIA DAS REMUNERAÇÕES DE CONTRIBUIÇÃO. IMPOSSIBILIDADE. INCIDÊNCIA DO ART. 20, § 2º, INCISO I, DA EC 103/2019. DIREITO À INTEGRALIDADE E À PARIDADE. NEGATIVA DE REGISTRO. DETERMINAÇÕES.",
+      "urlAcordao": "https://contas.tcu.gov.br/pesquisaJurisprudencia/#/detalhamento/11/*/KEY:%22ACORDAO-COMPLETO-2785838%22/DTRELEVANCIA%2520desc%252C%2520NUMACORDAOINT%2520desc/false/1/false",
+      "urlArquivoPDF": null,
+      "strong_keywords": [
+        "aposentadoria",
+        "funpresp"
+      ],
+      "weak_keywords": [],
+      "trt17_hits": [],
+      "score": 10
+    },
+    {
       "key": "ACORDAO-COMPLETO-2785837",
       "tipo": "ACÓRDÃO",
       "numeroAcordao": "5647",
@@ -742,6 +763,27 @@
       "titulo": "ACÓRDÃO 5642/2026 ATA 42/2026 - SEGUNDA CÂMARA",
       "sumario": "APOSENTADORIA. MINISTERIO DA SAUDE. PROVENTOS CALCULADOS COM FUNDAMENTO NO ART. 4º, § 6º, II, DA EC 103/2019, COM A METODOLOGIA DO ART. 26, § 2º, I, DA MESMA NORMA CONSTITUCIONAL. SERVIDOR INVESTIDO EM CARGO PÚBLICO EFETIVO ANTES DE 31/12/2003, NÃO OPTANTE PELO REGIME DE PREVIDÊNCIA COMPLEMENTAR. PROVENTOS CALCULADOS PELA MÉDIA DAS REMUNERAÇÕES DE CONTRIBUIÇÃO. IMPOSSIBILIDADE. INCIDÊNCIA DO ART. 4º, § 6º, I, DA EC 103/2019. PROVENTOS INTEGRAIS E INCIDÊNCIA DA PARIDADE. NEGATIVA DE REGISTRO DO ATO. DETERMINAÇÕES.",
       "urlAcordao": "https://contas.tcu.gov.br/pesquisaJurisprudencia/#/detalhamento/11/*/KEY:%22ACORDAO-COMPLETO-2786524%22/DTRELEVANCIA%2520desc%252C%2520NUMACORDAOINT%2520desc/false/1/false",
+      "urlArquivoPDF": null,
+      "strong_keywords": [
+        "aposentadoria",
+        "funpresp"
+      ],
+      "weak_keywords": [],
+      "trt17_hits": [],
+      "score": 10
+    },
+    {
+      "key": "ACORDAO-COMPLETO-2786523",
+      "tipo": "ACÓRDÃO",
+      "numeroAcordao": "5641",
+      "anoAcordao": "2026",
+      "colegiado": "Segunda Câmara",
+      "dataSessao": "01/12/2026",
+      "relator": "ANTONIO ANASTASIA",
+      "situacao": "OFICIALIZADO",
+      "titulo": "ACÓRDÃO 5641/2026 ATA 42/2026 - SEGUNDA CÂMARA",
+      "sumario": "APOSENTADORIA. REGRA DE TRANSIÇÃO PREVISTA NO ART. 20 DA EMENDA CONSTITUCIONAL 103/2019. SERVIDORA INVESTIDA EM CARGO PÚBLICO EFETIVO ANTERIORMENTE A 31/12/2003. NÃO OPTANTE PELO REGIME DE PREVIDÊNCIA COMPLEMENTAR. PROVENTOS CALCULADOS COM BASE NA MÉDIA DAS REMUNERAÇÕES DE CONTRIBUIÇÃO. IMPOSSIBILIDADE. INCIDÊNCIA DO ART. 20, § 2º, INCISO I, DA EC 103/2019. DIREITO À INTEGRALIDADE E À PARIDADE. NEGATIVA DE REGISTRO. DETERMINAÇÕES.",
+      "urlAcordao": "https://contas.tcu.gov.br/pesquisaJurisprudencia/#/detalhamento/11/*/KEY:%22ACORDAO-COMPLETO-2786523%22/DTRELEVANCIA%2520desc%252C%2520NUMACORDAOINT%2520desc/false/1/false",
       "urlArquivoPDF": null,
       "strong_keywords": [
         "aposentadoria",

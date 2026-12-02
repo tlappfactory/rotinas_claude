@@ -1,5 +1,5 @@
 {
-  "run_utc": "2026-12-02T11:46:41Z",
+  "run_utc": "2026-12-02T13:16:35Z",
   "lookback_days": 4,
   "desde": "2026-11-28",
   "ate": "2026-12-02",
@@ -21,9 +21,9 @@
       ]
     },
     "dje_cnj": {
-      "status": "error",
+      "status": "ok",
       "endpoint": "https://www.cnj.jus.br/dje/djeletronico?visaoId=tjdf.djeletronico.comum.internet.apresentacao.VisaoDiarioEletronicoInternetPorData",
-      "itens_vistos": 0,
+      "itens_vistos": 3,
       "fora_da_janela": 0,
       "selecionados": 0,
       "probe": [
@@ -31,13 +31,28 @@
           "url": "https://www.cnj.jus.br/dje/djeletronico?visaoId=tjdf.djeletronico.comum.internet.apresentacao.VisaoDiarioEletronicoInternetPorData",
           "http": 200,
           "content_type": "text/html;charset=ISO-8859-1",
-          "bytes": 9980,
+          "bytes": 13086,
           "inicio": "                   <!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Transitional//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd\">   <html lang=\"pt\"> <head> \t<title>CNJ - Conselho Nacional d"
         },
         {
-          "erro": "tabela da última edição não encontrada (layout mudou?)"
+          "edicao": {
+            "ano": "2026",
+            "numero": "286",
+            "data": "2026-12-02",
+            "pdf": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ286_2026-ASSINADO.PDF&statusDoDiario=ASSINADO"
+          }
+        },
+        {
+          "pdf_http": 200,
+          "bytes": 512985
+        },
+        {
+          "chars_texto": 132474,
+          "blocos_tematicos": 3
         }
-      ]
+      ],
+      "edicao": "286/2026",
+      "data_edicao": "2026-12-02"
     }
   },
   "articles": [],
