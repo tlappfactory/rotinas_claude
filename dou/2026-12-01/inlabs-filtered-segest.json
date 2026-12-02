@@ -1,7 +1,7 @@
 {
   "date": "2026-12-01",
-  "total_xml_files": 1381,
-  "matched_articles": 33,
+  "total_xml_files": 1459,
+  "matched_articles": 37,
   "discarded_individual_acts": {
     "total": 22,
     "by_section": {
@@ -487,6 +487,39 @@
       "xml_file": "515_20261201_24684021-7.xml"
     },
     {
+      "id": "52439306",
+      "section": "DO1E",
+      "pub_date": "01/12/2026",
+      "art_type": "Portaria",
+      "art_category": "Ministério do Planejamento e Orçamento/Gabinete do Ministro",
+      "identifica": "PORTARIA GM/MPO Nº 502, DE 30 DE NOVEMBRO DE 2026",
+      "orgao": "",
+      "ementa": "Abre aos Orçamentos Fiscal e da Seguridade Social da União, em favor dos Ministérios da Saúde; dos Transportes; do Desenvolvimento e Assistência Social, Família e Combate à Fome; e do Empreendedorismo, da Microempresa e da Empresa de Pequeno Porte, crédito suplementar no valor de R$ 3.093.743.284,00, para reforço de dotações constantes da Lei Orçamentária vigente.",
+      "titulo": "",
+      "subtitulo": "",
+      "texto_resumo": "PORTARIA GM/MPO Nº 502, DE 30 DE NOVEMBRO DE 2026 Abre aos Orçamentos Fiscal e da Seguridade Social da União, em favor dos Ministérios da Saúde; dos Transportes; do Desenvolvimento e Assistência Social, Família e Combate à Fome; e do Empreendedorismo, da Microempresa e da Empresa de Pequeno Porte, crédito suplementar no valor de R$ 3.093.743.284,00, para reforço de dotações constantes da Lei Orçamentária vigente. O MINISTRO DE ESTADO DO PLANEJAMENTO E ORÇAMENTO, no uso da competência que lhe foi delegada pelo art. 1º, inciso II, do Decreto nº 12.813, de 9 de janeiro de 2026, e tendo em vista as autorizações contidas no art. 4º, § 1º, incisos I e IV; e § 2º, incisos I, II e V, da Lei nº 15.346, de 14 de janeiro de 2026, e no art. 53, § 2º, da Lei nº 15.321, de 31 de dezembro de 2025, resolve: Art. 1º Abrir aos Orçamentos Fiscal e da Seguridade Social da União (Lei nº 15.346, de 14 de janeiro de 2026), em favor dos Ministérios da Saúde; dos Transportes; do Desenvolvimento e Assistência Social, Família e Combate à Fome; e do Empreendedorismo, da Microempresa e da Empresa de Pequeno Porte, crédito suplementar no valor de R$ 3.093.743.284,00 (três bilhões, noventa e três milhões, setecentos e quarenta e três mil, duzentos e oitenta e quatro reais) para atender às programações constantes do Anexo I. Art. 2º Os recursos necessários à abertura do crédito de que trata o art. 1º decorrem de: I - incorporação de excesso de arrecadação referente ao \"Fundo Social - FS - Recursos destinados à Educação Pública e à Saúde nos termos do art. 6º da Lei nº 15.164, de 14 de julho de 2025\", no valor de R$ 3.066.097.299,00 (três bilhões, sessenta e seis milhões, noventa e sete mil, duzentos e noventa e nove reais); e II - anulação de dotações orçamentárias, em R$ 27.645.985,00 (vinte e sete milhões, seiscentos e quarenta e cinco mil, novecentos e oitenta e cinco reais), conforme indicado no Anexo II. Art. 3º Esta Portaria entra em vigor na data de sua publicação. BRUNO MORETTI ANEXOS ÓRGÃO: 36000 - Ministério da Saúde UNIDADE: 36201 - Fundação Oswaldo Cruz ANEXO I Crédito Suplementar PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO ) Recurso de Todas as Fontes R$ 1,00 PROGRAMÁTICA PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO FUNCIONAL E S F G N D R P M O D I U F T E VALOR 5120 Pesquisa, Desenvolvimento, Inovação, Produção e Avaliação de Tecnologias em Saúde 15.000.000 Atividades 5120 21BF Pesquisa, Desenvolvimento Tecnológico e Inovação em Saúde 10 571 10.000.000 5120 21BF 0001 Pesquisa, Desenvolvimento Tecnológico e Inovação em Saúde - Nacional 10 571 10.000.000 S 3-ODC 2 90 6 3049 10.000.000 5120 8305 Atenção de Referência e Pesquisa Clínica 10 571 5.000.000 5120 8305 0001 Atenção de Referência e Pesquisa Clínica - Nacional 10 571 5.000.000 S 3-ODC 2 90 6 3049 5.000.000 5121 Gestão, Trabalho, Educação e Transformação Digital na Saúde 5.000.000 Atividades 5121 20YD Educação e Trabalho na Saúde 10 128 5.000.000 5121 20YD 0001 Educação e Trabalho na Saúde - Nacional 10 128 5.000.000 S 3-ODC 2 90 6 3049 5.000.000 TOTAL - FISCAL 0 TOTAL - SEGURIDADE 20.000.000 TOTAL - GERAL 20.000.000 ÓRGÃO: 36000 - Ministério da Saúde UNIDADE: 36901 - Fundo Nacional de Saúde ANEXO I Crédito Suplementar PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO ) Recurso de Todas as Fontes R$ 1,00 PROGRAMÁTICA PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO FUNCIONAL E S F G N D R P M O D I U F T E VALOR 5118 Atenção Especializada à Saúde 2.452.877.840 Atividades 5118 8585 Atenção à Saúde da População para Procedimentos em Média e Alta Complexidade 10 302 2.452.877.840 5118 8585 0001 Atenção à Saúde da População para Procedimentos em Média e Alta Complexidade - Nacional 10 302 2.452.877.840 S 3-ODC 1 31 6 1146 1.000.000.000 S 3-ODC 1 41 6 1146 1.452.877.840 5119 Atenção Primária à Saúde 613.219.459 Atividades 5119 219A Piso de Atenção Primária à Saúde 10 301 613.219.459 5119 219A 0001 Piso de Atenção Primária à Saúde - Nacional 10 301 613.219.459 S 3-ODC 1 41 0 1146 66.097.299 S 3-ODC 1 41 6 1146 547.122.160 TOTAL - FISCAL 0 TOTAL - SEGURIDADE 3.066.097.299 TOTAL - GERAL 3.066.097.299 ÓRGÃO: 39000 - Ministério dos Transportes UNIDADE: 39252 - Departamento Nacional de Infraestrutura de Transportes - DNIT ANEXO I Crédito Suplementar PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO ) Recurso de Todas as Fontes R$ 1,00 PROGRAMÁTICA PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO FUNCIONAL E S F G N D R P M O D I U F T E VALOR 0032 Programa de Gestão e Manutenção do Poder Executivo 1.204.972 Atividades 0032 218T Manutenção e Operação da Infraestrutura de Tecnologia da Informação 26 126 1.204.972 0032 218T 0001 Manutenção e Operação da Infraestrutura de Tecnologia da Informação - Nacional 26 126 1.204.972 F 3-ODC 2 90 0 1000 1.204.972 TOTAL - FISCAL 1.204.972 TOTAL - SEGURIDADE 0 TOTAL - GERAL 1.204.972 ÓRGÃO: 55000 - Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome UNIDADE: 55901 - Fundo Nacional de Assistência Social ANEXO I Crédito Suplementar PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO ) Recurso de Todas as Fontes R$ 1,00 PROGRAMÁTICA PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO FUNCIONAL E S F G N D R P M O D I U F T E VALOR 5131 Proteção Social pelo Sistema Único de Assistência Social (SUAS) 3.441.013 Operações Especiais 5131 00TZ Auxílio-Inclusão às Pessoas com Deficiência (Lei nº 14.176, de 22 de junho de 2021) 08 242 3.441.013 5131 00TZ 0001 Auxílio-Inclusão às Pessoas com Deficiência (Lei nº 14.176, de 22 de junho de 2021) - Nacional 08 242 3.441.013 S 3-ODC 1 90 0 1000 3.441.013 TOTAL - FISCAL 0 TOTAL - SEGURIDADE 3.441.013 TOTAL - GERAL 3.441.013 ÓRGÃO: 69000 - Ministério do Empreendedorismo, da Microempresa e da Empresa de Pequeno Porte UNIDADE: 69101 - Ministério do Empreendedorismo, da Microempresa e da Empresa de Pequeno Porte - Administração direta ANEXO I Crédito Suplementar PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO ) Recurso de Todas as Fontes R$ 1,00 PROGRAMÁTICA PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO FUNCIONAL E S F G N D R P M O D I U F T E VALOR 2802 Empreendedorismo e Inclusão Socioprodutiva 3.0",
+      "texto_truncated": true,
+      "assina": "",
+      "cargo": "",
+      "page": "1",
+      "edition": "225-A",
+      "url": "https://www.in.gov.br/web/dou/-/Portaria MPO NA 502 de 30 de nov-12317074",
+      "url_pagina_pesquisa": "https://www.in.gov.br/leiturajornal?data=01-12-2026&secao=do1e",
+      "orgao_emissor_hits": [],
+      "strong_keywords": [
+        "acessibilidade_inclusao"
+      ],
+      "weak_keywords": [
+        "inclusao_diversidade",
+        "inovacao_processos",
+        "orcamento_estrategia",
+        "riscos_projetos",
+        "sustentabilidade_geral"
+      ],
+      "score": 10,
+      "xml_file": "600_20261201_24684273.xml"
+    },
+    {
       "id": "52418590",
       "section": "DO2",
       "pub_date": "01/12/2026",
@@ -850,6 +883,68 @@
       "xml_file": "515_20261201_24668549-1.xml"
     },
     {
+      "id": "52439669",
+      "section": "DO1E",
+      "pub_date": "01/12/2026",
+      "art_type": "Portaria",
+      "art_category": "Ministério do Planejamento e Orçamento/Gabinete do Ministro",
+      "identifica": "",
+      "orgao": "",
+      "ementa": "",
+      "titulo": "",
+      "subtitulo": "",
+      "texto_resumo": "ÓRGÃO: 56000 - Ministério das Cidades UNIDADE: 56101 - Ministério das Cidades - Administração Direta ANEXO II Crédito Suplementar PROGRAMA DE TRABALHO ( CANCELAMENTO ) Recurso de Todas as Fontes R$ 1,00 PROGRAMÁTICA PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO FUNCIONAL E S F G N D R P M O D I U F T E VALOR 2319 Mobilidade Urbana 450.001 Operações Especiais 2319 00T1 Apoio à Política Nacional de Desenvolvimento Urbano Voltado à Implantação e Qualificação Viária 15 451 450.001 2319 00T1 0031 Apoio à Política Nacional de Desenvolvimento Urbano Voltado à Implantação e Qualificação Viária - No Estado de Minas Gerais 15 451 1 F 4-INV 6 99 0 1000 1 2319 00T1 0041 Apoio à Política Nacional de Desenvolvimento Urbano Voltado à Implantação e Qualificação Viária - No Estado do Paraná 15 451 450.000 F 4-INV 6 99 0 1000 450.000 TOTAL - FISCAL 450.001 TOTAL - SEGURIDADE 0 TOTAL - GERAL 450.001 ÓRGÃO: 58000 - Ministério da Pesca e Aquicultura UNIDADE: 58101 - Ministério da Pesca e Aquicultura- Administração Direta ANEXO II Crédito Suplementar PROGRAMA DE TRABALHO ( CANCELAMENTO ) Recurso de Todas as Fontes R$ 1,00 PROGRAMÁTICA PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO FUNCIONAL E S F G N D R P M O D I U F T E VALOR 5801 Pesca e Aquicultura Sustentáveis 1 Atividades 5801 20Y0 Desenvolvimento da Aquicultura 20 608 1 5801 20Y0 0031 Desenvolvimento da Aquicultura - No Estado de Minas Gerais 20 608 1 F 4-INV 6 99 0 1000 1 TOTAL - FISCAL 1 TOTAL - SEGURIDADE 0 TOTAL - GERAL 1 ÓRGÃO: 65000 - Ministério das Mulheres UNIDADE: 65101 - Ministério das Mulheres - Administração Direta ANEXO II Crédito Suplementar PROGRAMA DE TRABALHO ( CANCELAMENTO ) Recurso de Todas as Fontes R$ 1,00 PROGRAMÁTICA PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO FUNCIONAL E S F G N D R P M O D I U F T E VALOR 5661 Igualdade de Decisão e Poder para Mulheres 500.000 Atividades 5661 21GF Fomento à Participação Efetiva das Mulheres nos Espaços de Poder e Decisão 14 422 500.000 5661 21GF 0001 Fomento à Participação Efetiva das Mulheres nos Espaços de Poder e Decisão - Nacional 14 422 200.000 F 3-ODC 6 99 0 1000 200.000 5661 21GF 0032 Fomento à Participação Efetiva das Mulheres nos Espaços de Poder e Decisão - No Estado do Espírito Santo 14 422 200.000 F 3-ODC 6 99 0 1000 200.000 5661 21GF 0035 Fomento à Participação Efetiva das Mulheres nos Espaços de Poder e Decisão - No Estado de São Paulo 14 422 100.000 F 3-ODC 6 50 0 1000 100.000 5662 Mulher Viver sem Violência 300.000 Atividades 5662 21GJ Apoio às Iniciativas de Prevenção, Acesso à Justiça e Enfrentamento à Violência Contra as Mulheres 14 422 300.000 5662 21GJ 0031 Apoio às Iniciativas de Prevenção, Acesso à Justiça e Enfrentamento à Violência Contra as Mulheres - No Estado de Minas Gerais 14 422 300.000 F 3-ODC 6 40 0 1000 200.000 F 3-ODC 6 50 0 1000 100.000 5663 Autonomia Econômica das Mulheres 1.100.000 Atividades 5663 21GG Promoção da Igualdade de Direitos e da Autonomia Econômica das Mulheres 14 422 1.100.000 5663 21GG 0031 Promoção da Igualdade de Direitos e da Autonomia Econômica das Mulheres - No Estado de Minas Gerais 14 422 400.000 F 3-ODC 6 99 0 1000 400.000 5663 21GG 0032 Promoção da Igualdade de Direitos e da Autonomia Econômica das Mulheres - No Estado do Espírito Santo 14 422 400.000 F 3-ODC 6 99 0 1000 400.000 5663 21GG 0041 Promoção da Igualdade de Direitos e da Autonomia Econômica das Mulheres - No Estado do Paraná 14 422 100.000 F 3-ODC 6 40 0 1000 100.000 5663 21GG 0053 Promoção da Igualdade de Direitos e da Autonomia Econômica das Mulheres - No Distrito Federal 14 422 200.000 F 3-ODC 6 99 0 1000 200.000 TOTAL - FISCAL 1.900.000 TOTAL - SEGURIDADE 0 TOTAL - GERAL 1.900.000 ÓRGÃO: 73000 - Transferências a Estados, Distrito Federal e Municípios UNIDADE: 73113 - Recursos sob Supervisão do Ministério da Gestão e Inovação em Serviços Públicos ANEXO II Crédito Suplementar PROGRAMA DE TRABALHO ( CANCELAMENTO ) Recurso de Todas as Fontes R$ 1,00 PROGRAMÁTICA PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO FUNCIONAL E S F G N D R P M O D I U F T E VALOR 0903 Operações Especiais: Transferências Constitucionais e as Decorrentes de Legislação Específica 72.195.320 Operações Especiais 0903 0EC2 Transferências Especiais 28 845 72.195.320 0903 0EC2 0001 Transferências Especiais - Nacional 28 845 5.020.000 F 4-INV 6 30 0 1000 5.020.000 0903 0EC2 0011 Transferências Especiais - No Estado de Rondônia 28 845 900.000 F 3-ODC 6 30 0 1000 200.000 F 3-ODC 6 40 0 1000 400.000 F 4-INV 6 40 0 1000 300.000 0903 0EC2 0012 Transferências Especiais - No Estado do Acre 28 845 600.000 F 3-ODC 6 40 0 1000 400.000 F 4-INV 6 40 0 1000 200.000 0903 0EC2 0014 Transferências Especiais - No Estado de Roraima 28 845 2.000.000 F 4-INV 6 40 0 1000 2.000.000 0903 0EC2 0015 Transferências Especiais - No Estado do Pará 28 845 500.000 F 3-ODC 6 40 0 1000 500.000 0903 0EC2 0016 Transferências Especiais - No Estado do Amapá 28 845 4.070.000 F 3-ODC 6 30 0 1000 4.070.000 0903 0EC2 0021 Transferências Especiais - No Estado do Maranhão 28 845 2.000.000 F 3-ODC 6 40 0 1000 2.000.000 0903 0EC2 0022 Transferências Especiais - No Estado do Piauí 28 845 3.295.000 F 3-ODC 6 30 0 1000 3.295.000 0903 0EC2 0023 Transferências Especiais - No Estado do Ceará 28 845 1.900.000 F 4-INV 6 40 0 1000 1.900.000 0903 0EC2 0024 Transferências Especiais - No Estado do Rio Grande do Norte 28 845 365.600 F 3-ODC 6 99 0 1000 100.000 F 4-INV 6 99 0 1000 265.600 0903 0EC2 0025 Transferências Especiais - No Estado da Paraíba 28 845 2.400.000 F 4-INV 6 40 0 1000 2.400.000 0903 0EC2 0026 Transferências Especiais - No Estado de Pernambuco 28 845 5.500.000 F 3-ODC 6 40 0 1000 4.500.000 F 4-INV 6 40 0 1000 1.000.000 0903 0EC2 0027 Transferências Especiais - No Estado de Alagoas 28 845 19.942.500 F 3-ODC 6 40 0 1000 9.900.000 F 4-INV 6 40 0 1000 10.042.500 0903 0EC2 0028 Transferências Especiais - No Estado de Sergipe 28 845 1.950.000 F 3-ODC 6 40 0 1000 550.000 F 4-INV 6 40 0 1000 1.400.000 0903 0EC2 0029 Transferências Especiais - No Estado da Bahia 28 845 5.402.007 F 3-ODC 6 40 0 1000 1.75",
+      "texto_truncated": true,
+      "assina": "",
+      "cargo": "",
+      "page": "101",
+      "edition": "225-A",
+      "url": "https://www.in.gov.br/web/dou/-/Portaria MPO nA 524 de 30 de nov-12317078",
+      "url_pagina_pesquisa": "https://www.in.gov.br/leiturajornal?data=01-12-2026&secao=do1e",
+      "orgao_emissor_hits": [],
+      "strong_keywords": [
+        "acessibilidade_inclusao"
+      ],
+      "weak_keywords": [
+        "inclusao_diversidade",
+        "inovacao_processos",
+        "sustentabilidade_geral"
+      ],
+      "score": 8,
+      "xml_file": "600_20261201_24684279-9.xml"
+    },
+    {
+      "id": "52425902",
+      "section": "DO1E",
+      "pub_date": "01/12/2026",
+      "art_type": "Portaria",
+      "art_category": "Ministério do Turismo/Gabinete do Ministro",
+      "identifica": "PORTARIA MTUR Nº 40, DE 30 DE NOVEMBRO DE 2026",
+      "orgao": "",
+      "ementa": "Institui o grupo de trabalho responsável pela elaboração de proposta do 6º Plano Nacional de Turismo.",
+      "titulo": "",
+      "subtitulo": "",
+      "texto_resumo": "PORTARIA MTUR Nº 40, DE 30 DE NOVEMBRO DE 2026 Institui o grupo de trabalho responsável pela elaboração de proposta do 6º Plano Nacional de Turismo. O MINISTRO DE ESTADO DO TURISMO, no uso das atribuições que lhe confere o art. 87, parágrafo único, I e II, da Constituição, resolve: Art. 1º Fica instituído o grupo de trabalho, de caráter temporário, responsável pela elaboração da proposta do 6º Plano Nacional de Turismo. Art. 2º Ao grupo de trabalho compete: I - analisar, revisar e avaliar estudos, pesquisas, bem como demais evidências e insumos relevantes para subsidiar tecnicamente a elaboração de proposta do 6º Plano Nacional de Turismo; II - identificar desafios, oportunidades, tendências e outras questões estratégicas para o desenvolvimento do turismo nacional a serem incorporadas ao Plano, prezando pelo cumprimento da Política Nacional de Turismo; III - propor elementos de planejamento, tais como resultados, objetivos, diretrizes, prioridades, programas, metas e indicadores para o período de vigência definido para o Plano; IV - promover consulta às unidades do Ministério do Turismo, aos atores do Sistema Nacional de Turismo, aos segmentos públicos e privados interessados, inclusive o Conselho Nacional de Turismo, bem como analisar e incorporar, quando pertinente, subsídios para elaboração da proposta do 6º Plano Nacional de Turismo, decorrentes da articulação federativa, da participação social e do diálogo com tais atores; V - assegurar a coerência e o alinhamento do Plano com a Política Nacional de Turismo, com os demais instrumentos de planejamento e gestão pertinentes, bem como a legislação e normativos aplicáveis; e VI - apreciar e validar tecnicamente os produtos intermediários e a proposta consolidada do 6º Plano Nacional de Turismo, incluindo estratégias e mecanismos de implementação, monitoramento e avaliação, para posterior submissão às instâncias competentes. Art. 3º O grupo de trabalho será composto pelos titulares das unidades a seguir relacionadas, na qualidade de membros natos: I - Secretaria-Executiva: a) Diretoria de Gestão Estratégica, que o presidirá; e b) Subsecretaria de Administração. II - Secretaria Nacional de Políticas de Turismo: a) Coordenação-Geral de Definição de Áreas Estratégicas para o Desenvolvimento do Turismo; b) Coordenação-Geral de Inovação, Inteligência e Estatísticas no Turismo; c) Coordenação-Geral de Produtos e Experiências Turísticas; d) Coordenação-Geral de Turismo Sustentável e Responsável; e) Coordenação-Geral de Qualificação no Turismo; f) Coordenação-Geral de Formalização e Fiscalização de Prestadores de Serviços Turísticos; g) Coordenação-Geral de Marketing e Expansão Digital; e h) Coordenação-Geral de Fomento a Eventos Turísticos. III - Secretaria Nacional de Infraestrutura, Crédito e Investimentos no Turismo: a) Coordenação-Geral de Infraestrutura Turística; b) Coordenação-Geral de Mobilidade e Conectividade Turística; c) Coordenação-Geral de Atração de Investimentos; d) Coordenação-Geral de Apoio ao Crédito; e e) Coordenação-Geral de Parcerias e Concessões. § 1º O presidente e os membros titulares do grupo de trabalho pertencentes à estrutura do Ministério do Turismo terão como suplentes natos seus substitutos eventuais, que os substituirão em suas ausências e impedimentos legais. Art. 4º O grupo de trabalho se reunirá, em caráter ordinário, conforme cronograma de atividades, deliberado em sua primeira reunião de trabalho e, em caráter extraordinário, mediante convocação de seu presidente. § 1º O horário de início e de término das reuniões, bem como as pautas para discussão e deliberação serão especificados em ato convocatório próprio. § 2º As reuniões do grupo de trabalho serão instaladas em primeira convocação com a maioria absoluta de seus membros e, em segunda convocação, com qualquer número de presentes. § 3º As deliberações do grupo de trabalho serão aprovadas por maioria simples. Art. 5º A secretaria-executiva do colegiado, responsável pelo apoio técnico e administrativo ao grupo de trabalho, será exercida pela Coordenação-Geral de Planejamento e Inovação Institucional. Parágrafo único. Compete à secretaria-executiva prestar o suporte administrativo, técnico e metodológico à Presidência e aos membros do Grupo de Trabalho, incluindo a organização, a documentação e o registro das atividades, o desenvolvimento da metodologia, a facilitação das atividades e a sistematização dos insumos e produtos decorrentes do processo de elaboração do Plano Nacional de Turismo. Art. 6º Os membros do grupo de trabalho reunir-se-ão presencialmente ou por videoconferência mensalmente, nos termos do disposto no Decreto nº 10.416, de 7 de julho de 2020. § 1º As reuniões ordinárias serão convocadas com antecedência mínima de sete dias, e as extraordinárias, com antecedência mínima de quarenta e oito horas, pelo seu presidente. § 2º O quórum de reunião da primeira chamada do Grupo de Trabalho é de maioria absoluta, da segunda chamada, de pelo menos um representante de cada Unidade Superior do Grupo de Trabalho, e o quórum de aprovação é de maioria simples dos presentes. § 3º As reuniões serão realizadas, em primeira convocação, com a presença da maioria absoluta dos representantes e, trinta minutos depois, em segunda convocação, com os representantes presentes, observado o quórum de aprovação de maioria simples dos presentes. Art. 7º A participação no grupo de trabalho será considerada prestação de serviço público relevante, não remunerada. Art. 8º O presidente do grupo de trabalho poderá convidar especialistas, representantes de outras unidades do Ministério do Turismo, bem como de outras organizações, públicas e privadas, para participar das reuniões, sem direito a voto. § 1º A Agência Brasileira de Promoção Internacional do Turismo (Embratur) será convidada permanente das reuniões do grupo de trabalho. § 2º Os convidados de que trata o caput poderão apresentar informações, estudos, subsídios técnicos para contribuir com as propostas relacionadas à a",
+      "texto_truncated": true,
+      "assina": "",
+      "cargo": "",
+      "page": "13",
+      "edition": "225-B",
+      "url": "https://www.in.gov.br/web/dou/-/PORTARIA MTUR NA 40 - Institui o-12316465",
+      "url_pagina_pesquisa": "https://www.in.gov.br/leiturajornal?data=01-12-2026&secao=do1e",
+      "orgao_emissor_hits": [],
+      "strong_keywords": [
+        "planejamento_estrategico"
+      ],
+      "weak_keywords": [
+        "estatistica_pesquisa",
+        "inovacao_processos",
+        "orcamento_estrategia"
+      ],
+      "score": 8,
+      "xml_file": "601_20261201_24683511.xml"
+    },
+    {
       "id": "52428218",
       "section": "DO1",
       "pub_date": "01/12/2026",
@@ -938,6 +1033,36 @@
       ],
       "score": 7,
       "xml_file": "515_20261201_24684025.xml"
+    },
+    {
+      "id": "52439666",
+      "section": "DO1E",
+      "pub_date": "01/12/2026",
+      "art_type": "Portaria",
+      "art_category": "Ministério do Planejamento e Orçamento/Gabinete do Ministro",
+      "identifica": "",
+      "orgao": "",
+      "ementa": "",
+      "titulo": "",
+      "subtitulo": "",
+      "texto_resumo": "ÓRGÃO: 49000 - Ministério do Desenvolvimento Agrário e Agricultura Familiar UNIDADE: 49101 - Ministério do Desenvolvimento Agrário e Agricultura Familiar - Administração Direta ANEXO II Crédito Suplementar PROGRAMA DE TRABALHO ( CANCELAMENTO ) Recurso de Todas as Fontes R$ 1,00 PROGRAMÁTICA PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO FUNCIONAL E S F G N D R P M O D I U F T E VALOR 1191 Agricultura Familiar e Agroecologia 700.000 Atividades 1191 210V Estruturação Produtiva, Promoção e Fortalecimento da Agricultura Familiar e da Agroecologia 21 608 700.000 1191 210V 0031 Estruturação Produtiva, Promoção e Fortalecimento da Agricultura Familiar e da Agroecologia - No Estado de Minas Gerais 21 608 700.000 F 3-ODC 6 50 0 1000 100.000 F 3-ODC 6 99 0 1000 400.000 F 4-INV 6 50 0 1000 200.000 5636 Abastecimento e Soberania Alimentar 350.000 Atividades 5636 21IP Promoção e Fortalecimento da Comercialização, do Abastecimento, do Acesso aos Mercados e do Cooperativismo, Associativismo e Agroindústria para a Agricultura Familiar e Povos e Comunidades Tradicionais 21 608 350.000 5636 21IP 0031 Promoção e Fortalecimento da Comercialização, do Abastecimento, do Acesso aos Mercados e do Cooperativismo, Associativismo e Agroindústria para a Agricultura Familiar e Povos e Comunidades Tradicionais - No Estado de Minas Gerais 21 608 100.000 F 4-INV 6 50 0 1000 100.000 5636 21IP 0035 Promoção e Fortalecimento da Comercialização, do Abastecimento, do Acesso aos Mercados e do Cooperativismo, Associativismo e Agroindústria para a Agricultura Familiar e Povos e Comunidades Tradicionais - No Estado de São Paulo 21 608 250.000 F 4-INV 6 40 0 1000 250.000 TOTAL - FISCAL 1.050.000 TOTAL - SEGURIDADE 0 TOTAL - GERAL 1.050.000 ÓRGÃO: 51000 - Ministério do Esporte UNIDADE: 51101 - Ministério do Esporte - Administração Direta ANEXO II Crédito Suplementar PROGRAMA DE TRABALHO ( CANCELAMENTO ) Recurso de Todas as Fontes R$ 1,00 PROGRAMÁTICA PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO FUNCIONAL E S F G N D R P M O D I U F T E VALOR 5126 Esporte para a Vida 1.786.000 Atividades 5126 20JP Desenvolvimento de Atividades e Apoio a Programas, eventos e Projetos de Esporte Amador, Educação, Lazer e Inclusão Social 27 812 686.000 5126 20JP 0033 Desenvolvimento de Atividades e Apoio a Programas, eventos e Projetos de Esporte Amador, Educação, Lazer e Inclusão Social - No Estado do Rio de Janeiro 27 812 490.000 F 3-ODC 6 50 0 1000 490.000 5126 20JP 0052 Desenvolvimento de Atividades e Apoio a Programas, eventos e Projetos de Esporte Amador, Educação, Lazer e Inclusão Social - No Estado de Goiás 27 812 196.000 F 3-ODC 6 50 0 1000 196.000 5126 216T Apoio a Projetos de Excelência Esportiva nas Fases de Alto Rendimento e Transição de Carreira 27 811 1.100.000 5126 216T 0035 Apoio a Projetos de Excelência Esportiva nas Fases de Alto Rendimento e Transição de Carreira - No Estado de São Paulo 27 811 1.100.000 F 3-ODC 6 50 0 1000 800.000 F 3-ODC 6 99 0 1000 300.000 TOTAL - FISCAL 1.786.000 TOTAL - SEGURIDADE 0 TOTAL - GERAL 1.786.000 ÓRGÃO: 52000 - Ministério da Defesa UNIDADE: 52111 - Comando da Aeronáutica ANEXO II Crédito Suplementar PROGRAMA DE TRABALHO ( CANCELAMENTO ) Recurso de Todas as Fontes R$ 1,00 PROGRAMÁTICA PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO FUNCIONAL E S F G N D R P M O D I U F T E VALOR 0032 Programa de Gestão e Manutenção do Poder Executivo 1.000 Atividades 0032 2E74 Estruturação e Modernização de Unidades de Saúde das Forças Armadas 05 301 1.000 0032 2E74 0041 Estruturação e Modernização de Unidades de Saúde das Forças Armadas - No Estado do Paraná 05 301 1.000 S 4-INV 6 90 0 1000 1.000 TOTAL - FISCAL 0 TOTAL - SEGURIDADE 1.000 TOTAL - GERAL 1.000 ÓRGÃO: 52000 - Ministério da Defesa UNIDADE: 52131 - Comando da Marinha ANEXO II Crédito Suplementar PROGRAMA DE TRABALHO ( CANCELAMENTO ) Recurso de Todas as Fontes R$ 1,00 PROGRAMÁTICA PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO FUNCIONAL E S F G N D R P M O D I U F T E VALOR 6112 Defesa Nacional 100.000 Atividades 6112 219D Adequação de Ativos de Infraestrutura das Organizações Militares 05 152 100.000 6112 219D 0001 Adequação de Ativos de Infraestrutura das Organizações Militares - Nacional 05 152 100.000 F 4-INV 6 90 0 1000 100.000 TOTAL - FISCAL 100.000 TOTAL - SEGURIDADE 0 TOTAL - GERAL 100.000 ÓRGÃO: 53000 - Ministério da Integração e do Desenvolvimento Regional UNIDADE: 53101 - Ministério da Integração e do Desenvolvimento Regional - Administração Direta ANEXO II Crédito Suplementar PROGRAMA DE TRABALHO ( CANCELAMENTO ) Recurso de Todas as Fontes R$ 1,00 PROGRAMÁTICA PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO FUNCIONAL E S F G N D R P M O D I U F T E VALOR 2318 Gestão de Riscos e de Desastres 500.000 Atividades 2318 8348 Apoio às Ações Emergenciais de Prevenção e Mitigação para a Redução de Desastres 06 182 500.000 2318 8348 3308 Apoio às Ações Emergenciais de Prevenção e Mitigação para a Redução de Desastres - No Município de Japeri - RJ 06 182 500.000 F 4-INV 6 99 0 1000 500.000 TOTAL - FISCAL 500.000 TOTAL - SEGURIDADE 0 TOTAL - GERAL 500.000 ÓRGÃO: 53000 - Ministério da Integração e do Desenvolvimento Regional UNIDADE: 53201 - Companhia de Desenvolvimento dos Vales do São Francisco e do Parnaíba - CODEVASF ANEXO II Crédito Suplementar PROGRAMA DE TRABALHO ( CANCELAMENTO ) Recurso de Todas as Fontes R$ 1,00 PROGRAMÁTICA PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO FUNCIONAL E S F G N D R P M O D I U F T E VALOR 2317 Desenvolvimento Regional e Ordenamento Territorial 4.500.000 Atividades 2317 214S Estruturação e Dinamização de Atividades Produtivas (Rotas de Integração Nacional e Bioeconomia) 20 608 1.000.000 2317 214S 0002 Estruturação e Dinamização de Atividades Produtivas (Rotas de Integração Nacional e Bioeconomia) - Exterior 20 608 1.000.000 F 3-ODC 6 99 0 1000 1.000.000 Operações Especiais 2317 00SX Apoio a Projetos de Desenvolvimento Sustentável Local Integrado 15 244 100.000 2317 00SX 0031 Apoio a Projetos de Desenvolvimento Sustentável Local Integrado - No Estado de Minas Gerais 15 244 100.000 F 4-INV 6 99 0 1",
+      "texto_truncated": true,
+      "assina": "",
+      "cargo": "",
+      "page": "97",
+      "edition": "225-A",
+      "url": "https://www.in.gov.br/web/dou/-/Portaria MPO nA 524 de 30 de nov-12317078",
+      "url_pagina_pesquisa": "https://www.in.gov.br/leiturajornal?data=01-12-2026&secao=do1e",
+      "orgao_emissor_hits": [],
+      "strong_keywords": [
+        "gestao_riscos"
+      ],
+      "weak_keywords": [
+        "inclusao_diversidade",
+        "riscos_projetos"
+      ],
+      "score": 7,
+      "xml_file": "600_20261201_24684279-8.xml"
     },
     {
       "id": "52421761",
