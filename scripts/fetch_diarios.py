@@ -37,6 +37,7 @@ import re
 import subprocess
 import sys
 import tempfile
+import time
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
@@ -150,26 +151,32 @@ def coletar_djen(sigla: str, ini: str, fim: str) -> dict:
     return {"status": status, "endpoint": DJEN_API, "itens": itens, "probe": probe}
 
 
+DJE_CNJ_URL_BASE = "https://www.cnj.jus.br/dje/djeletronico"
 DJE_CNJ_URL = "https://www.cnj.jus.br/dje/djeletronico?visaoId=tjdf.djeletronico.comum.internet.apresentacao.VisaoDiarioEletronicoInternetPorData"
 PDF_MAX_BYTES = 60 * 1024 * 1024
 BLOCOS_MAX = 40
 
 
 def extrair_ultima_edicao(html_txt: str) -> dict | None:
-    """Lê a tabela "Última Edição - DJ-e" da página pública do DJe do CNJ."""
-    linha = re.search(r"<tbody>\s*<tr>(.*?)</tr>", html_txt, re.S)
-    if not linha:
-        return None
-    tds = re.findall(r"<td[^>]*>(.*?)</td>", linha.group(1), re.S)
-    if len(tds) < 4:
-        return None
-    link = re.search(r"href\s*=\s*'([^']+)'", tds[3])
-    if not link:
-        return None
-    ano, numero, data = (strip_html(t) for t in tds[:3])
-    dd, mm, aaaa = data.split("/")
-    pdf = html.unescape(link.group(1)).replace("http://www.cnj.jus.br:80", "https://www.cnj.jus.br")
-    return {"ano": ano, "numero": numero, "data": f"{aaaa}-{mm}-{dd}", "pdf": pdf}
+    """Lê a tabela "Última Edição - DJ-e" da página pública do DJe do CNJ.
+
+    Tolerante a variações: procura a primeira linha <tr> com 3+ células cuja última
+    traz um link (aspas simples ou duplas) e cuja 3ª célula é uma data dd/mm/aaaa.
+    """
+    for linha in re.findall(r"<tr[^>]*>(.*?)</tr>", html_txt, re.S | re.I):
+        tds = re.findall(r"<td[^>]*>(.*?)</td>", linha, re.S | re.I)
+        if len(tds) < 4:
+            continue
+        link = re.search(r"href\s*=\s*['\"]([^'\"]+)['\"]", " ".join(tds[3:]), re.I)
+        ano, numero, data = (strip_html(t) for t in tds[:3])
+        m = re.fullmatch(r"(\d{2})/(\d{2})/(\d{4})", data)
+        if not link or not m:
+            continue
+        pdf = html.unescape(link.group(1)).replace("http://www.cnj.jus.br:80", "https://www.cnj.jus.br")
+        if pdf.startswith("/"):
+            pdf = "https://www.cnj.jus.br" + pdf
+        return {"ano": ano, "numero": numero, "data": f"{m.group(3)}-{m.group(2)}-{m.group(1)}", "pdf": pdf}
+    return None
 
 
 def blocos_tematicos(texto: str) -> list[str]:
@@ -190,12 +197,24 @@ def blocos_tematicos(texto: str) -> list[str]:
 def coletar_dje_cnj() -> dict:
     """DJe do CNJ: baixa o PDF assinado da última edição (página pública) e extrai blocos temáticos."""
     probe: list = []
-    r = probe_get(DJE_CNJ_URL, probe)
-    if r is None:
-        return {"status": "error", "endpoint": DJE_CNJ_URL, "itens": [], "probe": probe}
-    ed = extrair_ultima_edicao(r.text)
+    ed = None
+    # A página às vezes volta sem a tabela (resposta curta e fixa); tenta de novo, e nas
+    # duas URLs conhecidas, antes de declarar erro. Diagnóstico fica em `probe`.
+    for tentativa in range(3):
+        for url in (DJE_CNJ_URL, DJE_CNJ_URL_BASE):
+            r = probe_get(url, probe)
+            if r is None:
+                continue
+            ed = extrair_ultima_edicao(r.text)
+            if ed:
+                break
+            probe.append({"erro": "tabela da última edição não encontrada",
+                          "texto_pagina": strip_html(r.text)[:600]})
+        if ed:
+            break
+        if tentativa < 2:
+            time.sleep(30)
     if not ed:
-        probe.append({"erro": "tabela da última edição não encontrada (layout mudou?)"})
         return {"status": "error", "endpoint": DJE_CNJ_URL, "itens": [], "probe": probe}
     probe.append({"edicao": ed})
     try:
