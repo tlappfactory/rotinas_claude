@@ -2,30 +2,16 @@
   "date": "2026-12-02",
   "sources": {
     "trt17": {
-      "status": "ok",
-      "pdf_size_kb": 103,
-      "pdf_text_chars": 4461,
-      "total_atos_detectados": 1,
-      "matched_atos": 1,
-      "headers_sample": [
-        "[caderno inteiro — sem cabeçalhos detectados]"
-      ]
+      "status": "no_pdf"
     },
     "csjt": {
       "status": "no_pdf"
     },
     "tst": {
-      "status": "ok",
-      "pdf_size_kb": 616,
-      "pdf_text_chars": 159012,
-      "total_atos_detectados": 1,
-      "matched_atos": 0,
-      "headers_sample": [
-        "PROVIMENTO Nº 4/GCGJT, DE 26 DE SETEMBRO DE 2023 (Republicado em razão do Provim"
-      ]
+      "status": "no_pdf"
     }
   },
-  "total_matched": 1,
+  "total_matched": 0,
   "strong_keyword_tags": [
     "aposentadoria",
     "pensao",
@@ -52,16 +38,5 @@
     "estagio_aprendizagem",
     "folha_esocial"
   ],
-  "articles": [
-    {
-      "source": "trt17",
-      "orgao": "Tribunal Regional do Trabalho da 17ª Região",
-      "identifica": "[caderno inteiro — sem cabeçalhos detectados]",
-      "text_resumo": "                                                    Caderno Administrativo\n                                          Tribunal Regional do Trabalho da 17ª Região\n\n                           DIÁRIO ELETRÔNICO DA JUSTIÇA DO TRABALHO\n    PODER JUDICIÁRIO                               REPÚBLICA FEDERATIVA DO BRASIL\n\n\n       Nº4597/2026                        Data da disponibilização: Terça-feira, 01 de Dezembro de 2026.\n\n\n\n             Tribunal Regional do Trabalho da 17ª Região\n                                                                            Av. Nossa Senhora dos Navegantes, 1245, Enseada do Suá,\n                   Alzenir Bollesi de Plá Loeffler                                                 Vitória/ES\n              Desembargadora Presidente e Corregedora                                           CEP: 29050912\n\n\n               Marise Medeiros Cavalcanti Chamberlain                                         Telefone(s) : (27) 3321-2400\n                  Desembargadora Vice-Presidente\n\n\n\n\n                                                       DIRETORIA GERAL\n                                                            Extrato\n                                               EXTRATO DE CONCESSÃO DE DIÁRIAS\n                                                      Concessão de Diárias\n  A Desembargadora-Presidente Alzenir Bollesi de Plá Loeffler, do Tribunal Regional do Trabalho da 17.ª, no uso de suas atribuições legais e\n  regimentais, e com amparo no ATO TRT 17.ª PRESI N.o 106/2023, resolve conceder e autorizar o pagamento ao beneficiário indicado diária nos\n  seguintes termos:\n\n\n\n  Processo nº 904/2026 (Retificação 1)\n  - GIOVANNI ANTONIO DINIZ GUERRA, JUIZ TITULAR DE VARA DO TRABALHO do Tribunal Regional do Trabalho da 17ª Região, com a\n  finalidade de Exame médico periodico, referente ao(s) seguinte(s) período(s):\n  #2: Cachoeiro de Itapemirim/ES - Vitória/ES no período de 26/11/2026 a 26/11/2026, totalizando 0,50 diária(s).\n                                                            Concessão de Diárias\n  O Desembargador do Tribunal Regional do Trabalho da 17.ª Região Claudio Armando Couce de Menezes, no uso de suas atribuições legais e\n  regimentais, e com amparo no ATO TRT 17.ª PRESI N.o 106/2023,, resolve conceder e autorizar o pagamento à Desembargadora-Presidente,\n  Alzenir Bollesi de Plá Loeffler, diárias nos seguintes termos:\n\n\n  Processo nº 908/2026\n  - ALZENIR BOLLESI DE PLÁ LOEFFLER, DESEMBARGADOR DO TRABALHO do Tribunal Regional do Trabalho da 17ª Região, com a\n  finalidade de Participação no 20º Encontro Nacional do Poder Judiciário, que será realizado nos dias 30/11 e 01/12/2026 e na Sessão Solene de\n  Posse dos novos dirigentes do Tribunal Regional do Trabalho da 7ª Região, a ser realizada no dia 03/12/2026. Os eventos ocorrerão na cidade de\n  Fortaleza/CE, referente ao(s) seguinte(s) período(s):\n  #2: Vitória/ES - Fortaleza/CE no período de 29/11/2026 a 04/12/2026, totalizando 5,50 diária(s).\n                                                            Concessão de Diárias\n  A Desembargadora-Presidente Alzenir Bollesi de Plá Loeffler, do Tribunal Regional do Trabalho da 17.ª, no uso de suas atribuições legais e\n  regimentais, e com amparo no ATO TRT 17.ª PRESI N.o 106/2023, resolve conceder e autorizar o pagamento à beneficiária indicada diária nos\n  seguintes termos:\n\n\n\n  Processo nº 906/2026\n  - LUCY DE FÁTIMA CRUZ LAGO, JUIZ TITULAR DE VARA DO TRABALHO do Tribunal Regional do Trabalho da 17ª Região, com a finalidade de\n  Participar de visita à Associação Quilombola de produtores Orgânicos do Angelim II, localizada no Sítio Angelim, s/n, Conceição da Barra-ES, e ao\n  Quilombo Angelim II, localizado no Município de São Mateus-ES., referente ao(s) seguinte(s) período(s):\n  #1: Vitória/ES - Conceição da Barra/ES no período de 27/11/2026 a 28/11/2026, totalizando 1,50 diária(s).\n\n\n\n\nCódigo para aferir autenticidade deste caderno: 242916\n\f    4597/2026                                              Tribunal Regional do Trabalho da 17ª Região   2\n    Data da Disponibilização: Terça-feira, 01 de Dezembro de 2026\n\n\n\n\n                                                                          ÍNDICE\n\n\n   DIRETORIA GERAL                                                    1\n    Extrato                                                           1\n     EXTRATO DE CONCESSÃO DE DIÁRIAS                                  1\n\n\n\n\nCódigo para aferir autenticidade deste caderno: 242916\n\f",
-      "text_truncated": false,
-      "strong_keywords": [],
-      "weak_keywords": [],
-      "score": 10
-    }
-  ]
+  "articles": []
 }

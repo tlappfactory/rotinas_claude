@@ -1,0 +1,157 @@
+{
+  "run_utc": "2026-12-03T14:46:13Z",
+  "lookback_days": 4,
+  "desde": "2026-11-29",
+  "ate": "2026-12-03",
+  "fontes": {
+    "djen_csjt": {
+      "status": "error",
+      "endpoint": "https://comunicaapi.pje.jus.br/api/v1/comunicacao",
+      "itens_vistos": 0,
+      "fora_da_janela": 0,
+      "selecionados": 0,
+      "probe": [
+        {
+          "url": "https://comunicaapi.pje.jus.br/api/v1/comunicacao?siglaTribunal=CSJT&dataDisponibilizacaoInicio=2026-11-29&dataDisponibilizacaoFim=2026-12-03&pagina=1&itensPorPagina=100",
+          "http": 403,
+          "content_type": "text/html",
+          "bytes": 986,
+          "inicio": "<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.01 Transitional//EN\" \"http://www.w3.org/TR/html4/loose.dtd\"> <HTML><HEAD><META HTTP-EQUIV=\"Content-Type\" CONTENT=\"text/html; charset=iso-8859-1\"> <TITLE>ERROR"
+        }
+      ]
+    },
+    "dje_cnj": {
+      "status": "ok",
+      "endpoint": "https://www.cnj.jus.br/dje/djeletronico?visaoId=tjdf.djeletronico.comum.internet.apresentacao.VisaoDiarioEletronicoInternetPorData",
+      "itens_vistos": 10,
+      "fora_da_janela": 0,
+      "selecionados": 5,
+      "probe": [
+        {
+          "url": "https://www.cnj.jus.br/dje/djeletronico?visaoId=tjdf.djeletronico.comum.internet.apresentacao.VisaoDiarioEletronicoInternetPorData",
+          "http": 200,
+          "content_type": "text/html;charset=ISO-8859-1",
+          "bytes": 13088,
+          "inicio": "                   <!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Transitional//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd\">   <html lang=\"pt\"> <head> \t<title>CNJ - Conselho Nacional d"
+        },
+        {
+          "edicao": {
+            "ano": "2026",
+            "numero": "288",
+            "data": "2026-12-03",
+            "pdf": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ288_2026-ASSINADO.PDF&statusDoDiario=ASSINADO"
+          }
+        },
+        {
+          "pdf_http": 200,
+          "bytes": 610814
+        },
+        {
+          "chars_texto": 98571,
+          "blocos_tematicos": 10
+        }
+      ],
+      "edicao": "288/2026",
+      "data_edicao": "2026-12-03"
+    }
+  },
+  "articles": [
+    {
+      "origem": "dje_cnj",
+      "fonte": "DJE_CNJ",
+      "id": "DJ288_2026#2",
+      "data": "2026-12-03",
+      "tipo": "Diário da Justiça Eletrônico do CNJ",
+      "classe": "",
+      "orgao": "CNJ",
+      "numero_processo": "",
+      "titulo": "DJe CNJ nº 288/2026",
+      "resumo": "N. 0009990-34.2026.2.00.0000 - PROCEDIMENTO DE CONTROLE ADMINISTRATIVO - A: JORGE LUIZ DE LIRA. Adv(s).: Nao Consta Advogado. R: TRIBUNAL DE JUSTIÇA DO ESTADO DA BAHIA - TJBA. Adv(s).: Nao Consta Advogado. R: PAULO RODRIGO PANTUSA. Adv(s).: Nao Consta Advogado. Poder Judiciário Conselho Nacional de Justiça Gabinete do Conselheiro Ulisses Rabaneda Autos: PCA N. 0009990-34.2026.2.00.0000 Requerente: Jorge Luiz de Lira Requerido: Interessado: Relator: Tribunal de Justiça do Estado da Bahia Paulo Rodrigo Pantusa Conselheiro Ulisses Rabaneda DECISÃO Trata-se de Procedimento de Controle Administrativo proposto por Jorge Luiz de Lira em face do Tribunal de Justiça do Estado da Bahia, no qual questiona as decisões de 3 de julho e de 28 de agosto de 2025, proferidas pela Corregedoria das Comarcas do Interior no Pedido de Providências n.º 0000498-21.2025.2.00.0851, relativas a representações envolvendo o magistrado Paulo Rodrigo Pantusa. A controvérsia teve origem na atuação do requerente como perito no processo judicial n.º 8002078-96.2023.8.05.0036, em trâmite na Comarca de Caetité. Seu inconformismo com a invalidação do laudo, a destituição do encargo e o tratamento dos honorários periciais deu lugar a representações sobre a atuação do magistrado e da unidade judiciária. No âmbito estadual, o PP n.º 0000498-21.2025.2.00.0851 foi arquivado em 20 de maio de 2025, diante da existência do Processo Administrativo n.º 0000361-39.2025.2.00.0851, ao qual se determinou o traslado das peças. ",
+      "texto_truncated": true,
+      "url": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ288_2026-ASSINADO.PDF&statusDoDiario=ASSINADO",
+      "temas": [
+        "tema_servidor_remuneracao"
+      ],
+      "aviso": "tese não extraída: carece de leitura humana do texto integral"
+    },
+    {
+      "origem": "dje_cnj",
+      "fonte": "DJE_CNJ",
+      "id": "DJ288_2026#4",
+      "data": "2026-12-03",
+      "tipo": "Diário da Justiça Eletrônico do CNJ",
+      "classe": "",
+      "orgao": "CNJ",
+      "numero_processo": "",
+      "titulo": "DJe CNJ nº 288/2026",
+      "resumo": "la ou invalidá-la. A revisão de ato judicial não se enquadra no âmbito das atribuições do CNJ, nos termos do art. 103-B, § 4º, da Constituição Federal. 3. Ausência de indícios de que o magistrado reclamado tenha praticado infração disciplinar. 4. Recurso administrativo não provido7. (grifo nosso) Embora a petição inicial tenha sido dirigida à Corregedoria Nacional de Justiça, as pretensões deduzidas neste expediente recaem sobre a atuação dos advogados e os efeitos patrimoniais dela supostamente decorrentes. À vista dos elementos constantes destes autos, não se identificam indícios concretos de infração funcional atribuível ao magistrado que justifiquem a redistribuição do feito à Corregedoria Nacional de Justiça ou sua reclassificação como Reclamação Disciplinar. Quanto à eventual remessa de ofício dos autos à OAB ou às autoridades responsáveis pela persecução penal, a documentação apresentada, desacompanhada de comprovantes das transferências bancárias e de cópia do instrumento de renúncia ao mandato, não oferece elementos suficientes que imponham essa providência neste expediente. Tal conclusão não implica juízo sobre a existência de eventual ilícito e não impede que a requerente provoque diretamente os órgãos competentes, inclusive mediante representação disciplinar perante a OAB, nos termos do art. 72 da Lei nº 8.906/1994. Por fim, as providências postuladas restringem-se à esfera patrimonial e processual da interessada, sem repercussão institucional ou social que justif",
+      "texto_truncated": true,
+      "url": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ288_2026-ASSINADO.PDF&statusDoDiario=ASSINADO",
+      "temas": [
+        "cessao_remocao_permuta",
+        "tema_servidor_remuneracao"
+      ],
+      "aviso": "tese não extraída: carece de leitura humana do texto integral"
+    },
+    {
+      "origem": "dje_cnj",
+      "fonte": "DJE_CNJ",
+      "id": "DJ288_2026#8",
+      "data": "2026-12-03",
+      "tipo": "Diário da Justiça Eletrônico do CNJ",
+      "classe": "",
+      "orgao": "CNJ",
+      "numero_processo": "",
+      "titulo": "DJe CNJ nº 288/2026",
+      "resumo": "ANEXO — Parte A: alterações no Anexo I da Instrução Normativa CN/CNJ nº 36/2026 Item 1 — Seção II — TRU-2NNN — Receitas de natureza indenizatória (linhas acrescidas após a linha \"Indenização por Perdas Decorrentes da Convocação (Res. STF nº 862/2025)\"): Beneficiários Nome da Aposentados Natureza Submissão Base Ativos Aposentados de pensão Habitualidade Verba provisórios da verba ao teto normativa civil Pró-labore LC nº pela Não se 35/1979, TRU-2018 TRU-2118 TRU-2218 N/A Indenizatória Eventual Atividade de submete art. 65, Magistério IX; LC nº",
+      "texto_truncated": false,
+      "url": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ288_2026-ASSINADO.PDF&statusDoDiario=ASSINADO",
+      "temas": [
+        "aposentadoria",
+        "pensao",
+        "tema_servidor_remuneracao"
+      ],
+      "aviso": "tese não extraída: carece de leitura humana do texto integral"
+    },
+    {
+      "origem": "dje_cnj",
+      "fonte": "DJE_CNJ",
+      "id": "DJ288_2026#9",
+      "data": "2026-12-03",
+      "tipo": "Diário da Justiça Eletrônico do CNJ",
+      "classe": "",
+      "orgao": "CNJ",
+      "numero_processo": "",
+      "titulo": "DJe CNJ nº 288/2026",
+      "resumo": "Beneficiários Nome da Aposentados Natureza Submissão Base Ativos Aposentados de pensão Habitualidade Verba provisórios da verba ao teto normativa civil 75/1993, art. 227, VI; resoluções da respectiva escola oficial; Resolução CNJ nº 526/2023, art. 3º; Tema 966, item 5.2 LC nº 75/1993, art. 220, Indenização § 3º; de Férias Tema 975; — Não resoluções Gozadas por Não se do CNJ; Necessidade TRU-2019 TRU-2119 TRU-2219 N/A Indenizatória Eventual submete Tema 966, de Serviço item 5.2, e (Período embargos Anterior ao de Julgamento) declaração, itens II, IV.1 e V LC nº Terço 75/1993, Constitucional art. 220, de § 3º; Indenização Tema 975; de Férias resoluções — Não Não se do CNJ; TRU-2020 TRU-2120 TRU-2220 N/A Indenizatória Eventual Gozadas por submete Tema 966, Necessidade item 5.2, e de Serviço embargos (Período de Anterior ao declaração, Julgamento) itens II, IV.1 e V",
+      "texto_truncated": false,
+      "url": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ288_2026-ASSINADO.PDF&statusDoDiario=ASSINADO",
+      "temas": [
+        "aposentadoria",
+        "pensao",
+        "tema_servidor_remuneracao"
+      ],
+      "aviso": "tese não extraída: carece de leitura humana do texto integral"
+    },
+    {
+      "origem": "dje_cnj",
+      "fonte": "DJE_CNJ",
+      "id": "DJ288_2026#10",
+      "data": "2026-12-03",
+      "tipo": "Diário da Justiça Eletrônico do CNJ",
+      "classe": "",
+      "orgao": "CNJ",
+      "numero_processo": "",
+      "titulo": "DJe CNJ nº 288/2026",
+      "resumo": "Item 2 — Notas acrescidas ao Anexo I, após a Nota 8: Nota 9 — Pró-labore pela atividade de magistério: a rubrica \"Pró-labore pela Atividade de Magistério\" (TRU-2018, TRU-2118 e TRU-2218) substitui a rubrica TRU-1009, inativada; tem natureza indenizatória, nos termos do item 5.2 da tese fixada pelo Supremo Tribunal Federal nos Temas 966 e 976 da Repercussão Geral. Os códigos TRU-2118 e TRU-2218 destinam-se ao magistrado aposentado que exerça a atividade de magistério em escola oficial, na forma do art. 3º da Resolução CNJ nº 526/2023. Nota 10 — Indenização de férias de período anterior a março de 2026: as rubricas \"Indenização de Férias — Não Gozadas por Necessidade de Serviço (Período Anterior ao Julgamento)\" (TRU-2019, TRU-2119 e TRU-2219) e \"Terço Constitucional de Indenização de Férias — Não Gozadas por Necessidade de Serviço (Período Anterior ao Julgamento)\" (TRU-2020, TRU-2120 e TRU-2220) registram a indenização de férias vencidas, e o respectivo terço, cujo período aquisitivo e cuja data de realização sejam anteriores à competência de março de 2026, independentemente da data do requerimento, do deferimento ou do reconhecimento do direito; é vedado o seu lançamento nas rubricas TRU-2008 e TRU-2009, e códigos correspondentes por situação, reservadas à indenização de férias corrente; a inclusão das rubricas tem finalidade exclusivamente classificatória (art. 2º, § 3º) e não autoriza o pagamento, que depende de referendo do Supremo Tribunal Federal, nos termos do item V da ",
+      "texto_truncated": true,
+      "url": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ288_2026-ASSINADO.PDF&statusDoDiario=ASSINADO",
+      "temas": [
+        "aposentadoria",
+        "tema_servidor_remuneracao"
+      ],
+      "aviso": "tese não extraída: carece de leitura humana do texto integral"
+    }
+  ],
+  "total_matched": 5
+}
