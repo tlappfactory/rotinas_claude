@@ -1,13 +1,13 @@
 {
-  "run_utc": "2026-12-03T15:46:41Z",
+  "run_utc": "2026-12-03T17:28:13Z",
   "lookback_days": 14,
   "cutoff_date": "2026-11-19",
   "endpoint": "https://dados-abertos.apps.tcu.gov.br/api/acordao/recupera-acordaos",
   "pages_fetched": 4,
   "items_seen": 2000,
-  "min_date_seen": "2026-10-07",
+  "min_date_seen": "2026-10-13",
   "max_date_seen": "2026-12-02",
-  "total_matched": 107,
+  "total_matched": 109,
   "articles": [
     {
       "key": "ACORDAO-COMPLETO-2774964",
@@ -30,6 +30,29 @@
       "weak_keywords": [],
       "trt17_hits": [],
       "score": 15
+    },
+    {
+      "key": "ACORDAO-COMPLETO-2781197",
+      "tipo": "ACÓRDÃO",
+      "numeroAcordao": "3245",
+      "anoAcordao": "2026",
+      "colegiado": "Plenário",
+      "dataSessao": "02/12/2026",
+      "relator": "JHONATAN DE JESUS",
+      "situacao": "OFICIALIZADO",
+      "titulo": "ACÓRDÃO 3245/2026 ATA 48/2026 - PLENÁRIO",
+      "sumario": "APOSENTADORIA. ATOS INICIAL E DE ALTERAÇÃO. QUINTOS INCORPORADOS POR FUNÇÃO COMISSIONADA EXERCIDA APÓS 8/4/1998. AUSÊNCIA DE DECISÃO JUDICIAL TRANSITADA EM JULGADO EM FAVOR DO INTERESSADO. MS 39.881/STF PENDENTE DE APRECIAÇÃO PELO STF DE EMBARGOS DE DECLARAÇÃO OPOSTOS PELA UNIÃO. ABSORÇÃO DOS QUINTOS NOS TERMOS DO ACÓRDÃO 2.266/2024-PLENÁRIO. INAPLICABILIDADE DO REGISTRO COM RESSALVA. GRATIFICAÇÃO JUDICIÁRIA NA BASE DE CÁLCULO DE ADICIONAIS E DA GAE POR FORÇA DE DECISÃO JUDICIAL NÃO TRANSITADA EM JULGADO. NEGATIVA DE REGISTRO DE AMBOS OS ATOS. DETERMINAÇÕES.",
+      "urlAcordao": "https://contas.tcu.gov.br/pesquisaJurisprudencia/#/detalhamento/11/*/KEY:%22ACORDAO-COMPLETO-2781197%22/DTRELEVANCIA%2520desc%252C%2520NUMACORDAOINT%2520desc/false/1/false",
+      "urlArquivoPDF": null,
+      "strong_keywords": [
+        "aposentadoria",
+        "quintos_anuenios_ats"
+      ],
+      "weak_keywords": [
+        "substituicao_fc_cc"
+      ],
+      "trt17_hits": [],
+      "score": 11
     },
     {
       "key": "ACORDAO-COMPLETO-2782845",
@@ -914,6 +937,27 @@
       "strong_keywords": [
         "aposentadoria",
         "funpresp"
+      ],
+      "weak_keywords": [],
+      "trt17_hits": [],
+      "score": 10
+    },
+    {
+      "key": "ACORDAO-COMPLETO-2784146",
+      "tipo": "ACÓRDÃO",
+      "numeroAcordao": "3292",
+      "anoAcordao": "2026",
+      "colegiado": "Plenário",
+      "dataSessao": "02/12/2026",
+      "relator": "JORGE OLIVEIRA",
+      "situacao": "OFICIALIZADO",
+      "titulo": "ACÓRDÃO 3292/2026 ATA 48/2026 - PLENÁRIO",
+      "sumario": "TOMADA DE CONTAS ESPECIAL. INSTITUTO NACIONAL DO SEGURO SOCIAL. CONCESSÃO IRREGULAR DE BENEFÍCIOS PREVIDENCIÁRIOS. INSERÇÃO FRAUDULENTA DE REGISTROS NAS BASES DE DADOS DA PREVIDÊNCIA. APOSENTADORIAS E PENSÃO POR MORTE. REVELIA DE UM DOS RESPONSÁVEIS. ALEGAÇÕES DE DEFESA INSUFICIENTES PARA ELIDIR AS IRREGULARIDADES. CONTAS IRREGULARES. DÉBITO. MULTA. INABILITAÇÃO.",
+      "urlAcordao": "https://contas.tcu.gov.br/pesquisaJurisprudencia/#/detalhamento/11/*/KEY:%22ACORDAO-COMPLETO-2784146%22/DTRELEVANCIA%2520desc%252C%2520NUMACORDAOINT%2520desc/false/1/false",
+      "urlArquivoPDF": null,
+      "strong_keywords": [
+        "aposentadoria",
+        "pensao"
       ],
       "weak_keywords": [],
       "trt17_hits": [],

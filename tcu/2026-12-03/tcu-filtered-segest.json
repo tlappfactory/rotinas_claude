@@ -1,14 +1,39 @@
 {
-  "run_utc": "2026-12-03T15:47:00Z",
+  "run_utc": "2026-12-03T17:28:32Z",
   "lookback_days": 14,
   "cutoff_date": "2026-11-19",
   "endpoint": "https://dados-abertos.apps.tcu.gov.br/api/acordao/recupera-acordaos",
   "pages_fetched": 4,
   "items_seen": 2000,
-  "min_date_seen": "2026-10-07",
+  "min_date_seen": "2026-10-13",
   "max_date_seen": "2026-12-02",
-  "total_matched": 5,
+  "total_matched": 6,
   "articles": [
+    {
+      "key": "ACORDAO-COMPLETO-2785458",
+      "tipo": "ACÓRDÃO",
+      "numeroAcordao": "3302",
+      "anoAcordao": "2026",
+      "colegiado": "Plenário",
+      "dataSessao": "02/12/2026",
+      "relator": "ANTONIO ANASTASIA",
+      "situacao": "OFICIALIZADO",
+      "titulo": "ACÓRDÃO 3302/2026 ATA 48/2026 - PLENÁRIO",
+      "sumario": "REPRESENTAÇÃO. BANCO DO BRASIL (BB). SECRETARIA DE COMUNICAÇÃO SOCIAL DA PRESIDÊNCIA DA REPÚBLICA (SECOM-PR). SUPOSTA INGERÊNCIA DA SECOM-PR NA GESTÃO DE PUBLICIDADE DO BB PARA SELEÇÃO DE \"SITES FORMADORES DE OPINIÃO\" NA INTERNET. CONHECIMENTO. IMPROCEDÊNCIA. DETECÇÃO DE FALHAS E OPORTUNIDADES DE MELHORIA NA GESTÃO NA ÁREA FISCALIZADA. DETERMINAÇÃO AO BB. PLANO DE AÇÃO. RECOMENDAÇÃO À SECOM/PR. SIGILO DE PEÇAS. CIÊNCIA. As exigências de celeridade e eficiência às estatais que atuam em mercado concorrencial não afastam a necessidade de registros, documentação e controles necessários para viabilizar a auditabilidade dos procedimentos de seleção de contratados, em aderência aos requisitos de governança corporativa, transparência, gestão de riscos e controle interno previstos nos arts. 6º e 9° da Lei 13.303/2016 (Lei das Estatais).",
+      "urlAcordao": "https://contas.tcu.gov.br/pesquisaJurisprudencia/#/detalhamento/11/*/KEY:%22ACORDAO-COMPLETO-2785458%22/DTRELEVANCIA%2520desc%252C%2520NUMACORDAOINT%2520desc/false/1/false",
+      "urlArquivoPDF": null,
+      "strong_keywords": [
+        "gestao_riscos",
+        "governanca"
+      ],
+      "weak_keywords": [
+        "governanca_geral",
+        "riscos_projetos",
+        "selos_premios"
+      ],
+      "trt17_hits": [],
+      "score": 13
+    },
     {
       "key": "ACORDAO-COMPLETO-2772482",
       "tipo": "ACÓRDÃO",
