@@ -1,0 +1,79 @@
+{
+  "run_utc": "2026-12-04T14:45:16Z",
+  "lookback_days": 4,
+  "desde": "2026-11-30",
+  "ate": "2026-12-04",
+  "fontes": {
+    "djen_csjt": {
+      "status": "error",
+      "endpoint": "https://comunicaapi.pje.jus.br/api/v1/comunicacao",
+      "itens_vistos": 0,
+      "fora_da_janela": 0,
+      "selecionados": 0,
+      "probe": [
+        {
+          "url": "https://comunicaapi.pje.jus.br/api/v1/comunicacao?siglaTribunal=CSJT&dataDisponibilizacaoInicio=2026-11-30&dataDisponibilizacaoFim=2026-12-04&pagina=1&itensPorPagina=100",
+          "http": 403,
+          "content_type": "text/html",
+          "bytes": 986,
+          "inicio": "<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.01 Transitional//EN\" \"http://www.w3.org/TR/html4/loose.dtd\"> <HTML><HEAD><META HTTP-EQUIV=\"Content-Type\" CONTENT=\"text/html; charset=iso-8859-1\"> <TITLE>ERROR"
+        }
+      ]
+    },
+    "dje_cnj": {
+      "status": "ok",
+      "endpoint": "https://www.cnj.jus.br/dje/djeletronico?visaoId=tjdf.djeletronico.comum.internet.apresentacao.VisaoDiarioEletronicoInternetPorData",
+      "itens_vistos": 4,
+      "fora_da_janela": 0,
+      "selecionados": 1,
+      "probe": [
+        {
+          "url": "https://www.cnj.jus.br/dje/djeletronico?visaoId=tjdf.djeletronico.comum.internet.apresentacao.VisaoDiarioEletronicoInternetPorData",
+          "http": 200,
+          "content_type": "text/html;charset=ISO-8859-1",
+          "bytes": 13088,
+          "inicio": "                   <!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Transitional//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd\">   <html lang=\"pt\"> <head> \t<title>CNJ - Conselho Nacional d"
+        },
+        {
+          "edicao": {
+            "ano": "2026",
+            "numero": "289",
+            "data": "2026-12-04",
+            "pdf": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ289_2026-ASSINADO.PDF&statusDoDiario=ASSINADO"
+          }
+        },
+        {
+          "pdf_http": 200,
+          "bytes": 450511
+        },
+        {
+          "chars_texto": 48931,
+          "blocos_tematicos": 4
+        }
+      ],
+      "edicao": "289/2026",
+      "data_edicao": "2026-12-04"
+    }
+  },
+  "articles": [
+    {
+      "origem": "dje_cnj",
+      "fonte": "DJE_CNJ",
+      "id": "DJ289_2026#1",
+      "data": "2026-12-04",
+      "tipo": "Diário da Justiça Eletrônico do CNJ",
+      "classe": "",
+      "orgao": "CNJ",
+      "numero_processo": "",
+      "titulo": "DJe CNJ nº 289/2026",
+      "resumo": "N. 0010268-35.2026.2.00.0000 - PEDIDO DE PROVIDÊNCIAS - A: JUVÊNCIO MARINS DE OLIVEIRA. Adv(s).: BA23952 - RICARDO DE DEUS MARTINS. R: TRIBUNAL REGIONAL DO TRABALHO DA 5ª REGIÃO - TRT 5. Adv(s).: Nao Consta Advogado. Poder Judiciário Conselho Nacional de Justiça Autos: PP 0010268-35.2026.2.00.0000 Requerente: Juvêncio Marins de Oliveira Requeridos: Tribunal Regional do Trabalho da 5ª Região (TRT 5) DECISÃO Trata-se de Pedido de Providências, com pedido de tutela de urgência, formulado por Juvêncio Marins de Oliveira em face do Tribunal Regional do Trabalho da 5ª Região (TRT5), por meio do qual requer o pagamento da parcela de valorização por tempo de antiguidade na carreira (PVTAC), nos termos da Resolução Conjunta CNJ/CNMP nº 14/2026. O Requerente relata que, em 6/11/2026, a Presidência do TRT5 determinou a suspensão imediata de quaisquer pagamentos em seu favor devido a sua exoneração, decorrente de decisão judicial proferida pelo Tribunal Regional Federal da 1ª Região (TRF1). Segundo alega, a referida suspensão foi expedida sem ressalvar os créditos de natureza patrimonial decorrentes de fatos geradores anteriores ao desligamento, alcançando, indistintamente, parcelas vencidas, direitos adquiridos e verbas cuja exigibilidade não estaria condicionada à continuidade do exercício do cargo. Nesse contexto, esclare que seu pleito se restringe ao pagamento da PVTAC, relativamente ao período em que esteve vinculado à magistratura, anterior ao desligamento determinado pela Presidê",
+      "texto_truncated": true,
+      "url": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ289_2026-ASSINADO.PDF&statusDoDiario=ASSINADO",
+      "temas": [
+        "tema_servidor_remuneracao"
+      ],
+      "aviso": "tese não extraída: carece de leitura humana do texto integral"
+    }
+  ],
+  "total_matched": 1
+}
