@@ -1,12 +1,12 @@
 {
-  "run_utc": "2026-12-04T21:27:17Z",
+  "run_utc": "2026-12-04T22:42:18Z",
   "lookback_days": 7,
   "desde": "2026-11-27",
   "fontes": {
     "cnj": {
       "status": "ok",
       "endpoint": "https://www.cnj.jus.br/wp-json/wp/v2/posts",
-      "itens_vistos": 55,
+      "itens_vistos": 56,
       "fora_da_janela": 0,
       "selecionados": 2,
       "probe": [
@@ -14,17 +14,17 @@
           "url": "https://www.cnj.jus.br/wp-json/wp/v2/posts?per_page=100&after=2026-11-27T00:00:00&_fields=id,date,link,title,excerpt",
           "http": 200,
           "content_type": "application/json; charset=UTF-8",
-          "bytes": 43138,
-          "inicio": "[{\"id\":438580,\"date\":\"2026-12-04T18:03:10\",\"link\":\"https:\\/\\/www.cnj.jus.br\\/grupo-de-trabalho-atua-para-ampliar-a-desjudicializacao-de-demandas-tributarias\\/\",\"title\":{\"rendered\":\"Grupo de trabalho atua para ampliar a desjudicializa\\u00e7\\u00e3o de demandas tribut\\u00e1rias\"},\"excerpt\":{\"rendered\":"
+          "bytes": 43862,
+          "inicio": "[{\"id\":438787,\"date\":\"2026-12-04T18:36:06\",\"link\":\"https:\\/\\/www.cnj.jus.br\\/438787-2\\/\",\"title\":{\"rendered\":\"Sistema de Precat\\u00f3rios e novas atribui\\u00e7\\u00f5es notariais s\\u00e3o debatidos no Congresso Notarial Brasileiro\"},\"excerpt\":{\"rendered\":\"<p>A conselheira do Conselho Nacional de Just"
         },
         {
           "amostra_titulos": [
+            "Sistema de Precatórios e novas atribuições notariais são debatidos no Congresso Notarial B",
             "Grupo de trabalho atua para ampliar a desjudicialização de demandas tributárias",
             "CNJ e Atricon firmam acordo para incluir Pena Justa na rotina dos tribunais de contas",
             "Convergências: programa fortalece parceria entre Corregedoria e tribunais",
             "Em Salvador, CNJ debate aprimoramento do processo de cotas raciais em concursos do Judiciá",
-            "Radar Fonajus reúne informações jurídicas e técnico-científicas sobre o Direito da Saúde",
-            "TJMA lança Emprega Lab para ampliar oportunidades de trabalho a pessoas egressas do sistem"
+            "Radar Fonajus reúne informações jurídicas e técnico-científicas sobre o Direito da Saúde"
           ]
         }
       ]
