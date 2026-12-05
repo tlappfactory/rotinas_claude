@@ -1,0 +1,222 @@
+{
+  "run_utc": "2026-12-05T21:19:48Z",
+  "lookback_days": 7,
+  "desde": "2026-11-28",
+  "fontes": {
+    "cnj": {
+      "status": "ok",
+      "endpoint": "https://www.cnj.jus.br/wp-json/wp/v2/posts",
+      "itens_vistos": 50,
+      "fora_da_janela": 0,
+      "selecionados": 2,
+      "probe": [
+        {
+          "url": "https://www.cnj.jus.br/wp-json/wp/v2/posts?per_page=100&after=2026-11-28T00:00:00&_fields=id,date,link,title,excerpt",
+          "http": 200,
+          "content_type": "application/json; charset=UTF-8",
+          "bytes": 39095,
+          "inicio": "[{\"id\":438806,\"date\":\"2026-12-05T10:06:45\",\"link\":\"https:\\/\\/www.cnj.jus.br\\/21-dias-de-ativismo-pena-justa-mulheres-integra-campanha-de-enfrentamento-a-violencia\\/\",\"title\":{\"rendered\":\"21 Dias de Ativismo: Pena Justa Mulheres integra campanha de enfrentamento \\u00e0 viol\\u00eancia\"},\"excerpt\":{\"re"
+        },
+        {
+          "amostra_titulos": [
+            "21 Dias de Ativismo: Pena Justa Mulheres integra campanha de enfrentamento à violência",
+            "Justiça Verde: CNJ defende fortalecimento dos NATs ambientais em evento",
+            "Integração de ouvidorias judiciais amplia transparência e participação cidadã",
+            "Sistema de Precatórios e novas atribuições notariais são debatidos no Congresso Notarial B",
+            "Grupo de trabalho atua para ampliar a desjudicialização de demandas tributárias",
+            "CNJ e Atricon firmam acordo para incluir Pena Justa na rotina dos tribunais de contas"
+          ]
+        }
+      ]
+    },
+    "csjt": {
+      "status": "no_feed",
+      "endpoint": null,
+      "itens_vistos": 0,
+      "fora_da_janela": 0,
+      "selecionados": 0,
+      "probe": [
+        {
+          "url": "https://www.csjt.jus.br/web/csjt/rss",
+          "http": 202,
+          "content_type": "text/html; charset=UTF-8",
+          "bytes": 0,
+          "inicio": ""
+        },
+        {
+          "url": "https://www.csjt.jus.br/web/csjt/rss",
+          "http": 202,
+          "content_type": "text/html; charset=UTF-8",
+          "bytes": 0,
+          "inicio": ""
+        },
+        {
+          "url": "https://www.csjt.jus.br/web/csjt/rss",
+          "http": 202,
+          "content_type": "text/html; charset=UTF-8",
+          "bytes": 0,
+          "inicio": ""
+        },
+        {
+          "url": "https://www.csjt.jus.br/web/csjt/noticias?p_p_id=com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet&p_p_lifecycle=2&p_p_resource_id=rss",
+          "http": 202,
+          "content_type": "text/html; charset=UTF-8",
+          "bytes": 0,
+          "inicio": ""
+        },
+        {
+          "url": "https://www.csjt.jus.br/web/csjt/noticias?p_p_id=com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet&p_p_lifecycle=2&p_p_resource_id=rss",
+          "http": 202,
+          "content_type": "text/html; charset=UTF-8",
+          "bytes": 0,
+          "inicio": ""
+        },
+        {
+          "url": "https://www.csjt.jus.br/web/csjt/noticias?p_p_id=com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet&p_p_lifecycle=2&p_p_resource_id=rss",
+          "http": 202,
+          "content_type": "text/html; charset=UTF-8",
+          "bytes": 0,
+          "inicio": ""
+        },
+        {
+          "url": "https://www.csjt.jus.br/wp-json/wp/v2/posts?per_page=100&after=2026-11-28T00:00:00&_fields=id,date,link,title,excerpt",
+          "http": 202,
+          "content_type": "text/html; charset=UTF-8",
+          "bytes": 0,
+          "inicio": ""
+        },
+        {
+          "url": "https://www.csjt.jus.br/wp-json/wp/v2/posts?per_page=100&after=2026-11-28T00:00:00&_fields=id,date,link,title,excerpt",
+          "http": 202,
+          "content_type": "text/html; charset=UTF-8",
+          "bytes": 0,
+          "inicio": ""
+        },
+        {
+          "url": "https://www.csjt.jus.br/wp-json/wp/v2/posts?per_page=100&after=2026-11-28T00:00:00&_fields=id,date,link,title,excerpt",
+          "http": 202,
+          "content_type": "text/html; charset=UTF-8",
+          "bytes": 0,
+          "inicio": ""
+        },
+        {
+          "url": "https://www.csjt.jus.br/web/csjt/noticias",
+          "http": 202,
+          "content_type": "text/html; charset=UTF-8",
+          "bytes": 0,
+          "inicio": ""
+        }
+      ]
+    },
+    "tst": {
+      "status": "no_feed",
+      "endpoint": null,
+      "itens_vistos": 0,
+      "fora_da_janela": 0,
+      "selecionados": 0,
+      "probe": [
+        {
+          "url": "https://www.tst.jus.br/rss",
+          "http": 202,
+          "content_type": "text/html; charset=UTF-8",
+          "bytes": 0,
+          "inicio": ""
+        },
+        {
+          "url": "https://www.tst.jus.br/rss",
+          "http": 202,
+          "content_type": "text/html; charset=UTF-8",
+          "bytes": 0,
+          "inicio": ""
+        },
+        {
+          "url": "https://www.tst.jus.br/rss",
+          "http": 202,
+          "content_type": "text/html; charset=UTF-8",
+          "bytes": 0,
+          "inicio": ""
+        },
+        {
+          "url": "https://www.tst.jus.br/web/guest/noticias/-/asset_publisher/rss",
+          "http": 202,
+          "content_type": "text/html; charset=UTF-8",
+          "bytes": 0,
+          "inicio": ""
+        },
+        {
+          "url": "https://www.tst.jus.br/web/guest/noticias/-/asset_publisher/rss",
+          "http": 202,
+          "content_type": "text/html; charset=UTF-8",
+          "bytes": 0,
+          "inicio": ""
+        },
+        {
+          "url": "https://www.tst.jus.br/web/guest/noticias/-/asset_publisher/rss",
+          "http": 202,
+          "content_type": "text/html; charset=UTF-8",
+          "bytes": 0,
+          "inicio": ""
+        },
+        {
+          "url": "https://www.tst.jus.br/wp-json/wp/v2/posts?per_page=100&after=2026-11-28T00:00:00&_fields=id,date,link,title,excerpt",
+          "http": 202,
+          "content_type": "text/html; charset=UTF-8",
+          "bytes": 0,
+          "inicio": ""
+        },
+        {
+          "url": "https://www.tst.jus.br/wp-json/wp/v2/posts?per_page=100&after=2026-11-28T00:00:00&_fields=id,date,link,title,excerpt",
+          "http": 202,
+          "content_type": "text/html; charset=UTF-8",
+          "bytes": 0,
+          "inicio": ""
+        },
+        {
+          "url": "https://www.tst.jus.br/wp-json/wp/v2/posts?per_page=100&after=2026-11-28T00:00:00&_fields=id,date,link,title,excerpt",
+          "http": 202,
+          "content_type": "text/html; charset=UTF-8",
+          "bytes": 0,
+          "inicio": ""
+        },
+        {
+          "url": "https://www.tst.jus.br/noticias",
+          "http": 202,
+          "content_type": "text/html; charset=UTF-8",
+          "bytes": 0,
+          "inicio": ""
+        }
+      ]
+    }
+  },
+  "articles": [
+    {
+      "fonte": "CNJ",
+      "data": "2026-12-03",
+      "url": "https://www.cnj.jus.br/convencao-faz-20-anos-e-reforca-combate-ao-capacitismo/",
+      "titulo": "Convenção faz 20 anos e reforça combate ao capacitismo",
+      "resumo": "Garantir direitos às pessoas com deficiência não depende apenas da existência de leis. Exige mudanças de atitude, eliminação de barreiras e o reconhecimento de que toda pessoa tem direito à autonomia, à dignidade e à participação plena na sociedade. Vinte anos após a adoção da Convenção sobre os Direitos das Pessoas com Deficiência pela Organização […]",
+      "temas": [
+        "acessibilidade_inclusao"
+      ],
+      "temas_fracos": [
+        "inclusao_diversidade"
+      ],
+      "aviso": "só o resumo da fonte: carece de leitura humana do texto integral"
+    },
+    {
+      "fonte": "CNJ",
+      "data": "2026-12-01",
+      "url": "https://www.cnj.jus.br/justica-consolida-10-metas-nacionais-para-2027-focadas-em-agilidade-efetividade-e-garantia-de-direitos/",
+      "titulo": "Justiça consolida 10 Metas Nacionais para 2027 focadas em agilidade, efetividade e garantia de direitos",
+      "resumo": "Julgar os processos que estão há mais tempo à espera de decisão e evitar que o volume de ações pendentes continue a crescer continuam como prioridade da Justiça brasileira para 2027. Os tribunais também estão comprometidos em impulsionar processos relacionados a feminicídio, violência doméstica, racismo, injúria racial e direitos de crianças e adolescentes. Ao todo, […]",
+      "temas": [
+        "metas_nacionais"
+      ],
+      "temas_fracos": [
+        "orcamento_estrategia"
+      ],
+      "aviso": "só o resumo da fonte: carece de leitura humana do texto integral"
+    }
+  ],
+  "total_matched": 2
+}

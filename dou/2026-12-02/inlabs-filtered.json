@@ -1,7 +1,7 @@
 {
   "date": "2026-12-02",
-  "total_xml_files": 1192,
-  "matched_articles": 147,
+  "total_xml_files": 1216,
+  "matched_articles": 151,
   "discarded_individual_acts": {
     "total": 79,
     "by_section": {
@@ -1873,6 +1873,36 @@
       ],
       "score": 11,
       "xml_file": "515_20261202_24686584-1.xml"
+    },
+    {
+      "id": "52466404",
+      "section": "DO1E",
+      "pub_date": "02/12/2026",
+      "art_type": "Decreto numerado",
+      "art_category": "Atos do Poder Executivo",
+      "identifica": "DECRETO Nº 13.194, DE 2 DE DEZEMBRO DE 2026",
+      "orgao": "",
+      "ementa": "Altera o Decreto nº 12.955, de 29 de abril de 2026, que regulamenta a Contribuição Social sobre Bens e Serviços - CBS.",
+      "titulo": "",
+      "subtitulo": "",
+      "texto_resumo": "DECRETO Nº 13.194, DE 2 DE DEZEMBRO DE 2026 Altera o Decreto nº 12.955, de 29 de abril de 2026, que regulamenta a Contribuição Social sobre Bens e Serviços - CBS. O PRESIDENTE DA REPÚBLICA, no uso da atribuição que lhe confere o art. 84, caput , inciso IV, da Constituição, e tendo em vista o disposto na Lei Complementar nº 214, de 16 de janeiro de 2025, D E C R E T A : Art. 1º O Decreto nº 12.955, de 29 de abril de 2026, passa a vigorar com as seguintes alterações: \"Art. 5º ........................................................................................... ......................................................................................................... § 1º ................................................................................................. I - brinde - o bem ou serviço que, não constituindo objeto das atividades do fornecedor, é fornecido gratuitamente a consumidor final, com finalidade promocional ou publicitária ou de outra estratégia comercial; e ................................................................................................\" (NR) \"Art. 6º ............................................................................................ .......................................................................................................... § 6º Na hipótese do inciso I do § 2º, o destaque da CBS no documento fiscal de doação não descaracteriza a condição de consumidor final do doador e não gera crédito na apuração do donatário.\" (NR) \"Art. 11. ................................................................................................. ......................................................................................................... § 5º ......................................................................................................... I - ......................................................................................................... a) ......................................................................................................... 1. a base de cálculo corresponderá ao valor de cada parcela paga, observado o disposto no § 5º-A; e ......................................................................................................... § 5º-A. Para fins do disposto no inciso I, alínea \"a\", item 1, do § 5º: I - deverão ser excluídos da base de cálculo os valores previstos no art. 13, § 2º; e II - em relação aos montantes dos tributos de que trata o art. 13, § 2º, incisos I, II, V e VI, cuja incidência não ocorra no momento do pagamento antecipado, a exclusão a que se refere o inciso I deste parágrafo poderá ser efetuada com base em valores estimados. § 5º-B. Na hipótese do § 5º, o débito referente ao pagamento antecipado deverá ser registrado em documento fiscal emitido no prazo de cinco dias, contado da data de sua ocorrência, limitado ao terceiro dia do período de apuração subsequente ao do pagamento. § 5º-C. Fica dispensada a emissão do documento fiscal relativo à parcela do débito do pagamento antecipado, observado o seguinte: I - os fornecimentos correspondentes ocorram dentro do prazo de cinco dias, contado da data do pagamento; II - sejam emitidos os documentos fiscais relativos aos fornecimentos de que trata o inciso I; e III - o débito será lançado apenas no período de apuração em que ocorrerem os fornecimentos de que trata o inciso I. (Art. 10, § 7º, da Lei Complementar nº 214, de 16 de janeiro de 2025) § 5º-D. Caso um ou mais fornecimentos a que se refere o pagamento antecipado não ocorram dentro do prazo previsto no inciso I do § 5º-C, deverá ser emitido o documento fiscal relativo à parte do pagamento correspondente a esses fornecimentos, hipótese em que a antecipação de que trata o inciso I, alínea \"a\", do § 5º, constará como débito no período de apuração do respectivo pagamento. § 5º-E. Fica autorizada a emissão do documento fiscal relativo ao pagamento antecipado antes da ocorrência do pagamento. ......................................................................................................... § 8º A data de previsão de entrega ou de disponibilização informada em documento fiscal será considerada como a do fornecimento do bem material, salvo comprovação em contrário. § 9º Na falta da informação da data de previsão de entrega ou de disponibilização, considera-se ocorrido o fornecimento do bem material, salvo prova em contrário, na data de sua saída do estabelecimento ou, na ausência dessa, na data de emissão do respectivo documento fiscal. § 10. A data de previsão de entrega ou de disponibilização de que trata o § 8º: I - deve limitar-se ao período de até noventa dias, contado da data de emissão do documento fiscal; e II - poderá ser prorrogada, desde que a prorrogação ocorra até a data prevista antes da alteração, observado o período máximo de que trata o inciso I.\" (NR) \"Art. 22. ......................................................................................................... ........................................................................................................................ § 3º Nas etapas precedentes aos fornecimentos a que se referem os incisos I e II do § 1º, serão mantidos os créditos relativos às operações anteriores, salvo previsão expressa em contrário neste Regulamento.\" (NR) \"Art. 25. ......................................................................................................... ........................................................................................................................ § 10. Os FII e os Fiagro de que tratam os incisos I e II do § 7º poderão optar a qualquer momento, de forma irretratável, pelo regime regular da CBS nos termos estabelecidos em ato conjunto da RFB e do CGIBS. ........................................................................................................................ § 15. Nos casos em que o regulamento do fundo de investimento previr diferentes classes de cotas, com direitos e obrigaçõ",
+      "texto_truncated": true,
+      "assina": "",
+      "cargo": "",
+      "page": "1",
+      "edition": "226-A",
+      "url": "https://www.in.gov.br/web/dou/-/0212_DEC_PR_13194_S1_EXTRA_-12323801",
+      "url_pagina_pesquisa": "https://www.in.gov.br/leiturajornal?data=02-12-2026&secao=do1e",
+      "orgao_emissor_hits": [],
+      "strong_keywords": [
+        "cessao_remocao_permuta",
+        "funpresp"
+      ],
+      "weak_keywords": [
+        "substituicao_fc_cc"
+      ],
+      "score": 11,
+      "xml_file": "600_20261202_24692811.xml"
     },
     {
       "id": "52441332",
@@ -3867,6 +3897,87 @@
       "weak_keywords": [],
       "score": 5,
       "xml_file": "515_20261202_24685239.xml"
+    },
+    {
+      "id": "52448978",
+      "section": "DO1E",
+      "pub_date": "02/12/2026",
+      "art_type": "Ato Declaratório",
+      "art_category": "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Subsecretaria de Arrecadação, Cadastros e Atendimento/Coordenação-Geral de Arrecadação e Direito Creditório",
+      "identifica": "ATO DECLARATÓRIO EXECUTIVO CODAR Nº 99, DE 1º DE DEZEMBRO DE 2026",
+      "orgao": "",
+      "ementa": "Institui código de receita para o recolhimento complementar da contribuição previdenciária pelo transportador autônomo de cargas inscrito como Microempreendedor Individual - MEI Caminhoneiro.",
+      "titulo": "",
+      "subtitulo": "",
+      "texto_resumo": "ATO DECLARATÓRIO EXECUTIVO CODAR Nº 99, DE 1º DE DEZEMBRO DE 2026 Institui código de receita para o recolhimento complementar da contribuição previdenciária pelo transportador autônomo de cargas inscrito como Microempreendedor Individual - MEI Caminhoneiro. O COORDENADOR-GERAL DE ARRECADAÇÃO E DE DIREITO CREDITÓRIO, no uso da atribuição que lhe confere o art. 358, caput, inciso II, do Regimento Interno da Secretaria Especial da Receita Federal do Brasil, aprovado pela Portaria ME nº 284, de 27 de julho de 2020, e tendo em vista o disposto no art. 18-F da Lei Complementar nº 123, de 14 de dezembro de 2006, e no art. 21, § 3º, da Lei nº 8.212, de 24 de julho de 1991, declara: Art. 1º Fica instituído o código de receita 1878 - Complemento de Contribuição Previdenciária - MEI Caminhoneiro, a ser utilizado em Documento de Arrecadação do Simples Nacional - DAS, para o recolhimento complementar da contribuição previdenciária de que trata o art. 21, § 3º, da Lei nº 8.212, de 24 de julho de 1991, pelo transportador autônomo de cargas inscrito como Microempreendedor Individual - MEI Caminhoneiro. Art. 2º Este Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União. ERITON LIMA DE OLIVEIRA",
+      "texto_truncated": false,
+      "assina": "",
+      "cargo": "",
+      "page": "1",
+      "edition": "226-D",
+      "url": "https://www.in.gov.br/web/dou/-/ADECODAR99-12322096",
+      "url_pagina_pesquisa": "https://www.in.gov.br/leiturajornal?data=02-12-2026&secao=do1e",
+      "orgao_emissor_hits": [],
+      "strong_keywords": [
+        "tributario_folha"
+      ],
+      "weak_keywords": [],
+      "score": 5,
+      "xml_file": "603_20261202_24690352.xml"
+    },
+    {
+      "id": "52484528",
+      "section": "DO1E",
+      "pub_date": "02/12/2026",
+      "art_type": "Portaria",
+      "art_category": "Ministério do Planejamento e Orçamento/Gabinete do Ministro",
+      "identifica": "PORTARIA GM/MPO Nº 538, DE 2 DE DEZEMBRO DE 2026",
+      "orgao": "",
+      "ementa": "Abre ao Orçamento Fiscal da União, em favor do Supremo Tribunal Federal e dos Ministérios das Relações Exteriores; da Cultura; e da Integração e do Desenvolvimento Regional, crédito suplementar no valor de R$ 174.000.000,00, para reforço de dotações constantes da Lei Orçamentária vigente.",
+      "titulo": "",
+      "subtitulo": "",
+      "texto_resumo": "PORTARIA GM/MPO Nº 538, DE 2 DE DEZEMBRO DE 2026 Abre ao Orçamento Fiscal da União, em favor do Supremo Tribunal Federal e dos Ministérios das Relações Exteriores; da Cultura; e da Integração e do Desenvolvimento Regional, crédito suplementar no valor de R$ 174.000.000,00, para reforço de dotações constantes da Lei Orçamentária vigente. O MINISTRO DE ESTADO DO PLANEJAMENTO E ORÇAMENTO, no uso da competência que lhe foi delegada pelo art. 1º, inciso II, do Decreto nº 12.813, de 9 de janeiro de 2026, e tendo em vista a autorização contida no art. 4º, § 1º, inciso III, alínea \"e\"; § 2º, inciso IV; e § 3º, inciso VI, da Lei nº 15.346, de 14 de janeiro de 2026, resolve: Art. 1º Abrir ao Orçamento Fiscal da União (Lei nº 15.346, de 14 de janeiro de 2026), em favor do Supremo Tribunal Federal e dos Ministérios das Relações Exteriores; da Cultura; e da Integração e do Desenvolvimento Regional, crédito suplementar no valor de R$ 174.000.000,00 (cento e setenta e quatro milhões de reais) para atender às programações constantes do Anexo I. Art. 2º Os recursos necessários à abertura do crédito de que trata o art. 1º decorrem de: I - incorporação de superávit financeiro apurado no balanço patrimonial de 2025, referente a \"Serviços Afetos às Atividades Específicas da Justiça\", no valor de R$ 10.000.000,00 (dez milhões de reais); e II - anulação de dotações orçamentárias, em R$ 164.000.000,00 (cento e sessenta e quatro milhões de reais), conforme indicado no Anexo II. Art. 3º Esta Portaria entra em vigor na data de sua publicação. BRUNO MORETTI ANEXOS ÓRGÃO: 10000 - Supremo Tribunal Federal UNIDADE: 10101 - Supremo Tribunal Federal ANEXO I Crédito Suplementar PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO ) Recurso de Todas as Fontes R$ 1,00 PROGRAMÁTICA PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO FUNCIONAL E S F G N D R P M O D I U F T E VALOR 0033 Programa de Gestão e Manutenção do Poder Judiciário 10.000.000 ATIVIDADES 0033 6359 Apreciação e Julgamento de Causas no Supremo Tribunal Federal 02 061 10.000.000 0033 6359 5664 Apreciação e Julgamento de Causas no Supremo Tribunal Federal - Em Brasília - DF 02 061 10.000.000 F 3-ODC 2 90 0 3027 6.000.000 F 4-INV 2 90 0 3027 4.000.000 TOTAL - FISCAL 10.000.000 TOTAL - SEGURIDADE 0 TOTAL - GERAL 10.000.000 ÓRGÃO: 35000 - Ministério das Relações Exteriores UNIDADE: 35101 - Ministério das Relações Exteriores - Administração Direta ANEXO I Crédito Suplementar PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO ) Recurso de Todas as Fontes R$ 1,00 PROGRAMÁTICA PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO FUNCIONAL E S F G N D R P M O D I U F T E VALOR 0032 Programa de Gestão e Manutenção do Poder Executivo 36.000.000 ATIVIDADES 0032 216H Ajuda de Custo para Moradia ou Auxílio-Moradia a Agentes Públicos 07 122 36.000.000 0032 216H 0002 Ajuda de Custo para Moradia ou Auxílio-Moradia a Agentes Públicos - Exterior 07 122 36.000.000 F 3-ODC 2 90 0 1000 36.000.000 2316 Relações Internacionais e Assistência a Brasileiras e Brasileiros no Exterior 41.000.000 ATIVIDADES 2316 20I5 Serviços Consulares e de Assistência a Brasileiros no Exterior 07 211 15.000.000 2316 20I5 0001 Serviços Consulares e de Assistência a Brasileiros no Exterior - Nacional 07 211 15.000.000 F 3-ODC 2 90 0 1000 15.000.000 2316 20WW Relações e Negociações Bilaterais 07 211 10.000.000 2316 20WW 0002 Relações e Negociações Bilaterais - Exterior 07 211 10.000.000 F 3-ODC 2 90 0 1000 10.000.000 2316 20X0 Cooperação Humanitária Internacional e Participação da Sociedade Civil 07 212 16.000.000 2316 20X0 0002 Cooperação Humanitária Internacional e Participação da Sociedade Civil - Exterior 07 212 16.000.000 F 3-ODC 2 80 0 1000 16.000.000 TOTAL - FISCAL 77.000.000 TOTAL - SEGURIDADE 0 TOTAL - GERAL 77.000.000 ÓRGÃO: 42000 - Ministério da Cultura UNIDADE: 42101 - Ministério da Cultura - Administração Direta ANEXO I Crédito Suplementar PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO ) Recurso de Todas as Fontes R$ 1,00 PROGRAMÁTICA PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO FUNCIONAL E S F G N D R P M O D I U F T E VALOR 0032 Programa de Gestão e Manutenção do Poder Executivo 12.500.000 ATIVIDADES 0032 2000 Administração da Unidade 13 122 12.500.000 0032 2000 0001 Administração da Unidade - Nacional 13 122 12.500.000 F 3-ODC 2 90 0 1000 12.000.000 F 4-INV 2 90 0 1000 500.000 5125 Direito à Cultura 15.000.000 ATIVIDADES 5125 20ZF Promoção e Fomento à Cultura Brasileira 13 392 15.000.000 5125 20ZF 0001 Promoção e Fomento à Cultura Brasileira - Nacional 13 392 15.000.000 F 3-ODC 2 90 0 1000 15.000.000 TOTAL - FISCAL 27.500.000 TOTAL - SEGURIDADE 0 TOTAL - GERAL 27.500.000",
+      "texto_truncated": false,
+      "assina": "",
+      "cargo": "",
+      "page": "1",
+      "edition": "226-E",
+      "url": "https://www.in.gov.br/web/dou/-/Portaria MPO nA 538 de 2 de deze-12327912",
+      "url_pagina_pesquisa": "https://www.in.gov.br/leiturajornal?data=02-12-2026&secao=do1e",
+      "orgao_emissor_hits": [],
+      "strong_keywords": [
+        "ajuda_custo_transporte"
+      ],
+      "weak_keywords": [],
+      "score": 5,
+      "xml_file": "612_20261202_24697968-1.xml"
+    },
+    {
+      "id": "52444470",
+      "section": "DO1E",
+      "pub_date": "02/12/2026",
+      "art_type": "Portaria",
+      "art_category": "Ministério do Trabalho e Emprego/Gabinete do Ministro",
+      "identifica": "PORTARIA MTE Nº 2.117, DE 1º DE DEZEMBRO DE 2026",
+      "orgao": "",
+      "ementa": "Altera a Portaria MTE nº 481, de 28 de março de 2025, que regulamenta o Cadastro Nacional de Empreendimentos Econômicos Solidários - Cadsol.",
+      "titulo": "",
+      "subtitulo": "",
+      "texto_resumo": "PORTARIA MTE Nº 2.117, DE 1º DE DEZEMBRO DE 2026 Altera a Portaria MTE nº 481, de 28 de março de 2025, que regulamenta o Cadastro Nacional de Empreendimentos Econômicos Solidários - Cadsol. O MINISTRO DE ESTADO DO TRABALHO E EMPREGO, no uso da atribuição que lhe confere o art. 87, parágrafo único, inciso II, da Constituição, e tendo em vista o disposto no art. 9º da Lei nº 15.068, de 23 de dezembro de 2024, no art. 1º, inciso VII, do Anexo I ao Decreto nº 12.764, de 28 de novembro de 2025, e Decreto nº 12.784, de 19 de dezembro de 2025 e no Processo SEI/MTE nº 47975.200047/2025-84, resolve Art. 1º A Portaria MTE nº 481, de 28 de março de 2025, passa a vigorar com as seguintes alterações: \"Art. 2º ....................................................................................................... ......................................................................................................................... ...............................................................................................................\" (NR) § 3º O cadastramento no Cadsol e a emissão da Declaração de Empreendimento Econômico Solidário destinam-se ao reconhecimento dos empreendimentos para fins de acesso às políticas públicas de economia solidária, sem prejuízo da aplicação da legislação trabalhista vigente. (NR). \"Art. 6º-A. O Cadsol admite o cadastro de empreendimentos econômicos solidários realizado por meio de entidades cadastradoras. § 1º A entidade cadastradora será habilitada pelo Ministério do Trabalho e Emprego para apresentar e acompanhar solicitações de cadastramento de empreendimentos econômicos solidários no âmbito de sua área de atuação, que poderá ser nacional, estadual, distrital ou municipal. § 2º O cadastro realizado por entidade cadastradora deverá identificar o nome e os dados de contato da entidade que realizou o cadastramento. § 3º O cadastro realizado por entidade cadastradora seguirá os trâmites de análise previstos nesta Portaria. § 4º As informações constantes do cadastro são de responsabilidade do empreendimento cadastrado, cabendo à entidade cadastradora realizar o preenchimento do cadastro, incluir atualizações ao cadastro e acompanhar os trâmites de análise. § 5º O Ministério do Trabalho e Emprego divulgará os critérios necessários à habilitação das entidades cadastradoras e, semestralmente, a lista das entidades habilitadas. § 6º A entidade cadastradora atuará perante o sistema do Cadsol mediante acesso próprio à Plataforma Gov.br, sendo-lhe vedado solicitar, utilizar, armazenar ou acessar, a qualquer título, senha ou outra credencial de acesso à conta Gov.br do empreendimento econômico solidário ou de seus integrantes.\" (NR) \"Art. 6º-B. Poderão habilitar-se como entidades cadastradoras as entidades ou instituições sem fins lucrativos, formalizadas ou não, e os órgãos e entidades do Poder Público que comprovem: I - desenvolvimento de ações permanentes de apoio, assessoria, formação, incubação ou representação de empreendimentos econômicos solidários; II - capacidade técnica e operacional para realizar o cadastramento, a atualização e o acompanhamento de informações relativas aos empreendimentos econômicos solidários; e III - atuação em âmbito nacional, estadual, distrital ou municipal relacionada à economia popular e solidária. Parágrafo único. Ato do Secretário Nacional de Economia Popular e Solidária disciplinará os procedimentos de habilitação das entidades cadastradoras e a comprovação dos requisitos previstos neste artigo.\"(NR) \"Art. 6º-C. Não poderão habilitar-se como entidades cadastradoras: I - as Comissões de Avaliação e Informação dos Estados, do Distrito Federal ou dos Municípios; II - as Comissões Especiais de Avaliação e Informação; e III - a Comissão Nacional de Avaliação e Informação.\" (NR) \"Art. 6º-D. É vedada às entidades cadastradoras a cobrança de taxas, contribuições ou quaisquer outras formas de contrapartida pela realização do cadastramento, pela atualização e pelo acompanhamento das informações dos empreendimentos no Cadsol.\" (NR) \"Art. 6º-E. A entidade cadastradora que integrar Comissão de Avaliação e Informação ficará impedida de participar da análise, da discussão, da votação ou da emissão de parecer relativo a empreendimento econômico solidário por ela cadastrado.\" (NR) \"Art. 6º-F. O cadastramento realizado por entidade cadastradora não poderá ser condicionado à filiação ou a qualquer outra forma de vinculação do empreendimento à entidade.\" (NR) \"Art. 6º-G. A habilitação como entidade cadastradora constitui forma de cooperação técnica e não configura prestação de serviços ao Ministério do Trabalho e Emprego.\" (NR) \"Art. 6º-H. A atuação da entidade cadastradora em favor de empreendimento econômico solidário depende da prévia assinatura de instrumento de representação, por meio do qual o empreendimento autoriza a entidade a realizar, em seu nome, o cadastramento, a atualização e o acompanhamento de suas informações no Cadsol.(NR) § 1º O instrumento de representação será assinado de forma manuscrita ou por meio de assinatura eletrônica pelas pessoas identificadas nos termos do art. 7º, inciso II, sendo vedado à entidade cadastradora, em qualquer hipótese, o acesso à conta Gov.br do empreendimento ou de seus integrantes para firmar o instrumento.(NR) § 2º O instrumento de representação observará o modelo constante do Anexo a esta Portaria, do qual constarão, no mínimo, a identificação do empreendimento e de seus integrantes signatários, a identificação da entidade cadastradora, a delimitação dos poderes outorgados e o prazo de vigência.(NR) § 3º A entidade cadastradora deverá anexar o instrumento de representação assinado ao sistema de cadastramento do Cadsol, em campo específico, para conferência na triagem realizada pela Secretaria Nacional de Economia Popular e Solidária.(NR) § 4º O instrumento de representação poderá ser revogado a qualquer tempo pelo empreendimento econômico solidário, mediante comunicação escrita à entidade cadastradora ",
+      "texto_truncated": true,
+      "assina": "",
+      "cargo": "",
+      "page": "3",
+      "edition": "226-D",
+      "url": "https://www.in.gov.br/web/dou/-/pt 2117-12320569",
+      "url_pagina_pesquisa": "https://www.in.gov.br/leiturajornal?data=02-12-2026&secao=do1e",
+      "orgao_emissor_hits": [],
+      "strong_keywords": [
+        "licencas_servidor"
+      ],
+      "weak_keywords": [],
+      "score": 5,
+      "xml_file": "603_20261202_24688328.xml"
     },
     {
       "id": "52441152",

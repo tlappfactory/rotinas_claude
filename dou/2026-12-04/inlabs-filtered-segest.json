@@ -1,7 +1,7 @@
 {
   "date": "2026-12-04",
-  "total_xml_files": 883,
-  "matched_articles": 29,
+  "total_xml_files": 928,
+  "matched_articles": 49,
   "discarded_individual_acts": {
     "total": 12,
     "by_section": {
@@ -83,6 +83,285 @@
       "xml_file": "515_20261204_24699269.xml"
     },
     {
+      "id": "52498482",
+      "section": "DO1E",
+      "pub_date": "04/12/2026",
+      "art_type": "Portaria",
+      "art_category": "Ministério do Meio Ambiente e Mudança do Clima/Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis",
+      "identifica": "PORTARIA IBAMA Nº 220, DE 2 DE DEZEMBRO DE 2026",
+      "orgao": "",
+      "ementa": "Institui a Política de Governança, Integridade, Gestão de Riscos e Controles Internos do Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis.",
+      "titulo": "",
+      "subtitulo": "",
+      "texto_resumo": "PORTARIA IBAMA Nº 220, DE 2 DE DEZEMBRO DE 2026 Institui a Política de Governança, Integridade, Gestão de Riscos e Controles Internos do Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis. O PRESIDENTE DO INSTITUTO BRASILEIRO DO MEIO AMBIENTE E DOS RECURSOS NATURAIS RENOVÁVEIS - Ibama, nomeado pela Portaria nº 724, de 16 de junho de 2026, no uso das atribuições que lhe confere o art. 15 do Anexo I do Decreto nº 12.130, de 7 de agosto de 2024, que aprovou a Estrutura Regimental do Ibama, e o Regimento Interno, aprovado pela Portaria nº 73, de 26 de maio de 2025, publicada no Diário Oficial da União de 27 de maio de 2025, resolve: CAPÍTULO I DAS DISPOSIÇÕES GERAIS Art. 1º Fica instituída a Política de Governança, Integridade, Gestão de Riscos e Controles Internos - PGIRC do Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis - Ibama, com a finalidade de estabelecer princípios, diretrizes e mecanismos destinados a orientar e integrar a atuação da alta administração e das unidades organizacionais no que se refere à liderança, estratégia e controles da gestão institucional, em conformidade com o Decreto nº 9.203, de 22 de novembro de 2017. Parágrafo único. A implementação desta Política dar-se-á por meio de instrumentos específicos de planejamento, monitoramento e avaliação, incluindo planos, programas e instâncias de governança instituídas no âmbito do Ibama. Art. 2º Para os fins desta Portaria, considera-se: I - integridade pública: valor que norteia a Administração Pública e seus agentes para o atendimento das necessidades e do interesse público legítimos; II - integridade pública organizacional: atuação consistente de cada órgão público para promover a busca de seu propósito legítimo de maneira alinhada ao interesse público, contribuindo para a prevenção, a detecção e a remediação de ilícitos, corrupções, fraudes, irregularidades, bem como desvios éticos e de conduta, violações e desrespeito a valores, princípios e direitos que impactem a confiança, a credibilidade e a reputação institucionais; III - governança pública: conjunto de mecanismos de liderança, estratégia e controle, que - atuando de forma integrada e coordenada, orientados para resultados, gestão de riscos, integridade, transparência, prestação de contas e melhoria contínua - são postos em prática para avaliar, direcionar e monitorar a atuação da gestão, com vistas à geração de valor público, à condução de políticas públicas e à prestação de serviços de interesse da sociedade; IV - governança digital: conjunto de mecanismos de liderança, estratégia e controle voltados a orientar, integrar e monitorar as ações relativas à tecnologia da informação e comunicação - TIC, à gestão de dados e à segurança da informação e comunicações, em consonância com a Estratégia de Governança Digital do Poder Executivo Federal - EGD e com as demais normas aplicáveis, exercida no âmbito do Ibama pelo Comitê de Governança Digital - CGD; V - valor público: produtos e resultados gerados, preservados ou entregues pelas atividades de uma organização que representem respostas efetivas e úteis às necessidades ou às demandas de interesse público; VI - mecanismos de liderança: conjunto de práticas de natureza comportamental para assegurar a existência de condições mínimas para o exercício da boa governança, quais sejam: integridade, competência, responsabilidade e motivação; VII - mecanismos de estratégia: conjunto de diretrizes, objetivos, planos e ações, além de critérios de priorização e alinhamento entre organizações e partes interessadas, para que os serviços e produtos de responsabilidade da organização alcancem os resultados e metas pretendidos; VIII - mecanismos de controle: conjunto de processos estruturados para mitigar possíveis riscos, com vistas a alcançar objetivos organizacionais e garantir execução ordenada, ética, eficiente e eficaz das atividades da organização, com preservação da legalidade e economicidade no dispêndio de recursos públicos; IX - objetivo organizacional: situação que se deseja alcançar de forma a evidenciar êxito no cumprimento da missão e no atingimento da visão de futuro da organização; X - risco: possibilidade de ocorrência de um evento que tenha impacto no atingimento dos objetivos organizacionais; XI - evento: ocorrência ou mudança em um conjunto específico de circunstâncias; XII - fonte de risco: elemento que, individualmente ou combinado, tem o potencial intrínseco para dar origem ao risco; XIII - probabilidade: chance de algo acontecer; XIV - impacto: efeito resultante da ocorrência do evento; XV - nível de risco: magnitude de um risco, expressa em termos da combinação entre probabilidade e impacto; XVI - risco inerente: risco a que uma organização está exposta sem considerar quaisquer medidas de controle que possam reduzir a probabilidade de sua ocorrência ou seu impacto; XVII - medida de controle: medida aplicada pela organização para tratar riscos, aumentando a probabilidade de que os objetivos e metas organizacionais estabelecidos sejam alcançados; XVIII - risco residual: risco a que uma organização está exposta após a implementação de medidas de controle para o tratamento do risco; XIX - tratamento adicional: medida aplicada para tratar riscos residuais, que, mesmo com adoção dos controles internos de gestão, permaneçam ainda, acima do apetite a risco estabelecido pela Alta Administração; XX - apetite a risco: nível de risco assumido pela organização, sendo definido pela Alta Administração; XXI - tolerância a risco: variação aceitável em relação ao nível de risco assumido, ou seja, trata-se de limites operacionais mensuráveis dentro dos quais o risco pode oscilar sem exigir intervenção; XXII - gestão de risco: atividade permanente, estabelecida e coordenada pela Alta Administração, para dirigir e controlar uma organização no que se refere a riscos, englobando princípios, estrutura de governança, definição de papéis, política de riscos, integração com planejamento, me",
+      "texto_truncated": true,
+      "assina": "",
+      "cargo": "",
+      "page": "23",
+      "edition": "228-B",
+      "url": "https://www.in.gov.br/web/dou/-/PORTARIA NA 220-12331662",
+      "url_pagina_pesquisa": "https://www.in.gov.br/leiturajornal?data=04-12-2026&secao=do1e",
+      "orgao_emissor_hits": [],
+      "strong_keywords": [
+        "estatistica_judiciaria",
+        "gestao_riscos",
+        "governanca",
+        "planejamento_estrategico",
+        "transparencia_integridade"
+      ],
+      "weak_keywords": [
+        "estatistica_pesquisa",
+        "governanca_geral",
+        "inovacao_processos",
+        "orcamento_estrategia",
+        "riscos_projetos",
+        "selos_premios",
+        "sustentabilidade_geral"
+      ],
+      "score": 32,
+      "xml_file": "601_20261204_24702321.xml"
+    },
+    {
+      "id": "52491215",
+      "section": "DO1E",
+      "pub_date": "04/12/2026",
+      "art_type": "Resolução",
+      "art_category": "Ministério da Fazenda/Superintendência de Seguros Privados",
+      "identifica": "RESOLUÇÃO SUSEP Nº 103, DE 30 DE NOVEMBRO DE 2026",
+      "orgao": "",
+      "ementa": "Dispõe sobre os requisitos de sustentabilidade a serem observados pelas sociedades seguradoras, sociedades cooperativas de seguros, sociedades de capitalização, entidades abertas de previdência complementar e resseguradores locais.",
+      "titulo": "",
+      "subtitulo": "",
+      "texto_resumo": "RESOLUÇÃO SUSEP Nº 103, DE 30 DE NOVEMBRO DE 2026 Dispõe sobre os requisitos de sustentabilidade a serem observados pelas sociedades seguradoras, sociedades cooperativas de seguros, sociedades de capitalização, entidades abertas de previdência complementar e resseguradores locais. O SUPERINTENDENTE DA SUPERINTENDÊNCIA DE SEGUROS PRIVADOS - SUSEP, torna público que o Conselho Diretor desta Autarquia, em reunião extraordinária realizada em 26 de novembro de 2026, no uso das atribuições que lhe conferem o art. 36, inciso II, do Decreto-Lei n° 73, de 21 de novembro de 1966, o art. 3°, § 2°, do Decreto-Lei n° 261, de 28 de fevereiro de 1967, o art. 74 da Lei Complementar n° 109, de 29 de maio de 2001, e o art. 3°, parágrafo único, da Lei Complementar n° 126, de 15 de janeiro de 2007, e considerando o que consta do Processo Susep n° 15414.627760/2026-11, resolve: CAPÍTULO I DO OBJETO E DO ÂMBITO DE APLICAÇÃO Art. 1° Esta Resolução dispõe sobre os requisitos de sustentabilidade a serem observados pelas sociedades seguradoras, sociedades cooperativas de seguros, sociedades de capitalização, entidades abertas de previdência complementar - EAPC e resseguradores locais. CAPÍTULO II DAS DEFINIÇÕES Art. 2° Para efeitos desta Resolução, consideram-se: I - supervisionadas: sociedades seguradoras, sociedades cooperativas de seguros, sociedades de capitalização, EAPC e resseguradores locais; II - riscos climáticos, em suas vertentes: a) riscos climáticos físicos: possibilidade de ocorrência de perdas ocasionadas por eventos associados a intempéries frequentes e severas ou a alterações ambientais de longo prazo, que possam ser relacionadas a mudanças em padrões climáticos; b) riscos climáticos de transição: possibilidade de ocorrência de perdas ocasionadas por eventos associados ao processo de transição para uma economia de baixo carbono, em que a emissão de gases do efeito estufa é reduzida ou compensada e os mecanismos naturais de captura desses gases são preservados; e c) riscos climáticos de litígio: possibilidade de ocorrência de perdas ocasionadas por sinistros em seguros de responsabilidade ou de ações diretas contra a supervisionada, ambos relacionados a falhas na gestão de riscos climáticos de transição; III - riscos ambientais: possibilidade de ocorrência de perdas ocasionadas por eventos associados à degradação do meio ambiente, incluindo o uso excessivo de recursos naturais; IV - riscos sociais: possibilidade de ocorrência de perdas ocasionadas por eventos associados à violação de direitos e garantias fundamentais ou a atos lesivos a interesse comum; V - interesse comum: interesse associado a grupo de pessoas ligadas jurídica ou factualmente pela mesma causa ou circunstância, quando não relacionada à definição de risco ambiental, de risco climático de transição, de risco climático físico ou de risco climático de litígio; VI - riscos de sustentabilidade: conjunto dos riscos climáticos, ambientais e sociais; VII - colaboradores: administradores, funcionários, prestadores de serviços terceirizados e demais parceiros relevantes da supervisionada; VIII - partes interessadas: colaboradores, clientes, fornecedores, comunidade local, órgãos governamentais e quaisquer outras pessoas ou instituições direta ou indiretamente impactadas pelos produtos, serviços ou atividades da supervisionada; IX - órgãos de administração: Conselho de Administração e diretoria; X - órgão de administração máximo: o Conselho de Administração ou, se inexistente, a diretoria; XI - oportunidades de sustentabilidade: potenciais efeitos positivos e perspectivas favoráveis relevantes de negócios decorrentes das interações da supervisionada com partes interessadas ao longo de sua cadeia de valor, correspondentes a fatores climáticos, ambientais e sociais com expectativa razoável de impactar positivamente o modelo de negócio, a estratégia, as operações, os produtos, os serviços, os investimentos, os ativos, os passivos, os fluxos de caixa, o acesso a financiamento ou o custo de capital da supervisionada, no curto, médio e longo prazos; e XII - análise de cenários climáticos: método utilizado para identificar e avaliar possíveis resultados de eventos futuros relacionados às mudanças climáticas sob condições de incerteza, com o objetivo de avaliar a resiliência climática da estratégia e do modelo de negócios da supervisionada, considerando as informações razoáveis e verificáveis disponíveis na data do reporte. Parágrafo único. Os riscos de sustentabilidade incluem eventos que incidam sobre a própria supervisionada ou suas partes interessadas e que tenham, com base em critérios por ela estabelecidos, potencial de impactar, no curto, médio e longo prazos, seu modelo de negócio, sua estratégia, suas operações, seus produtos, seus serviços, seus investimentos, seus ativos e passivos, seu fluxo de caixa, o acesso a financiamento ou o custo de capital da supervisionada. CAPÍTULO III DA GESTÃO DOS RISCOS E OPORTUNIDADES DE SUSTENTABILIDADE Art. 3° A gestão dos riscos de sustentabilidade deverá ser compatível com o porte da supervisionada, a natureza e a complexidade de suas operações e a materialidade dos riscos de sustentabilidade a que se encontra exposta. § 1° A supervisionada deverá elaborar estudo de materialidade a fim de identificar, avaliar e classificar, por níveis de materialidade, os riscos de sustentabilidade a que se encontra exposta, levando em consideração as características de suas atividades, operações, produtos, serviços, clientes, fornecedores e prestadores de serviços, investimentos, regiões geográficas de atuação e setores econômicos objeto de exposição. § 2° A implementação do disposto neste Capítulo poderá ser: I - dispensada para as atividades ou operações cujos riscos de sustentabilidade sejam considerados imateriais, desde que tal dispensa esteja expressamente prevista no estudo de que trata o § 1°; ou II - proporcional ao nível de materialidade dos riscos de sustentabilidade nos demais casos. § 3° O estudo de mater",
+      "texto_truncated": true,
+      "assina": "",
+      "cargo": "",
+      "page": "14",
+      "edition": "228-B",
+      "url": "https://www.in.gov.br/web/dou/-/ATO RESOLUCAO SUSEP NA 103-2026-12328731",
+      "url_pagina_pesquisa": "https://www.in.gov.br/leiturajornal?data=04-12-2026&secao=do1e",
+      "orgao_emissor_hits": [],
+      "strong_keywords": [
+        "gestao_riscos",
+        "governanca",
+        "planejamento_estrategico"
+      ],
+      "weak_keywords": [
+        "governanca_geral",
+        "inclusao_diversidade",
+        "inovacao_processos",
+        "orcamento_estrategia",
+        "riscos_projetos",
+        "sustentabilidade_geral"
+      ],
+      "score": 21,
+      "xml_file": "601_20261204_24698943.xml"
+    },
+    {
+      "id": "52492721",
+      "section": "DO1E",
+      "pub_date": "04/12/2026",
+      "art_type": "Instrução Normativa",
+      "art_category": "Controladoria-Geral da União/Secretaria Federal de Controle Interno",
+      "identifica": "",
+      "orgao": "",
+      "ementa": "",
+      "titulo": "",
+      "subtitulo": "",
+      "texto_resumo": "ANEXO X PROCURADORIA-GERAL FEDERAL - PGF/AGU E PROCURADORIA-GERAL DA UNIÃO - PGU/AGU CONTEÚDO TEMA: DESEMPENHO DA ARRECADAÇÃO E RECUPERAÇÃO DE CRÉDITOS a) Dívida Ativa sob a Gestão da Procuradoria-Geral Federal: a.1) Aspectos Gerais sobre a Dívida Ativa das Autarquias e Fundações Públicas Federais sob a Administração da Procuradoria-Geral Federal (PGF); a.2) Discorrer sobre os principais números da Dívida Ativa das Autarquias e Fundações Públicas Federais, demonstrando os valores arrecadados e o montante de créditos em estoque, de forma consolidada, nos exercícios de 2025 e 2026, bem como apresentar análise sucinta dos principais aspectos que influenciaram tanto a arrecadação quanto o estoque; a.3) Apresentar as medidas adotadas para melhoria da sistemática de recuperação de créditos das Fundações e Autarquias, com vistas ao atendimento do art. 58 da Lei Complementar nº 101, de 2000 (LRF); Obs.: Citar ao longo do texto os links em que estão publicadas em transparência ativa as informações detalhadas da Dívida Ativa. b) Créditos sob a Gestão da Procuradoria-Geral da União b.1) Aspectos Gerais sobre a cobrança e a recuperação dos Créditos sob a Administração da Procuradoria-Geral da União (PGU); b.2) Discorrer sobre os principais números dos créditos sob a responsabilidade da Procuradoria-Geral da União (PGU), incluindo aqueles apurados pelo Tribunal de Contas da União e os relacionados a questões de probidade administrativa e subsequente recomposição ao erário, demonstrando os valores arrecadados e o montante em estoque, nos exercícios de 2025 e 2026, bem como apresentar análise sucinta dos principais aspectos que influenciaram tanto a arrecadação quanto o estoque; e b.3) Apresentar as medidas adotadas para melhoria da sistemática de recuperação de créditos, com vistas ao atendimento do art. 58 da Lei Complementar nº 101, de 2000 (LRF). Obs.: Citar ao longo do texto os links em que estão publicadas em transparência ativa as informações detalhadas sobre os Créditos Ativos. ANEXO XI SECRETARIA-EXECUTIVA/MINISTÉRIO DA CULTURA CONTEÚDO TEMA: BENEFÍCIOS TRIBUTÁRIOS, FINANCEIROS E CREDITÍCIOS a) Resultado das avaliações dos projetos apoiados do Programa Nacional de Apoio à Cultura: relatório consolidado especificando os resultados das avaliações dos projetos apoiados no âmbito da Lei nº 8.313, de 23 de dezembro de 1991, que instituiu o Programa Nacional de Apoio à Cultura, com vistas a subsidiar a análise prevista no § 3º do art. 20 da referida Lei. ANEXO XII SECRETARIA DE MONITORAMENTO E AVALIAÇÃO DE POLÍTICAS PÚBLICAS - SMA/MPO CONTEÚDO TEMA: BENEFÍCIOS TRIBUTÁRIOS, FINANCEIROS E CREDITÍCIOS a) Benefícios Financeiros e Creditícios: a.1) Breve contextualização conceitual e demonstrativo dos benefícios financeiros e creditícios concedidos pela União, em 2025 (realizado) e 2026 (estimado), tendo como base os Anexos 2 e 3 do item II do Volume I do PLOA 2027; e a.2) Análise das principais variações ocorridas entre 2025 e 2026, em especial os impactos de benefícios extintos, instituídos ou majorados em 2026. Informar no texto o link em que está publicado o inteiro teor do Demonstrativo de Benefícios Financeiros e Creditícios. TEMA: RESULTADOS DA ATUAÇÃO GOVERNAMENTAL b) Avaliação de Políticas de Subsídios e de Gastos Diretos: b.1) Discorrer sobre as avaliações (CMAS - ciclo 2025/2026) das políticas de subsídios, elencando os resultados e eventuais impactos no orçamento de 2026 (medidas de revisão de gastos); e b.2) Discorrer sobre as avaliações (CMAG - ciclo 2025/2026) das políticas de gastos diretos, elencando os resultados e eventuais impactos no orçamento de 2026 (medidas de revisão de gastos). ANEXO XIII SECRETARIA NACIONAL DE PLANEJAMENTO - SEPLAN/MPO RELATÓRIO DA ATUAÇÃO GOVERNAMENTAL CONTEÚDO TEMA: RESULTADOS DA ATUAÇÃO GOVERNAMENTAL a) Relatório do PPA 2024-2027, conforme a seguir: a.1) Contextualização do Plano Plurianual 2024-2027; e resultados dos programas em cada prioridade. a.2) Prioridades do PPA: Combate à Fome e Redução das Desigualdades, Educação básica, Saúde: Atenção Primária e Especializada, Neoindustrialização, Trabalho, Emprego e Renda, Novo PAC e Combate ao Desmatamento e Enfrentamento da Emergência Climática, abordando a visão geral de execução das metas das prioridades e dos resultados dos programas em cada prioridade. Obs. 1: Citar no texto os links em que estão publicados os dados do PPA 2024-2027, tais como os indicadores chave nacionais, as agendas transversais, os relatórios de avaliação, o painel PPA, etc. Obs. 2: Citar no texto das Prioridades do PPA o link do Painel do Orçamento Federal, local de publicação dos dados relativos à execução orçamentária e financeira de cada Prioridade, detalhada por Programa, Objetivo Específico, etc. ANEXO XIV CONTROLADORIA-GERAL DA UNIÃO RELATÓRIO DO ÓRGÃO CENTRAL DO SISTEMA DE CONTROLE INTERNO DO PODER EXECUTIVO FEDERAL SOBRE A EXECUÇÃO DOS ORÇAMENTOS CONTEÚDO TEMA: ATUAÇÃO DA CONTROLADORIA-GERAL DA UNIÃO O relatório do Órgão Central do Sistema de Controle Interno do Poder Executivo Federal deverá contemplar aspectos sobre a execução dos orçamentos da União de que trata o § 5º do art. 165 da Constituição Federal, conforme a seguir: a) Atuação do Órgão Central do Sistema de Controle Interno, considerando os temas relevantes atinentes à execução orçamentária e financeira no exercício de 2026, abordando os seguintes aspectos: a.1) Normativos para a Melhoria da Eficiência e Economia de Recursos na Administração Pública; a.2) Medidas de Aperfeiçoamento das Políticas Públicas e de Economia de Recursos para o Poder Executivo Federal; a.3) Medidas de Incremento de Recursos para o Poder Executivo Federal; a.4) Medidas de Transparência Pública; e a.5) Medidas de Combate à Corrupção e de Promoção da Integridade pela CGU. b) Controle Interno da Execução Orçamentária e Financeira: principais avaliações realizadas pela SFC/CGU e impacto quantitativo e qualitativo (benefícios) das recomendações implementadas em 2026; e c) Análise Consolidada da E",
+      "texto_truncated": true,
+      "assina": "",
+      "cargo": "",
+      "page": "36",
+      "edition": "228-B",
+      "url": "https://www.in.gov.br/web/dou/-/INSTRUCAO NORMATIVA 64 SFC 1_004-12328522",
+      "url_pagina_pesquisa": "https://www.in.gov.br/leiturajornal?data=04-12-2026&secao=do1e",
+      "orgao_emissor_hits": [
+        "controladoria-geral da uniao"
+      ],
+      "strong_keywords": [
+        "transparencia_integridade"
+      ],
+      "weak_keywords": [
+        "estatistica_pesquisa",
+        "governanca_geral",
+        "orcamento_estrategia",
+        "riscos_projetos",
+        "selos_premios"
+      ],
+      "score": 20,
+      "xml_file": "601_20261204_24698756-4.xml"
+    },
+    {
+      "id": "52492670",
+      "section": "DO1E",
+      "pub_date": "04/12/2026",
+      "art_type": "Resolução",
+      "art_category": "Ministério da Fazenda/Superintendência de Seguros Privados",
+      "identifica": "RESOLUÇÃO SUSEP N° 107, DE 2 DE DEZEMBRO DE 2026",
+      "orgao": "",
+      "ementa": "Dispõe sobre as normas complementares referentes aos Regimes Especiais de Direção Fiscal, de Intervenção e de Liquidação Extrajudicial e Ordinária aplicáveis às seguradoras, às sociedades de capitalização, às entidades abertas de previdência complementar, aos resseguradores locais, às cooperativas de seguros e às administradoras de operações de proteção patrimonial mutualista.",
+      "titulo": "",
+      "subtitulo": "",
+      "texto_resumo": "RESOLUÇÃO SUSEP N° 107, DE 2 DE DEZEMBRO DE 2026 Dispõe sobre as normas complementares referentes aos Regimes Especiais de Direção Fiscal, de Intervenção e de Liquidação Extrajudicial e Ordinária aplicáveis às seguradoras, às sociedades de capitalização, às entidades abertas de previdência complementar, aos resseguradores locais, às cooperativas de seguros e às administradoras de operações de proteção patrimonial mutualista. O SUPERINTENDENTE DA SUPERINTENDÊNCIA DE SEGUROS PRIVADOS - SUSEP, no uso das atribuições que lhe confere o art. 36, inciso II, do Decreto-Lei n° 73, de 21 de novembro de 1966, tendo em vista o art. 3°, parágrafo único, da Lei Complementar n° 126, de 15 de janeiro de 2007; o art. 3°, § 2°, do Decreto-Lei n° 261, de 28 de fevereiro de 1967; o art. 74 da Lei Complementar n° 109, de 29 de maio de 2001; o art. 110 da Resolução CNSP n° 489, de 11 de março de 2026; e o que consta do Processo Susep n° 15414.634870/2022-14, resolve: CAPÍTULO I DA INTRODUÇÃO Seção I Do Objeto Art. 1° Esta Resolução dispõe sobre as normas complementares referentes aos Regimes Especiais de Direção Fiscal, de Intervenção e de Liquidação Extrajudicial e Ordinária aplicáveis às seguradoras, às sociedades de capitalização, às entidades abertas de previdência complementar, aos resseguradores locais, às cooperativas de seguros e às administradoras de operações de proteção patrimonial mutualista. Seção II Da Definição de Área Técnica de Supervisão dos Regimes Especiais Art. 2° Para os fins do disposto nesta Resolução, considera-se Área Técnica de Supervisão dos Regimes Especiais o órgão da Susep com competência para supervisionar os processos relacionados aos Regimes Especiais de Direção Fiscal, de Intervenção e de Liquidação Extrajudicial e Ordinária. CAPÍTULO II DAS DISPOSIÇÕES COMUNS ENTRE OS REGIMES ESPECIAIS DE DIREÇÃO FISCAL, INTERVENÇÃO E LIQUIDAÇÃO EXTRAJUDICIAL Seção I Da Remuneração Art. 3° Para os Regimes Especiais instaurados a partir da entrada em vigor desta Resolução, a remuneração do Diretor Fiscal, do Interventor e do Liquidante Extrajudicial terá como referência a segmentação definida pelos critérios estabelecidos na Resolução CNSP n° 388, de 8 de setembro de 2020, ou em outro normativo que venha a substituí-la no tratamento do tema. § 1° A segmentação de que trata o caput não se aplica às administradoras de proteção patrimonial mutualista, estabelecendo-se, como remuneração do Diretor Fiscal, do Interventor e do Liquidante Extrajudicial, a correspondente ao menor valor previsto para o respectivo Regime Especial. § 2° O Conselho Diretor poderá alterar a segmentação da supervisionada e a remuneração do titular do Regime Especial, sempre que entender necessário, de acordo com o curso do processo do Regime Especial e após manifestação da Área Técnica de Supervisão dos Regimes Especiais. § 3° Quando houver a designação de um mesmo titular para conduzir o Regime Especial de mais de uma supervisionada, a remuneração deste sofrerá um acréscimo correspondente a 20% (vinte por cento), por supervisionada, considerada para efeito de base de cálculo a maior remuneração paga ao titular. § 4° Para efeito da aplicação do disposto no § 3°, será feito o rateio do valor apurado entre as supervisionadas envolvidas, na proporção correspondente à remuneração paga por cada uma. § 5° A remuneração do Assistente será equivalente a 80% (oitenta por cento) daquela definida ao Diretor Fiscal, ao Interventor ou ao Liquidante Extrajudicial, conforme o Regime Especial, e considerará eventual parcela variável de que trata o art. 6°. § 6° Os servidores públicos que atuarem como Diretor Fiscal, Assistente de Diretor Fiscal, Interventor, Assistente de Interventor, Liquidante Extrajudicial ou Assistente de Liquidante Extrajudicial nos Regimes Especiais a que se refere o caput perceberão os vencimentos e vantagens do cargo efetivo, acrescidos de remuneração equivalente a 60% (sessenta por cento) do respectivo valor previsto nos arts. 4°, 5° e 6°, se aplicável, limitada ao teto remuneratório previsto no art. 37, inciso XI, da Constituição Federal. § 7° A remuneração total paga pela supervisionada aos condutores do Regime Especial de Direção Fiscal, de Intervenção ou de Liquidação Extrajudicial, e ao(s) seu(s) Assistente(s), não poderá exceder a 5% (cinco por cento) do ativo apurado. § 8° A remuneração total de que trata o § 7° é composta pelo somatório dos montantes pagos aos condutores dos Regimes Especiais, mesmo àqueles eventualmente substituídos por outros condutores ao longo dos trabalhos, tanto na forma de parcelas fixas como na forma de parcela variável, quando aplicável. § 9° A Susep somente poderá adiantar recursos à supervisionada para o pagamento da parcela fixa da remuneração devida ao Liquidante Extrajudicial e ao(s) Assistente(s), se houver, na hipótese de a supervisionada não possuir recursos líquidos no momento do desembolso e se, após o referido pagamento, persistir saldo credor na provisão de que trata o art. 39, § 2°, vedado o adiantamento de recursos para o pagamento de parcela variável, em qualquer hipótese. Art. 4° A remuneração do Diretor Fiscal será paga com recursos da supervisionada diretamente a ele, e, para os Regimes Especiais instaurados a partir da entrada em vigor desta Resolução, será: I - segmento S1 e S2: R$ 20.327,48 (vinte mil, trezentos e vinte e sete reais e quarenta e oito centavos); II - segmento S3: R$ 17.387,27 (dezessete mil, trezentos e oitenta e sete reais e vinte e sete centavos); e III - segmento S4: R$ 14.419,69 (quatorze mil, quatrocentos e dezenove reais e sessenta e nove centavos). Parágrafo único. A decretação do Regime Especial não altera a segmentação conferida pela Susep à supervisionada antes da instauração do Regime Especial, observado o tratamento diferenciado para as administradoras de proteção patrimonial mutualista, nos termos do art. 3°, § 1°, e a prerrogativa do Conselho Diretor de que trata o art. 3°, § 2°. Art. 5° A remuneração do Interventor será paga co",
+      "texto_truncated": true,
+      "assina": "",
+      "cargo": "",
+      "page": "19",
+      "edition": "228-B",
+      "url": "https://www.in.gov.br/web/dou/-/ATO RESOLUCAO SUSEP NA 107-2026-12329295",
+      "url_pagina_pesquisa": "https://www.in.gov.br/leiturajornal?data=04-12-2026&secao=do1e",
+      "orgao_emissor_hits": [],
+      "strong_keywords": [
+        "gestao_riscos",
+        "governanca",
+        "transparencia_integridade"
+      ],
+      "weak_keywords": [
+        "governanca_geral",
+        "inclusao_diversidade",
+        "orcamento_estrategia",
+        "riscos_projetos",
+        "sustentabilidade_geral"
+      ],
+      "score": 20,
+      "xml_file": "601_20261204_24699586.xml"
+    },
+    {
+      "id": "52492718",
+      "section": "DO1E",
+      "pub_date": "04/12/2026",
+      "art_type": "Instrução Normativa",
+      "art_category": "Controladoria-Geral da União/Secretaria Federal de Controle Interno",
+      "identifica": "",
+      "orgao": "",
+      "ementa": "",
+      "titulo": "",
+      "subtitulo": "",
+      "texto_resumo": "ANEXO IV SECRETARIA DO TESOURO NACIONAL - STN/MF CONTEÚDO TEMA: ORÇAMENTO FISCAL E DA SEGURIDADE SOCIAL a) Aspectos Gerais da Execução dos Orçamentos da União: introdução, montante previsto (dotação atualizada) e executado (despesa liquidada) relativos aos orçamentos fiscal e da seguridade social, grandes números; b) Execução Orçamentária e Financeira das Despesas Financeiras (RP 0): b.1) Demonstrativo sintético da previsão inicial e execução orçamentária e financeira (dotação atualizada, empenho, liquidação e pagamento) das despesas da Dívida Pública Federal nos exercícios de 2025 e 2026, evidenciando a Carteira (mercado e Banco Central do Brasil), Tipo da Dívida (interna e externa), Modalidade da Dívida (mobiliária, contratual e política monetária) e Movimentação Financeira (principal, refinanciamento e juros e encargos), acompanhado de análise das grandes variações; b.2) Previsão inicial e execução orçamentária e financeira (dotação atualizada, empenho, liquidação e pagamento) das demais despesas financeiras (RP 0), nos exercícios de 2025 e 2026, detalhadas por grupo de despesa, acompanhada de análise dos grandes números (financiamentos, contribuições da União etc.) e das principais variações entre 2025 e 2026; c) Execução Orçamentária e Financeira das Despesas Primárias Discricionárias e Obrigatórias: c.1) Política adotada para a Programação Financeira de 2026; c.2) Evolução, no exercício de 2026, das programações de receitas e despesas do Governo Federal e análise sucinta dos principais desvios observados no final do exercício em comparação à previsão inicial, tanto das receitas quanto das despesas; c.3) Avaliação circunstanciada sobre os contingenciamentos/bloqueios realizados durante o exercício e sobre os fatores determinantes para atingimento ou não da meta fiscal, demonstrando a evolução dos principais impactos nas receitas, nas despesas e no resultado primário alcançado no exercício, bem como, se for o caso, justificativas para eventual omissão de contingenciamento nos montantes necessários, considerando a meta fiscal estabelecida pela LDO 2026; c.4) Empoçamento de recursos: apresentar o montante de recursos empoçados (diferença entre o valor do cronograma ou limite de pagamento autorizado e os pagamentos efetuados), detalhado por órgão do Poder Executivo Federal, no final dos exercícios de 2025 e de 2026, incluindo a análise da evolução dos resultados do exercício em relação a períodos anteriores e evidenciando eventuais medidas adotadas para o aprimoramento da gestão de caixa; c.5) Previsão inicial e execução orçamentária e financeira (dotação atualizada, empenho, liquidação e pagamento) das despesas obrigatórias e discricionárias, nos exercícios de 2025 e 2026, detalhadas por RP, acompanhada de análise dos grandes números (benefícios previdenciários, Pessoal, Emendas, etc.) e das principais variações entre 2025 e 2026; d) Resultado Primário: análise sucinta e demonstrativo do resultado primário obtido no exercício de 2026 comparando com o programado, com a discriminação, em milhões de reais, das receitas e despesas, obrigatórias e discricionárias, nos termos do inciso III do art. 166 da Lei nº 15.321, de 2025 (LDO 2026); e) Demonstrativo dos Resultados dos Regimes de Previdência: análise sucinta e demonstrativos do Regime Geral da Previdência Social (RGPS), do Regime Próprio de Previdência dos Servidores (RPPS), do Sistema de Proteção Social dos Militares das Forças Armadas (SPSMFA) e das Receitas e Despesas Previdenciárias do Fundo Constitucional do Distrito Federal (FCDF), relativos ao exercício de 2026; f) Política de Restos a Pagar: discorrer sobre a política adotada e apresentar demonstrativo da execução dos restos a pagar (inscritos/reinscritos, revalidados, cancelados, pagos e a pagar) em 2026, por órgão superior; TEMA: DÍVIDA PÚBLICA g) Dívida Pública Federal: informações sobre: g.1) Estoque da Dívida Pública Federal: contextualização da Dívida Pública Federal, acompanhada de demonstrativo do estoque da DPF no final dos exercícios de 2025 e 2026, evidenciando a Dívida Pública Mobiliária Federal Interna (DPMFi), segregada em carteira mercado e Banco Central do Brasil, e a Dívida Pública Federal Externa (DPFe); e g.2) Acompanhamento da Dívida Pública Federal: análise sucinta e demonstrativos dos fatores de variação entre 31/12/2025 e 31/12/2026 do estoque da Dívida Pública Federal. TEMA: LIMITES CONSTITUCIONAIS E LEGAIS h) Manutenção e Desenvolvimento do Ensino (MDE): h.1) Análise sucinta e demonstrativos dos recursos aplicados na manutenção e desenvolvimento do ensino público em 2026, conforme o disposto no art. 212 da Constituição, evidenciando os valores inscritos em restos a pagar processados e não processados; e h.2) Execução em 2026 dos restos a pagar inscritos em 2025 e contabilizados para fins de cumprimento do mínimo na manutenção e desenvolvimento do ensino público, indicando se os cancelamentos porventura realizados comprometeriam o alcance do mínimo naquele exercício; i) Fundo de Manutenção e Desenvolvimento da Educação Básica e Valorização dos Profissionais da Educação (Fundeb): análise sucinta, com respectivos demonstrativos, dos valores vinculados no âmbito das transferências constitucionais e legais federais ao Fundo de Manutenção e Desenvolvimento da Educação Básica e Valorização dos Profissionais da Educação (Fundeb) por unidade da Federação, bem como dos valores concernentes à complementação da União; j) Ações e Serviços Públicos de Saúde (ASPS): j.1) Análise sucinta e demonstrativo da aplicação mínima de recursos em ações e serviços públicos de saúde, em cumprimento ao disposto na Lei Complementar nº 141, de 2012 c/c art. 198 da Constituição Federal; e j.2) Execução em 2026 dos restos a pagar inscritos em 2025 e contabilizados para fins de cumprimento do mínimo objeto da Lei Complementar nº 141, de 2012, indicando se os cancelamentos porventura realizados comprometeriam o alcance do mínimo naquele exercício; k) Regra de Ouro: análise sucinta e demo",
+      "texto_truncated": true,
+      "assina": "",
+      "cargo": "",
+      "page": "34",
+      "edition": "228-B",
+      "url": "https://www.in.gov.br/web/dou/-/INSTRUCAO NORMATIVA 64 SFC 1_003-12328522",
+      "url_pagina_pesquisa": "https://www.in.gov.br/leiturajornal?data=04-12-2026&secao=do1e",
+      "orgao_emissor_hits": [
+        "controladoria-geral da uniao"
+      ],
+      "strong_keywords": [
+        "transparencia_integridade"
+      ],
+      "weak_keywords": [
+        "governanca_geral",
+        "orcamento_estrategia",
+        "riscos_projetos",
+        "selos_premios"
+      ],
+      "score": 19,
+      "xml_file": "601_20261204_24698756-3.xml"
+    },
+    {
+      "id": "52492712",
+      "section": "DO1E",
+      "pub_date": "04/12/2026",
+      "art_type": "Instrução Normativa",
+      "art_category": "Controladoria-Geral da União/Secretaria Federal de Controle Interno",
+      "identifica": "INSTRUÇÃO NORMATIVA Nº 64, DE 2 DE DEZEMBRO DE 2026",
+      "orgao": "",
+      "ementa": "Estabelece o conteúdo, os prazos, a forma de apresentação e os órgãos e entidades da administração pública federal responsáveis pelo encaminhamento dos relatórios e demonstrativos que compõem a Prestação de Contas do Presidente da República, relativa ao exercício de 2026.",
+      "titulo": "",
+      "subtitulo": "",
+      "texto_resumo": "INSTRUÇÃO NORMATIVA Nº 64, DE 2 DE DEZEMBRO DE 2026 Estabelece o conteúdo, os prazos, a forma de apresentação e os órgãos e entidades da administração pública federal responsáveis pelo encaminhamento dos relatórios e demonstrativos que compõem a Prestação de Contas do Presidente da República, relativa ao exercício de 2026. O SECRETÁRIO FEDERAL DE CONTROLE INTERNO DA CONTROLADORIA-GERAL DA UNIÃO, no uso da competência que lhe conferem o art. 13, caput, inciso VI, e o art. 36 do Anexo I do Decreto nº 11.330, de 1º de janeiro de 2023, o art. 24, caput, inciso VI, do Anexo I à Portaria Normativa CGU nº 38, de 16 de dezembro de 2022, o art. 6º, parágrafo único, da Portaria CGU nº 3.266, de 5 de dezembro de 2018, e o art. 6º, caput, inciso IV, da Portaria Normativa CGU nº 164, de 30 de agosto de 2024, e tendo em vista o art. 22, caput, inciso I, e o art. 24, caput, inciso X, da Lei nº 10.180, de 6 de fevereiro de 2001, o art. 11, caput, inciso VIII, do Decreto nº 3.591, de 6 de setembro de 2000, e o que consta do Processo nº 00190.110616/2026-45, resolve: CAPÍTULO I DO OBJETO E ÂMBITO DE APLICAÇÃO Art. 1º Esta Instrução Normativa estabelece, nos termos do art. 6º, parágrafo único, da Portaria CGU nº 3.266, de 5 de dezembro de 2018, o conteúdo, os prazos e a forma de apresentação dos relatórios e demonstrativos que comporão a Prestação de Contas do Presidente da República - PCPR, relativa ao exercício de 2026, bem como os órgãos e entidades responsáveis pelo seu encaminhamento. Parágrafo único. As disposições desta Instrução Normativa aplicam-se aos órgãos e entidades da administração pública federal que devam prestar informações para a elaboração da PCPR. CAPÍTULO II DAS UNIDADES RESPONSÁVEIS PELO PROCESSO DE ELABORAÇÃO DA PCPR Art. 2º Compete à Secretaria Federal de Controle Interno auxiliar a Controladoria-Geral da União na elaboração da PCPR, por meio da Coordenação-Geral de Auditoria de Políticas Econômicas da Diretoria de Auditoria de Políticas Econômicas e de Desenvolvimento, de que trata o art. 27, caput, incisos III, IV e V, do Anexo I à Portaria Normativa CGU nº 38, de 16 de dezembro de 2022, à qual cabe a coordenação do processo de elaboração da PCPR, compreendidas as seguintes atividades: I - articulação com a Unidade de Auditoria Especializada em Orçamento, Tributação e Gestão Fiscal do Tribunal de Contas da União, com a Secretaria do Tesouro Nacional do Ministério da Fazenda, com a Secretaria de Orçamento Federal e a Secretaria Nacional de Planejamento, ambas do Ministério do Planejamento e Orçamento, com a Secretaria de Coordenação e Governança das Empresas Estatais do Ministério da Gestão e da Inovação em Serviços Públicos, com a Casa Civil da Presidência da República e com os demais órgãos e entidades envolvidos; II - definição e organização do conteúdo da PCPR; III - solicitação de relatórios e demonstrativos; IV - consolidação e verificação das informações; V - fixação de prazos; VI - estabelecimento do fluxo de trabalho; VII - definição da forma de apresentação dos relatórios e demonstrativos; VIII - revisão final e consolidação dos relatórios e demonstrativos; IX - encaminhamento da PCPR à Assessoria Especial de Comunicação Social da Controladoria-Geral da União para diagramação e publicação; e X - encaminhamento da PCPR ao Gabinete do Secretário Federal de Controle Interno, para as providências de entrega ao Gabinete do Ministro da Controladoria-Geral da União. Parágrafo único. Compete à Coordenação-Geral de Auditoria de Políticas Econômicas da Secretaria Federal de Controle Interno, sem prejuízo das medidas auxiliares ou de acompanhamento atribuídas à Casa Civil da Presidência da República e ao Ministério da Fazenda, realizar o monitoramento do atendimento das recomendações expedidas pelo Tribunal de Contas da União no Relatório e Parecer Prévio sobre as Contas do Presidente da República do exercício anterior. Art. 3º Compete às Secretarias de Controle Interno apoiar a Controladoria-Geral da União na elaboração da PCPR, nos termos do art. 12, caput, inciso II, do Decreto nº 3.591, de 6 de setembro de 2000. Art. 4º Compete às Assessorias Especiais de Controle Interno nos Ministérios auxiliar a Controladoria-Geral da União nos trabalhos de elaboração da PCPR e acompanhar a implementação das recomendações do Tribunal de Contas da União sobre as Contas Presidenciais, nos termos do art. 13, caput, incisos IV e V, do Decreto nº 3.591, de 6 de setembro de 2000. Art. 5º Os órgãos e entidades da administração pública federal elencados no Anexo I desta Instrução Normativa são responsáveis pela produção, validação e consolidação dos relatórios e demonstrativos que compõem a PCPR, bem como pela fidedignidade e consistência dos seus dados e informações. CAPÍTULO III DOS SISTEMAS GOVERNA E E-CGU Art. 6º Ressalvado o disposto no § 1º, os relatórios e demonstrativos que compõem a PCPR devem ser apresentados pelos órgãos e entidades da administração pública federal por meio do módulo PCPR do Sistema de Integração de Informações do Governo Federal - Sistema Governa, gerenciado pela Casa Civil da Presidência da República. § 1º As providências adotadas pelos órgãos e entidades com vistas ao atendimento das recomendações expedidas pelo Tribunal de Contas da União devem ser apresentadas exclusivamente no Sistema e-CGU, desenvolvido pela Controladoria-Geral da União. § 2º O conteúdo dos capítulos da PCPR, os respectivos temas e itens, os prazos, bem como os órgãos e entidades responsáveis pela produção, validação e consolidação dos relatórios e demonstrativos estão detalhados no Anexo I desta Instrução Normativa, devendo ser observadas também as orientações específicas sobre cada item, constantes do módulo PCPR do Sistema Governa. § 3º As informações fornecidas sobre a PCPR por meio do Sistema Governa e do Sistema e-CGU são de responsabilidade do dirigente máximo da unidade, do órgão ou da entidade que figure como produtor do item definido no Anexo I desta Instrução Normativa. Art. 7º Os órgãos",
+      "texto_truncated": true,
+      "assina": "",
+      "cargo": "",
+      "page": "31",
+      "edition": "228-B",
+      "url": "https://www.in.gov.br/web/dou/-/INSTRUCAO NORMATIVA 64 SFC 1_001-12328522",
+      "url_pagina_pesquisa": "https://www.in.gov.br/leiturajornal?data=04-12-2026&secao=do1e",
+      "orgao_emissor_hits": [
+        "controladoria-geral da uniao"
+      ],
+      "strong_keywords": [
+        "transparencia_integridade"
+      ],
+      "weak_keywords": [
+        "governanca_geral",
+        "inovacao_processos",
+        "orcamento_estrategia",
+        "riscos_projetos"
+      ],
+      "score": 19,
+      "xml_file": "601_20261204_24698756-1.xml"
+    },
+    {
+      "id": "52492715",
+      "section": "DO1E",
+      "pub_date": "04/12/2026",
+      "art_type": "Instrução Normativa",
+      "art_category": "Controladoria-Geral da União/Secretaria Federal de Controle Interno",
+      "identifica": "",
+      "orgao": "",
+      "ementa": "",
+      "titulo": "",
+      "subtitulo": "",
+      "texto_resumo": "B - CAPÍTULO II - GESTÃO ORÇAMENTÁRIA, FINANCEIRA E FISCAL DOS ORÇAMENTOS DA UNIÃO TEMA ITEM PRODUTOR VALIDADOR PRAZO DO VALIDADOR DETALHAMENTO ORÇAMENTO FISCAL E DA SEGURIDADE SOCIAL Aspectos Gerais da Execução dos Orçamentos da União Secretaria do Tesouro Nacional - STN/MF Secretaria-Executiva do Ministério da Fazenda - SE/MF 05/02/2027 Anexo IV Execução Orçamentária e Financeira das Despesas Financeiras (RP 0) Secretaria do Tesouro Nacional - STN/MF Secretaria-Executiva do Ministério da Fazenda - SE/MF 05/02/2027 Execução Orçamentária e Financeira das Despesas Primárias Discricionárias e Obrigatórias Secretaria do Tesouro Nacional - STN/MF Secretaria-Executiva do Ministério da Fazenda - SE/MF 05/02/2027 Resultado Primário Secretaria do Tesouro Nacional - STN/MF Secretaria-Executiva do Ministério da Fazenda - SE/MF 26/02/2027 Demonstrativo dos Resultados dos Regimes de Previdência Secretaria do Tesouro Nacional - STN/MF Secretaria-Executiva do Ministério da Fazenda - SE/MF 05/02/2027 Política de Restos a Pagar Secretaria do Tesouro Nacional - STN/MF Secretaria-Executiva do Ministério da Fazenda - SE/MF 05/02/2027 DÍVIDA PÚBLICA Dívida Pública Federal Secretaria do Tesouro Nacional - STN/MF Secretaria-Executiva do Ministério da Fazenda - SE/MF 05/02/2027 Anexo IV ORÇAMENTO DE INVESTIMENTO - EMPRESAS ESTATAIS Execução Orçamentária e Financeira do Orçamento de Investimento Secretaria de Coordenação e Governança das Estatais - SEST/MGI Secretaria-Executiva do Ministério da Gestão e da Inovação em Serviços Públicos - SE/MGI 05/02/2027 Anexo VI LIMITES CONSTITUCIONAIS E LEGAIS Manutenção e Desenvolvimento do Ensino (MDE) Secretaria do Tesouro Nacional - STN/MF Secretaria-Executiva do Ministério da Fazenda - SE/MF 1º/02/2027 Anexo IV Fundo de Manutenção e Desenvolvimento da Educação Básica e Valorização dos Profissionais da Educação (Fundeb) Secretaria do Tesouro Nacional - STN/MF Secretaria-Executiva do Ministério da Fazenda - SE/MF 1º/02/2027 Ações e Serviços Públicos de Saúde (ASPS) Secretaria do Tesouro Nacional - STN/MF Secretaria-Executiva do Ministério da Fazenda - SE/MF 1º/02/2027 Regra de Ouro Secretaria do Tesouro Nacional - STN/MF Secretaria-Executiva do Ministério da Fazenda - SE/MF 1º/02/2027 Regime Fiscal Sustentável Secretaria do Tesouro Nacional - STN/MF Secretaria-Executiva do Ministério da Fazenda - SE/MF 26/02/2027 Refinanciamento do Principal da Dívida Mobiliária Secretaria do Tesouro Nacional - STN/MF Secretaria-Executiva do Ministério da Fazenda - SE/MF 1º/02/2027 Aplicação dos Recursos Mínimos Destinados à Irrigação Secretaria de Orçamento Federal - SOF/MPO Secretaria-Executiva do Ministério do Planejamento e Orçamento - SE/MPO 1º/02/2027 Anexo V Créditos Adicionais Secretaria de Orçamento Federal - SOF/MPO Secretaria-Executiva do Ministério do Planejamento e Orçamento - SE/MPO 1º/02/2027 Execução Orçamentária das Emendas Parlamentares Individuais e de Bancada Secretaria de Orçamento Federal - SOF/MPO Secretaria-Executiva do Ministério do Planejamento e Orçamento - SE/MPO 12/02/2027 Relatório com as justificativas para a inexecução das Programações Orçamentárias Primárias Discricionárias Secretaria de Orçamento Federal - SOF/MPO Secretaria-Executiva do Ministério do Planejamento e Orçamento - SE/MPO 12/02/2027 Regime Fiscal Sustentável - Piso de Investimentos Secretaria de Orçamento Federal - SOF/MPO Secretaria-Executiva do Ministério do Planejamento e Orçamento - SE/MPO 1º/02/2027 EMPRÉSTIMOS E FINANCIAMENTOS CONCEDIDOS PELAS AGÊNCIAS OFICIAIS DE FOMENTO Demonstrativo do Tesouro Nacional especificando os Empréstimos e Financiamentos concedidos pelas Agências Oficiais de Fomento Secretaria do Tesouro Nacional - STN/MF Secretaria-Executiva do Ministério da Fazenda - SE/MF 1º/02/2027 Anexo IV Demonstrativo dos Empréstimos e Financiamentos e Avaliação do Impacto Fiscal - Basa/MF Banco da Amazônia S.A. - BASA/MF Secretaria-Executiva do Ministério da Fazenda - SE/MF 1º/02/2027 Anexo VII Demonstrativo dos Empréstimos e Financiamentos e Avaliação do Impacto Fiscal - BB/MF Banco do Brasil S.A. - BB/MF Secretaria-Executiva do Ministério da Fazenda - SE/MF 1º/02/2027 Anexo VII Demonstrativo dos Empréstimos e Financiamentos e Avaliação do Impacto Fiscal - BNB/MF Banco do Nordeste do Brasil S.A. - BNB/MF Secretaria-Executiva do Ministério da Fazenda - SE/MF 1º/02/2027 Anexo VII Demonstrativo dos Empréstimos e Financiamentos e Avaliação do Impacto Fiscal - CAIXA/MF Caixa Econômica Federal - CAIXA/MF Secretaria-Executiva do Ministério da Fazenda - SE/MF 1º/02/2027 Anexo VII Demonstrativo dos Empréstimos e Financiamentos e Avaliação do Impacto Fiscal - BNDES/MDIC Banco Nacional de Desenvolvimento Econômico e Social - BNDES/MDIC Secretaria-Executiva do Ministério do Desenvolvimento, Indústria, Comércio e Serviços - SE/MDIC 1º/02/2027 Anexo VII Demonstrativo dos Empréstimos e Financiamentos e Avaliação do Impacto Fiscal - Finep/MCTI Financiadora de Estudos e Projetos - Finep/MCTI Ministério da Ciência, Tecnologia e Inovação - MCTI 1º/02/2027 Anexo VII Demonstrativo das Operações e Financiamentos no âmbito do Fundo de Financiamento Estudantil (Fies) Fundo Nacional de Desenvolvimento da Educação - FNDE/MEC Secretaria-Executiva do Ministério da Educação - MEC 1º/02/2027 Anexo VII DESEMPENHO DA ARRECADAÇÃO E RECUPERAÇÃO DE CRÉDITOS Informações sobre o Desempenho da Arrecadação Secretaria Especial da Receita Federal do Brasil - RFB/MF Secretaria Especial da Receita Federal do Brasil - RFB/MF 1º/02/2027 Anexo VIII Dívida Ativa sob a Gestão da Procuradoria-Geral da Fazenda Nacional Procuradoria-Geral da Fazenda Nacional - PGFN/MF Procuradoria-Geral da Fazenda Nacional - PGFN/MF 1º/02/2027 Anexo IX Dívida Ativa sob a Gestão da Procuradoria-Geral Federal Procuradoria-Geral Federal - PGF/AGU Procuradoria-Geral Federal - PGF/AGU 1º/02/2027 Anexo X Créditos sob a Gestão da Procuradoria-Geral da União Procuradoria-Geral da União - PGU/AGU Procuradoria-Geral da União - PGU/AGU 1º/02/2027 Anexo X Dívi",
+      "texto_truncated": true,
+      "assina": "",
+      "cargo": "",
+      "page": "32",
+      "edition": "228-B",
+      "url": "https://www.in.gov.br/web/dou/-/INSTRUCAO NORMATIVA 64 SFC 1_002-12328522",
+      "url_pagina_pesquisa": "https://www.in.gov.br/leiturajornal?data=04-12-2026&secao=do1e",
+      "orgao_emissor_hits": [
+        "controladoria-geral da uniao"
+      ],
+      "strong_keywords": [],
+      "weak_keywords": [
+        "estatistica_pesquisa",
+        "governanca_geral",
+        "inovacao_processos",
+        "orcamento_estrategia",
+        "riscos_projetos"
+      ],
+      "score": 15,
+      "xml_file": "601_20261204_24698756-2.xml"
+    },
+    {
+      "id": "52498092",
+      "section": "DO1E",
+      "pub_date": "04/12/2026",
+      "art_type": "Portaria",
+      "art_category": "Ministério do Desenvolvimento, Indústria, Comércio e Serviços/Gabinete do Ministro",
+      "identifica": "Portaria GM/MDIC Nº 356, DE 3 DE DEZEMBRO DE 2026",
+      "orgao": "",
+      "ementa": "Institui o Programa Emprega + Indústria Verde, no âmbito do Ministério do Desenvolvimento, Indústria, Comércio e Serviços.",
+      "titulo": "",
+      "subtitulo": "",
+      "texto_resumo": "Portaria GM/MDIC Nº 356, DE 3 DE DEZEMBRO DE 2026 Institui o Programa Emprega + Indústria Verde, no âmbito do Ministério do Desenvolvimento, Indústria, Comércio e Serviços. O MINISTRO DE ESTADO DO DESENVOLVIMENTO, INDÚSTRIA, COMÉRCIO E SERVIÇOS, no uso da atribuição que lhe confere o art. 87, parágrafo único, inciso II, da Constituição, e tendo em vista o disposto no Decreto nº 11.427, de 2 de março de 2023, resolve: Art. 1º Fica instituído, no âmbito do Ministério do Desenvolvimento, Indústria, Comércio e Serviços - MDIC, o Programa Emprega + Indústria Verde, com a finalidade de articular as demandas de qualificação profissional para os setores industriais da economia verde, a oferta de educação profissional e tecnológica e as estratégias de desenvolvimento produtivo sustentável do País. § 1º O Programa será executado com o auxílio de plataforma digital e de ações complementares de mobilização, formação e monitoramento. § 2º Para os fins do disposto no caput, consideram-se setores industriais da economia verde aqueles relacionados à descarbonização, à bioindústria, ao uso sustentável da biodiversidade e aos negócios de impacto social e ambiental, observadas as competências da Secretaria de Economia Verde, Descarbonização e Bioindústria previstas no art. 33 do Anexo I ao Decreto nº 11.427, de 2 de março de 2023. Art. 2º O Programa Emprega + Indústria Verde deverá estruturar, implementar e aperfeiçoar instrumentos de articulação entre demandas industriais de qualificação profissional, ofertas de educação profissional e tecnológica e estratégias de desenvolvimento produtivo sustentável, com vistas a ampliar a geração de emprego e renda em cadeias produtivas associadas a políticas e programas governamentais correlatos, em especial: I - a Missão 5 da NIB, instituída pela Resolução CNDI/MDIC nº 1, de 6 de julho de 2023; II - a Estratégia Nacional de Bioeconomia, instituída pelo Decreto nº 12.044, de 5 de junho de 2024; III - a Estratégia Nacional de Economia Circular, instituída pelo Decreto nº 12.082, de 27 de junho de 2024; IV - a Estratégia Nacional de Descarbonização Industrial, aprovada pelo Comitê Técnico da Indústria de Baixo Carbono em 17 de junho de 2026; e V - o Pacto pela Transformação Ecológica, firmado em 21 de agosto de 2024. Parágrafo único. São objetivos específicos do Programa Emprega + Indústria Verde: I - identificar, sistematizar e priorizar demandas industriais de qualificação profissional e de educação profissional e tecnológica nos setores da economia verde, incluídos a descarbonização industrial, as energias renováveis, a eficiência energética, a bioeconomia, a economia circular e a bioindústria; II - organizar e disponibilizar informações sobre cursos, itinerários formativos, vagas e instituições ofertantes de educação profissional e tecnológica; III - estruturar, implantar e operar plataforma digital que compatibilize demandas industriais de qualificação, ofertas formativas e perfis profissionais dos usuários cadastrados; IV - produzir indicadores estratégicos que subsidiem as políticas de qualificação profissional e de desenvolvimento produtivo sustentável e a ampliação da geração de empregos; V - divulgar o Programa e a plataforma nos territórios e junto aos setores produtivos prioritários, em articulação com parceiros institucionais; VI - subsidiar a identificação de complementaridades entre demandas de educação profissional e tecnológica e os investimentos e projetos vinculados à NIB, em articulação com o Conselho Nacional de Desenvolvimento Industrial - CNDI; e VII - fomentar parcerias com órgãos públicos, entidades privadas, serviços sociais autônomos, organismos internacionais e outras instituições, nos termos do parágrafo único do art. 5º. Art. 3º O Programa Emprega + Indústria Verde será implementado observadas as seguintes diretrizes: I - articulação com o Programa para Desenvolvimento em Energias Renováveis e Eficiência Energética na Rede Federal de Educação Profissional, Científica e Tecnológica - EnergIFE, instituído por Portaria MEC nº 456, de 19 de maio de 2026, para conectar as demandas de qualificação profissional do setor de energias renováveis à oferta formativa da Rede Federal; II - colaboração com o Programa Juros por Educação, instituído no âmbito do Programa de Pleno Pagamento de Dívidas dos Estados - Propag, criado pela Lei Complementar nº 212, de 13 de janeiro de 2025, para que a plataforma do Programa Emprega + Indústria Verde possa ser utilizada pelos Estados no mapeamento e avaliação de demandas por capacitação profissional e tecnológica; III - alinhamento com as políticas de transição ecológica, de bioeconomia e de bioindústria do MDIC; IV - compatibilidade com os objetivos e os projetos da NIB, em articulação com o CNDI; V - proteção de dados pessoais, nos termos da Lei nº 13.709, de 14 de agosto de 2018; VI - transparência e acesso à informação, nos termos da Lei nº 12.527, de 18 de novembro de 2011; VII - interoperabilidade, acessibilidade e rastreabilidade das decisões relativas ao Programa; e VIII - observância das diretrizes da educação profissional e tecnológica previstas na Lei nº 9.394, de 20 de dezembro de 1996 (Lei de Diretrizes e Bases da Educação Nacional). Art. 4º A coordenação e a gestão do Programa Emprega + Indústria Verde e da plataforma digital competem à Secretaria de Economia Verde, Descarbonização e Bioindústria - SEV/MDIC. Parágrafo único. O Comitê Gestor do Programa Emprega + Indústria Verde, instância colegiada responsável pela governança do Programa, será instituído por ato do Ministro do Desenvolvimento, Indústria, Comércio e Serviços, que disporá sobre sua composição, suas competências e seu funcionamento, no prazo de cento e vinte dias, contado da data de publicação desta Portaria. Art. 5º A execução do Programa Emprega + Indústria Verde observará as dotações orçamentárias consignadas ao MDIC e os limites de movimentação e empenho, não implicando criação de despesa adicional. Parágrafo único. Para apoiar a exe",
+      "texto_truncated": true,
+      "assina": "",
+      "cargo": "",
+      "page": "1",
+      "edition": "228-B",
+      "url": "https://www.in.gov.br/web/dou/-/Portaria GM MDIC 356-12331553",
+      "url_pagina_pesquisa": "https://www.in.gov.br/leiturajornal?data=04-12-2026&secao=do1e",
+      "orgao_emissor_hits": [],
+      "strong_keywords": [
+        "acessibilidade_inclusao",
+        "planejamento_estrategico"
+      ],
+      "weak_keywords": [
+        "estatistica_pesquisa",
+        "governanca_geral",
+        "riscos_projetos",
+        "selos_premios"
+      ],
+      "score": 14,
+      "xml_file": "601_20261204_24702196.xml"
+    },
+    {
       "id": "52491932",
       "section": "DO1",
       "pub_date": "04/12/2026",
@@ -145,6 +424,72 @@
       ],
       "score": 13,
       "xml_file": "515_20261204_24702230.xml"
+    },
+    {
+      "id": "52492412",
+      "section": "DO1E",
+      "pub_date": "04/12/2026",
+      "art_type": "Resolução",
+      "art_category": "Ministério da Saúde/Gabinete do Ministro/Comissão Intergestores Tripartite",
+      "identifica": "RESOLUÇÃO CIT Nº 9, de 1º DE DEZEMBRO DE 2026",
+      "orgao": "",
+      "ementa": "Estabelece os eixos e as diretrizes para a construção da Agenda Interfederativa de Apoio à Política Nacional de Regionalização no Sistema Unico de Saúde - SUS.",
+      "titulo": "",
+      "subtitulo": "",
+      "texto_resumo": "RESOLUÇÃO CIT Nº 9, de 1º DE DEZEMBRO DE 2026 Estabelece os eixos e as diretrizes para a construção da Agenda Interfederativa de Apoio à Política Nacional de Regionalização no Sistema Unico de Saúde - SUS. A COMISSÃO INTERGESTORES TRIPARTITE, no uso das atribuições que lhe conferem o art. 14-A, II, da Lei 8.080, de 19 de setembro de 1990 e o art. 32, inciso II e III, do Decreto nº 7.508, de 28 de junho de 2011, resolve: Art. 1° Ficam estabelecidos os eixos e as diretrizes para a construção da Agenda Interfederativa de Apoio à Política Nacional de Regionalização no Sistema Único de Saúde - SUS. Art. 2° Os eixos e as diretrizes de que trata esta Resolução destinam-se a orientar a atuação interfederativa e subsidiar a elaboração da Política Nacional de Regionalização no SUS. Art. 3° São eixos para a construção da Agenda Interfederativa de Apoio à Política Nacional de Regionalização: I- governança interfederativa no âmbito regional; II - organização regional da rede de atenção à saúde -- RAS; III - fortalecimento da atenção primária à saúde e vigilância em saúde; IV - planejamento regional integrado - PRI; V- financiamento e equidade territorial; VI - gestão do trabalho e da educação na saúde; e VII - gestão da informação e comunicação em saúde. Art. 4º 0 eixo de Governança Interfederativa no âmbito Regional compreende as seguintes diretrizes: I - instituição de apoio técnico-político contínuo à governança regional, com definição clara de responsabilidades, fluxos e mecanismos de coordenação interfederativa; II - ampliação da participação e do controle social nos processos de regionalização da III - diagnóstico das condições de funcionamento da governança regional por meio do desenvolvimento de estudos e pesquisas; IV - instituição da Rede Nacional de Planejamento e Regionalização no SUS, com representação do Ministério da Saúde, das Secretarias Estaduais de Saúde e dos Conselhos de Secretarias Municipais de Saúde - COSEMS; V - implementação das ações do Laboratório de Apoio à Regionalização, mediante articulação tripartite com a Organização Pan-Americana da Saúde - OPAS e instituições convidadas; VI - instituição, no âmbito do Observatório de Sistemas Universais de Saúde do Ministério da Saúde, de eixos para operacionalização e discussão das agendas de governança; VII - promoção de espaços de pactuação para qualificar a articulação entre regionalização, integralidade, equidade e resolutividade no desenho da atenção à saúde; VIII - retomada da pactuação do rol de indicadores de saúde, com vistas à qualificação das ações de vigilância, do planejamento regional e da Atenção Primária à Saúde - APS; e IX - aprofundamento do debate sobre a governança nas regiões de saúde situadas em áreas de fronteira e em divisas interestaduais. Art. 5° 0 eixo de Organização Regional da Rede de Atenção à Saúde (RAS) orienta-se pelas seguintes diretrizes: I - apoio à definição da rede regionalizada, com a estruturação de fluxos assistenciais e a organização territorial da oferta de ações e serviços de saúde; II - fomento à realização e utilização de pesquisas e projetos que incorporem as especificidades socioculturais e intersetoriais na conformação das redes; III - monitoramento contínuo dos processos e práticas de regulação do acesso, com vistas ao aprimoramento do fluxo assistencial; e IV - fortalecimento e implantação de instâncias executivas de apoio à governança da RAS. Art. 6° 0 eixo de Fortalecimento da Atenção Primária à Saúde - APS e Vigilância em Saúde constitui-se pelas seguintes diretrizes: I - aproveitamento de estudos existentes e fomento a novas pesquisas que identifiquem os avanços e os desafios da integração entre a APS e a Vigilância em Saúde, sob a perspectiva da organização territorial; e II - promoção de espaços de discussão para alinhar as ações de Vigilância em Saúde e APS às agendas de regionalização e de equidade na atenção à saúde. Art. 7° 0 eixo de Planejamento Regional Integrado - PRI adota as seguintes diretrizes: I - instituição do Comitê Nacional para Ações do Planejamento Regional Integrado como instância de referência para a organização da RAS; II - articulação entre os instrumentos de gestão do SUS e a metodologia do PRI, com vistas a assegurar a coerência e a sincronia dos ciclos de planejamento; III - prestação de apoio técnico e financeiro aos entes federativos para a implementação, revisão e monitoramento do PRI; IV - desenvolvimento de metodologias e instrumentos operacionais de regionalização adequados às três esferas de governo, com a colaboração de instituições de pesquisa, organismos internacionais e do Programa de Apoio ao Desenvolvimento Institucional do Sistema Único de Saúde Proadi-SUS; de saúde; V- formulação conjunta de metodologia para a programação integrada das ações e serviços VI - manutenção de espaço permanente no âmbito do Grupo de Trabalho - GT de Gestão da Comissão Intergestores Tripartite CIT para análise, discussão e definição de diretrizes de acompanhamento da Política Nacional de Regionalização; e VII - implementação de indicadores e rotinas padronizadas de monitoramento e avaliação do processo de regionalização. Art. 8° 0 eixo de Financiamento e Equidade Territorial rege-se pelas seguintes diretrizes: I - formulação de novos mecanismos de financiamento regional baseados nas necessidades sanitárias locais e na redução de desigualdades territoriais; II - direcionamento prioritário de investimentos para a superação de vazios assistenciais e para a consolidação da RAS; III - instituição de grupo de trabalho técnico destinado a estabelecer critérios mensuráveis para a alocação regionalizada de recursos financeiros; IV - aprimoramento do monitoramento, da transparência e da eficiência alocativa na execução dos recursos aplicados regionalmente; e V - promoção de fóruns de debate sobre economia da saúde e financiamento territorializado, em parceria com instituições de pesquisa e entidades especializadas. Art. 9° O eixo de Gestão do Trabalho e da Educação na ",
+      "texto_truncated": true,
+      "assina": "",
+      "cargo": "",
+      "page": "29",
+      "edition": "228-B",
+      "url": "https://www.in.gov.br/web/dou/-/RTF_Minuta Resolucao CIT 9_2026_-12329160",
+      "url_pagina_pesquisa": "https://www.in.gov.br/leiturajornal?data=04-12-2026&secao=do1e",
+      "orgao_emissor_hits": [],
+      "strong_keywords": [
+        "transparencia_integridade"
+      ],
+      "weak_keywords": [
+        "estatistica_pesquisa",
+        "governanca_geral",
+        "inclusao_diversidade",
+        "orcamento_estrategia",
+        "riscos_projetos",
+        "selos_premios",
+        "sustentabilidade_geral"
+      ],
+      "score": 12,
+      "xml_file": "601_20261204_24699465.xml"
+    },
+    {
+      "id": "52491266",
+      "section": "DO1E",
+      "pub_date": "04/12/2026",
+      "art_type": "Resolução",
+      "art_category": "Ministério da Fazenda/Superintendência de Seguros Privados",
+      "identifica": "RESOLUÇÃO SUSEP nº 104, de 30 de novembro de 2026",
+      "orgao": "",
+      "ementa": "Estabelece o Processo para Reparação de Apontamento.",
+      "titulo": "",
+      "subtitulo": "",
+      "texto_resumo": "RESOLUÇÃO SUSEP nº 104, de 30 de novembro de 2026 Estabelece o Processo para Reparação de Apontamento. O SUPERINTENDENTE DA SUPERINTENDÊNCIA DE SEGUROS PRIVADOS - SUSEP, torna público que Conselho Diretor desta Autarquia, em reunião extraordinária realizada em 26 de novembro de 2026, no uso das atribuições que lhe confere o art. 36, inciso II, do Decreto-Lei n° 73, de 21 de novembro de 1966; considerando a Resolução CNSP nº 498, de 13 de novembro de 2026; e o que consta no Processo Susep n° 15414.605560/2025-27, resolve: CAPÍTULO I DAS DISPOSIÇÕES GERAIS Art. 1° Esta Resolução estabelece o Processo para Reparação de Apontamento - PRA. § 1° O PRA é instrumento e medida de supervisão, utilizado pela Susep com o objetivo de determinar e considerar a reparação de apontamento pelo ente supervisionado. § 2° Sem prejuízo à aplicação do PRA, a unidade que o instaurou poderá, até a reparação do apontamento, considerando a extensão, a relevância e a gravidade da situação e o interesse público, utilizar de ofício ou propor à unidade técnica competente ou ao Conselho Diretor da Susep, conforme o caso, outros instrumentos e medidas de supervisão que também julgar efetivos. Art. 2° As disposições desta Resolução aplicam-se a todos os entes supervisionados pela Susep, inclusive aqueles submetidos à fiscalização especial e aos regimes de direção fiscal ou intervenção. Art. 3° As atribuições indicadas nesta Resolução ao diretor responsável pelas relações com a Susep serão exercidas: I - no caso de escritório de representação de ressegurador admitido, pelo representante e, na sua falta, pelo representante-adjunto; II - no caso de corretor de resseguros, pelo responsável técnico; III - no caso de corretor de seguros, de capitalização ou de previdência, pessoa jurídica, pelo administrador técnico; IV - no caso de corretor de seguros, de capitalização ou de previdência, pessoa física, pelo próprio corretor; V - no caso de ente supervisionado em regime especial de intervenção, pelo interventor e, na sua falta, pelo seu substituto; VI - no caso de entidade autorreguladora do mercado de corretagem, pelo responsável pela condução do processo de autorização para funcionamento junto à Susep; VII - no caso de sociedade seguradora participante do Sandbox Regulatório, pelo diretor responsável pela participação no Sandbox Regulatório; VIII - no caso de Sociedade Processadora de Ordem do Cliente - SPOC, pelo diretor de governança e segurança cibernética; e IX - no caso de entidade registradora de operações de seguros, previdência complementar aberta, capitalização e resseguros, pelo representante legal. Parágrafo único. Na hipótese de vacância dos cargos mencionados no caput, as atribuições serão exercidas por agente com poderes de representação do ente supervisionado previstos no estatuto ou contrato social. Art. 4° Define-se apontamento como todo e qualquer fato, ação ou situação que, a juízo da Susep, deve ser regularizado, cessado, alterado, saneado, corrigido ou compensado pelo ente supervisionado, inclusive os relativos à infração administrativa e os caracterizados como deficiências no seu Sistema de Controles Internos, na sua Estrutura de Gestão de Riscos ou na sua governança corporativa. Parágrafo único. O apontamento será considerado reparado quando verificada a ocorrência da cessação definitiva do fato, da ação ou da prática da conduta supostamente irregular e quando suas causas e consequências identificadas forem comprovadamente corrigidas ou, na sua inviabilidade, compensadas, conforme o caso e avaliação da Susep. CAPÍTULO II DO PROCESSO PARA REPARAÇÃO DE APONTAMENTO Art. 5° O responsável pela unidade da Susep com competência para propor e instruir a aplicação do regime repressivo poderá instaurar o PRA, em processo administrativo autônomo, determinando a reparação de apontamento pelo ente supervisionado. § 1° O PRA não será instaurado para a reparação de situações constantes em Termo de Compromisso - TC, ou motivadoras da instauração de planos de regularização previstos na regulação prudencial, ou de fiscalização especial, direção fiscal, intervenção ou liquidação. § 2° Excluídas as situações previstas no §1° deste artigo, o PRA é independente de outras ações e medidas de supervisão, de modo que cabe somente à unidade responsável decidir de forma fundamentada se a instauração do PRA será feita antes, durante ou depois da adoção de outras ações e medidas de supervisão consideradas necessárias pelas circunstâncias do caso concreto, inclusive Processo Administrativo Sancionador - PAS, que tem finalidade distinta do PRA por visar a apuração e sanção de infração, ou a lavratura de auto de infração e de representação. Art. 6° O PRA será instaurado através de intimação ao ente supervisionado, encaminhada na forma da regulação vigente e endereçada ao diretor responsável pelas relações com a Susep, com determinação para a reparação do apontamento no prazo de trinta dias, contados a partir de seu recebimento. § 1° Acompanharão a intimação cópia da tabela de apontamentos, do auto de infração, da denúncia, do parecer, da representação, do despacho ou de qualquer outro documento que tenha motivado a instauração do PRA. § 2° Deverão ser mencionados de maneira clara e objetiva, na intimação ou em pelo menos um dos documentos que a acompanhem, os parâmetros que a Susep observará para considerar o apontamento reparado. Art. 7° No prazo previsto no art. 6°, caput, desta Resolução, o diretor responsável pelas relações com a Susep deverá, em manifestação dirigida à unidade que instaurou o PRA, na forma da regulação vigente: I - comunicar a reparação integral do apontamento, sem prejuízo da comprovação de que trata o art. 13 desta Resolução; II - apresentar plano de ações, na forma do art. 8° desta Resolução, caso não seja possível a reparação do apontamento no prazo determinado pela Susep; ou III - apresentar contestação, na forma do art. 12 desta Resolução, caso discorde de um ou mais apontamentos. Parágrafo único. Na hipóte",
+      "texto_truncated": true,
+      "assina": "",
+      "cargo": "",
+      "page": "16",
+      "edition": "228-B",
+      "url": "https://www.in.gov.br/web/dou/-/ATO RESOLUCAO SUSEP NA 104-2026-12328741",
+      "url_pagina_pesquisa": "https://www.in.gov.br/leiturajornal?data=04-12-2026&secao=do1e",
+      "orgao_emissor_hits": [],
+      "strong_keywords": [
+        "gestao_riscos",
+        "governanca"
+      ],
+      "weak_keywords": [
+        "governanca_geral",
+        "riscos_projetos"
+      ],
+      "score": 12,
+      "xml_file": "601_20261204_24698973.xml"
     },
     {
       "id": "52506115",
@@ -422,6 +767,132 @@
       "xml_file": "515_20261204_24698803-1.xml"
     },
     {
+      "id": "52521027",
+      "section": "DO1E",
+      "pub_date": "04/12/2026",
+      "art_type": "Portaria",
+      "art_category": "Ministério da Saúde/Secretaria Executiva",
+      "identifica": "",
+      "orgao": "",
+      "ementa": "",
+      "titulo": "",
+      "subtitulo": "",
+      "texto_resumo": "2026-00045331 25000.168092/2026-01 Associação Niteroiense dos Deficientes Físicos 27.763.754/0001-50 2026-00045389 25000.169133/2026-78 Associação Paradesportiva do Oeste Paulista - APOP 28.635.024/0001-36 2026-00044687 25000.160975/2026-64 Associação Paraibana de Inclusão da Pessoa com Deficiência 17.290.481/0001-10 2026-00044968 25000.165094/2026-30 Associação Pestalozzi de Aquidauana 15.465.305/0001-46 2026-00045344 25000.169083/2026-29 Associação Pestalozzi de Campo Grande - MS 15.413.222/0001-03 2026-00045199 25000.168211/2026-17 Associação Pestalozzi de Ipameri 05.402.145/0001-32 2026-00045309 25000.166897/2026-10 Associação Pestalozzi de Maceió 12.450.268/0001-04 2026-00044620 25000.163278/2026-65 Associação Pestalozzi de Milagres 06.740.534/0001-30 2026-00044970 25000.167176/2026-19 Associação Pestalozi de Missão Velha - Centro de Atendimento Educacional Especializado 06.738.306/0001-26 2026-00045168 25000.165154/2026-14 Associação Pestalozzi de Rio Novo do Sul 00.872.227/0001-27 2026-00045282 25000.169011/2026-81 Associação Projeto Acreditar - APA 37.799.827/0001-17 2026-00044767 25000.165253/2026-04 Associação Solidária de Desenvolvimento Urbano e Rural - ASDUR 14.804.341/0001-24 2026-00044789 25000.165699/2026-21 Associação Terapêutica de Estimulação Auditiva e Linguagem 51.910.842/0001-11 2026-00045100 25000.165165/2026-02 Bairro da Juventude dos Padres Rogacionistas 83.652.198/0001-15 2026-00045231 25000.166879/2026-20 Beneficência Social Bom Samaritano 22.709.109/0001-35 2026-00044964 25000.167616/2026-38 APAE Associação de Pais Amigos dos Excepcionais de Bom Jardim da Serra 79.314.639/0001-00 2026-00044713 25000.164779/2026-69 Associação de Pais e Amigos de Pessoas com Síndrome de Down de Cariacica - Cariacica Down 29.806.183/0001-19 2026-00045027 25000.169100/2026-28 Casarão Cícero Moraes Colléct 80.618.333/0001-18 2026-00045435 25000.168896/2026-00 Centro de Assessoria ao Movimento Popular - CAMPO 31.885.320/0001-08 2026-00045056 25000.167458/2026-16 Centro de Convivência Mão Amiga 04.892.282/0001-30 2026-00045447 25000.168337/2026-91 Centro de Ensino e Interação Atos 33.623.428/0001-40 2026-00044652 25000.161281/2026-44 Centro de Equoterapia Animal Amigo 20.284.252/0001-05 2026-00044627 25000.163657/2026-55 Centro de Inclusão e Assistência às Pessoas com Necessidades Especiais 06.072.225/0001-30 2026-00045424 25000.168854/2026-61 Centro de Integração Psicossocial do Ceará 11.822.392/0001-90 2026-00045222 25000.167776/2026-87 Centro Espírita Nosso Lar Casa André Luís 62.220.637/0003-02 2026-00044786 25000.164958/2026-04 Centro Mineiro de Reabilitação Auditiva - CEMEAR 07.953.849/0001-29 2026-00044962 25000.164274/2026-02 Instituto O Amor 17.961.032/0001-56 2026-00045296 25000.169039/2026-19 Rede Paulo de Tarso 17.226.044/0001-37 2026-00045391 25000.162799/2026-03 Complexo Multidisciplinar de Equoterapia Tarcizo Freire 08.973.565/0001-67 2026-00045412 25000.169136/2026-10 Congregação das Irmãs Salesianas dos Sagrados Corações 04.834.065/0007-89 2026-00044556 25000.162864/2026-92 Centro de Vivências Despertar para a Vida 05.961.403/0001-10 2026-00045102 25000.168274/2026-73 APAE Associação de Pais e Amigos dos Excepcionais de Ponta Porã 03.889.086/0001-43 2026-00044808 25000.165259/2026-73 Fundação Altino Ventura 10.667.814/0001-38 2026-00045034 25000.165130/2026-65 Fundação Benjamin Guimaraes 17.200.429/0001-25 2026-00045386 25000.168672/2026-90 Fundação de Assistência Integral a Saúde - Fais 25.459.256/0001-92 2026-00045083 25000.165164/2026-50 Fundação de Ensino Superior do Vale do Sapucaí 23.951.916/0001-22 2026-00044705 25000.163435/2026-32 Fundação Doutor Amaral Carvalho 50.753.755/0001-35 2026-00045169 25000.168209/2026-48 Fundação Hospitalar e Assistencial de Cunha Porã 82.817.172/0001-17 2026-00044602 25000.160942/2026-14 Fundação João Theodósio Araújo em Intervenção 21.593.520/0001-25 2026-00045265 25000.167900/2026-12 Fundação Padre Albino 47.074.851/0009-08 2026-00045182 25000.165334/2026-04 Fundação para a Reabilitação das Deformidades Crânio Faciais 95.285.037/0001-10 2026-00044946 25000.166827/2026-53 Fundação para o Estudo e Tratamento das Deformidades Craniofaciais 50.844.794/0002-29 2026-00045451 25000.168932/2026-27 Fundação Pio XII 49.150.352/0024-09 2026-00045364 25000.162808/2026-58 Fundação SANA de Assistência Social, Cultura, Esporte, Tecnologia e Meio Ambiente 07.741.670/0001-08 2026-00044845 25000.164259/2026-56 Fundação Severino Sombra 32.410.037/0001-84 2026-00045040 25000.165132/2026-54 Fundação Terra 12.658.530/0001-00 2026-00044998 25000.167245/2026-94 Fundação Ivan Goulart 96.488.598/0001-89 2026-00045243 25000.168626/2026-91 Fundação Faculdade Regional de Medicina São José do Rio Preto/SP 60.003.761/0001-29 2026-00045295 25000.168632/2026-48 Grupo Solução em Gestão 21.248.225/0001-31 2026-00044706 25000.165247/2026-49 Instituto Paranaense de Cegos - IPC 76.623.867/0001-65 2026-00044570 25000.164464/2026-11 Hoftalon Centro de Estudo e Pesquisa da Visão 07.194.341/0001-94 2026-00045348 25000.162804/2026-70 Hospital Evangélico de Cachoeiro de Itapemirim 27.193.705/0001-29 2026-00045117 25000.169118/2026-20 Hotelzinho São Vicente de Paulo Planaltina - DF - HOSVIP 08.938.465/0001-08 2026-00045448 25000.169008/2026-68 Instituto Alex Nunes de Proteção e Assistência Social 10.831.587/0001-34 2026-00045215 25000.167746/2026-71 Instituto Ambient - IA 16.791.646/0001-74 2026-00045123 25000.168283/2026-64 Instituto Ambiental, de Saúde e Oferta Medicinal - IASO 40.770.879/0001-75 2026-00044945 25000.164534/2026-31 Instituto Capixaba de Saúde 50.735.212/0001-95 2026-00044584 25000.162760/2026-88 Instituto da Primeira Infância 11.088.218/0001-66 2026-00045384 25000.162800/2026-91 Instituto Darwin -Instituto de Apoio à Evolução da Cidadania 09.273.825/0001-54 2026-00045228 25000.168663/2026-07 Fundação Dorina Nowill para Cegos 60.507.100/0001-30 2026-00045207 25000.168213/2026-14 Instituto Evandro Ribeiro 35.615.589/0005-40 2026-00045303 25000.166460/2026-",
+      "texto_truncated": true,
+      "assina": "",
+      "cargo": "",
+      "page": "12",
+      "edition": "228-A",
+      "url": "https://www.in.gov.br/web/dou/-/1004-PRONAS-PCD_004-12342092",
+      "url_pagina_pesquisa": "https://www.in.gov.br/leiturajornal?data=04-12-2026&secao=do1e",
+      "orgao_emissor_hits": [],
+      "strong_keywords": [
+        "acessibilidade_inclusao"
+      ],
+      "weak_keywords": [
+        "inclusao_diversidade",
+        "inovacao_processos",
+        "riscos_projetos",
+        "sustentabilidade_geral"
+      ],
+      "score": 9,
+      "xml_file": "600_20261204_24716217-4.xml"
+    },
+    {
+      "id": "52497930",
+      "section": "DO1E",
+      "pub_date": "04/12/2026",
+      "art_type": "Portaria",
+      "art_category": "Ministério do Desenvolvimento, Indústria, Comércio e Serviços/Instituto Nacional de Metrologia, Qualidade e Tecnologia",
+      "identifica": "",
+      "orgao": "",
+      "ementa": "",
+      "titulo": "",
+      "subtitulo": "",
+      "texto_resumo": "A.4.1.1.3 Definição de Amostragem A.4.1.1.3.1 Devem ser coletadas amostras (prova, contraprova e testemunha) para realização dos ensaios previstos no subitem A.4.1.1.2 de 1 (um) modelo da família, devendo ser selecionado aquele que represente a configuração mais completa e mais desfavorável da família. A.4.1.1.3.2 É responsabilidade do OCP, baseado nas normas aplicáveis estabelecidas no item A.2 deste Anexo e na análise dos diferentes tipos de variações/modelos permitidos dentro da família, definir o número de amostras a serem coletadas. A.4.1.1.3.3 Se houver reprovação na amostra de prova, e esta reprovação interferir na constituição do produto como um todo, o OCP deve determinar se o produto deve ser submetido a todos os ensaios estabelecidos aplicáveis ao produto. Caso contrário, somente devem ser realizados os ensaios cujos resultados são afetados pela reprovação, ficando sob a responsabilidade do OCP tomar tal decisão. A.4.1.1.4 Definição do Laboratório A.4.1.1.4.1 Os critérios para a definição de laboratório devem seguir os requisitos estabelecidos no RGCP, exceto pelo que se segue. A.4.1.1.4.2 Excepcionalmente, até 31 de dezembro de 2028, enquanto inexistir laboratório de terceira parte nacional acreditado para determinado método de ensaio, o OCP pode utilizar laboratório de terceira parte nacional não acreditado para a realização do respectivo ensaio, dispensada, nessa situação, a observância da ordem de prioridade estabelecida no subitem 6.2.4.4.1 do RGCP. A.4.1.1.4.2.1 A utilização dessa excepcionalidade fica condicionada à avaliação prévia e documentada da competência do laboratório pelo OCP, conforme o subitem 6.2.4.4.6 do RGCP, contemplando métodos de ensaio, equipamentos, rastreabilidade metrológica, competência do pessoal, controles da qualidade dos resultados e participação em ensaios de proficiência, quando disponíveis. O OCP deve acompanhar integralmente a execução dos ensaios e manter os registros correspondentes. A.4.1.1.4.2.2 A justificativa para a seleção do laboratório, as evidências da inexistência de laboratório de terceira parte nacional acreditado para o método requerido e os registros da avaliação de competência e do acompanhamento dos ensaios devem integrar o processo de certificação. A.4.1.1.4.2.3 Os ensaios realizados ao amparo dessa excepcionalidade devem ser concluídos até 31 de dezembro de 2028. A partir de 1º de janeiro de 2029, os ensaios devem ser realizados com base nos critérios de seleção estabelecidos no RGCP, inclusive nos processos de certificação em andamento. A.4.1.1.5 Emissão do Certificado de Conformidade A.4.1.1.5.1 O Certificado de Conformidade deve ter validade de 5 (cinco) anos. A.4.1.1.5.1.1 No Certificado de Conformidade, o(s) modelo(s) da família deve(m) ser notado(s) conforme Tabela A.3. Tabela A.3 - Notação do(s) modelo(s) pertencente(s) à família no certificado de conformidade. Marca Modelo (Designação Comercial do Modelo e Códigos de referência comercial, se existentes) Descrição (Descrição Técnica do Modelo) - Teor de carbono biogênico relação ao carbono orgânico total; e - Outras características técnicas ou constitutivas que diferenciam os modelos da família. Código de barras comercial (quando existente) de todas as versões. A.4.1.2 Avaliação de Manutenção A periodicidade da avaliação de manutenção deve observar os prazos a seguir, contados da data de concessão do certificado. A.4.1.2.1 Auditoria de Manutenção do Sistema de Gestão Ambiental e Avaliação do Processo Produtivo A auditoria do SGA e a Avaliação do Processo Produtivo, realizada conforme o previsto no subitem A.4.1.1.1, deve ser realizada a cada 12 (doze) meses, contados da data de emissão do certificado. A.4.1.2.2 Definição de ensaios a serem realizados A.4.1.2.2.1 É responsabilidade do OCP, baseado na análise das variações permitidas dentro da família, definir os ensaios de cada norma aplicável ao produto, bem como o plano de ensaios de manutenção a serem realizados, nas respectivas amostras a serem coletadas. A.4.1.2.2.2 Devem ser realizados os ensaios na 2ª e 4ª avaliações de manutenção, de acordo com a ISO 16620-2 ou a ASTM D6866, por família. A.4.1.2.3 Definição de amostragem de manutenção A.4.1.2.3.1 Os critérios para definição de amostragem de manutenção devem seguir os requisitos estabelecidos no subitem A.4.1.1.3 deste Anexo Específico. A.4.1.2.3.2 A amostra deve ser coletada, aleatoriamente, da família de produto certificado, na produção, considerando que deve ser possível realizar no produto selecionado todos os ensaios previstos. A.5. SELO DE IDENTIFICAÇÃO DA CONFORMIDADE A.5.1 Os critérios gerais para o Selo de Identificação da Conformidade estão definidos no Anexo II. A.5.2 O Selo de Identificação da Conformidade deve ser aposto na etiqueta da embalagem primária do produto. ANEXO ESPECÍFICO B SUSTENTABILIDADE DE PRODUTOS MANUFATURADOS A PARTIR DE POLÍMEROS DE ETENO DE FONTE RENOVÁVEL B.1. OBJETIVO E ESCOPO Este Anexo estabelece os requisitos específicos aplicáveis à certificação de produtos manufaturados a partir de polímeros de eteno de fonte renovável, produzidos pela indústria química e avaliados em conjunto com a cadeia de suprimento relevante para os atributos de sustentabilidade declarados. Aplica-se aos produtos manufaturados apresentados na Tabela B.1 a seguir, na qual estão associados os produtos manufaturados e sua Nomenclatura Comum Mercosul (NCM) correspondente. Tabela B.1. Produtos manufaturados a partir de polímeros de eteno de fonte renovável e sua Nomenclatura Comum Mercosul (NCM). Código NCM Descrição da NCM Exemplos de Produtos Manufaturados 39161000 Plásticos e suas obras - Monofilamentos cuja maior dimensão da seção transversal seja superior a 1 mm (monofios), varas, bastões e perfis, mesmo trabalhados à superfície, mas não trabalhados de outro modo, de plástico - De polímeros de etileno - Bastões, - Tarugos. 39172100 Plásticos e suas obras - Tubos e seus acessórios (por exemplo, juntas, cotovelos, flanges, uniões), de plástico - Tubo",
+      "texto_truncated": true,
+      "assina": "",
+      "cargo": "",
+      "page": "5",
+      "edition": "228-B",
+      "url": "https://www.in.gov.br/web/dou/-/PT 720-26_002-12331333",
+      "url_pagina_pesquisa": "https://www.in.gov.br/leiturajornal?data=04-12-2026&secao=do1e",
+      "orgao_emissor_hits": [],
+      "strong_keywords": [
+        "sustentabilidade"
+      ],
+      "weak_keywords": [
+        "governanca_geral",
+        "riscos_projetos",
+        "selos_premios",
+        "sustentabilidade_geral"
+      ],
+      "score": 9,
+      "xml_file": "601_20261204_24701924-2.xml"
+    },
+    {
+      "id": "52521021",
+      "section": "DO1E",
+      "pub_date": "04/12/2026",
+      "art_type": "Portaria",
+      "art_category": "Ministério da Saúde/Secretaria Executiva",
+      "identifica": "",
+      "orgao": "",
+      "ementa": "",
+      "titulo": "",
+      "subtitulo": "",
+      "texto_resumo": "2026-00044692 25000.160221/2026-12 Associação Pestalozzi de Jaguaré 00.239.610/0001-42 R$ 1.370.691,85 2026-00045337 25000.169075/2026-82 Associação Pestalozzi de Ponto Belo - ES 01.677.461/0001-66 R$ 1.168.966,64 2026-00045041 25000.165193/2026-11 Associação Pestalozzi de Senador Canedo 12.243.472/0001-54 R$ 1.727.729,32 2026-00044509 25000.159653/2026-72 Associação Pode - Portadores de Direitos Especiais 06.698.790/0001-07 R$ 511.175,62 2026-00044778 25000.164925/2026-56 Associação de Pais e Amigos dos Excepcionais 21.408.711/0001-70 R$ 1.623.211,15 2026-00044951 25000.166436/2026-39 Cantinho do Céu Hospital de Retaguarda 51.820.785/0001-80 R$ 651.105,56 2026-00045028 25000.165128/2026-96 Casa de David Tabernáculo Espírita para Excepcionais 61.957.627/0001-20 R$ 1.071.691,52 2026-00044787 25000.164249/2026-11 Centro Ann Sullivan do Brasil - Ribeirão Preto 02.403.056/0001-12 R$ 687.684,82 2026-00045400 25000.168327/2026-56 Fundação Pio XII 49.150.352/0040-29 R$ 2.131.753,48 2026-00045193 25000.167717/2026-17 Fundação Pio XII 49.150.352/0016-07 R$ 1.046.419,52 2026-00045370 25000.166972/2026-34 Fundacao Pio XII 49.150.352/0044-52 R$ 2.032.845,26 2026-00045420 25000.169137/2026-56 Fundação Pio XII 49.150.352/0008-99 R$ 2.350.560,93 2026-00045139 25000.167510/2026-34 Fundação Manoel da Silva Almeida 09.767.633/0001-02 R$ 1.401.953,11 2026-00045018 25000.167289/2026-14 Fundação Varginhense de Assistência aos Excepcionais 18.240.010/0001-60 R$ 1.414.896,34 2026-00044995 25000.165121/2026-74 IMAPA - Instituto Matogrossense de Apoio aos Autistas 58.691.400/0001-70 R$ 3.786.983,90 2026-00045366 25000.168622/2026-11 Instituição Bethesda 84.712.983/0001-89 R$ 3.827.893,64 2026-00045268 25000.167840/2026-20 Instituto de Medicina Integral Professor Fernando Figueira - IMIP 10.988.301/0001-29 R$ 2.675.093,45 2026-00044739 25000.164425/2026-14 Instituto Jacqueline Terto 28.184.050/0001-95 R$ 1.613.347,39 2026-00045093 25000.167465/2026-18 Instituto Maria Schmitt de Desenvolvimento de Ensino, Assistência Social e Saúde do Cidadão 28.700.530/0020-24 R$ 3.178.336,69 2026-00045092 25000.165201/2026-20 Instituto Maria Schmitt de Desenvolvimento de Ensino, Assistência Social e Saúde do Cidadão 28.700.530/0053-92 R$ 3.232.552,03 2026-00045095 25000.165125/2026-52 Instituto Maria Schmitt de Desenvolvimento de Ensino, Assistência Social e Saúde do Cidadão 28.700.530/0002-42 R$ 1.498.722,05 2026-00044710 25000.165409/2026-49 Instituto Olga Kos Brasília 38.653.502/0001-94 R$ 3.588.539,14 2026-00044797 25000.163857/2026-16 Instituto Olga Kos de Inclusão Cultural 08.745.680/0001-84 R$ 3.559.540,31 2026-00044960 25000.165276/2026-19 Instituto Olga Kos Rio de Janeiro 45.792.424/0001-74 R$ 3.671.490,33 2026-00045202 25000.165467/2026-72 Instituto Sonhos São Para se Viver 06.113.875/0001-86 R$ 2.582.371,73 2026-00044512 25000.158278/2026-43 Instituto Soplos 20.631.618/0001-67 R$ 1.342.908,27 2026-00044688 25000.162779/2026-24 Lar de Daniel Cristóvão 33.934.886/0001-08 R$ 1.766.606,44 2026-00044961 25000.165092/2026-41 Liga Alvaro Bahia Contra Mortalidade Infantil 15.170.723/0003-78 R$ 2.313.198,70 2026-00044649 25000.161416/2026-71 Luta pela Paz 09.300.383/0001-98 R$ 534.063,24 2026-00045287 25000.168023/2026-99 Pequeno Cotolengo do Parana Dom Orione 76.610.690/0003-24 R$ 318.506,56 2026-00045312 25000.168637/2026-71 Santa Casa de Misericórdia de Barretos 44.782.779/0001-10 R$ 2.342.167,72 2026-00045011 25000.169091/2026-75 Santa Casa de Misericórdia de Belo Horizonte 17.209.891/0018-31 R$ 914.744,05 2026-00044791 25000.163800/2026-17 Ser em Cena 07.051.916/0001-10 R$ 1.648.830,94 FORMAÇÃO, QUALIFICAÇÃO E APERFEIÇOAMENTO DE RECURSOS HUMANOS EM TODOS OS NÍVEIS DE ATENÇÃO 2026-00044909 25000.163144/2026-44 Aliada Social pela Inclusão e Diversidade 12.291.500/0001-09 R$ 1.614.353,44 2026-00044737 25000.163619/2026-01 Assessoria e Consultoria para Inclusão Social 13.163.334/0001-28 R$ 280.000,00 2026-00044574 25000.163390/2026-04 Associação Amigos da Justiça, Cidadania, Educação e Arte 10.653.530/0001-92 R$ 813.915,43 2026-00045395 25000.167958/2026-58 Associação de Pais e Amigos dos Excepcionais (Apae) de Juazeiro do Norte 07.670.367/0001-61 R$ 1.276.382,37 2026-00045338 25000.166985/2026-11 Associação de Pais e Amigos dos Excepcionais de Fortaleza 07.143.845/0001-85 R$ 2.567.351,41 2026-00045319 25000.167574/2026-35 Associação de Pais e Amigos dos Excepcionais de Itabaiana 00.962.972/0001-67 R$ 250.048,20 2026-00044911 25000.164479/2026-80 Associação de Pais e Amigos dos Excepcionais de Pará de Minas 18.416.891/0001-27 R$ 783.107,43 2026-00045225 25000.163722/2026-42 Associação de Pais e Amigos dos Excepcionais de Sumaré 49.632.383/0001-00 R$ 765.199,34 2026-00045137 25000.167557/2026-06 Associação de Pais e Amigos dos Excepcionais de Tatuí 47.818.182/0001-76 R$ 1.536.073,36 2026-00045189 25000.167976/2026-30 Associação de Promoção e Desenvolvimento Social Novo Mundo 24.038.615/0001-75 R$ 770.024,21 2026-00044610 25000.164782/2026-82 Associação dos Amigos e Pais de Pessoas Especiais 24.479.149/0001-63 R$ 1.361.280,29 2026-00044996 25000.165106/2026-26 Associação Obras Sociais Irmã Dulce 15.178.551/0001-17 R$ 2.862.803,96 2026-00044781 25000.163108/2026-81 Associação Pró-esporte e Cultura 01.285.504/0001-68 R$ 286.839,56 2026-00044505 25000.162851/2026-13 AUE - Alteridade, Utopia, Eudaimonia 16.907.005/0001-32 R$ 518.162,16 2026-00044792 25000.165256/2026-30 Centro de Atendimento e Inclusão Social - CAIS 21.725.056/0001-83 R$ 636.003,35 2026-00044827 25000.168129/2026-92 Centro de Promoção da Saúde 73.642.613/0001-04 R$ 1.104.398,61 2026-00044810 25000.163633/2026-04 Imagemagica 04.159.753/0001-03 R$ 1.089.487,57 2026-00044773 25000.164246/2026-87 Instituto Brasileiro de Educação em Gestão Pública - IBEGESP 15.691.685/0001-37 R$ 1.266.703,72 2026-00044606 25000.163614/2026-70 Instituto de Arte e Cidadania 23.554.074/0001-75 R$ 666.332,19 2026-00044823 25000.163706/2026-50 Instituto de Responsabilidade Social Sírio Liban",
+      "texto_truncated": true,
+      "assina": "",
+      "cargo": "",
+      "page": "9",
+      "edition": "228-A",
+      "url": "https://www.in.gov.br/web/dou/-/1004-PRONAS-PCD_002-12342092",
+      "url_pagina_pesquisa": "https://www.in.gov.br/leiturajornal?data=04-12-2026&secao=do1e",
+      "orgao_emissor_hits": [],
+      "strong_keywords": [
+        "acessibilidade_inclusao"
+      ],
+      "weak_keywords": [
+        "inclusao_diversidade",
+        "inovacao_processos",
+        "riscos_projetos"
+      ],
+      "score": 8,
+      "xml_file": "600_20261204_24716217-2.xml"
+    },
+    {
+      "id": "52519890",
+      "section": "DO1E",
+      "pub_date": "04/12/2026",
+      "art_type": "Portaria",
+      "art_category": "Ministério da Saúde/Secretaria Executiva",
+      "identifica": "PORTARIA SE/MS Nº 1.001, DE 3 DE DEZEMBRO DE 2026",
+      "orgao": "",
+      "ementa": "Defere e indefere os pedidos de habilitação apresentados no âmbito do Programa Nacional de Apoio à Atenção da Saúde da Pessoa com Deficiência (PRONAS/PCD).",
+      "titulo": "",
+      "subtitulo": "",
+      "texto_resumo": "PORTARIA SE/MS Nº 1.001, DE 3 DE DEZEMBRO DE 2026 Defere e indefere os pedidos de habilitação apresentados no âmbito do Programa Nacional de Apoio à Atenção da Saúde da Pessoa com Deficiência (PRONAS/PCD). O SECRETÁRIO-EXECUTIVO DO MINISTÉRIO DA SAÚDE, no uso das atribuições legais que lhe confere o art. 13 do Anexo I do Decreto nº 11.798, de 28 de novembro de 2023, considerando os arts. 1º ao 14 da Lei nº 12.715, de 17 de setembro de 2012, que institui o Programa Nacional de Apoio à Atenção Oncológica (PRONON) e o Programa Nacional de Apoio à Atenção da Saúde da Pessoa com Deficiência (PRONAS/PCD), bem como a regulamentação estabelecida pelo Decreto nº 7.988, de 17 de abril de 2013, resolve: Art. 1º Deferir os pedidos de habilitação para apresentação de projetos, no âmbito do Programa Nacional de Apoio à Atenção da Saúde da Pessoa com Deficiência (PRONAS/PCD), das instituições relacionadas abaixo: I - RAZÃO SOCIAL: Associação dos Amigos dos Autistas de Videira/SC CNPJ: 31.121.372/0001-08 MUNICÍPIO/UF: Videira/SC Nº PARCERIA: 2026-00044549 NUP: 25000.157770/2026-00 II - RAZÃO SOCIAL: Associação de Pais e Amigos dos Excepcionais de Turmalina CNPJ: 05.043.940/0001-81 MUNICÍPIO/UF: Turmalina/MG Nº PARCERIA: 2026-00044626 NUP: 25000.158016/2026-89 III - RAZÃO SOCIAL: Associação de Pais e Amigos dos Excepcionais de Surubim - Pernambuco CNPJ: 27.818.161/0001-43 MUNICÍPIO/UF: Surubim/PE Nº PARCERIA: 2026-00044613 NUP: 25000.158452/2026-58 IV - RAZÃO SOCIAL: Associação de Pais e Amigos dos Excepcionais de Anisio de Abreu CNPJ: 46.813.117/0001-95 MUNICÍPIO/UF: Anisio de Abreu/PI Nº PARCERIA: 2026-00044615 NUP: 25000.160276/2026-14 V - RAZÃO SOCIAL: Associação de Pais e Amigos dos Excepcionais CNPJ: 06.967.670/0001-68 MUNICÍPIO/UF: João Lisboa/MA Nº PARCERIA: 2026-00044662 NUP: 25000.159689/2026-56 VI - RAZÃO SOCIAL: Associação de Pais e Amigos dos Excepcionais de Carbonita CNPJ: 02.994.805/0001-23 MUNICÍPIO/UF: Carbonita/MG Nº PARCERIA: 2026-00044645 NUP: 25000.160380/2026-17 VII - RAZÃO SOCIAL: APAE de Pimenteiras - PI CNPJ: 44.904.557/0001-22 MUNICÍPIO/UF: Pimenteiras/PI Nº PARCERIA: 2026-00044698 NUP: 25000.160004/2026-14 VIII - RAZÃO SOCIAL: Associação de Pais e Amigos dos Excepcionais de Mari CNPJ: 01.029.852/0001-74 MUNICÍPIO/UF: Mari/PB Nº PARCERIA: 2026-00044683 NUP: 25000.160741/2026-17 IX - RAZÃO SOCIAL: Associação de Pais e Amigos dos Excepcionais do Município de Deputado Irapuan Pinheiro - CE CNPJ: 05.236.276/0001-97 MUNICÍPIO/UF: Deputado Irapuan Pinheiro/CE Nº PARCERIA: 2026-00044695 NUP: 25000.160622/2026-64 X - RAZÃO SOCIAL: Associação de Pais e Amigos dos Excepcionais de Itanhandu-MG CNPJ: 17.904.913/0001-35 MUNICÍPIO/UF: Itanhandu/MG Nº PARCERIA: 2026-00044750 NUP: 25000.161452/2026-35 XI - RAZÃO SOCIAL: Associação de Pais e Amigos dos Excepcionais CNPJ: 08.171.578/0001-12 MUNICÍPIO/UF: Luzilândia/PI Nº PARCERIA: 2026-00044772 NUP: 25000.161487/2026-74 XII - RAZÃO SOCIAL: Associação de Mães de Autistas de Ariquemes CNPJ: 12.229.594/0001-96 MUNICÍPIO/UF: Ariquemes/RO Nº PARCERIA: 2026-00044511 NUP: 25000.162787/2026-71 XIII - RAZÃO SOCIAL: Associação Pestalozzi de Milagres CNPJ: 06.740.534/0001-30 MUNICÍPIO/UF: Milagres/CE Nº PARCERIA: 2026-00044620 NUP: 25000.163278/2026-65 XIV - RAZÃO SOCIAL: Associação de Pais e Amigos dos Excepcionais de São João da Barra CNPJ: 39.229.521/0001-50 MUNICÍPIO/UF: São João da Barra/RJ Nº PARCERIA: 2026-00044623 NUP: 25000.163152/2026-91 XV - RAZÃO SOCIAL: Associação de Pais e Amigos do Autista de Cajazeiras e Região Circunvizinha CNPJ: 27.395.677/0001-22 MUNICÍPIO/UF: Cajazeiras/PB Nº PARCERIA: 2026-00044658 NUP: 25000.166704/2026-12 XVI - RAZÃO SOCIAL: Instituto Gold - Geração de Ouro CNPJ: 19.071.089/0001-05 MUNICÍPIO/UF: Sorocaba/SP Nº PARCERIA: 2026-00044690 NUP: 25000.168665/2026-98 XVII - RAZÃO SOCIAL: Associação de Pais e Amigos dos Excepcionais CNPJ: 02.989.900/0001-39 MUNICÍPIO/UF: Nova Guarita/MT Nº PARCERIA: 2026-00044704 NUP: 25000.168676/2026-78 XVIII - RAZÃO SOCIAL: Tapera das Artes CNPJ: 07.296.486/0001-04 MUNICÍPIO/UF: Aquiraz/CE Nº PARCERIA: 2026-00044732 NUP: 25000.168682/2026-25 XIX - RAZÃO SOCIAL: Instituto Jacqueline Terto CNPJ: 28.184.050/0001-95 MUNICÍPIO/UF: Rio de Janeiro/RJ Nº PARCERIA: 2026-00044739 NUP: 25000.164425/2026-14 XX - RAZÃO SOCIAL: Associação de Pais e Amigos dos Excepcionais Teodoro Sampaio CNPJ: 57.318.826/0001-10 MUNICÍPIO/UF: Teodoro Sampaio/SP Nº PARCERIA: 2026-00044765 NUP: 25000.168799/2026-17 XXI - RAZÃO SOCIAL: Associação de Pais e Amigos dos Excepcionais do Munícipio de Humberto de Campos CNPJ: 07.625.921/0001-99 MUNICÍPIO/UF: Humberto de Campos/MA Nº PARCERIA: 2026-00044780 NUP: 25000.164648/2026-81 XXII - RAZÃO SOCIAL: Instituto Santé CNPJ: 08.776.971/0001-30 MUNICÍPIO/UF: Florianópolis/SC Nº PARCERIA: 2026-00044793 NUP: 25000.164992/2026-71 XXIII - RAZÃO SOCIAL: Associação de Pais e Amigos do Autista de Curitibanos/SC e Região CNPJ: 35.589.038/0001-26 MUNICÍPIO/UF: Curitibanos/SC Nº PARCERIA: 2026-00044807 NUP: 25000.163947/2026-07 XXIV - RAZÃO SOCIAL: Fundação Severino Sombra CNPJ: 32.410.037/0001-84 MUNICÍPIO/UF: Vassouras/RJ Nº PARCERIA: 2026-00044845 NUP: 25000.164259/2026-56 XXV - RAZÃO SOCIAL: Associação Fluminense de Reabilitação AFR CNPJ: 30.139.950/0003-24 MUNICÍPIO/UF: Niteroi/RJ Nº PARCERIA: 2026-00044848 NUP: 25000.168831/2026-56 XXVI - RAZÃO SOCIAL: Associação de Pais e Amigos dos Excepcionais de Gravataí CNPJ: 88.599.493/0001-79 MUNICÍPIO/UF: Gravataí/RS Nº PARCERIA: 2026-00044863 NUP: 25000.168985/2026-48 XXVII - RAZÃO SOCIAL: Associação dos Amigos e Pais de Pessoas Especiais CNPJ: 24.479.149/0003-25 MUNICÍPIO/UF: Santana do Ipanema/AL Nº PARCERIA: 2026-00044907 NUP: 25000.164265/2026-11 XXVIII - RAZÃO SOCIAL: Associação de Pais e Amigos dos Excepcionais-APAE de Matozinhos CNPJ: 17.580.846/0001-40 MUNICÍPIO/UF: Matozinhos/MG Nº PARCERIA: 2026-00044931 NUP: 25000.167422/2026-32 XXIX - RAZÃO SOCIAL: Associação de Pais e Amigos dos Excepcionais de Toritama CNPJ: 28.470.155/0001-00 MU",
+      "texto_truncated": true,
+      "assina": "",
+      "cargo": "",
+      "page": "1",
+      "edition": "228-A",
+      "url": "https://www.in.gov.br/web/dou/-/1001_PRONAS-12342092",
+      "url_pagina_pesquisa": "https://www.in.gov.br/leiturajornal?data=04-12-2026&secao=do1e",
+      "orgao_emissor_hits": [],
+      "strong_keywords": [
+        "acessibilidade_inclusao"
+      ],
+      "weak_keywords": [
+        "inclusao_diversidade",
+        "riscos_projetos",
+        "sustentabilidade_geral"
+      ],
+      "score": 8,
+      "xml_file": "600_20261204_24716214.xml"
+    },
+    {
       "id": "52506405",
       "section": "DO1",
       "pub_date": "04/12/2026",
@@ -480,6 +951,96 @@
       ],
       "score": 7,
       "xml_file": "515_20261204_24701528.xml"
+    },
+    {
+      "id": "52519893",
+      "section": "DO1E",
+      "pub_date": "04/12/2026",
+      "art_type": "Portaria",
+      "art_category": "Ministério da Saúde/Secretaria Executiva",
+      "identifica": "PORTARIA SE/MS Nº 1.002, DE 3 DE DEZEMBRO DE 2026",
+      "orgao": "",
+      "ementa": "Defere e indefere os pedidos de habilitação apresentados no âmbito do Programa Nacional de Apoio à Atenção Oncológica (PRONON).",
+      "titulo": "",
+      "subtitulo": "",
+      "texto_resumo": "PORTARIA SE/MS Nº 1.002, DE 3 DE DEZEMBRO DE 2026 Defere e indefere os pedidos de habilitação apresentados no âmbito do Programa Nacional de Apoio à Atenção Oncológica (PRONON). O SECRETÁRIO-EXECUTIVO DO MINISTÉRIO DA SAÚDE, no uso das atribuições legais que lhe confere o art. 13 do Anexo I do Decreto nº 11.798, de 28 de novembro de 2023, considerando os arts. 1º ao 14 da Lei nº 12.715, de 17 de setembro de 2012, que institui o Programa Nacional de Apoio à Atenção Oncológica (PRONON) e o Programa Nacional de Apoio à Atenção da Saúde da Pessoa com Deficiência (PRONAS/PCD), bem como a regulamentação estabelecida pelo Decreto nº 7.988, de 17 de abril de 2013, resolve: Art. 1º Deferir os pedidos de habilitação para apresentação de projetos, no âmbito do Programa Nacional de Apoio à Atenção Oncológica (PRONON), das instituições relacionadas abaixo: I - RAZÃO SOCIAL: Círculo Operário Caxiense CNPJ: 88.645.403/0001-39 MUNICÍPIO/UF: Caxias do Sul/RS Nº PARCERIA: 2026-00044569 NUP: 25000.162965/2026-63 II - RAZÃO SOCIAL: Associação Mario Penna CNPJ: 17.513.235/0012-32 MUNICÍPIO/UF: Teofilo Otoni/MG Nº PARCERIA: 2026-00044846 NUP: 25000.164988/2026-11 III - RAZÃO SOCIAL: Sociedade Portuguesa de Beneficência de Campos CNPJ: 28.961.084/0001-49 MUNICÍPIO/UF: Campos dos Goytacazes/RJ Nº PARCERIA: 2026-00044901 NUP: 25000.167314/2026-60 IV - RAZÃO SOCIAL: Fundação para o Desenvolvimento Médico e Hospitalar CNPJ: 46.230.439/0003-73 MUNICÍPIO/UF: Bauru/SP Nº PARCERIA: 2026-00044926 NUP: 25000.167072/2026-12 V - RAZÃO SOCIAL: Sociedade Portuguesa de Beneficência CNPJ: 58.194.622/0001-88 MUNICÍPIO/UF: Santos/SP Nº PARCERIA: 2026-00044966 NUP: 25000.168604/2026-21 VI - RAZÃO SOCIAL: Fundação Severino Sombra CNPJ: 32.410.037/0001-84 MUNICÍPIO/UF: Vassouras/RJ Nº PARCERIA: 2026-00044979 NUP: 25000.164658/2026-17 VII - RAZÃO SOCIAL: Associação Comunitária Lucas Dantas - ACOLD CNPJ: 09.016.822/0001-35 MUNICÍPIO/UF: Milagres/CE Nº PARCERIA: 2026-00044981 NUP: 25000.164044/2026-35 VIII - RAZÃO SOCIAL: Associação Hospitalar Manoel Francisco Guerreiro CNPJ: 03.184.906/0001-00 MUNICÍPIO/UF: Guaporé/RS Nº PARCERIA: 2026-00045022 NUP: 25000.164080/2026-07 IX - RAZÃO SOCIAL: Associação Beneficente de Ensino, Saúde e Serviço Social - ABESSS CNPJ: 17.398.245/0002-00 MUNICÍPIO/UF: Santa Helena/PR Nº PARCERIA: 2026-00045119 NUP: 25000.167500/2026-07 X - RAZÃO SOCIAL: Associação Beneficente de Ensino, Saúde e Serviço Social - ABESSS CNPJ: 17.398.245/0001-11 MUNICÍPIO/UF: Assis Chateaubriand/PR Nº PARCERIA: 2026-00045122 NUP: 25000.168991/2026-03 XI - RAZÃO SOCIAL: Instituto Maria Schmitt de Desenvolvimento de Ensino, Assistência Social e Saúde do Cidadão CNPJ: 28.700.530/0076-89 MUNICÍPIO/UF: Tubarão/SC Nº PARCERIA: 2026-00045125 NUP: 25000.168608/2026-17 XII - RAZÃO SOCIAL: Instituto Maria Schmitt de Desenvolvimento de Ensino, Assistência Social e Saúde do Cidadão CNPJ: 28.700.530/0020-24 MUNICÍPIO/UF: Brusque/SC Nº PARCERIA: 2026-00045129 NUP: 25000.168612/2026-77 XIII - RAZÃO SOCIAL: Instituto Maria Schmitt de Desenvolvimento de Ensino, Assistência Social e Saúde do Cidadão CNPJ: 28.700.530/0036-91 MUNICÍPIO/UF: Joaçaba/SC Nº PARCERIA: 2026-00045131 NUP: 25000.168993/2026-94 XIV - RAZÃO SOCIAL: Instituto Maria Schmitt de Desenvolvimento de Ensino, Assistência Social e Saúde do Cidadão CNPJ: 28.700.530/0022-96 MUNICÍPIO/UF: Criciúma/SC Nº PARCERIA: 2026-00045133 NUP: 25000.168285/2026-53 XV - RAZÃO SOCIAL: Associação Pelotense de Assistência e Cultura CNPJ: 92.238.914/0002-94 MUNICÍPIO/UF: Pelotas/RS Nº PARCERIA: 2026-00045180 NUP: 25000.168620/2026-13 XVI - RAZÃO SOCIAL: Fundação Social Hospitalar de Içara CNPJ: 83.852.418/0001-54 MUNICÍPIO/UF: Içara/SC Nº PARCERIA: 2026-00045239 NUP: 25000.164303/2026-28 XVII - RAZÃO SOCIAL: Associação Lar São Francisco de Assis na Providência de Deus CNPJ: 53.221.255/0001-40 MUNICÍPIO/UF: Jaci/SP Nº PARCERIA: 2026-00045249 NUP: 25000.169017/2026-59 XVIII - RAZÃO SOCIAL: Fundação Hospitalar e Assistencial de Cunha Porã CNPJ: 82.817.172/0001-17 MUNICÍPIO/UF: Cunha Porã/SC Nº PARCERIA: 2026-00045283 NUP: 25000.164395/2026-46 XIX - RAZÃO SOCIAL: Instituto Francisco Perez CNPJ: 07.277.622/0004-53 MUNICÍPIO/UF: Marituba/PA Nº PARCERIA: 2026-00045285 NUP: 25000.168313/2026-32 XX - RAZÃO SOCIAL: Associação do Hospital Jaraguá CNPJ: 39.913.479/0001-92 MUNICÍPIO/UF: Jaraguá do Sul/SC Nº PARCERIA: 2026-00045291 NUP: 25000.168624/2026-00 XXI - RAZÃO SOCIAL: Irmandade de Misericórdia de Porto Ferreira CNPJ: 55.189.930/0001-27 MUNICÍPIO/UF: Porto Ferreira/SP Nº PARCERIA: 2026-00045310 NUP: 25000.169088/2026-51 XXII - RAZÃO SOCIAL: Obras Sociais Missionários da Compaixão de Nossa Senhora do Monte Carmelo CNPJ: 04.793.344/0001-56 MUNICÍPIO/UF: Salvador/BA Nº PARCERIA: 2026-00045324 NUP: 25000.164456/2026-75 XXIII - RAZÃO SOCIAL: Santa Casa de Misericórdia de Ruy Barbosa CNPJ: 15.093.966/0001-98 MUNICÍPIO/UF: Ruy Barbosa/BA Nº PARCERIA: 2026-00045350 NUP: 25000.168636/2026-26 XXIV - RAZÃO SOCIAL: Irmandade da Santa Casa de Misericórdia de Vitória CNPJ: 28.141.190/0001-86 MUNICÍPIO/UF: Vitória/ES Nº PARCERIA: 2026-00045353 NUP: 25000.168398/2026-59 XXV - RAZÃO SOCIAL: Irmandade da Santa Casa de Misericórdia de Itatiba CNPJ: 50.119.585/0001-31 MUNICÍPIO/UF: Itatiba/SP Nº PARCERIA: 2026-00045363 NUP: 25000.164492/2026-39 XXVI - RAZÃO SOCIAL: Fundação Pio XII CNPJ: 49.150.352/0008-99 MUNICÍPIO/UF: Jales/SP Nº PARCERIA: 2026-00045371 NUP: 25000.162798/2026-51 XXVII - RAZÃO SOCIAL: Sociedade Beneficente Israelita Brasileira Hospital Albert Einstein CNPJ: 60.765.823/0111-74 MUNICÍPIO/UF: São Paulo/SP Nº PARCERIA: 2026-00045390 NUP: 25000.164660/2026-96 XXVIII - RAZÃO SOCIAL: Rede Feminina de Combate ao Câncer de Canoinhas - SC CNPJ: 83.786.400/0001-00 MUNICÍPIO/UF: Canoinhas/SC Nº PARCERIA: 2026-00045425 NUP: 25000.169041/2026-98 XXIX - RAZÃO SOCIAL: Fundação Antonio Prudente CNPJ: 60.961.968/0001-06 MUNICÍPIO/UF: São Paulo/SP Nº PARCERIA: 2026-00044671 NUP: 25000.165244/2026-13 XXX - RAZÃO SOCIAL: Centro de ",
+      "texto_truncated": true,
+      "assina": "",
+      "cargo": "",
+      "page": "4",
+      "edition": "228-A",
+      "url": "https://www.in.gov.br/web/dou/-/1002_PRONON-12342092",
+      "url_pagina_pesquisa": "https://www.in.gov.br/leiturajornal?data=04-12-2026&secao=do1e",
+      "orgao_emissor_hits": [],
+      "strong_keywords": [
+        "acessibilidade_inclusao"
+      ],
+      "weak_keywords": [
+        "inclusao_diversidade",
+        "riscos_projetos"
+      ],
+      "score": 7,
+      "xml_file": "600_20261204_24716215.xml"
+    },
+    {
+      "id": "52520703",
+      "section": "DO1E",
+      "pub_date": "04/12/2026",
+      "art_type": "Portaria",
+      "art_category": "Ministério da Saúde/Secretaria Executiva",
+      "identifica": "PORTARIA SE/MS Nº 1.003, DE 3 DE DEZEMBRO DE 2026",
+      "orgao": "",
+      "ementa": "Dá publicidade ao resultado preliminar das análises dos projetos no âmbito do Programa Nacional de Apoio à Atenção Oncológica (PRONON).",
+      "titulo": "",
+      "subtitulo": "",
+      "texto_resumo": "PORTARIA SE/MS Nº 1.003, DE 3 DE DEZEMBRO DE 2026 Dá publicidade ao resultado preliminar das análises dos projetos no âmbito do Programa Nacional de Apoio à Atenção Oncológica (PRONON). O SECRETÁRIO-EXECUTIVO DO MINISTÉRIO DA SAÚDE, no uso das suas atribuições legais, e considerando os arts. 1º a 14 da Lei nº 12.715, de 17 de setembro de 2012, que instituiu o Programa Nacional de Apoio à Atenção Oncológica (PRONON) e o Programa Nacional de Apoio à Atenção da Saúde da Pessoa com Deficiência (PRONAS/PCD), e o Decreto nº 7.988, de 17 de abril de 2013, que os regulamentou, e considerando o Anexo LXXXVI-A à Portaria de Consolidação GM/MS nº 5, de 28 de setembro de 2017, instituído por meio da Portaria GM/MS nº 8.031 de 5 de setembro de 2025, que define as regras e critérios para a habilitação de instituições e para a apresentação de projetos no âmbito do PRONON e do PRONAS/PCD, resolve: Art. 1º Divulgar a relação de projetos com mérito favorável, por campo de atuação: Prestação de serviços médico-assistenciais; Formação, qualificação e aperfeiçoamento de recursos humanos; e Realização de pesquisas clínicas, epidemiológicas e experimentais, em todos os níveis de atenção, que serão objeto de priorização nos termos da seção 7 do Edital de Chamamento Público nº 6/2026, no âmbito do Programa Nacional de Apoio à Atenção Oncológica (PRONON): PARCERIA NUP RAZÃO SOCIAL DA INSTITUIÇÃO CNPJ DA INSTITUIÇÃO VALOR APROVADO PARA O PROJETO PRESTAÇÃO DE SERVIÇOS MÉDICO-ASSISTENCIAIS 2026-00044809 25000.161632/2026-17 ASCOMCER - Asconcer Instituto de Saúde 21.599.824/0001-08 R$ 3.050.000,00 2026-00044824 25000.164257/2026-67 Associação Beneficente Bom Samaritano 25.112.574/0001-82 R$ 13.147.192,62 2026-00045122 25000.168991/2026-03 Associação Beneficente de Ensino, Saúde e Serviço Social - ABESSS 17.398.245/0001-11 R$ 5.071.566,00 2026-00045119 25000.167500/2026-07 Associação Beneficente de Ensino, Saúde e Serviço Social - ABESSS 17.398.245/0002-00 R$ 5.071.566,00 2026-00045339 25000.168368/2026-42 Associação Beneficente Deus Menino 06.011.405/0001-01 R$ 8.877.618,86 2026-00045223 25000.169073/2026-93 Associação Beneficente Hospital Universitário 09.528.436/0001-22 R$ 732.690,00 2026-00044800 25000.164252/2026-34 Associação Beneficente Hospitalar de Cedro 86.204.799/0001-53 R$ 1.492.954,00 2026-00044590 25000.164645/2026-48 Associação Casa Fonte da Vida 50.460.351/0001-53 R$ 8.650.000,00 2026-00045145 25000.164106/2026-17 Associação Congregação de Santa Catarina 60.922.168/0010-77 R$ 4.542.954,00 2026-00045349 25000.168011/2026-64 Associação Cultural e Científica Virvi Ramos 88.665.914/0001-12 R$ 927.557,00 2026-00044655 25000.163414/2026-17 Associação de Combate ao Câncer do Centro-Oeste de Minas 00.580.644/0001-04 R$ 1.233.000,00 2026-00045000 25000.165281/2026-13 Associação de Combate ao Câncer em Goiás 01.585.595/0001-57 R$ 9.102.750,56 2026-00045291 25000.168624/2026-00 Associação do Hospital Jaraguá 39.913.479/0001-92 R$ 14.386.000,00 2026-00044663 25000.162774/2026-00 Associação Evangélica Beneficente Espírito-Santense - AEBES 28.127.926/0001-61 R$ 4.542.954,00 2026-00044858 25000.164415/2026-89 Associação Feminina de Educação e Combate ao Câncer 28.137.925/0001-06 R$ 10.607.185,51 2026-00044601 25000.163083/2026-15 Associação Hospital de Caridade de Ijuí 90.730.508/0001-38 R$ 9.567.210,00 2026-00045247 25000.167880/2026-71 Associação Hospital de Caridade de Santo Ângelo 96.210.471/0001-01 R$ 1.492.954,00 2026-00044978 25000.163878/2026-23 Associação Hospitalar Beneficente São Vicente de Paulo 92.021.062/0001-06 R$ 8.625.766,86 2026-00045155 25000.165151/2026-81 Associação Hospitalar Lenoir Vargas Ferreira 02.122.913/0001-06 R$ 4.840.111,45 2026-00045022 25000.164080/2026-07 Associação Hospitalar Manoel Francisco Guerreiro 03.184.906/0001-00 R$ 4.876.704,00 2026-00045154 25000.164016/2026-18 Associação Hospitalar Mondaí 83.226.175/0001-49 R$ 1.492.954,00 2026-00044955 25000.164000/2026-13 Associação Hospitalar Santa Rosa 95.815.668/0001-01 R$ 4.671.257,60 2026-00045156 25000.167520/2026-70 Associação Hospitalar São José de Jaraguá do Sul 12.846.027/0001-89 R$ 13.769.816,86 2026-00045249 25000.169017/2026-59 Associação Lar São Francisco de Assis na Providência de Deus 53.221.255/0001-40 R$ 6.589.251,50 2026-00044944 25000.163799/2026-12 Associação Mário Penna 17.513.235/0001-80 R$ 13.174.734,32 2026-00045187 25000.164074/2026-41 Associação Nossa Casa de Apoio a Pessoas com Câncer 06.300.185/0001-36 R$ 1.826.704,00 2026-00044711 25000.163498/2026-99 Associação Obras Sociais Irmã Dulce 15.178.551/0001-17 R$ 16.838.665,72 2026-00045180 25000.168620/2026-13 Associação Pelotense de Assistência e Cultura 92.238.914/0002-94 R$ 5.175.649,00 2026-00045069 25000.165114/2026-72 Beneficência Social Bom Samaritano 22.709.109/0001-35 R$ 5.123,970,00 2026-00045159 25000.168889/2026-08 Benemérita Sociedade Portuguesa Beneficente do Pará 04.928.479/0001-81 R$ 3.050.000,00 2026-00045290 25000.164430/2026-27 Casa de Caridade de Alfenas Nossa Senhora do Perpétuo Socorro 16.650.756/0001-16 R$ 6.347.125,00 2026-00044974 25000.165277/2026-55 Casa de Saúde Santa Marcelina 60.742.616/0001-60 R$ 5.094.050,00 2026-00045357 25000.164472/2026-68 Centro Infantil de Investigações Hematológicas Dr. Domingos A Boldrini 50.046.887/0001-27 R$ 8.985.498,87 2026-00044569 25000.162965/2026-63 Círculo Operário Caxiense 88.645.403/0001-39 R$ 9.520.916,00 2026-00044982 25000.165104/2026-37 Fundação Antônio Jorge Dino 05.292.982/0001-56 R$ 10.291.254,68 2026-00045032 25000.165082/2026-13 Fundação Benjamin Guimarães 17.200.429/0001-25 R$ 11.574.588,18 2026-00045220 25000.167671/2026-28 Fundação Cristã Angélica - Hospital do Câncer de Rio Verde 25.040.544/0001-08 R$ 2.420.511,00 2026-00044927 25000.163564/2026-21 Fundação de Apoio à Faculdade de Medicina de Marília e ao Hospital das Clínicas da Faculdade de Medicina de Marília - FAMAR 09.161.265/0001-46 R$ 11.775.000,00 2026-00044587 25000.163468/2026-82 Fundação de Apoio ao Ensino, Pesquisa e Ass",
+      "texto_truncated": true,
+      "assina": "",
+      "cargo": "",
+      "page": "5",
+      "edition": "228-A",
+      "url": "https://www.in.gov.br/web/dou/-/1003-PRONON_001-12342092",
+      "url_pagina_pesquisa": "https://www.in.gov.br/leiturajornal?data=04-12-2026&secao=do1e",
+      "orgao_emissor_hits": [],
+      "strong_keywords": [
+        "acessibilidade_inclusao"
+      ],
+      "weak_keywords": [
+        "inclusao_diversidade",
+        "riscos_projetos"
+      ],
+      "score": 7,
+      "xml_file": "600_20261204_24716216-1.xml"
+    },
+    {
+      "id": "52521018",
+      "section": "DO1E",
+      "pub_date": "04/12/2026",
+      "art_type": "Portaria",
+      "art_category": "Ministério da Saúde/Secretaria Executiva",
+      "identifica": "PORTARIA SE/MS Nº 1.004, DE 3 DE DEZEMBRO DE 2026",
+      "orgao": "",
+      "ementa": "Dá publicidade ao resultado preliminar das análises dos projetos no âmbito do Programa Nacional de Apoio à Atenção da Saúde da Pessoa com Deficiência (PRONAS/PCD).",
+      "titulo": "",
+      "subtitulo": "",
+      "texto_resumo": "PORTARIA SE/MS Nº 1.004, DE 3 DE DEZEMBRO DE 2026 Dá publicidade ao resultado preliminar das análises dos projetos no âmbito do Programa Nacional de Apoio à Atenção da Saúde da Pessoa com Deficiência (PRONAS/PCD). O SECRETÁRIO-EXECUTIVO DO MINISTÉRIO DA SAÚDE, no uso das suas atribuições legais, e considerando os arts. 1º a 14 da Lei nº 12.715, de 17 de setembro de 2012, que instituiu o Programa Nacional de Apoio à Atenção Oncológica (PRONON) e o Programa Nacional de Apoio à Atenção da Saúde da Pessoa com Deficiência (PRONAS/PCD), e o Decreto nº 7.988, de 17 de abril de 2013, que os regulamentou, e considerando o Anexo LXXXVI-A à Portaria de Consolidação GM/MS nº 5, de 28 de setembro de 2017, instituído por meio da Portaria GM/MS nº 8.031 de 5 de setembro de 2025, que define as regras e critérios para a habilitação de instituições e para a apresentação de projetos no âmbito do PRONON e do PRONAS/PCD, resolve: Art. 1º Divulgar a relação de projetos com mérito favorável, por campo de atuação: Prestação de serviços médico-assistenciais; Formação, qualificação e aperfeiçoamento de recursos humanos; e Realização de pesquisas clínicas, epidemiológicas e experimentais, em todos os níveis de atenção que serão objeto de priorização nos termos da seção 7 do Edital de Chamamento Público nº 7/2026, no âmbito do Programa Nacional de Apoio à Atenção da Saúde da Pessoa com Deficiência (PRONAS/PCD): PARCERIA NUP RAZÃO SOCIAL DA INSTITUIÇÃO CNPJ DA INSTITUIÇÃO VALOR APROVADO PARA O PROJETO PRESTAÇÃO DE SERVIÇOS MÉDICO-ASSISTENCIAIS 2026-00044733 25000.163555/2026-30 Associação de Pais e Amigos dos Excepcionais 00.102.575/0001-15 R$ 1.394.609,35 2026-00045403 25000.168914/2026-45 Associação de Pais e Amigos dos Excepcionais de Cláudio/MG 00.604.648/0001-77 R$ 1.948.750,84 2026-00045443 25000.169138/2026-09 Associação de Pais e Amigos dos Excepcionais de Espigão do Oeste 01.971.598/0001-29 R$ 1,461,433.42 2026-00045001 25000.165123/2026-63 Associação de Pais e Amigos dos Excepcionais de Teófilo Otoni 21.084.322/0001-36 R$ 3.030.114,16 2026-00044774 25000.164546/2026-66 Associação de Pais e Amigos dos Excepcionais de Nova Era 23.945.900/0001-07 R$ 1.322.021,15 2026-00045387 25000.169098/2026-97 Associação dos Protetores das Pessoas Carentes 01.286.108/0001-55 R$ 1.968.824,11 2026-00044756 25000.163617/2026-11 APAE - Associação de Pais e Amigos dos Excepcionais de Estreito-MA 04.123.619/0001-44 R$ 2.830.771,69 2026-00044709 25000.164317/2026-41 APAE - Associação de Pais e Amigos dos Excepcionais 44.390.474/0001-62 R$ 2.566.453,55 2026-00045107 25000.165203/2026-19 APAE Associação de Pais e Amigos dos Excepcionais 90.938.606/0001-65 R$ 824.570,34 2026-00045322 25000.168638/2026-15 APAE Associação de Pais e Amigos de Excepcionais de Montes Claros 21.353.925/0001-96 R$ 2.001.112,92 2026-00045465 25000.168966/2026-11 APAE Associação de Pais e Amigos dos Excepcionais de Santa Maria da Vitória 04.474.039/0001-00 R$ 1.511.448,39 2026-00044730 25000.164393/2026-57 Associação de Pais e Amigos dos Excepcionais de Jales 45.125.150/0001-60 R$ 497.356,48 2026-00045213 25000.167756/2026-14 Associação de Pais e Amigos dos Excepcionais APAE de Niterói 30.131.205/0001-77 R$ 1.162.260,98 2026-00044698 25000.160004/2026-14 APAE de Pimenteiras - PI 44.904.557/0001-22 R$ 1.064.795,49 2026-00044567 25000.157648/2026-25 Associação de Pais e Amigos dos Excepcionais - APAE de São Miguel do Oeste 83.691.055/0001-12 R$ 1.930.000,00 2026-00044611 25000.158352/2026-21 Associacao de Pais e Amigos dos Excepcionais de Senhora de Oliveira - MG 18.841.921/0001-42 R$ 421.902,76 2026-00044633 25000.165242/2026-16 Associacao de Pais e Amigos dos Excepcionais - APAE / MACAE 06.946.217/0001-75 R$ 803.950,21 2026-00044661 25000.160556/2026-22 Associacao de Pais e Amigos dos Excepcionais - APAE MARAB 01.711.946/0001-29 R$ 1.976.446,19 2026-00044550 25000.157375/2026-19 APAE - Associação dos Pais e Amigos dos Excepcionais 03.323.702/0001-02 R$ 1.872.200,00 2026-00045039 25000.169105/2026-51 Associação de Pais e Amigos de Excepcionais de Porto Nacional 26.752.113/0001-37 R$ 2.234.900,63 2026-00044954 25000.169079/2026-61 Associação Casa Joana 19.691.299/0001-04 R$ 1.673.781,85 2026-00045072 25000.165198/2026-44 Associação Cultural Educacional Social e Assistencial Capuava 05.332.435/0001-57 R$ 1.532.509,27 2026-00044714 25000.162783/2026-92 Associação das Familias de Pecem 23.590.003/0001-28 R$ 1.425.948,35 2026-00044500 25000.162753/2026-86 Associação de Pais Amigos dos Excepcionais da Feliz 92.122.878/0001-18 R$ 1.815.878,03 2026-00044499 25000.162752/2026-31 Associação de Pais Amigos dos Excepcionais 23.776.156/0001-64 R$ 1.761.338,77 2026-00045077 25000.165162/2026-61 Associação de Pais e Amigos dos Excepcionais 20.918.215/0001-01 R$ 2.979.156,46 2026-00044772 25000.161487/2026-74 Associação de Pais e Amigos dos Excepcionais 08.171.578/0001-12 R$ 1.273.706,47 2026-00044704 25000.168676/2026-78 Associação de Pais e Amigos dos Excepcionais 02.989.900/0001-39 R$ 1.235.472,49 2026-00045110 25000.165134/2026-43 Associação de Pais e Amigos dos Excepcionais 02.945.580/0001-15 R$ 2.565.518,54 2026-00044595 25000.160663/2026-51 Associação de Pais e Amigos dos Excepcionais 22.733.919/0001-27 R$ 1.035.696,21 2026-00045266 25000.166333/2026-79 APAE de Caxias do Sul 88.659.388/0001-88 R$ 443.046,73 2026-00045301 25000.168059/2026-72 Associação de Pais e Amigos dos Excepcionais 02.038.204/0001-47 R$ 1.319.019,71 2026-00045162 25000.169122/2026-98 Associação de Pais e Amigos dos Excepcionais 00.994.189/0001-85 R$ 821.556,84 2026-00044660 25000.160027/2026-29 Associação de Pais e Amigos dos Excepcionais - APAE de Jijoca de Jericoacoara 46.188.646/0001-45 R$ 1.757.151,69 2026-00045035 25000.165112/2026-83 Associação de Pais e Amigos dos Excepcionais - APAE de Piripiri 35.146.612/0001-71 R$ 1.560.610,32 2026-00044908 25000.169066/2026-91 Associação de Pais e Amigos dos Excepcionais 80.622.376/0001-77 R$ 1.036.780,15 2026-00044799 25000.165042/2026-63 Associação de",
+      "texto_truncated": true,
+      "assina": "",
+      "cargo": "",
+      "page": "8",
+      "edition": "228-A",
+      "url": "https://www.in.gov.br/web/dou/-/1004-PRONAS-PCD_001-12342092",
+      "url_pagina_pesquisa": "https://www.in.gov.br/leiturajornal?data=04-12-2026&secao=do1e",
+      "orgao_emissor_hits": [],
+      "strong_keywords": [
+        "acessibilidade_inclusao"
+      ],
+      "weak_keywords": [
+        "inclusao_diversidade",
+        "riscos_projetos"
+      ],
+      "score": 7,
+      "xml_file": "600_20261204_24716217-1.xml"
     },
     {
       "id": "52495588",
@@ -630,6 +1191,93 @@
       ],
       "score": 7,
       "xml_file": "529_20261204_24701123.xml"
+    },
+    {
+      "id": "52497936",
+      "section": "DO1E",
+      "pub_date": "04/12/2026",
+      "art_type": "Portaria",
+      "art_category": "Ministério do Desenvolvimento, Indústria, Comércio e Serviços/Instituto Nacional de Metrologia, Qualidade e Tecnologia",
+      "identifica": "",
+      "orgao": "",
+      "ementa": "",
+      "titulo": "",
+      "subtitulo": "",
+      "texto_resumo": "1.4 Estratégias de Aplicação do Selo A aplicação do Selo Verde Brasil deve ocorrer sobre fundos da paleta primária ou em fotografias, priorizando áreas limpas e com pouca poluição visual para preservar a clareza e a visibilidade de seus elementos essenciais. Além disso, deve-se respeitar a proporção de contraste mínimo com a cor de fundo, conforme as normas de acessibilidade visual, garantindo a legibilidade adequada tanto dos componentes gráficos quanto dos textos associados, de acordo a Figura 3.",
+      "texto_truncated": false,
+      "assina": "",
+      "cargo": "",
+      "page": "9",
+      "edition": "228-B",
+      "url": "https://www.in.gov.br/web/dou/-/PT 720-26_004-12331333",
+      "url_pagina_pesquisa": "https://www.in.gov.br/leiturajornal?data=04-12-2026&secao=do1e",
+      "orgao_emissor_hits": [],
+      "strong_keywords": [
+        "acessibilidade_inclusao"
+      ],
+      "weak_keywords": [
+        "selos_premios"
+      ],
+      "score": 6,
+      "xml_file": "601_20261204_24701924-4.xml"
+    },
+    {
+      "id": "52504653",
+      "section": "DO1E",
+      "pub_date": "04/12/2026",
+      "art_type": "Portaria",
+      "art_category": "Ministério da Gestão e da Inovação em Serviços Públicos/Gabinete da Ministra",
+      "identifica": "PORTARIA MGI Nº 9.869, DE 3 DE DEZEMBRO DE 2026",
+      "orgao": "",
+      "ementa": "Altera a Portaria MGI nº 7.562, de 14 de setembro de 2026, que estabelece normas e diretrizes necessárias à prestação de contas dos recursos da modalidade transferência especial de que trata o art. 166-A, caput, inciso I, da Constituição, destinados aos Estados, ao Distrito Federal e aos Municípios, e dá outras providências.",
+      "titulo": "",
+      "subtitulo": "",
+      "texto_resumo": "PORTARIA MGI Nº 9.869, DE 3 DE DEZEMBRO DE 2026 Altera a Portaria MGI nº 7.562, de 14 de setembro de 2026, que estabelece normas e diretrizes necessárias à prestação de contas dos recursos da modalidade transferência especial de que trata o art. 166-A, caput, inciso I, da Constituição, destinados aos Estados, ao Distrito Federal e aos Municípios, e dá outras providências. A MINISTRA DE ESTADO DA GESTÃO E DA INOVAÇÃO EM SERVIÇOS PÚBLICOS, no uso da atribuição que lhe confere o art. 87, parágrafo único, incisos I e II, da Constituição, e tendo em vista o disposto no art. 166-A, caput, inciso I, da Constituição, na Lei Complementar nº 210, de 25 de novembro de 2024, nas decisões judiciais exaradas no âmbito da Arguição de Descumprimento de Preceito Fundamental 854 e das Ações Diretas de Inconstitucionalidade nº 7688 e nº 7695 do Supremo Tribunal Federal, e o que consta no Processo SEI nº 19973.012890/2026-71, resolve: Art. 1º A Portaria MGI nº 7.562, de 14 de setembro de 2026, passa a vigorar com a seguinte alteração: \"Art. 20-A. Para os relatórios de gestão finais enviados antes da entrada em vigor desta Portaria, o prazo de análise de que trata o art. 6º será contado a partir da data de início da vigência desta Portaria.\" (NR) Art. 2º Esta Portaria entra em vigor na data de sua publicação. ESTHER DWECK",
+      "texto_truncated": false,
+      "assina": "",
+      "cargo": "",
+      "page": "23",
+      "edition": "228-B",
+      "url": "https://www.in.gov.br/web/dou/-/PORTARIA MGI NA 9.869 DE 3 DE DE-12338937",
+      "url_pagina_pesquisa": "https://www.in.gov.br/leiturajornal?data=04-12-2026&secao=do1e",
+      "orgao_emissor_hits": [],
+      "strong_keywords": [
+        "transparencia_integridade"
+      ],
+      "weak_keywords": [
+        "inovacao_processos"
+      ],
+      "score": 6,
+      "xml_file": "601_20261204_24712215.xml"
+    },
+    {
+      "id": "52496780",
+      "section": "DO1E",
+      "pub_date": "04/12/2026",
+      "art_type": "Resolução",
+      "art_category": "Ministério dos Direitos Humanos e da Cidadania/Secretaria Nacional dos Direitos da Pessoa Idosa/Conselho Nacional dos Direitos do Idoso",
+      "identifica": "RESOLUÇÃO Nº 87, DE 25 DE NOVEMBRO DE 2026",
+      "orgao": "",
+      "ementa": "Dispõe sobre o Plano de Aplicação do crédito extraordinário suplementar 2026 do Fundo Nacional do Idoso.",
+      "titulo": "",
+      "subtitulo": "",
+      "texto_resumo": "RESOLUÇÃO Nº 87, DE 25 DE NOVEMBRO DE 2026 Dispõe sobre o Plano de Aplicação do crédito extraordinário suplementar 2026 do Fundo Nacional do Idoso. O CONSELHO NACIONAL DOS DIREITOS DA PESSOA IDOSA (CNDPI), no uso das competências que lhe confere o art. 2º da Resolução nº 74, de 14 de agosto de 2024, que aprova o Regimento Interno do CNDPI, em conformidade com o disposto no Decreto nº 11.483, de 6 de abril de 2023, que dispõe sobre o CNDPI e a deliberação na 16ª Reunião Extraordinária realizada no dia 24 de novembro de 2026, resolve: Art. 1º Aprovar a aplicação do crédito extraordinário suplementar 2026 do Fundo Nacional do Idoso, no valor de R$ 1.114.031,00 (um milhão e cento e quatorze mil e trinta e um reais), destinados ao Termo de Execução Descentralizada (TED) celebrado com a Fundação Oswaldo Cruz (Fiocruz), cujo objeto consiste na implementação de uma Estratégia de Inteligência Cooperativa voltada ao fortalecimento institucional do Conselho Nacional dos Direitos da Pessoa Idosa (CNDPI), da Rede Nacional de Conselhos dos Direitos da Pessoa Idosa, formação e comunicação. Parágrafo único. Os recursos aprovados visam ampliar o escopo das entregas previstas no Termo de Execução Descentralizada (TED), fortalecendo a implementação e a operacionalização da Estratégia de Inteligência Cooperativa, especialmente por meio do aprimoramento da Plataforma de Inteligência Cooperativa e da ampliação das ações de produção e disseminação de conhecimentos, formação continuada, monitoramento e avaliação de políticas públicas, comunicação social, transparência ativa e articulação federativa. Art. 2º Esta Resolução entra em vigor na data de sua publicação. ALEXANDRE DA SILVA Presidente do Conselho",
+      "texto_truncated": false,
+      "assina": "",
+      "cargo": "",
+      "page": "9",
+      "edition": "228-B",
+      "url": "https://www.in.gov.br/web/dou/-/Resolucao nA87-12331050",
+      "url_pagina_pesquisa": "https://www.in.gov.br/leiturajornal?data=04-12-2026&secao=do1e",
+      "orgao_emissor_hits": [],
+      "strong_keywords": [
+        "transparencia_integridade"
+      ],
+      "weak_keywords": [
+        "selos_premios"
+      ],
+      "score": 6,
+      "xml_file": "601_20261204_24701610.xml"
     },
     {
       "id": "52496354",
