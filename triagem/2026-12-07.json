@@ -1,0 +1,65 @@
+{
+ "data": "2026-12-07",
+ "timestamp": "07/12/2026, 11h50 (Brasília)",
+ "aviso": {
+  "destaque": false,
+  "texto": ""
+ },
+ "alto": [],
+ "medio": [],
+ "informativo": [
+  {
+   "titulo": "TRT-17 – Ato PRESI nº 97/2026 (republicado por erro material): composição de colegiados temáticos",
+   "ementa": "Altera os Atos TRT 17ª PRESI nº 03/2024 e nº 04/2024 (colegiados temáticos, conforme Resolução CSJT nº 325/2022): ajusta coordenações e vice-coordenações de comissões e subcomitês, inclusive o Subcomitê de Engenharia de Segurança e Medicina do Trabalho (SUBCOMEDTRAB), cuja vice-coordenação passa à servidora ali indicada. [carece de leitura humana do texto integral — conferir no DEJT]",
+   "unidades": "SGP-direção (ciência), SECOBE",
+   "fonte_url": "https://diario.jt.jus.br/cadernos/Diario_A_17.pdf",
+   "fonte_titulo": "DEJT Caderno Administrativo TRT-17, publicação de 07/12/2026"
+  },
+  {
+   "titulo": "CSJT – Ato CSJT.GP.SG.SGPES nº 161/2026: vacância de cargo de Técnico Judiciário na Secretaria do CSJT",
+   "ementa": "Declara vago, a contar de 12/11/2026, cargo de Técnico Judiciário (Programação) do quadro do CSJT, em razão de posse em outro cargo público inacumulável (art. 33, VIII, da Lei 8.112/1990).",
+   "unidades": "SELEP (ciência)",
+   "fonte_url": "https://www.in.gov.br/leiturajornal?data=07-12-2026&secao=do2",
+   "fonte_titulo": "DOU Seção 2, p. 74"
+  },
+  {
+   "titulo": "TRT-8 – Portaria PRESI nº 1.001/2026: cessa os efeitos de autorização de remoção mediante permuta para o TRT-24",
+   "ementa": "Cessa os efeitos de portaria que autorizara a remoção, mediante permuta, de servidora para o TRT da 24ª Região, após efetivação de redistribuição do cargo por ato posterior da Presidência. Exemplo de prática de outro Tribunal do Trabalho.",
+   "unidades": "SELIR, SELEP",
+   "fonte_url": "https://www.in.gov.br/leiturajornal?data=07-12-2026&secao=do2",
+   "fonte_titulo": "DOU Seção 2, p. 76"
+  },
+  {
+   "titulo": "Receita Federal – Solução de Consulta nº 228/2026: IRRF sobre valores liberados por ofício judicial e obrigações acessórias",
+   "ementa": "Entende que, efetuada a retenção do IR na fonte no pagamento ao beneficiário, cabe à instituição financeira, como fonte pagadora e responsável tributária, informar rendimentos e retenções à Receita Federal; mesmo nos casos de não incidência, isenção ou ausência de retenção, permanece o dever de informar. Foco em instituições financeiras depositárias; reflexo para a SGP é indireto. [carece de leitura humana do texto integral]",
+   "unidades": "DIPROF, COREP",
+   "fonte_url": "https://www.in.gov.br/leiturajornal?data=07-12-2026&secao=do1",
+   "fonte_titulo": "DOU Seção 1, p. 106"
+  },
+  {
+   "titulo": "MGI – Portaria SGP/MGI nº 14.599/2026: dispensa e designação de função comissionada na área de aposentados e pensionistas",
+   "ementa": "Dispensa e designa ocupantes de FCE na Coordenação de Gestão de Pessoal no ex-Território Federal de Rondônia (Diretoria de Serviços de Aposentados e Pensionistas e Órgãos Extintos). Sem efeito normativo para o TRT-17.",
+   "unidades": "SGP-direção (ciência)",
+   "fonte_url": "https://www.in.gov.br/leiturajornal?data=07-12-2026&secao=do2",
+   "fonte_titulo": "DOU Seção 2, p. 44"
+  }
+ ],
+ "monitoramento": [
+  {
+   "titulo": "STJ – Tema repetitivo nº 1322: remoção de docentes do magistério superior federal entre instituições (acórdão publicado)",
+   "status": "Tese firmada, segundo a fonte: integrantes da Carreira do Magistério Superior formam quadro único nacional, sendo cabível a remoção entre instituições federais de ensino nas hipóteses do art. 36 da Lei 8.112/1990, c/c art. 1º, §5º, da Lei 12.772/2012. [carece de leitura humana do texto integral]",
+   "reflexo": "Específico da carreira do magistério superior federal; eventual reflexo para a SGP é apenas interpretativo sobre remoção (SELIR, SELEP).",
+   "fonte_url": "https://processo.stj.jus.br/repetitivos/temas_repetitivos/pesquisa.jsp?novaConsulta=true&tipo_pesquisa=T&num_tema=1322",
+   "fonte_titulo": "STJ, Tema 1322"
+  },
+  {
+   "titulo": "STJ – Tema nº 1492: natureza da Hora Repouso Alimentação (HRA) para fins de IRRF (relevância reconhecida)",
+   "status": "Questão submetida a julgamento: definir se a HRA, decorrente da supressão do intervalo intrajornada, tem natureza remuneratória ou indenizatória após a Lei 13.467/2017, para fins de incidência de imposto de renda. Tese ainda não firmada. [carece de leitura humana do texto integral]",
+   "reflexo": "Acompanhar: pode repercutir na tributação de verbas pagas em folha (DIPROF, COREP).",
+   "fonte_url": "https://processo.stj.jus.br/repetitivos/temas_repetitivos/pesquisa.jsp?novaConsulta=true&tipo_pesquisa=T&num_tema=1492",
+   "fonte_titulo": "STJ, Tema 1492"
+  }
+ ],
+ "fontes_ok": "DOU Seções 1 e 2 de 07/12/2026 (151 atos selecionados, 74 atos individuais de pessoal de outros órgãos descartados; sem edições extras). Entre os selecionados, a grande maioria é de atos individuais de aposentadoria, pensão, nomeação e editais de outros órgãos federais, sem efeito normativo para o TRT-17; foram trazidos apenas os de pertinência à SGP. CNJ no DOU: nenhuma resolução ou recomendação do CNJ na edição. DEJT Caderno Administrativo TRT-17, publicação de 07/12/2026: 1 ato, triado. DEJT CSJT: 4 atos detectados (Atos Conjuntos TST.CSJT.GP nº 38 e nº 76; Atos CSJT.GP.SG nº 158 e nº 163), nenhum pertinente à SGP segundo o filtro temático. DEJT TST: 3 atos detectados (Atos GDGSET.GP nº 734 e nº 738; Ato SEGJUD.GP nº 737), nenhum pertinente à SGP. Precedentes do STJ consultados (2 itens). Acórdãos do TCU (sessões de 23/11 a 07/12/2026): nenhum acórdão pertinente retornado.",
+ "fontes_sem_retorno": "DJe do CNJ: edição não consultada pela rotina automatizada — conferência manual em cnj.jus.br/dje. DJEN (acórdãos do CSJT): edição não consultada pela rotina automatizada — conferência manual em comunica.pje.jus.br. Notícias do STF (repercussão geral): não consultadas pela rotina automatizada — conferência manual em noticias.stf.jus.br."
+}
