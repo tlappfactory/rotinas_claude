@@ -1,0 +1,42 @@
+BOLETIM NORMATIVO DIÁRIO - SGP — 8 de dezembro de 2026
+
+Prezado(a) servidor(a), segue o Boletim Normativo Diário - SGP.
+
+1. ALTO IMPACTO
+
+Sem novidades pertinentes nesta data.
+
+2. MÉDIO IMPACTO (ciência)
+
+Sem novidades pertinentes nesta data.
+
+3. INFORMATIVO (arquivo)
+
+* MGI/DECIPEX – Portarias CGBEN/DECIPEX/SGP/MGI (concessões e revisões de aposentadoria e pensão do Executivo federal)
+  Ementa: Lote de portarias da Coordenação-Geral de Benefícios publicadas no DOU Seção 2 de 08/12/2026 (aposentadorias, pensões e averbação de tempo de servidores do Poder Executivo federal). Sem aplicação direta ao TRT-17; úteis como referência de critérios e fundamentos. [carece de leitura humana do texto integral — conferir no DOU]
+  Unidade(s): SESES
+  Fonte: DOU Seção 2 de 08/12/2026 (Portarias CGBEN/DECIPEX/SGP/MGI, entre elas nº 14.696, 14.700, 14.713, 14.725 e 14.731) — https://www.in.gov.br/leiturajornal?data=08-12-2026&secao=do2
+
+* TCU – Ata nº 42/2026 da Primeira Câmara (sessão de 01/12/2026): apreciação de atos de aposentadoria, pensão e outras matérias de pessoal
+  Ementa: A ata publicada no DOU Seção 1 traz acórdãos de apreciação de atos de aposentadoria de outros órgãos e decisões sobre ressarcimento de valores recebidos indevidamente. Nenhum ato do TRT-17 identificado nos trechos triados. [carece de leitura humana do texto integral — conferir no DOU]
+  Unidade(s): SESES, SGP-direção (ciência)
+  Fonte: DOU Seção 1 de 08/12/2026, Ata nº 42/2026 do TCU — https://www.in.gov.br/leiturajornal?data=08-12-2026&secao=do1
+
+4. EM MONITORAMENTO (TCU / STF / STJ)
+
+* STJ – Tema repetitivo nº 1322: remoção de docentes do magistério superior federal entre instituições de ensino
+  Status: Acórdão publicado (02/12/2026). Tese, conforme a fonte: os integrantes da Carreira do Magistério Superior formam quadro único em todo o país, sendo cabível a remoção entre Instituições Federais de Ensino Superior nas hipóteses do art. 36 da Lei nº 8.112/1990.
+  Possível reflexo: Tese restrita ao magistério superior federal; reflexo direto no TRT-17 improvável, mas pode orientar a leitura do art. 36 da Lei 8.112/1990 em remoções (SELIR/SELEP). [carece de leitura humana do texto integral]
+  Fonte: STJ – Temas repetitivos, Tema 1322 — https://processo.stj.jus.br/repetitivos/temas_repetitivos/pesquisa.jsp?novaConsulta=true&tipo_pesquisa=T&num_tema=1322
+
+RESUMO ESTATÍSTICO
+- Alto Impacto: 0
+- Médio Impacto: 0
+- Informativos: 2
+- Em Monitoramento: 1
+- Fontes consultadas: DOU Seções 1 e 2 de 08/12/2026: 109 atos selecionados, 2 atos individuais de pessoal de outros órgãos descartados pelo filtro; os demais itens (portarias de pessoal e atos patrimoniais/aduaneiros de outros órgãos) não têm pertinência à SGP. Acórdãos do TCU: nenhum acórdão novo no período (sessões de 24/11 a 08/12/2026), além da Ata nº 42/2026 publicada no DOU. Jurisprudência do STJ consultada.
+- Sem retorno relevante: DEJT Cadernos Administrativos TRT-17, CSJT e TST: a edição de 08/12/2026 ainda não estava disponível — conferência manual em diario.jt.jus.br. Jurisprudência do STF, DJe do CNJ e DJEN (CSJT): não consultados pela rotina automatizada — conferência manual.
+
+CONFORMIDADE: RA TRT-17 nº 4/2025, Resolução CNJ nº 615/2025, Ato CSJT nº 41/2025 e LGPD. Nenhum processo sigiloso ou sob segredo de justiça foi consultado. Itens marcados [carece de leitura humana do texto integral] ou [verificar nº na fonte] exigem conferência na fonte.
+
+Boletim gerado pela rotina do Boletim Normativo Diário - SGP (Claude AI) em 08/12/2026, 11h45 (Brasília). Conteúdo sujeito a revisão humana antes de distribuição oficial.
