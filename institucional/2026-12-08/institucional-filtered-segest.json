@@ -1,12 +1,12 @@
 {
-  "run_utc": "2026-12-08T04:40:32Z",
+  "run_utc": "2026-12-08T14:45:09Z",
   "lookback_days": 7,
   "desde": "2026-12-01",
   "fontes": {
     "cnj": {
       "status": "ok",
       "endpoint": "https://www.cnj.jus.br/wp-json/wp/v2/posts",
-      "itens_vistos": 36,
+      "itens_vistos": 37,
       "fora_da_janela": 0,
       "selecionados": 2,
       "probe": [
@@ -14,17 +14,17 @@
           "url": "https://www.cnj.jus.br/wp-json/wp/v2/posts?per_page=100&after=2026-12-01T00:00:00&_fields=id,date,link,title,excerpt",
           "http": 200,
           "content_type": "application/json; charset=UTF-8",
-          "bytes": 28204,
-          "inicio": "[{\"id\":438816,\"date\":\"2026-12-07T20:09:40\",\"link\":\"https:\\/\\/www.cnj.jus.br\\/presidente-do-cnj-apresenta-pena-justa-em-evento-com-corte-constitucional-da-colombia\\/\",\"title\":{\"rendered\":\"Presidente do CNJ apresenta Pena Justa em evento com Corte Constitucional da Col\\u00f4mbia\"},\"excerpt\":{\"rendered"
+          "bytes": 28923,
+          "inicio": "[{\"id\":438812,\"date\":\"2026-12-08T10:00:35\",\"link\":\"https:\\/\\/www.cnj.jus.br\\/cnj-premia-nesta-quarta-9-12-producoes-sobre-o-sistema-penal-brasileiro\\/\",\"title\":{\"rendered\":\"CNJ premia nesta quarta (9\\/12) produ\\u00e7\\u00f5es sobre o sistema penal brasileiro\"},\"excerpt\":{\"rendered\":\"<p>O Conselho Nac"
         },
         {
           "amostra_titulos": [
+            "CNJ premia nesta quarta (9/12) produções sobre o sistema penal brasileiro",
             "Presidente do CNJ apresenta Pena Justa em evento com Corte Constitucional da Colômbia",
             "21 Dias de Ativismo: Pena Justa Mulheres integra campanha de enfrentamento à violência",
             "Justiça Verde: CNJ defende fortalecimento dos NATs ambientais em evento",
             "Integração de ouvidorias judiciais amplia transparência e participação cidadã",
-            "Sistema de Precatórios e novas atribuições notariais são debatidos no Congresso Notarial B",
-            "Grupo de trabalho atua para ampliar a desjudicialização de demandas tributárias"
+            "Sistema de Precatórios e novas atribuições notariais são debatidos no Congresso Notarial B"
           ]
         }
       ]
