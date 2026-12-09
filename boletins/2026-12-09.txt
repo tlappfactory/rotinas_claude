@@ -1,0 +1,52 @@
+BOLETIM NORMATIVO DIÁRIO - SGP — 9 de dezembro de 2026
+
+Prezado(a) servidor(a), segue o Boletim Normativo Diário - SGP.
+
+1. ALTO IMPACTO
+
+Sem novidades pertinentes nesta data.
+
+2. MÉDIO IMPACTO (ciência)
+
+Sem novidades pertinentes nesta data.
+
+3. INFORMATIVO (arquivo)
+
+* Portaria MF nº 306, de 7/12/2026 — cassação de aposentadoria
+  Ementa: O Ministro da Fazenda cassou a aposentadoria de ex-Analista-Tributário da Receita Federal, em processo administrativo disciplinar, por improbidade administrativa, com restrição de retorno ao serviço público federal por oito anos (Lei 8.112/1990, arts. 132, IV e 134; LC 64/1990).
+  Unidade(s): SESES
+  Fonte: DOU Seção 2, p. 25 — https://www.in.gov.br/leiturajornal?data=09-12-2026&secao=do2
+
+* Portaria Previc nº 1.002, de 4/12/2026 — incorporação de fundo de previdência complementar
+  Ementa: Autoriza a incorporação do Fundo de Previdência Mais Futuro pela Fundação Copel e altera regulamentos de planos de benefícios de entidades fechadas. Sem relação direta com o FUNPRESP-Jud. [carece de leitura humana do texto integral — conferir no DOU]
+  Unidade(s): DIPROF
+  Fonte: DOU Seção 1, p. 155 — https://www.in.gov.br/leiturajornal?data=09-12-2026&secao=do1
+
+* Atos de pessoal de órgãos do Judiciário — cessão, requisição e pensão
+  Ementa: CNJ, Portaria Presidência nº 537/2026: requisição de analista judiciária do TRE-SP. TRF6, Portaria PRESI nº 308/2026: revogação de cessão de servidora. TJDFT, Portaria SEG nº 1.829/2026: ato de cessão (Lei 8.112, art. 93). STF, Portaria nº 229/2026: concessão de pensão a filho maior (EC 103/2019, art. 23, §2º).
+  Unidade(s): SELIR, SESES
+  Fonte: DOU Seção 2, pp. 58–64 — https://www.in.gov.br/leiturajornal?data=09-12-2026&secao=do2
+
+* Portarias SGP/MGI nº 14.744 e SRT/MGI nº 14.804, de 7 e 8/12/2026
+  Ementa: Designação de substitutos eventuais de FCE e concessão de GSISTE em unidade da DECIPEX (MGI). Atos internos do Poder Executivo, sem efeito sobre o TRT-17.
+  Unidade(s): SGP-direção
+  Fonte: DOU Seção 2, pp. 34 e 37 — https://www.in.gov.br/leiturajornal?data=09-12-2026&secao=do2
+
+4. EM MONITORAMENTO (TCU / STF / STJ)
+
+* STJ — Tema Repetitivo nº 1322: remoção de professores do magistério superior federal
+  Status: Acórdão publicado (02/12/2026). Tese, conforme a fonte: os integrantes da Carreira do Magistério Superior formam quadro único nacional, sendo cabível a remoção entre Instituições Federais de Ensino Superior nas hipóteses do art. 36 da Lei 8.112/1990. [carece de leitura humana do texto integral]
+  Possível reflexo: Aplicação restrita ao magistério federal; possível referência interpretativa para remoção (SELIR/SELEP).
+  Fonte: STJ — Temas Repetitivos — https://processo.stj.jus.br/repetitivos/temas_repetitivos/pesquisa.jsp?novaConsulta=true&tipo_pesquisa=T&num_tema=1322
+
+RESUMO ESTATÍSTICO
+- Alto Impacto: 0
+- Médio Impacto: 0
+- Informativos: 4
+- Em Monitoramento: 1
+- Fontes consultadas: DOU Seções 1 e 2 de 09/12/2026: 144 atos selecionados e 70 atos individuais de pessoal de outros órgãos descartados; a imensa maioria é de portarias individuais de aposentadoria, pensão e pessoal de outros órgãos, sem impacto normativo para o TRT-17. Acórdãos do TCU: janela 25/11 a 09/12, nenhum pertinente à SGP. Jurisprudência do STJ: 1 precedente qualificado pertinente.
+- Sem retorno relevante: DEJT Cadernos Administrativos (TRT-17, CSJT, TST): edição de 09/12/2026 ainda não estava disponível — conferência manual em diario.jt.jus.br. DJe do CNJ e DJEN/CSJT: edição não consultada — conferência manual. Jurisprudência do STF: feed oficial inacessível — conferência manual.
+
+CONFORMIDADE: RA TRT-17 nº 4/2025, Resolução CNJ nº 615/2025, Ato CSJT nº 41/2025 e LGPD. Nenhum processo sigiloso ou sob segredo de justiça foi consultado. Itens marcados [carece de leitura humana do texto integral] ou [verificar nº na fonte] exigem conferência na fonte.
+
+Boletim gerado pela rotina do Boletim Normativo Diário - SGP (Claude AI) em 09/12/2026, 11h50 (Brasília). Conteúdo sujeito a revisão humana antes de distribuição oficial.
