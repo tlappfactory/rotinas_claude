@@ -1,12 +1,12 @@
 {
-  "run_utc": "2026-12-09T01:30:12Z",
+  "run_utc": "2026-12-09T14:44:39Z",
   "lookback_days": 7,
   "desde": "2026-12-02",
   "fontes": {
     "cnj": {
       "status": "ok",
       "endpoint": "https://www.cnj.jus.br/wp-json/wp/v2/posts",
-      "itens_vistos": 25,
+      "itens_vistos": 27,
       "fora_da_janela": 0,
       "selecionados": 1,
       "probe": [
@@ -14,17 +14,17 @@
           "url": "https://www.cnj.jus.br/wp-json/wp/v2/posts?per_page=100&after=2026-12-02T00:00:00&_fields=id,date,link,title,excerpt",
           "http": 200,
           "content_type": "application/json; charset=UTF-8",
-          "bytes": 19376,
-          "inicio": "[{\"id\":438812,\"date\":\"2026-12-08T10:00:35\",\"link\":\"https:\\/\\/www.cnj.jus.br\\/cnj-premia-nesta-quarta-9-12-producoes-sobre-o-sistema-penal-brasileiro\\/\",\"title\":{\"rendered\":\"CNJ premia nesta quarta (9\\/12) produ\\u00e7\\u00f5es sobre o sistema penal brasileiro\"},\"excerpt\":{\"rendered\":\"<p>O Conselho Nac"
+          "bytes": 20921,
+          "inicio": "[{\"id\":438823,\"date\":\"2026-12-09T08:30:38\",\"link\":\"https:\\/\\/www.cnj.jus.br\\/fachin-participa-de-solenidade-pelos-300-dias-do-pacto-brasil-contra-o-feminicidio-nesta-quarta-9-12\\/\",\"title\":{\"rendered\":\"Fachin participa de solenidade pelos 300 dias do Pacto Brasil contra o Feminic\\u00eddio nesta quar"
         },
         {
           "amostra_titulos": [
+            "Fachin participa de solenidade pelos 300 dias do Pacto Brasil contra o Feminicídio nesta q",
+            "21 Dias de Ativismo: Justiça leva prevenção à violência contra a mulher às escolas",
             "CNJ premia nesta quarta (9/12) produções sobre o sistema penal brasileiro",
             "Presidente do CNJ apresenta Pena Justa em evento com Corte Constitucional da Colômbia",
             "21 Dias de Ativismo: Pena Justa Mulheres integra campanha de enfrentamento à violência",
-            "Justiça Verde: CNJ defende fortalecimento dos NATs ambientais em evento",
-            "Integração de ouvidorias judiciais amplia transparência e participação cidadã",
-            "Sistema de Precatórios e novas atribuições notariais são debatidos no Congresso Notarial B"
+            "Justiça Verde: CNJ defende fortalecimento dos NATs ambientais em evento"
           ]
         }
       ]

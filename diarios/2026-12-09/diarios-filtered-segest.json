@@ -1,5 +1,5 @@
 {
-  "run_utc": "2026-12-09T01:30:12Z",
+  "run_utc": "2026-12-09T14:44:38Z",
   "lookback_days": 4,
   "desde": "2026-12-05",
   "ate": "2026-12-09",
@@ -21,7 +21,7 @@
       ]
     },
     "dje_cnj": {
-      "status": "error",
+      "status": "ok",
       "endpoint": "https://www.cnj.jus.br/dje/djeletronico?visaoId=tjdf.djeletronico.comum.internet.apresentacao.VisaoDiarioEletronicoInternetPorData",
       "itens_vistos": 0,
       "fora_da_janela": 0,
@@ -31,13 +31,28 @@
           "url": "https://www.cnj.jus.br/dje/djeletronico?visaoId=tjdf.djeletronico.comum.internet.apresentacao.VisaoDiarioEletronicoInternetPorData",
           "http": 200,
           "content_type": "text/html;charset=ISO-8859-1",
-          "bytes": 9980,
+          "bytes": 13088,
           "inicio": "                   <!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Transitional//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd\">   <html lang=\"pt\"> <head> \t<title>CNJ - Conselho Nacional d"
         },
         {
-          "erro": "tabela da última edição não encontrada (layout mudou?)"
+          "edicao": {
+            "ano": "2026",
+            "numero": "290",
+            "data": "2026-12-09",
+            "pdf": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ290_2026-ASSINADO.PDF&statusDoDiario=ASSINADO"
+          }
+        },
+        {
+          "pdf_http": 200,
+          "bytes": 460389
+        },
+        {
+          "chars_texto": 14408,
+          "blocos_tematicos": 0
         }
-      ]
+      ],
+      "edicao": "290/2026",
+      "data_edicao": "2026-12-09"
     }
   },
   "articles": [],
