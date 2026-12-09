@@ -1,6 +1,6 @@
 {
-  "run_utc": "2026-12-08T23:58:49Z",
-  "expected_publicacao": "2026-12-08",
+  "run_utc": "2026-12-09T01:30:01Z",
+  "expected_publicacao": "2026-12-09",
   "by_label": {
     "trt17": {
       "label": "trt17",
@@ -8,7 +8,7 @@
       "publicacao": "2026-12-07",
       "date": "2026-12-07",
       "status": "pdf_stale",
-      "expected_publicacao": "2026-12-08",
+      "expected_publicacao": "2026-12-09",
       "size_bytes": 127268,
       "content_type": "application/pdf"
     },
@@ -18,7 +18,7 @@
       "publicacao": "2026-12-07",
       "date": "2026-12-07",
       "status": "pdf_stale",
-      "expected_publicacao": "2026-12-08",
+      "expected_publicacao": "2026-12-09",
       "size_bytes": 1063187,
       "content_type": "application/pdf"
     },
@@ -28,7 +28,7 @@
       "publicacao": "2026-12-07",
       "date": "2026-12-07",
       "status": "pdf_stale",
-      "expected_publicacao": "2026-12-08",
+      "expected_publicacao": "2026-12-09",
       "size_bytes": 115891,
       "content_type": "application/pdf"
     }
