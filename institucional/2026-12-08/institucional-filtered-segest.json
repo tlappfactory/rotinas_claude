@@ -1,5 +1,5 @@
 {
-  "run_utc": "2026-12-08T14:45:09Z",
+  "run_utc": "2026-12-08T23:59:42Z",
   "lookback_days": 7,
   "desde": "2026-12-01",
   "fontes": {
@@ -158,21 +158,21 @@
           "inicio": ""
         },
         {
-          "url": "https://www.tst.jus.br/wp-json/wp/v2/posts?per_page=100&after=2026-12-01T00:00:00&_fields=id,date,link,title,excerpt",
+          "url": "https://www.tst.jus.br/wp-json/wp/v2/posts?per_page=100&after=2026-12-02T00:00:00&_fields=id,date,link,title,excerpt",
           "http": 202,
           "content_type": "text/html; charset=UTF-8",
           "bytes": 0,
           "inicio": ""
         },
         {
-          "url": "https://www.tst.jus.br/wp-json/wp/v2/posts?per_page=100&after=2026-12-01T00:00:00&_fields=id,date,link,title,excerpt",
+          "url": "https://www.tst.jus.br/wp-json/wp/v2/posts?per_page=100&after=2026-12-02T00:00:00&_fields=id,date,link,title,excerpt",
           "http": 202,
           "content_type": "text/html; charset=UTF-8",
           "bytes": 0,
           "inicio": ""
         },
         {
-          "url": "https://www.tst.jus.br/wp-json/wp/v2/posts?per_page=100&after=2026-12-01T00:00:00&_fields=id,date,link,title,excerpt",
+          "url": "https://www.tst.jus.br/wp-json/wp/v2/posts?per_page=100&after=2026-12-02T00:00:00&_fields=id,date,link,title,excerpt",
           "http": 202,
           "content_type": "text/html; charset=UTF-8",
           "bytes": 0,
