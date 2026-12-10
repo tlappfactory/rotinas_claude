@@ -1,0 +1,107 @@
+{
+ "data": "2026-12-10",
+ "timestamp": "10/12/2026, 11h45 (Brasília)",
+ "aviso": {
+  "destaque": false,
+  "texto": ""
+ },
+ "alto": [],
+ "medio": [
+  {
+   "titulo": "TRT-17 – Ato PRESI nº 102/2026: Grupo de Trabalho sobre impactos da Reforma Tributária e da EC 141/2026 nas contratações",
+   "ementa": "Institui, por 1 ano a contar da primeira reunião, Grupo de Trabalho para analisar os impactos nas contratações advindos da Reforma Tributária e da EC 141/2026 (escala 5x2), com 17 servidores indicados (coordenação: Luiz Estevão Balan; vice-coordenação: Carla Aparecida Gomes dos Santos). Cita o Ofício Circular CSJT.SG.CGCO nº 106/2026. [carece de leitura humana do texto integral — conferir no DEJT]",
+   "unidades": "SGP-direção, SELIR",
+   "acao": "Verificar se há servidores da SGP no GT e se a escala 5x2 afeta rotinas de jornada.",
+   "fonte_url": "https://diario.jt.jus.br/cadernos/Diario_A_17.pdf",
+   "fonte_titulo": "DEJT Caderno Administrativo TRT-17, publicação de 10/12/2026, Ato PRESI nº 102/2026"
+  },
+  {
+   "titulo": "TCU – Acórdão 3245/2026-Plenário: negativa de registro de aposentadoria com quintos e gratificação judiciária por decisão judicial não transitada",
+   "ementa": "Sumário: aposentadoria (atos inicial e de alteração); quintos incorporados por função comissionada exercida após 8/4/1998; sem decisão judicial transitada em julgado; MS 39.881/STF pendente de embargos da União; absorção dos quintos nos termos do Acórdão 2.266/2024-Plenário; inaplicabilidade do registro com ressalva; gratificação judiciária na base de cálculo de adicionais e da GAE por decisão judicial não transitada; negativa de registro de ambos os atos, com determinações. [carece de leitura humana do texto integral]",
+   "unidades": "SESES, SELEP, DIPROF",
+   "acao": "Ler o acórdão e conferir casos análogos de quintos e gratificação judiciária em proventos.",
+   "fonte_url": "https://contas.tcu.gov.br/pesquisaJurisprudencia/#/detalhamento/11/*/KEY:%22ACORDAO-COMPLETO-2781197%22",
+   "fonte_titulo": "TCU, Acórdão 3245/2026-Plenário, sessão de 02/12/2026"
+  }
+ ],
+ "informativo": [
+  {
+   "titulo": "TRT-17 – Portarias PRESI/DIGER/SGP/CODOP/SELIR nº 694 e 695/2026: convalidação de substituição e nomeação",
+   "ementa": "Lote de duas portarias da SELIR.",
+   "linhas": [
+    "Portaria nº 694/2026: convalida atos praticados pela servidora Katia Rêgo dos Santos Negreiros, Técnica Judiciária, na substituição da Coordenadora da CODOP (CJ-02) em 18 e 19/11/2026 (compensação eleitoral da titular), com pagamento de 2 dias de substituição.",
+    "Portaria nº 695/2026: nomeia Henrique Guilherme Steigel (86º colocado) para Técnico Judiciário, área Administrativa, Classe A, Padrão 1, em vaga decorrente de posse em cargo inacumulável de Jean Carlos de Souza Subtil (concurso homologado no DOU de 25/4/2023)."
+   ],
+   "unidades": "SELIR, SELEP, CODOP",
+   "fonte_url": "https://diario.jt.jus.br/cadernos/Diario_A_17.pdf",
+   "fonte_titulo": "DEJT Caderno Administrativo TRT-17, publicação de 10/12/2026, p. 16-18"
+  },
+  {
+   "titulo": "TRT-17 – Despacho PRESI/DIGER/SGP/CODOP/SEGEDE nº 62/2026: Avaliação de Desempenho Anual 2026 (servidor não passível de movimentação)",
+   "ementa": "Homologa o resultado da Avaliação de Desempenho Anual de servidor não passível de progressão e promoção funcional (remanescentes – abril/2026), nos moldes da RA TRT-17 nº 13/2021.",
+   "unidades": "SEGEDE, SELEP",
+   "fonte_url": "https://diario.jt.jus.br/cadernos/Diario_A_17.pdf",
+   "fonte_titulo": "DEJT Caderno Administrativo TRT-17, publicação de 10/12/2026, p. 15"
+  },
+  {
+   "titulo": "CJF – Portaria nº 824/2026: prazos e expediente durante o recesso forense (20/12/2026 a 20/01/2027)",
+   "ementa": "Suspende prazos processuais de 20/12/2026 a 20/01/2027 e fixa expediente das 13h às 18h entre 7 e 31/01/2027, vedado o cômputo de horas excedentes no banco de horas no período. Referência comparativa; aplica-se ao CJF.",
+   "unidades": "SELIR",
+   "fonte_url": "https://www.in.gov.br/leiturajornal?data=10-12-2026&secao=do1",
+   "fonte_titulo": "DOU Seção 1, p. 180"
+  },
+  {
+   "titulo": "PGR/MPU – Portaria nº 143/2026: altera procedimentos de indenização de férias, licença-prêmio e plantões no MPU",
+   "ementa": "Altera a Portaria PGR/MPU nº 114/2026 em razão da Resolução Conjunta CNMP PRESI-CN nº 3/2026. Âmbito do MPU; interesse comparativo. [carece de leitura humana do texto integral]",
+   "unidades": "SELEP, DIPROF",
+   "fonte_url": "https://www.in.gov.br/leiturajornal?data=10-12-2026&secao=do1",
+   "fonte_titulo": "DOU Seção 1, p. 168"
+  },
+  {
+   "titulo": "Receita Federal – Solução de Consulta nº 8.039/2026: IRRF em serviços prestados com emprego de materiais",
+   "ementa": "Para retenção na fonte, só se consideram serviços com emprego de materiais (IN RFB nº 1.234/2012) aqueles em que haja fornecimento efetivo de materiais, com discriminação contratual e nas notas fiscais. Tema de retenção em contratos, sem reflexo direto na folha. [carece de leitura humana do texto integral]",
+   "unidades": "DIPROF",
+   "fonte_url": "https://www.in.gov.br/leiturajornal?data=10-12-2026&secao=do1",
+   "fonte_titulo": "DOU Seção 1, p. 102"
+  },
+  {
+   "titulo": "TRT-5 – Resoluções Administrativas nº 62 e 63/2026 (sessão plenária de 04/12/2026)",
+   "ementa": "Atos do Tribunal Pleno do TRT-5 captados pelo tema aposentadoria; conteúdo não detalhado. [carece de leitura humana do texto integral — conferir no DOU]",
+   "unidades": "SESES",
+   "fonte_url": "https://www.in.gov.br/leiturajornal?data=10-12-2026&secao=do2",
+   "fonte_titulo": "DOU Seção 2, p. 64"
+  }
+ ],
+ "monitoramento": [
+  {
+   "titulo": "TCU – Acórdão 6231/2026-Primeira Câmara: pensão civil e acumulação de benefícios previdenciários (redutor do art. 24, §2º, EC 103/2019)",
+   "status": "Pedidos de reexame providos; registro dos atos de pensão, com ciência ao órgão pagador do benefício menos vantajoso. [carece de leitura humana do texto integral]",
+   "reflexo": "Possível reflexo em análises de pensão com acúmulo de benefícios (SESES).",
+   "fonte_url": "https://contas.tcu.gov.br/pesquisaJurisprudencia/#/detalhamento/11/*/KEY:%22ACORDAO-COMPLETO-2786643%22",
+   "fonte_titulo": "TCU, Acórdão 6231/2026-Primeira Câmara, sessão de 01/12/2026"
+  },
+  {
+   "titulo": "TCU – 104 demais acórdãos das sessões de 01 e 02/12/2026 (aposentadorias, quintos, FUNPRESP)",
+   "status": "Acórdãos de apreciação de atos de aposentadoria e pensão de outros órgãos, incluindo quintos/décimos e regra de transição da EC 103/2019 (ex.: Acórdãos 6242, 6246, 6247, 6249, 6250, 6251 e 6252/2026-Primeira Câmara). [carece de leitura humana do texto integral]",
+   "reflexo": "Consulta como referência para casos análogos de SESES.",
+   "fonte_url": "https://contas.tcu.gov.br/pesquisaJurisprudencia/",
+   "fonte_titulo": "TCU, pesquisa de jurisprudência"
+  },
+  {
+   "titulo": "STF – repercussão geral: Tema 106 cancelado; Tema 1502 (salário-maternidade, ADIs 2.110 e 2.111) com repercussão geral reconhecida em 01/12/2026",
+   "status": "Informações obtidas por cobertura indexada; tese não verificada. [carece de leitura humana do texto integral]",
+   "reflexo": "Tema 1502 pode alcançar licenças/benefícios de gestantes (SECOBE); conferir no sítio do STF.",
+   "fonte_url": "https://noticias.stf.jus.br/postsnoticias/stf-cancela-repercussao-geral-sobre-competencia-da-justica-do-trabalho-em-acao-de-servidores-publicos/",
+   "fonte_titulo": "Notícias do STF"
+  },
+  {
+   "titulo": "STJ – Tema repetitivo 1322 (remoção de professores do magistério superior federal)",
+   "status": "Ficha indica julgamento em 11/11/2026; tese não verificada. [carece de leitura humana do texto integral]",
+   "reflexo": "Possível referência para remoção (SELIR/SELEP); conferir tese na fonte.",
+   "fonte_url": "https://juris.damasio.com.br/temas/stj/1322",
+   "fonte_titulo": "Temas repetitivos do STJ (cobertura indexada)"
+  }
+ ],
+ "fontes_ok": "DOU Seções 1 e 2 de 10/12/2026: 118 atos selecionados e 76 atos individuais de pessoal de outros órgãos descartados (sem atos normativos de órgãos prioritários além dos listados). DEJT Caderno Administrativo TRT-17, publicação de 10/12/2026: 4 atos, todos triados. DEJT CSJT publicação de 10/12/2026: 1 ato detectado (Ato CSJT.GP.SG nº 164), nenhum pertinente à SGP segundo o filtro temático. DEJT TST: 5 atos detectados (Atos GDGSET.GP nº 742 a 746), nenhum pertinente à SGP segundo o filtro temático. TCU — acórdãos das sessões de 01/12/2026 a 02/12/2026, 106 selecionados. Jurisprudência do STJ: sem itens pertinentes.",
+ "fontes_sem_retorno": "Jurisprudência do STF (feed oficial): edição não consultada pela rotina automatizada — conferência manual (informações acima vêm de cobertura indexada). DJe do CNJ: edição não consultada pela rotina automatizada — conferência manual em cnj.jus.br/dje. DJEN (CSJT): não consultado — conferência manual em comunica.pje.jus.br."
+}
