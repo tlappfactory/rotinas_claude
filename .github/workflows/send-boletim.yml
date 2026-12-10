@@ -78,9 +78,19 @@ jobs:
         run: |
           today="$(date -u +%Y-%m-%d)"
           # Idempotência: no máximo um envio real por dia fora do disparo manual.
-          ja_enviado="$(gh run list --repo "${{ github.repository }}" \
+          # Só conta como "enviado" o run em que o passo "Enviar boletim" de fato
+          # rodou com sucesso. Run que apenas pulou (conclusion=success, mas sem
+          # enviar) NÃO conta — antes, uma passagem agendada atrasada (jitter do
+          # GitHub, caindo de madrugada UTC) fazia o push do dia ser pulado e o
+          # e-mail nunca saía (ocorrido de 08 a 10/12/2026).
+          ja_enviado=0
+          for rid in $(gh run list --repo "${{ github.repository }}" \
             --workflow send-boletim.yml --status success --limit 20 \
-            --json createdAt,displayTitle --jq "[.[] | select((.createdAt | startswith(\"${today}\")) and (.displayTitle | startswith(\"[dry-run]\") | not))] | length")"
+            --json databaseId,createdAt,displayTitle --jq ".[] | select((.createdAt | startswith(\"${today}\")) and (.displayTitle | startswith(\"[dry-run]\") | not)) | .databaseId"); do
+            n="$(gh api "repos/${{ github.repository }}/actions/runs/${rid}/jobs" \
+              --jq '[.jobs[].steps[] | select(.name == "Enviar boletim" and .conclusion == "success")] | length' 2>/dev/null || echo 0)"
+            ja_enviado=$((ja_enviado + ${n:-0}))
+          done
           if [ "${ja_enviado:-0}" -gt 0 ]; then
             echo "skip=já existe um run success deste workflow hoje (${today}) — não reenvia." >> "$GITHUB_OUTPUT"
             exit 0
