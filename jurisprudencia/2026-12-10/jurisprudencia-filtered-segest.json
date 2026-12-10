@@ -1,5 +1,5 @@
 {
-  "run_utc": "2026-12-10T04:04:22Z",
+  "run_utc": "2026-12-10T06:00:21Z",
   "lookback_days": 7,
   "desde": "2026-12-03",
   "fontes": {
@@ -56,11 +56,10 @@
       "probe": [
         {
           "url": "https://www.stj.jus.br/sites/portalp/Paginas/RSS.aspx",
-          "http": 200,
-          "content_type": "text/html;charset=UTF-8",
-          "bytes": 15482,
-          "inicio": "<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Transitional//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd\">\r <html xmlns=\"http://www.w3.org/1999/xhtml\">\r <head>\r \r         <!-- ################################################################################################# -->\r       ",
-          "parse_erro": "mismatched tag: line 158, column 2"
+          "http": 520,
+          "content_type": "application/json; charset=utf-8",
+          "bytes": 959,
+          "inicio": "{\"type\":\"https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-5xx-errors/error-520/\",\"title\":\"Error 520: Web server is returning an unknown error\",\"status\":520,\"detail\":\"The origin web server sent a response that Cloudflare could not parse. This may indicate the ori"
         },
         {
           "url": "https://dadosabertos.web.stj.jus.br/dataset/4238da2f-c07b-4c1a-b345-4402accacdcf/resource/df29da13-7d6b-41ba-ad96-cd1a5bbd191c/download/temas.csv",
