@@ -1,0 +1,96 @@
+{
+  "date": "2026-12-11",
+  "sources": {
+    "trt17": {
+      "status": "ok",
+      "pdf_size_kb": 139,
+      "pdf_text_chars": 17688,
+      "total_atos_detectados": 3,
+      "matched_atos": 3,
+      "headers_sample": [
+        "ATO TRT 17ª PRESI Nº 103/2026",
+        "Ato SECOR N° 104/2026",
+        "ATO PRESI SECOR Nº 92/2026"
+      ]
+    },
+    "csjt": {
+      "status": "ok",
+      "pdf_size_kb": 112,
+      "pdf_text_chars": 13737,
+      "total_atos_detectados": 3,
+      "matched_atos": 0,
+      "headers_sample": [
+        "ATO CONJUNTO TST.CSJT.CGJT N.º 80, DE 10 DE DEZEMBRO DE 2026",
+        "RECOMENDAÇÃO CSJT N.º 28, DE 9 DE DEZEMBRO DE 2026.",
+        "RECOMENDAÇÃO CSJT Nº 22, DE 30 DE NOVEMBRO DE 2017. * (Republicação)"
+      ]
+    },
+    "tst": {
+      "status": "ok",
+      "pdf_size_kb": 532,
+      "pdf_text_chars": 4534,
+      "total_atos_detectados": 1,
+      "matched_atos": 0,
+      "headers_sample": [
+        "ATO Nº 15/GCGJT, DE 9 DE DEZEMBRO DE 2026."
+      ]
+    }
+  },
+  "total_matched": 3,
+  "strong_keyword_tags": [
+    "planejamento_estrategico",
+    "metas_nacionais",
+    "governanca",
+    "transparencia_integridade",
+    "gestao_riscos",
+    "gestao_projetos",
+    "estatistica_judiciaria",
+    "pesquisas_institucionais",
+    "sustentabilidade",
+    "acessibilidade_inclusao"
+  ],
+  "weak_keyword_tags": [
+    "estatistica_pesquisa",
+    "inovacao_processos",
+    "governanca_geral",
+    "riscos_projetos",
+    "sustentabilidade_geral",
+    "selos_premios",
+    "inclusao_diversidade",
+    "orcamento_estrategia"
+  ],
+  "articles": [
+    {
+      "source": "trt17",
+      "orgao": "Tribunal Regional do Trabalho da 17ª Região",
+      "identifica": "ATO TRT 17ª PRESI Nº 103/2026",
+      "text_resumo": "ATO TRT 17ª PRESI Nº 103/2026\n\n\n\n\n                                                     Altera a redação do artigo 1º, inciso VIII, do Ato TRT 17.ª PRESI N.º 16/2024, que designou os\n                                                     servidores integrantes do Subcomitê Disciplinar do Tribunal Regional do Trabalho da 17ª\n                                                     Região, em conformidade com o ATO TRT 17.ª PRESI N.º 03/2024.\n\n\n\n\n                                       A DESEMBARGADORA-PRESIDENTE DO TRIBUNAL REGIONAL DO TRABALHO DA 17.ª REGIÃO, no uso\n                       de suas atribuições legais e regimentais,\n\n\n                                     CONSIDERANDO o disposto no inciso III do artigo 15 do Regimento Interno deste Tribunal;\n\n\n\n\nCódigo para aferir autenticidade deste caderno: 243140\n\f    4604/2026                                               Tribunal Regional do Trabalho da 17ª Região                                           2\n    Data da Disponibilização: Quinta-feira, 10 de Dezembro de 2026\n\n\n\n\n                                     CONSIDERANDO o disposto no ATO TRT 17.ª PRESI N.º 03/2024, Anexo Único, item XXI, que instituiu o\n                       Subcomitê Disciplinar, associado ao Comitê de Ética e Integridade, no âmbito deste Tribunal;\n\n\n                                     CONSIDERANDO o disposto no ATO TRT 17.ª PRESI N.º 16/2024, que designou os servidores integrantes do\n                       Subcomitê Disciplinar do Tribunal Regional do Trabalho da 17ª Região, em conformidade com o ATO TRT 17.ª PRESI N.º\n                       03/2024; e\n\n\n                                   CONSIDERANDO a necessidade de substituir servidor para compor a Subcomissão Disciplinar, conforme\n                       Despacho PRESI n.º 743/2026, exarado no SEI 0004605-52.2017.5.17.0500.\n\n\n\n\n                                                                                    RESOLVE\n\n\n\n                                      Art. 1.º Alterar o disposto no inciso VIII do artigo 1º do Ato TRT 17.ª PRESI N.º 16/2024, que passará a ter a\n                       seguinte redação:\n\n\n\n                                        \" Art. 1º. Designar os(as) seguintes servidores(as) para comporem o Subcomitê Disciplinar - SUBCODIS:\n\n                                        (...)\n\n                                        VIII – Eduardo Freitas Santana Filho (1º mandato a contar da publicação do ATO TRT 17ª PRESI Nº\n                                        103/2026);\n\n                                        (...) \"\n\n\n\n\n                                        Art. 2.º Este Ato entra em vigor na data de sua publicação.\n\n\n\n                                      Publique-se no Diário Eletrônico da Justiça do Trabalho (DEJT) - Caderno Administrativo do Tribunal Regional\n                       do Trabalho da 17.ª Região.\n\n\n\n\n                                                                 Desembargadora Alzenir Bollesi de Plá Loeffler\n\n                                                                          Desembargadora-Presidente\n\n\n\n\n                          Documento assinado eletronicamente por Alzenir Bollesi De Plá Loeffler, Desembargadora Presidente, em 10/12/2026,\n                          às 16:42, conforme art. 1º, III, \"b\", da Lei 11.419/2006.\n\n\nCódigo para aferir autenticidade deste caderno: 243140\n\f    4604/2026                                               Tribunal Regional do Trabalho da 17ª Região                                        3\n    Data da Disponibilização: Quinta-feira, 10 de Dezembro de 2026\n\n\n\n\n                         A autenticidade do documento pode ser conferida no site https://www.trt17.jus.br/principal/documentos/autenticidade\n                         informando o código verificador 1365733 e o código CRC 2CEC23D9.\n\n\n\n\n                                              SECRETARIA DE CORREGEDORIA REGIONAL\n                                                                 Ata\n                                                   Ata Correição Ordinária SECOR\n                                                Publicação DEJT SEI - Ata de Correição\n  Ata de Correição\n\n\n\n  Anexo 1: Ata de Correição Ordinária - 9ª Vara do Trabalho de Vitória\n\n\n\n\n                                                                       Ato\n                                                                       Ato\n                                                            Publicação DEJT SEI - Ato",
+      "text_truncated": false,
+      "strong_keywords": [],
+      "weak_keywords": [
+        "governanca_geral"
+      ],
+      "score": 11
+    },
+    {
+      "source": "trt17",
+      "orgao": "Tribunal Regional do Trabalho da 17ª Região",
+      "identifica": "ATO PRESI SECOR Nº 92/2026",
+      "text_resumo": "ATO PRESI SECOR Nº 92/2026\n\n\n\n                               A DESEMBARGADORA-PRESIDENTE E CORREGEDORA DO TRIBUNAL REGIONAL DO TRABALHO DA 17.ª\n                       REGIÃO, no uso de suas atribuições legais e regimentais\n\n\n\n\n                                   CONSIDERANDO o período de licença médica do Juiz Titular da 5ª Vara do Trabalho de Vitória, Nedir Veleda\n                       Moraes, e o período de gozo de férias do Juiz Substituto com designação contínua e por prazo indeterminado daquela unidade\n                       judiciária, Geraldo Rudio Wandenkolken, resolve\n\n\n\n                                                                                   DESIGNAR\n\n\n\n                       JAILSON DUARTE, Juiz do Trabalho Substituto, para atuar como titular em exercício na 5ª Vara do Trabalho de Vitória no\n                       período de 14 a 18/12/2026, sem prejuízo das designações anteriores.\n\n\n\n\n                            Publique-se.\n\n\n\n                                                                          Alzenir Bollesi de Plá Loeffler\n\n                                                                  Desembargadora-Presidente e Corregedora\n\n\n\n\n                          Documento assinado eletronicamente por Alzenir Bollesi De Plá Loeffler, Desembargadora Presidente, em 09/12/2026,\n                          às 18:52, conforme art. 1º, III, \"b\", da Lei 11.419/2006.\n\n\n\n                         A autenticidade do documento pode ser conferida no site https://www.trt17.jus.br/principal/documentos/autenticidade\n\nCódigo para aferir autenticidade deste caderno: 243140\n\f    4604/2026                                               Tribunal Regional do Trabalho da 17ª Região                                         5\n    Data da Disponibilização: Quinta-feira, 10 de Dezembro de 2026\n\n\n\n\n                         informando o código verificador 1365202 e o código CRC 7A8739AE.\n\n\n\n\n                                                     SECRETARIA DO TRIBUNAL PLENO\n                                                                 Pauta\n                                                          Pauta Administrativa\n\n\n\n\n                                                 TRIBUNAL REGIONAL DO TRABALHO DA 17ª REGIÃO\n\n\n                                                                           PLENO\n\n\n\n                                                        SESSÃO ADMINISTRATIVA PRESENCIAL\n\n\n\n                                                                      CONVOCAÇÃO\n\n\n  Convoco os Excelentíssimos Desembargadores para a SESSÃO ADMINISTRATIVA PRESENCIAL a ser realizada no dia 16/12/2026, quarta-feira,\n  às 13h30.\n\n\n                                                                  PAUTA SUPLEMENTAR\n\n\n\n  1) SEI 0002060-91.2026.5.17.0500\n\n\n  Interessada: Escola Judicial do Tribunal Regional do Trabalho da 17ª Região\n\n\n  Assunto: Proposta de Emenda à Resolução Administrativa nº 6/2026 (Estatuto da EJUD17)\n\n\n\n  2) SEI 0002026-19.2026.5.17.0500\n\n\n  Interessada: Presidência\n\n\n  Assunto: Registro de agenda institucional e presença física dos magistrados nas Unidades Judiciárias (Proposta de Resolução Administrativa)\n\n\n\n                                                             Vitória, 10 de dezembro de 2026.\n\n\n                                                      Desembargadora Alzenir Bollesi de Plá Loeffler\n\n                                                             Presidente do TRT da 17ª Região\n\n\n\n\n                                                              Resolução\n                                                        Resolução Administrativa\n                                             Publicação DEJT SEI - Resolução\n                                                          RESOLUÇÃO          Administrativa\n                                                                     ADMINISTRATIVA N.º 126/2026\n\n\n\n\nCódigo para aferir autenticidade deste caderno: 243140\n\f    4604/2026                                               Tribunal Regional do Trabalho da 17ª Região                                          6\n    Data da Disponibilização: Quinta-feira, 10 de Dezembro de 2026\n\n\n\n\n                        SEI 0001217-29.2026.5.17.0500\n\n                        Interessada: Secretaria de Gestão de Pessoas\n\n\n                        Assunto: Escala Anual de Férias 2027 - Desembargadores do Trabalho\n\n\n\n\n                                           Certifico que, em sessão administrativa virtual, com início em 3/12/2026 e término em 10/12/2026, sob a\n                        Presidência da Excelentíssima Desembargadora Alzenir Bollesi de Plá Loeffler, presentes os Excelentíssimos\n                        Desembargadores Wanda Lúcia Costa Leite França Decuzzi, Marcello Maciel Mancilha, Ana Paula Tauceda Branco, Mário\n                        Ribeiro Cantarino Neto, Daniele Corrêa Santa Catarina, Valério Soares Heringer, Valdir Donizetti Caixeta e Fátima Gomes\n                        Ferreira e, ainda, a Excelentíssima Procuradora do Trabalho, Dra. Janine Milbratz Fiorot,\n\n\n\n\n                                        Resolveu, o Egrégio Tribunal Regional do Trabalho da 17.ª Região, por unanimidade, aprovar a escala de\n                        férias dos Desembargadores do Trabalho para fruição em 2027, nos seguintes períodos:\n\n\n\n\n                                           1) Desembargador Cláudio Armando Couce de Menezes: 9 a 23/3/2027; 11 a 25/5/2027; 16 a 30/8/2027;e\n                        13 a 27/10/2027;\n\n\n\n\n                                        2) Desembargadora Wanda Lúcia Costa Leite França Decuzzi: 7 a 26/1/2027, com conversão em abono\n                        pecuniário do período de 27 a 5/2/2027; e 9/9 a 28/9/2027, com conversão em abono pecuniário do período de 29/9 a\n                        8/10/2027;\n\n\n\n\n                                         3) Desembargador Marcello Maciel Mancilha: 29/1 a 17/2/2027, com conversão em abono pecuniário do\n                        período de 18 a 27/2/2027; 15/3 a 13/4/2027; e 4/10 a 2/11/2027;\n\n\n\n\n                                           4) Desembargadora Ana Paula Tauceda Branco: 29/1/2027; 15/2 a 1º/3/2027; 12 a 26/7/2027; e 13/10 a\n                        11/11/2027;\n\n\n\n\n                                         5) Desembargador Mário Ribeiro Cantarino Neto: 22/4 a 11/5/2027, com conversão em abono pecuniário\n                        do período de 12 a 21/5/2027; e 2 a 21/8/2027, com conversão em abono pecuniário do período de 22 a 31/8/2027;\n\n\n\n\n                                         6) Desembargadora Daniele Corrêa Santa Catarina: 18/1 a 6/2/2027, com conversão em abono pecuniário\n                        do período de 7 a 16/2/2027; e 22/11 a 11/12/2027, com conversão em abono pecuniário do período de 12 a 21/11/2027;\n\n\n\n\n                                        7) Desembargadora Alzenir Bollesi de Plá Loeffler: 25 a 27/1/2027; 28/1 a 8/2/2027; 15/2 a 5/3/2027; 27/4 a\n                        16/5/2027, com conversão em abono pecuniário do período de 17 a 26/5/2027; e 3/11 a 22/11/2027, com conversão em\n\n\n\n\nCódigo para aferir autenticidade deste caderno: 243140\n\f    4604/2026                                               Tribunal Regional do Trabalho da 17ª Região                                        7\n    Data da Disponibilização: Quinta-feira, 10 de Dezembro de 2026\n\n\n\n\n                        abono pecuniário do período de 23/11 a 2/12/2027;\n\n\n\n\n                                         8) Desembargador Valério Soares Heringer: 7 a 26/1/2026, com conversão em abono pecuniário do\n                        período de 27/1 a 5/2/2027; e 2 a 31/8/2027;\n\n\n\n\n                                           9) Desembargador Valdir Donizetti Caixeta: 6/4 a 5/5/2027; e 9/9 a 8/10/2027;\n\n\n\n\n                                           10) Desembargador Luís Cláudio dos Santos Branco: 15/2 a 1º/3/2027; 12 a 26/7/2027; e 13/10 a\n                        11/11/2027;\n\n\n\n\n                                         11) Desembargadora Fátima Gomes Ferreira: 3 a 4/3/2027; 9 a 23/3/2027; 12 a 26/8/2027; 13 a 27/9/2027;\n                        e 13 a 27/10/2027.\n\n\n\n\n                                           Ausências justificadas dos Desembargadores Cláudio Armando Couce de Menezes e Luís Cláudio dos\n                        Santos Branco.\n\n\n\n\n                                        Ausência da Desembargadora Marise Medeiros Cavalcanti Chamberlain, em razão de decisão no processo\n                        SEI/CNJ nº 13589/2026.\n\n\n\n\n                                         Participaram da votação os Excelentíssimos Desembargadores Alzenir Bollesi de Plá Loeffler (Presidente),\n                        Wanda Lúcia Costa Leite França Decuzzi, Marcello Maciel Mancilha, Ana Paula Tauceda Branco, Mário Ribeiro Cantarino\n                        Neto, Daniele Corrêa Santa Catarina, Valério Soares Heringer, Valdir Donizetti Caixeta e Fátima Gomes Ferreira.\n\n\n\n\n                                           Sala de Sessões, 10 de dezembro de 2026.\n\n\n\n\n                                                                              Flávia Rasseli Chagas\n\n                                                                    Secretária do Tribunal Pleno em exercício\n\n\n\n\n                          Documento assinado eletronicamente por Flávia Rasseli Chagas, Técnica Judiciária, em 10/12/2026, às 15:37, conforme\n                          art. 1º, III, \"b\", da Lei 11.419/2006.\n\n\n\n                         A autenticidade do documento pode ser conferida no site https://www.trt17.jus.br/principal/documentos/autenticidade\n                         informando o código verificador 1365680 e o código CRC 175B6E6E.\n\n\nCódigo para aferir autenticidade deste caderno: 243140\n\f    4604/2026                                               Tribunal Regional do Trabalho da 17ª Região   8\n    Data da Disponibilização: Quinta-feira, 10 de Dezembro de 2026\n\n\n\n\n                                                                           ÍNDICE\n\n\n   SECRETARIA GERAL DA PRESIDÊNCIA                                     1\n    Ato                                                                1\n     Ato PRESI                                                         1\n   SECRETARIA DE CORREGEDORIA                                          3\n   REGIONAL\n    Ata                                                                3\n     Ata Correição Ordinária SECOR                                     3\n    Ato                                                                3\n     Ato                                                               3\n   SECRETARIA DO TRIBUNAL PLENO                                        5\n    Pauta                                                              5\n     Pauta Administrativa                                              5\n    Resolução                                                          5\n     Resolução Administrativa                                          5\n\n\n\n\nCódigo para aferir autenticidade deste caderno: 243140",
+      "text_truncated": false,
+      "strong_keywords": [],
+      "weak_keywords": [],
+      "score": 10
+    },
+    {
+      "source": "trt17",
+      "orgao": "Tribunal Regional do Trabalho da 17ª Região",
+      "identifica": "Ato SECOR N° 104/2026",
+      "text_resumo": "Ato SECOR N° 104/2026\n\n\n\n\n                                                           TRIBUNAL REGIONAL DO TRABALHO DA 17ª REGIÃO\n\n                                                                 SECOR – Secretaria da Corregedoria Regional\n\n\n\n\n                       Processo: 0000029-98.2026.5.17.0500\n\n                       Assunto(s): Normatização. Regulamentação\n\n                       Especificação: ATOS PRESI SECOR 2026\n\n                       Interessado(s):\n\n\n\n\nCódigo para aferir autenticidade deste caderno: 243140\n\f    4604/2026                                               Tribunal Regional do Trabalho da 17ª Região                                        4\n    Data da Disponibilização: Quinta-feira, 10 de Dezembro de 2026",
+      "text_truncated": false,
+      "strong_keywords": [],
+      "weak_keywords": [],
+      "score": 10
+    }
+  ]
+}
