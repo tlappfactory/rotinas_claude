@@ -1,7 +1,7 @@
 {
   "date": "2026-12-11",
-  "total_xml_files": 1088,
-  "matched_articles": 30,
+  "total_xml_files": 1134,
+  "matched_articles": 43,
   "discarded_individual_acts": {
     "total": 15,
     "by_section": {
@@ -42,6 +42,155 @@
     "controladoria geral da uniao"
   ],
   "articles": [
+    {
+      "id": "52622997",
+      "section": "DO1E",
+      "pub_date": "11/12/2026",
+      "art_type": "Resolução",
+      "art_category": "Ministério da Educação/Secretaria Executiva/Comitê de Governança Digital",
+      "identifica": "RESOLUÇÃO Nº 1º, DE 10 DE DEZEMBRO DE 2026",
+      "orgao": "",
+      "ementa": "Aprova o documento de Estratégia de Sustentação e Provimento da Infraestrutura Computacional no âmbito do Ministério da Educação.",
+      "titulo": "",
+      "subtitulo": "",
+      "texto_resumo": "RESOLUÇÃO Nº 1º, DE 10 DE DEZEMBRO DE 2026 Aprova o documento de Estratégia de Sustentação e Provimento da Infraestrutura Computacional no âmbito do Ministério da Educação. O COMITÊ DE GOVERNANÇA DIGITAL DO MINISTÉRIO DA EDUCAÇÃO, no uso das competências que lhe confere o art. 2º da Portaria MEC nº 565, de 28 de julho de 2021, e tendo em vista a Portaria SGD/MGI nº 2.715, de 21 de junho de 2023, e no Processo Administrativo nº 23000.037741/2026-99, resolve: Art. 1º Fica aprovado, na forma do Anexo a esta Resolução, o documento de Estratégia de Sustentação e Provimento da Infraestrutura Computacional do Ministério da Educação, em conformidade com a Portaria SGD/MGI nº 2.715, de 21 de junho de 2023. Art. 2º O estabelecimento da Estratégia de Sustentação e Provimento da Infraestrutura Computacional observou as seguintes diretrizes, conforme item 7.1 da Portaria SGD/MGI nº 2.715, de 21 de junho de 2023: I - mudanças na forma de execução da atividade laboral, tais como presencial, teletrabalho ou híbrido; II - transformação dos ambientes de trabalho individuais para colaborativos (coworking); III - políticas de adoção do teletrabalho; e IV - criticidade de determinadas atividades finalísticas. Art. 3º A área de Tecnologia da Informação - TI do Ministério da Educação deverá adotar, monitorar e garantir a aplicação das diretrizes estabelecidas na Estratégia de Sustentação e Provimento da Infraestrutura Computacional, visando garantir a continuidade operacional, a segurança da infraestrutura e a eficiência na gestão dos recursos tecnológicos. Art. 4º Esta Resolução entra em vigor na data de sua publicação. RODOLFO DE CARVALHO CABRAL Presidente do Comitê ANEXO DOCUMENTO ESTRATÉGIA DE SUSTENTAÇÃO E PROVIMENTO DA INFRAESTRUTURA COMPUTACIONAL 1. DIRETRIZES GERAIS 1.1. Da identificação de atividades críticas. 1.1.1. A criticidade das atividades deverá ser formalmente classificada pelas unidades de negócio, com apoio da Subsecretaria de Tecnologia da Informação e Comunicação do Ministério da Educação, considerando impacto na execução de políticas públicas, indisponibilidade tolerável, volume e sensibilidade dos dados tratados, dependência tecnológica e existência de solução alternativa. 1.1.2. Terão prioridade de provimento, substituição e suporte os postos vinculados aos sistemas e processos que sustentam serviços educacionais e administrativos essenciais, especialmente o Sistema Integrado de Monitoramento, Execução e Controle - Simec e os sistemas relacionados ao Programa Universidade para Todos - Prouni, Fundo de Financiamento Estudantil - Fies, Sistema de Seleção Unificada - Sisu, Exame Nacional do Ensino Médio - Enem, Programa Dinheiro Direto na Escola - PDDE, Plano de Ações Articuladas - PAR e Pé-de-Meia, sem prejuízo de outros que venham a ser classificados como críticos. 1.1.3. A continuidade das atividades críticas será apoiada por garantia técnica, estoque operacional de contingência dimensionado pela Subsecretaria de Tecnologia da Informação e Comunicação, procedimentos de substituição rápida, imagem corporativa padronizada, cópia segura dos dados institucionais e níveis mínimos de serviços estabelecidos em contratos de prestação de serviços e aquisição de equipamentos. 1.2. Do compartilhamento de recursos tecnológicos físicos e virtuais. 1.2.1. A aquisição de estações de trabalho físicas será a modalidade padrão, por apresentar maior aderência ao ambiente do Ministério da Educação, maior controle institucional sobre hardware, software, segurança e ciclo de vida, e menor dependência de conectividade e de decisões de terceiros. 1.2.2. O compartilhamento de monitores, estações de acoplamento, headsets, salas de videoconferência e outros recursos de uso comum poderá ser adotado em ambientes colaborativos, desde que preservados a identificação do usuário, o controle patrimonial, a higienização, a segurança física e a segregação lógica das sessões. 1.2.3. Soluções de VDI, DaaS ou PCaaS poderão ser avaliadas para escopos delimitados, mediante estudo comparativo específico que demonstre aderência funcional, segurança, capacidade de rede, custo total de propriedade, reversibilidade, disponibilidade e vantajosidade em relação à aquisição. 1.3. Da política de escolha de estação de trabalho (CYOD - Choose Your Own Device). 1.3.1. Não será adotado modelo de escolha irrestrita pelo usuário. O Ministério da Educação manterá catálogo técnico padronizado, com atribuição do equipamento pela Subsecretaria de Tecnologia da Informação e Comunicação conforme necessidade comprovada, forma de trabalho, mobilidade, criticidade, acessibilidade e carga computacional. 1.3.2. O catálogo será estruturado, no mínimo, nos seguintes perfis: Estação Fixa Padrão; Estação Fixa Intermediária; Estação Fixa de Alto Desempenho; Mobilidade Padrão; e Mobilidade com Alto Desempenho. 1.3.3. A mudança de perfil dependerá de justificativa da unidade demandante e validação técnica da Subsecretaria de Tecnologia da Informação e Comunicação. A revisão dos perfis deverá ocorrer antes de cada novo ciclo de contratação ou quando houver mudança relevante nas cargas de trabalho. 1.4. Do uso de equipamentos pessoais (BYOD - Bring Your Own Device). 1.4.1. O uso de equipamento pessoal não será admitido como forma regular de provimento de estação de trabalho nem para armazenamento local de dados institucionais, administração de ambientes ou execução de atividades que exijam controles corporativos de segurança. 1.4.2. Eventuais acessos pontuais a serviços institucionais por dispositivo pessoal somente poderão ocorrer nos serviços oficialmente habilitados, mediante autenticação forte, controles de acesso e demais salvaguardas definidas pela Subsecretaria de Tecnologia da Informação e Comunicação, sem caracterizar autorização geral de BYOD. 1.5. Das modalidades de contratação de estações de trabalho disponíveis no mercado. 1.5.1. Realizar estudos comparativos de viabilidade para aquisição, virtualização (VDI) e uso de estações de trabalho como servi",
+      "texto_truncated": true,
+      "assina": "",
+      "cargo": "",
+      "page": "6",
+      "edition": "233-E",
+      "url": "https://www.in.gov.br/web/dou/-/Resolucao CGD 1.2026-12362424",
+      "url_pagina_pesquisa": "https://www.in.gov.br/leiturajornal?data=11-12-2026&secao=do1e",
+      "orgao_emissor_hits": [],
+      "strong_keywords": [
+        "acessibilidade_inclusao",
+        "gestao_riscos",
+        "pesquisas_institucionais",
+        "planejamento_estrategico",
+        "sustentabilidade"
+      ],
+      "weak_keywords": [
+        "estatistica_pesquisa",
+        "governanca_geral",
+        "inclusao_diversidade",
+        "inovacao_processos",
+        "orcamento_estrategia",
+        "riscos_projetos",
+        "sustentabilidade_geral"
+      ],
+      "score": 32,
+      "xml_file": "612_20261211_24744618.xml"
+    },
+    {
+      "id": "52623000",
+      "section": "DO1E",
+      "pub_date": "11/12/2026",
+      "art_type": "Resolução",
+      "art_category": "Ministério da Educação/Secretaria Executiva/Comitê de Governança Digital",
+      "identifica": "RESOLUÇÃO Nº 2, DE 10 DE DEZEMBRO DE 2026",
+      "orgao": "",
+      "ementa": "Institui a estratégia de uso de software e serviços de computação em nuvem contendo os requisitos mínimos de segurança da informação para utilização segura no âmbito do Ministério da Educação.",
+      "titulo": "",
+      "subtitulo": "",
+      "texto_resumo": "RESOLUÇÃO Nº 2, DE 10 DE DEZEMBRO DE 2026 Institui a estratégia de uso de software e serviços de computação em nuvem contendo os requisitos mínimos de segurança da informação para utilização segura no âmbito do Ministério da Educação. O COMITÊ DE GOVERNANÇA DIGITAL DO MINISTÉRIO DA EDUCAÇÃO, no uso das atribuições que lhe foram conferidas pelo art. 2º da Portaria MEC Nº 565, de 28 de julho de 2021, e tendo em vista o disposto na Portaria SGD/MGI nº 5.950, de 26 de outubro de 2023, e na Instrução Normativa GSI/PR nº 5, de 30 de agosto de 2021, e o que consta do Processo Administrativo nº 23000.026265/2025-08, resolve: Art. 1º Fica instituída a Estratégia de Uso de Software e Serviços de Computação em Nuvem contendo as diretrizes e princípios para o uso destes no âmbito do Ministério da Educação. CAPÍTULO I DAS DISPOSIÇÕES GERAIS Art. 2º A Estratégia de Uso de Software e Serviços de Computação em Nuvem estabelece uma estrutura abrangente para orientar a adoção, implementação e gestão responsável dessas soluções, garantindo: I - a integridade e confiabilidade dos dados; II - a proteção da informação sensível; e III - a conformidade com as regulamentações tributárias e normas de segurança da informação. Art. 3º A estratégia compreende as seguintes categorias de software e serviços em nuvem: I - software com licenciamento permanente de direitos de uso; II - software com cessão temporária de direitos de uso; III - software como Serviço - SaaS; IV - infraestrutura como Serviço - IaaS; V - plataforma como Serviço - PaaS; VI - suporte técnico para software e serviços em nuvem; VII - serviços de operação e gerenciamento de recursos em nuvem; VIII - migração de recursos para ambiente de nuvem; IX - integração de serviços de computação em nuvem; X - consultoria especializada em softwares; e XI - consultoria especializada em serviços de computação em nuvem. Art. 4º A Estratégia de Uso de Software e Serviços de Computação em Nuvem aplica-se a todas as novas contratações de software e serviços de computação em nuvem no âmbito do Ministério da Educação. Parágrafo único. A Estratégia de Uso de Software e Serviços de Computação em Nuvem busca garantir a adoção de soluções alinhadas às diretrizes institucionais e às melhores práticas de segurança e eficiência tecnológica. CAPÍTULO II OBJETIVOS E COMPETÊNCIAS Art. 5º São objetivos desta estratégia: I - aprimorar a governança de nuvem aos objetivos estratégicos do Ministério da Educação; II - oferecer recursos em nuvem de forma ágil, eficiente e transparente, viabilizando o suporte e a expansão das políticas educacionais vigentes; III - ampliar a capacidade do Ministério da Educação para atender às demandas crescentes da sociedade e do ambiente digital em constante evolução; IV - apoiar a tomada de decisão e os instrumentos relacionados à adoção de soluções de computação em nuvem; V - fortalecer a segurança da informação, assegurando a proteção de dados e sistemas do Ministério da Educação no ambiente de nuvem; VI - otimizar custos, reduzindo gastos com infraestrutura, licenciamento de software e gestão de Tecnologia da Informação e Comunicação - TIC; VII - promover a capacitação contínua dos servidores do Ministério da Educação em tecnologias e serviços de computação em nuvem; VIII - mitigar riscos associados à adoção de novas tecnologias ou novas formas de contratação e uso de software e serviços de computação em nuvem; IX - garantir conformidade com a Lei nº 13.709, de 14 de agosto de 2018, e as políticas de segurança da informação do Ministério da Educação; X - monitorar e avaliar o desempenho das soluções em nuvem, ajustando estratégias conforme necessário; XI - modernizar a infraestrutura de TIC, adotando tecnologias inovadoras e flexíveis para atender às necessidades do Ministério da Educação; XII - ampliar a disponibilidade das soluções para aprimorar os serviços oferecidos pelo Ministério da Educação; e XIII - garantir a estabilidade, o desempenho e a escalabilidade das aplicações e infraestrutura adjacente, otimizando a experiência do usuário mesmo em cenários de alta demanda computacional. Art. 6º No âmbito desta estratégia, as seguintes competências são atribuídas: I - ao Comitê de Governança Digital - CGD, compete a aprovação da estratégia, a supervisão de sua execução e a definição das diretrizes gerais; II - ao Subcomitê de Segurança da Informação e Proteção de Dados - SSIP, incumbe a coordenação da implementação da estratégia, assegurando o alinhamento com o Plano Diretor de Tecnologia da Informação e Comunicação - PDTIC e as políticas relacionadas; III - à Subsecretaria de Tecnologia da Informação e Comunicação do Ministério da Educação, operando primariamente por meio de um Centro de Excelência em Nuvem (CCOE) com patrocínio executivo formal, compete o monitoramento da implementação da estratégia, bem como o planejamento, a coordenação, a orientação, a contratação, o gerenciamento e a operação dos serviços de nuvem; e IV - às demais áreas do Ministério da Educação, compete a utilização dos serviços de nuvem de forma eficiente e segura, em observância às diretrizes estabelecidas. CAPÍTULO III DIRETRIZES PARA DEFINIÇÃO DA ESTRATÉGIA DE USO DE SOFTWARE E DE SERVIÇOS DE COMPUTAÇÃO EM NUVEM Art. 7º São diretrizes para a adoção segura de soluções de computação em nuvem no Ministério da Educação: I - identificação das necessidades do negócio; II - seleção dos modelos de computação em nuvem mais adequados; III - avaliação de fornecedores e suas capacidades técnicas e de segurança; IV - definição de requisitos mínimos de segurança da informação; V - definição de diretrizes para gestão e o uso seguro de software e serviços em nuvem; VI - avaliação da infraestrutura de TIC necessária para suportar os serviços de nuvem; VII - estabelecimento dos princípios norteadores da estratégia; VIII - alinhamento com os planos estratégicos institucionais; IX - definição de metas e indicadores de desempenho para mensuração dos benefícios esperados; X - estratégias ",
+      "texto_truncated": true,
+      "assina": "",
+      "cargo": "",
+      "page": "8",
+      "edition": "233-E",
+      "url": "https://www.in.gov.br/web/dou/-/Resolucao CGD 2.2026-12362424",
+      "url_pagina_pesquisa": "https://www.in.gov.br/leiturajornal?data=11-12-2026&secao=do1e",
+      "orgao_emissor_hits": [],
+      "strong_keywords": [
+        "gestao_riscos",
+        "governanca",
+        "metas_nacionais",
+        "planejamento_estrategico"
+      ],
+      "weak_keywords": [
+        "estatistica_pesquisa",
+        "governanca_geral",
+        "inclusao_diversidade",
+        "inovacao_processos",
+        "orcamento_estrategia",
+        "riscos_projetos",
+        "selos_premios",
+        "sustentabilidade_geral"
+      ],
+      "score": 28,
+      "xml_file": "612_20261211_24744619.xml"
+    },
+    {
+      "id": "52603189",
+      "section": "DO1E",
+      "pub_date": "11/12/2026",
+      "art_type": "Instrução Normativa",
+      "art_category": "Controladoria-Geral da União/Ouvidoria-Geral da União",
+      "identifica": "INSTRUÇÃO NORMATIVA Nº 65, DE 8 DE DEZEMBRO DE 2026",
+      "orgao": "",
+      "ementa": "Regulamenta o Programa de Melhoria Continuada das Unidades de Ouvidoria do Sistema de Ouvidoria do Poder Executivo federal - PROMOUV, instituído pelo art. 73 da Portaria Normativa CGU nº 116, de 18 de março de 2024.",
+      "titulo": "",
+      "subtitulo": "",
+      "texto_resumo": "INSTRUÇÃO NORMATIVA Nº 65, DE 8 DE DEZEMBRO DE 2026 Regulamenta o Programa de Melhoria Continuada das Unidades de Ouvidoria do Sistema de Ouvidoria do Poder Executivo federal - PROMOUV, instituído pelo art. 73 da Portaria Normativa CGU nº 116, de 18 de março de 2024. A OUVIDORA-GERAL DA UNIÃO, no exercício das competências previstas no art. 79 da Portaria Normativa CGU nº 116, de 18 de março de 2024, no art. 15 do Anexo I do Decreto nº 11.330, de 1º de janeiro de 2023, e no art. 6º, caput, inciso IV, da Portaria Normativa CGU nº 164, de 30 de agosto de 2024, tendo em vista o disposto no art. 11 do Decreto nº 9.492, de 5 de setembro de 2018, nos arts. 73 a 76 da Portaria Normativa CGU nº 116, de 2024, e na Portaria Normativa CGU nº 238, de 8 de dezembro de 2025, e com base no Processo nº 00190.109436/2026-11, resolve: CAPÍTULO I DISPOSIÇÕES PRELIMINARES Art. 1º Esta Instrução Normativa regulamenta o Programa de Melhoria Continuada das Unidades de Ouvidoria do Sistema de Ouvidoria do Poder Executivo federal - PROMOUV, instituído pelo art. 73 da Portaria Normativa CGU nº 116, de 18 de março de 2024, e define as diretrizes, a estrutura, as etapas, a forma de execução e os instrumentos do Programa. Parágrafo único. O PROMOUV será executado por meio do autodiagnóstico do Modelo de Maturidade em Ouvidorias Públicas - MMOuP, de avaliações anuais, por amostragem, organizadas em ciclos avaliativos, e de outras metodologias definidas pela Ouvidoria-Geral da União, observado o disposto nos arts. 74 a 76 da Portaria Normativa CGU nº 116, de 2024. Art. 2º São diretrizes do PROMOUV: I - o desenvolvimento de uma cultura de aperfeiçoamento contínuo das ouvidorias públicas, com foco na melhoria da prestação dos serviços públicos ao cidadão; II - a produção e a oferta de subsídios para o desenvolvimento e o reconhecimento das ouvidorias como instância de integridade com relevância estratégica; III - a utilização de evidências e insumos analíticos produzidos a partir das manifestações de ouvidoria para subsidiar, de forma complementar, a supervisão, a avaliação, o monitoramento e o aperfeiçoamento das unidades setoriais do Sistema de Ouvidoria do Poder Executivo federal - SisOuv; IV - a integração dos resultados do PROMOUV às atividades do Programa de Formação Continuada em Ouvidoria - Profoco, de que trata a Portaria Normativa SE/CGU nº 253, de 29 de abril de 2026, de modo a orientar a definição de trilhas, conteúdos e capacitações com base em evidências; e V - a articulação entre os instrumentos de avaliação, capacitação e produção de conhecimento, de modo a orientar a atuação da Ouvidoria-Geral da União com base em resultados. Art. 3º Integram o PROMOUV, ainda, os seguintes instrumentos: I - o oferecimento de orientações técnicas, para casos concretos ou em abstrato, sobre temas de interesse do SisOuv; II - a manualização de procedimentos e a consolidação de entendimentos; III - o desenvolvimento de soluções técnicas e de capacidades adaptadas à realidade das unidades setoriais, inclusive de análise de dados e inteligência institucional no âmbito da iniciativa OUVData da Ouvidoria-Geral da União, para a produção de insumos analíticos e o aperfeiçoamento das unidades setoriais do SisOuv; e IV - a publicação de manuais, guias, matrizes de avaliação e demais documentos necessários à execução desta Instrução Normativa. § 1º Os insumos analíticos produzidos no âmbito das soluções técnicas de que trata o inciso III do caput poderão ser utilizados, de forma complementar, para subsidiar a supervisão, a seleção de amostras, a avaliação, o monitoramento, a formulação de recomendações e a definição de ações de capacitação no âmbito do Profoco. § 2º A utilização dos insumos de que trata o § 1º não dispensa a análise técnica da Ouvidoria-Geral da União nem substitui a avaliação individualizada das unidades de ouvidoria. § 3º O OUVData é um conjunto de iniciativas que utiliza inteligência artificial e análise de dados para identificar padrões e tendências nas manifestações registradas na Plataforma Integrada de Ouvidoria e Acesso à Informação - Fala.BR. § 4º A utilização e a divulgação dos insumos analíticos de que trata este artigo, inclusive os decorrentes do tratamento automatizado referido no § 3º, observarão a legislação de proteção de dados pessoais, o dever de resguardar a identidade dos manifestantes e o disposto no art. 72 da Portaria Normativa CGU nº 116, de 2024, vedada a divulgação de dados individualizados extraídos da Plataforma Fala.BR. § 5º A Ouvidoria-Geral da União poderá editar normas complementares para regulamentar a integração e a operacionalização dos instrumentos previstos neste artigo, observado o disposto no art. 79 da Portaria Normativa CGU nº 116, de 2024. Art. 4º No âmbito do PROMOUV, as competências da Ouvidoria-Geral da União, atuando pela Controladoria-Geral da União como órgão central do SisOuv, previstas no art. 11 do Decreto nº 9.492, de 2018, compreendem, em especial: I - a supervisão da atuação das unidades setoriais de ouvidoria, com base em: a) análise do tratamento dispensado pelas unidades setoriais às manifestações recebidas por meio da Plataforma Fala.BR; b) dados do Painel Resolveu?; c) resultados de que trata o art. 23; ou d) outros meios que evidenciem desconformidade na atuação da unidade setorial; e II - a avaliação do cumprimento dos critérios e procedimentos para nomeação, designação, exoneração, dispensa, permanência e recondução do titular da unidade setorial de ouvidoria, nos termos da Portaria Normativa CGU nº 238, de 8 de dezembro de 2025. CAPÍTULO II DO ACOMPANHAMENTO E DO APERFEIÇOAMENTO DAS UNIDADES SETORIAIS Seção I Das disposições gerais Art. 5º O acompanhamento das unidades setoriais, no exercício da competência de supervisão técnica, com vistas a verificar a adequada execução das atividades de ouvidoria e a promover o seu aperfeiçoamento, será realizado pela Ouvidoria-Geral da União por meio de avaliações anuais, por amostragem, organizadas em ciclos avalia",
+      "texto_truncated": true,
+      "assina": "",
+      "cargo": "",
+      "page": "33",
+      "edition": "233-E",
+      "url": "https://www.in.gov.br/web/dou/-/INSTRUCAO NORMATIVA 65 OGU 1-12349697",
+      "url_pagina_pesquisa": "https://www.in.gov.br/leiturajornal?data=11-12-2026&secao=do1e",
+      "orgao_emissor_hits": [
+        "controladoria-geral da uniao"
+      ],
+      "strong_keywords": [
+        "transparencia_integridade"
+      ],
+      "weak_keywords": [
+        "estatistica_pesquisa",
+        "governanca_geral",
+        "inovacao_processos",
+        "orcamento_estrategia",
+        "riscos_projetos",
+        "selos_premios"
+      ],
+      "score": 21,
+      "xml_file": "612_20261211_24725861.xml"
+    },
+    {
+      "id": "52627871",
+      "section": "DO1E",
+      "pub_date": "11/12/2026",
+      "art_type": "Resolução",
+      "art_category": "Ministério da Educação/Fundo Nacional de Desenvolvimento da Educação/Conselho Deliberativo",
+      "identifica": "RESOLUÇÃO CD/FNDE Nº 20, DE 10 DE DEZEMBRO DE 2026",
+      "orgao": "",
+      "ementa": "Dispõe sobre as diretrizes, os critérios e as formas de transferência, execução e prestação de contas dos recursos financeiros destinados ao Programa Dinheiro Direto na Escola - PDDE Equidade, nos moldes operacionais e regulamentares do Programa Dinheiro Direto na Escola - PDDE.",
+      "titulo": "",
+      "subtitulo": "",
+      "texto_resumo": "RESOLUÇÃO CD/FNDE Nº 20, DE 10 DE DEZEMBRO DE 2026 Dispõe sobre as diretrizes, os critérios e as formas de transferência, execução e prestação de contas dos recursos financeiros destinados ao Programa Dinheiro Direto na Escola - PDDE Equidade, nos moldes operacionais e regulamentares do Programa Dinheiro Direto na Escola - PDDE. O PRESIDENTE DO CONSELHO DELIBERATIVO DO FUNDO NACIONAL DE DESENVOLVIMENTO DA EDUCAÇÃO, no uso das atribuições que lhe conferem o art. 7º da Lei nº 5.537, de 21 de novembro de 1968, o art. 6º, inciso I, do Anexo I ao Decreto nº 12.458, de 21 de maio de 2025, e os arts. 3º e 6º, inciso VI, do Anexo à Resolução CD/FNDE nº 31, de 30 de setembro de 2003, e tendo em vista a Lei nº 11.273, de 6 de fevereiro de 2006, a Lei nº 11.947, de 16 de junho de 2009, a Portaria MEC nº 470, de 14 de maio de 2024, a Portaria MEC nº 538, de 24 de julho de 2025, a Portaria MEC nº 539, de 24 de julho de 2025, o Decreto nº 12.686, de 20 de outubro de 2025, e a Lei nº 9.394, de 20 de dezembro de 1996, resolve ad referendum: CAPÍTULO I DISPOSIÇÕES GERAIS Art. 1º Esta Resolução estabelece as diretrizes e os critérios para a transferência, a execução e a prestação de contas dos recursos financeiros destinados ao Programa Dinheiro Direto na Escola - PDDE Equidade. Parágrafo único. Aplicam-se ao PDDE Equidade as normas e os procedimentos operacionais do Programa Dinheiro Direto na Escola - PDDE, ressalvadas as disposições específicas desta Resolução. Art. 2º Os recursos financeiros repassados no âmbito do PDDE Equidade destinam-se à cobertura de despesas de custeio e de capital, relativas à manutenção e à realização de pequenos investimentos que contribuam para garantir o funcionamento e melhorar a infraestrutura física e pedagógica dos estabelecimentos de ensino. Parágrafo único. A classificação das despesas de custeio e de capital observará o disposto no Manual de Contabilidade Aplicada ao Setor Público - MCASP e nas normas aplicáveis ao PDDE. Art. 3º O PDDE Equidade tem por objetivo aprimorar as condições de oferta da educação básica e a infraestrutura física e pedagógica das escolas, com vistas a: I - garantir o direito à educação a todos os estudantes; II - promover a equidade; III - contribuir para a superação das desigualdades educacionais; IV - reconhecer e valorizar as diversidades; e V - promover a inclusão no ambiente escolar. Parágrafo único. O PDDE Equidade prestará assistência financeira, em caráter suplementar, aos seguintes estabelecimentos de ensino: I - escolas públicas de educação básica das redes estaduais, distrital e municipais; e II - escolas privadas de educação especial qualificadas como beneficentes de assistência social, de atendimento direto e gratuito ao público e conveniadas com o poder público. Art. 4º O PDDE Equidade é composto pelos seguintes eixos, observados os respectivos objetivos e as disposições desta Resolução: I - Salas de Recursos Multifuncionais - PDDE SRM, com o objetivo de apoiar a oferta do Atendimento Educacional Especializado - AEE, prioritariamente nas salas de recursos multifuncionais, mediante a aquisição de materiais pedagógicos, equipamentos multifuncionais e tecnologias assistivas destinados ao atendimento de estudantes com deficiência, transtorno do espectro autista ou altas habilidades ou superdotação, bem como de estudantes que constituem o público-alvo da educação bilíngue de surdos; II - Água, Esgotamento Sanitário, Agroecologia e Infraestrutura nas Escolas do Campo, Indígenas e Quilombolas - PDDE Água, Campo e Agroecologia, com o objetivo de apoiar a realização de adequações e benfeitorias na infraestrutura física das escolas do campo, indígenas e quilombolas, contribuir para a garantia do abastecimento de água em condições adequadas ao consumo humano e do esgotamento sanitário nos estabelecimentos de ensino beneficiários e promover o desenvolvimento de estudos e práticas agroecológicas nas escolas; e III - Diversidades - PDDE Diversidades, com o objetivo de promover a qualidade da oferta educacional nos estabelecimentos de ensino, respeitados os respectivos contextos, mediante o apoio às modalidades educacionais e às temáticas relacionadas às diversidades, no âmbito das competências da Secretaria de Educação Continuada, Alfabetização de Jovens e Adultos, Diversidade e Inclusão do Ministério da Educação, organizado nos seguintes subeixos: a) Educação Especial, com o objetivo de apoiar a universalização do acesso, da permanência, da participação e da aprendizagem de estudantes com deficiência, transtorno do espectro autista ou altas habilidades ou superdotação em salas comuns do ensino regular; b) Educação Bilíngue de Surdos, com o objetivo de apoiar a garantia do acesso, da permanência, da participação e da aprendizagem de estudantes surdos, surdocegos, com deficiência auditiva sinalizantes, surdos com altas habilidades ou superdotação ou surdos sinalizantes com outras deficiências associadas nas escolas bilíngues de surdos, nas escolas-polo bilíngues de surdos e nas classes ou turmas bilíngues de surdos; c) Educação de Jovens e Adultos - EJA, com o objetivo de estimular e apoiar a oferta de educação de qualidade nessa modalidade, de modo a contribuir para a redução do analfabetismo e para a ampliação do acesso, da permanência e da conclusão dos estudos pelos estudantes da EJA; d) Educação do Campo, das Águas e das Florestas, com o objetivo de estimular e apoiar o desenvolvimento de práticas pedagógicas alinhadas aos contextos e às necessidades das escolas do campo, das águas e das florestas; e) Educação Escolar Indígena - Territórios Etnoeducacionais - TEE, com o objetivo de estimular e apoiar a implementação dos TEE e promover a organização e a oferta educacional das escolas indígenas, respeitadas suas especificidades etnoterritoriais; f) Educação Escolar Quilombola, com o objetivo de estimular e apoiar a oferta de educação de qualidade nas escolas quilombolas; g) Educação para as Relações Étnico-Raciais, com o objetivo de promove",
+      "texto_truncated": true,
+      "assina": "",
+      "cargo": "",
+      "page": "1",
+      "edition": "233-C",
+      "url": "https://www.in.gov.br/web/dou/-/FNDE_1 RESOLUCAO CD FNDE NA 20 D-12363458",
+      "url_pagina_pesquisa": "https://www.in.gov.br/leiturajornal?data=11-12-2026&secao=do1e",
+      "orgao_emissor_hits": [],
+      "strong_keywords": [
+        "acessibilidade_inclusao",
+        "transparencia_integridade"
+      ],
+      "weak_keywords": [
+        "estatistica_pesquisa",
+        "governanca_geral",
+        "inclusao_diversidade",
+        "orcamento_estrategia",
+        "riscos_projetos",
+        "sustentabilidade_geral"
+      ],
+      "score": 16,
+      "xml_file": "602_20261211_24745992.xml"
+    },
     {
       "id": "52618681",
       "section": "DO2",
@@ -206,6 +355,40 @@
       "xml_file": "515_20261211_24732297.xml"
     },
     {
+      "id": "52606915",
+      "section": "DO1E",
+      "pub_date": "11/12/2026",
+      "art_type": "Portaria",
+      "art_category": "Ministério do Meio Ambiente e Mudança do Clima/Gabinete do Ministro",
+      "identifica": "",
+      "orgao": "",
+      "ementa": "",
+      "titulo": "",
+      "subtitulo": "",
+      "texto_resumo": "36 Eixo 7 - Diagnóstico, Monitoramento e Avaliação Realizar seminário técnico para construção da Agenda Nacional da Pesca contra a Poluição por Plástico Seminário técnico realizado. Ser um marco importante para o setor pesqueiro na busca por um futuro mais sustentável; Relatório dos resultados e contribuições técnicas do Seminário. dez/2027 OGU, Cooperação internacional MPA MMA/SBC, MMA/SMC, MMA/SQA, MCTI, IICA Mobilização do setor para o enfrentamento da poluição por plástico. 37 Eixo 8 - Fomento e Financiamento Propor fontes de financiamento e linhas de crédito específicas para os setores que atuam com produtos e modelos de negócio circulares, reciclagem, compostagem e biodigestão 1. Tudo na Circularidade; - 2. Eco Invest Brasil; 1. Ampliar o acesso ao mercado de Crédito de Logística Reversa - CLR 1. Volume total de recursos mobilizados; Número de cooperativas atendidas. 1. Contínuo 2. 2026 1. BNDES 2. MF MDIC/SEV 1. BNDES 2. MF 3, 4 e 5. BNDES 6. Finep 7. Caixa FNEC 3. BNDES Finem-Saneamento Ambiental e Recursos Hídricos; Meio Ambiente - Recuperação para redes de cooperativas (federações e confederações), cooperativas. 2. Número de leilões realizados; Valor disponibilizado que contemple a circularidade; 3, 4, 5 e 6 - contínuo 7. 2026 Número de propostas que contemplem a circularidade. de passivos ambientais; Meio Ambiente - Planejamento e Gestão e Meio Ambiente - estufa e à adaptação às mudanças do clima e aos seus efeitos 3 e 4. Número de propostas aprovadas; Número de solicitantes por tipo de empresa ou instituição; Número de objetos Redução do uso de recursos naturais e materiais; 4. BNDES Programa Fundo Clima - Indústria Verde (002/2025) de emissões de gases de efeito estufa e à adaptação aos efeitos da mudança do clima; (itens financiados) por proposta apoiados; Percentual do valor investido em proposta sobre o total anual disponível. (parcela reembolsável do FNMC); 5. Fundo Clima - não reembolsável (FNMC/MMA) 6. Oferecer subvenção econômica para projetos inovadores e de risco 5. Número de operações aprovadas; Valor aprovado para o fundo (Lei Orçamentária Anual). 3, 4 e 5. BNDES 6. Finep 7. Caixa tecnológico que fomentem a reindustrialização do Brasil; 7. Edital 001/2025 - Promover a recuperação de áreas alteradas e degradadas para fins produtivos, 6. Mais inovação (FINEP); com vistas à adequação e à regularização ambiental 6. Percentual de empresas habilitadas; Percentual de participação de ICTs e Startup. da agricultura familiar e à ampliação da capacidade de produção de alimentos saudáveis e de produtos 7. Editais CAIXA: Edital Caixa - Agricultura regenerativa (001/2025) e Economia Circular e sistemas agrossilvipastoris. Edital 002/2025 - Impulsionar iniciativas 7. Edital 001/2025 - Número de propostas aprovadas por recorte geográfico definido (edital); Edital 002/2025 - Número de projetos aprovados 38 Eixo 8 - Fomento e Financiamento Incentivar a contratação de catadoras e catadores de materiais recicláveis e reciclados, bem como atividades que envolvam a coleta, transporte, triagem e o processamento de resíduos, além de comunidades ligadas a manejos regenerativos para programas de conscientização ambiental 1. Programa Pró-catador; 2. Inter redes (redes de cooperativas); 1. Promover inclusão socioeconômica de catadores e catadoras, por meio de ações 1. Cooperativas formalizadas; Índice de Recuperação de Material. 1. Anual 2. 2026 3. 4. 2027 6. Caixa 7. ABDI MDIC/SEV 1. CIISC/SGPR 2. MMA 3. MMA 4. ABDI 5. MDIC 6. Caixa 7. BNDES FNEC junto a catadores autônomos ou organizados em cooperativas, 2. Cooperativas formalizadas; Índice de recuperação de material. a prefeituras e outros atores da cadeia de reciclagem. 3. Decreto aprovado e publicado. 4. Aumento médio no volume de recicláveis coletados; Crescimento médio da renda média dos cooperados. 2.Fortalecer cooperativas de catadores com inclusão social, econômica 5. Guia orientativo de PSA elaborado e validado; Quantidade de downloads, oficinas e webinars realizados. e tecnológica. Promover capacitação, logística compartilhada 6. Número de projetos aprovados. e plataformas digitais para gestão de resíduos. 7. Volume total de recursos mobilizados; Número de cooperativas atendidas Valorizar a cadeia de valores da reciclagem, ampliando mercados e gerando impacto ambiental positivo. 3. Regulamentar, por meio de decreto, a Política Nacional de PSA e o Programa Federal de PSA, instituídos pela Lei nº 14.119, de 13 de janeiro de 2021. 5. 2026 6. 2026 7. contínuo 4. Fortalecer a cadeia de reciclagem com foco em cooperativas de catadores e catadoras. Lançado no DF e envolve Centcoop, Rede Alternativa e Central Centro-Oeste - CCO, sendo um modelo de política pública replicável nacionalmente. 3. Regulamentação de Pagamento por Serviços Ambientais - PSA; 5. Desenvolver guia com estudos de caso, diretrizes práticas e modelos operacionais de PSA voltados a grandes geradores, promovendo soluções replicáveis e adaptáveis a diferentes contextos. 6. Impulsionar iniciativas que transformem resíduos em produtos de valor agregado por meio da Economia Circular. 7. Ampliar o acesso ao mercado de CLR para redes de cooperativas (federações 4. Programa Coopera+; 5. Elaboração de guia orientativo (cases) de PSA para grandes geradores; ou confederações), cooperativas singulares e associações de catadores de materiais recicláveis 39 Eixo 8 - Fomento e Financiamento Elaborar proposta de programa de PSA para catadores de materiais recicláveis, com ênfase em plástico Nota conceitual de programa de PSA para catadores de materiais recicláveis, com ênfase no plástico. . Valorização e reconhecimento dos serviços ambientais prestados Reuniões e eventos realizados para qualificação da proposta de programa; Nota conceitual do programa elaborada. dez/2027 OGU MMA/SBC MMA/SMC, MMA/SQA, MIDR pelos catadores e catadoras de materiais recicláveis; Diminuição da poluição por plástico 40 Eixo 8 - Fomento e Financiamento Implementar projetos-piloto para o enfrentamento da polu",
+      "texto_truncated": true,
+      "assina": "",
+      "cargo": "",
+      "page": "30",
+      "edition": "233-E",
+      "url": "https://www.in.gov.br/web/dou/-/ATO PORTARIA MMA_004-12357633",
+      "url_pagina_pesquisa": "https://www.in.gov.br/leiturajornal?data=11-12-2026&secao=do1e",
+      "orgao_emissor_hits": [],
+      "strong_keywords": [
+        "sustentabilidade"
+      ],
+      "weak_keywords": [
+        "governanca_geral",
+        "inclusao_diversidade",
+        "inovacao_processos",
+        "orcamento_estrategia",
+        "riscos_projetos",
+        "sustentabilidade_geral"
+      ],
+      "score": 11,
+      "xml_file": "612_20261211_24735321-4.xml"
+    },
+    {
       "id": "52603933",
       "section": "DO2",
       "pub_date": "11/12/2026",
@@ -351,6 +534,105 @@
       "xml_file": "529_20261211_24737249.xml"
     },
     {
+      "id": "52606909",
+      "section": "DO1E",
+      "pub_date": "11/12/2026",
+      "art_type": "Portaria",
+      "art_category": "Ministério do Meio Ambiente e Mudança do Clima/Gabinete do Ministro",
+      "identifica": "",
+      "orgao": "",
+      "ementa": "",
+      "titulo": "",
+      "subtitulo": "",
+      "texto_resumo": "13 Eixo 2 - Prevenção e Circularidade Adotar medidas com vistas à redução ou eliminação da utilização de plásticos de uso único nos órgãos ambientais federais, considerando a viabilidade técnica e econômica delas. Medidas adotadas. Redução do uso de plásticos de uso único nos órgãos ambientais federais. Redução na compra de plásticos de uso único pelos órgãos ambientais federais. dez/2027 OGU MMA/SECEX MMA/SMC, MMA/SQA, IBAMA, ICMBIO, SFB, JBRJ 14 Eixo 2 - Prevenção e Circularidade Incluir o enfrentamento da poluição por plástico nos Eixos Temáticos do Programa Agenda Ambiental na Administração Pública - A3P Revisão do material A3P. Orientação aos gestores públicos para o enfrentamento da poluição por plástico no oceano, incluindo a necessidade Eixos Temáticos do Programa A3P revisados, incorporando medidas para o enfrentamento da poluição por plástico. dez/2027 OGU, Cooperação internacional, Cooperação nacional MMA/SECEX MMA/SMC, MMA/SQA, UNESCO da redução gradual da utilização de plásticos de uso único, quando técnica e economicamente viável; Promoção de práticas sustentáveis na administração pública, que incluam a redução gradual da utilização de plásticos de uso único nas compras. e contratações públicas; Redução da quantidade de materiais plásticos de uso único nas compras realizadas pelas instituições da administração pública aderentes ao Programa A3P, bem como na geração destes resíduos. 15 Eixo 2 - Prevenção e Circularidade Firmar termos de fomento e de colaboração com organizações de catadores de materiais recicláveis, incluindo a destinação ambientalmente adequada dos resíduos plásticos Ampliação da coleta, triagem e reciclagem dos resíduos plásticos,. Aumento do apoio a organizações de catadores para promover a ampliação da coleta, triagem e reciclagem de resíduos plásticos. Termos de fomento e de colaboração firmados. dez/2027 OGU, FNMA MMA/SQA Congresso Nacional, FUNASA, Cooperativas de catadores/as de materiais recicláveis contribuindo, de forma indireta, para a promoção da equidade climática, por meio da inclusão socioprodutiva de catadores e do fortalecimento de cadeias de reciclagem com base territorial 16 Eixo 2 - Prevenção e Circularidade Apoiar a implementação de projetos de coleta seletiva e reciclagem de plástico no âmbito da Lei nº 14.260, de 8 de dezembro de 2021 Projetos de coleta seletiva e reciclagem de resíduos plásticos apoiados, contribuindo, Aumento da coleta seletiva e da reciclagem de plástico com inclusão social. Projetos de gestão de resíduos plásticos aprovados. dez/2027 OGU, Lei nº 14.260, de 8 de dezembro de 2021 MMA/SQA MMA/SMC, MIDR, Cooperativas de catadores/as de materiais recicláveis de forma indireta, para a promoção da equidade climática, por meio da inclusão socioprodutiva de catadores e do fortalecimento de cadeias de reciclagem com base territorial. 17 Eixo 2 - Prevenção e Circularidade Disponibilizar o Cadastro Nacional de Substâncias Químicas de forma a colher dados sobre substâncias químicas, inclusive polímeros e as adicionadas em plásticos Disponibilização do sistema para cadastramento. Aumentar a transparência sobre os tipos de substâncias químicas que circulam no país. Protótipo do sistema do Cadastro Nacional de Substâncias Químicas. dez/2027 OGU, Cooperação internacional MMA/SQA PNUMA, Setor privado 18 Eixo 4 - Educação ambiental e sensibilização pública Criar Think Tank e Hub de Circularidade de Plásticos Think Tank e Hub de circularidade de plásticos estabelecido. Mudança social e comportamental em relação à circularidade do plástico no setor HORECA. Think Tank e Hub de Circularidade de Plásticos estabelecido. dez/2026 OGU, Cooperação internacional MCTI/SEPPE MDIC, MMA, MTUR, MRE, MCIDADES 19 Eixo 4 - Educação ambiental e sensibilização pública Realizar campanhas anuais de conscientização sobre o uso de plástico no setor HORECA e seus consumidores Campanhas elaboradas. Mudança social e comportamental em relação ao consumo e descarte do plástico no setor HORECA. Número de campanhas de conscientização nacional realizadas. dez/2027 OGU, Cooperação internacional MCTI/SEPPE MDIC, MMA, MTUR, MRE, MCIDADES 20 Eixo 4 - Educação ambiental e sensibilização pública Realizar webinários temáticos sobre a poluição por plástico Série de webinários sobre poluição por plástico disponíveis. Disseminação do melhor conhecimento técnico-científico disponível sobre causas e efeitos da poluição por plástico. Webinários disponibilizados na web. dez/2027 OGU MMA/SMC MCTI, MPA, MPOR, MS, ICMBIO, ANTAQ, MARINHA DO BRASIL, MPF, Academia 21 Eixo 4 - Educação ambiental e sensibilização pública Elaborar materiais e apoiar eventos culturais para sensibilização pública sobre causas e efeitos da poluição por plástico, incluindo o combate à desinformação Materiais para o combate à desinformação sobre a poluição por plástico elaborados e divulgados; eventos apoiados e realizados. Sensibilização e conscientização da população sobre os impactos ambientais, sociais, Materiais elaborados e divulgados. dez/2027 OGU MMA/SMC MMA/SQA, MCTI, Academia, MS econômicos e sobre a saúde humana da poluição por plástico. 22 Eixo 4 - Educação ambiental e sensibilização pública Sensibilizar membros da Comissão Nacional para implementação da Convenção-Quadro sobre controle do uso do tabaco - Conicq para desenvolver ações estratégicas para o enfrentamento da poluição por plástico Deliberação na Conicq sobre medidas para prevenção da poluição plástica decorrente do uso do tabaco. Implementação de medidas para o enfrentamento da poluição por plástico decorrente do uso do tabaco. Propostas de ações a serem desenvolvidas. dez/2026 OGU MMA/SQA MCTI, MDIC, AGU, FIOCRUZ, ANVISA, MS 23 Eixo 5 - Ciência, Tecnologia e Inovação Apresentar os resultados da Chamada CNPq/MCTI-FNDCT CT-Petro nº 43/2022 (fomento a soluções tecnológicas e monitoramento de ambientes marinhos para redução de impactos ambientais causados por plásticos e seus subprodutos) Resultados finais dos projetos divulgados e discuti",
+      "texto_truncated": true,
+      "assina": "",
+      "cargo": "",
+      "page": "28",
+      "edition": "233-E",
+      "url": "https://www.in.gov.br/web/dou/-/ATO PORTARIA MMA_002-12357633",
+      "url_pagina_pesquisa": "https://www.in.gov.br/leiturajornal?data=11-12-2026&secao=do1e",
+      "orgao_emissor_hits": [],
+      "strong_keywords": [
+        "sustentabilidade"
+      ],
+      "weak_keywords": [
+        "inclusao_diversidade",
+        "inovacao_processos",
+        "riscos_projetos",
+        "selos_premios",
+        "sustentabilidade_geral"
+      ],
+      "score": 10,
+      "xml_file": "612_20261211_24735321-2.xml"
+    },
+    {
+      "id": "52614800",
+      "section": "DO1E",
+      "pub_date": "11/12/2026",
+      "art_type": "Portaria",
+      "art_category": "Ministério dos Povos Indígenas/Gabinete do Ministro",
+      "identifica": "PORTARIA INTERMINISTERIAL MPI/MAPA Nº 11, DE 9 DE DEZEMBRO DE 2026",
+      "orgao": "",
+      "ementa": "Institui o Programa Aldeia Produtiva e o seu Comitê Executivo, no âmbito do Ministério dos Povos Indígenas e do Ministério da Agricultura e Pecuária, e dispõe sobre seus objetivos, princípios, governança e funcionamento.",
+      "titulo": "",
+      "subtitulo": "",
+      "texto_resumo": "PORTARIA INTERMINISTERIAL MPI/MAPA Nº 11, DE 9 DE DEZEMBRO DE 2026 Institui o Programa Aldeia Produtiva e o seu Comitê Executivo, no âmbito do Ministério dos Povos Indígenas e do Ministério da Agricultura e Pecuária, e dispõe sobre seus objetivos, princípios, governança e funcionamento. O MINISTRO DE ESTADO DOS POVOS INDÍGENAS E O MINISTRO DE ESTADO DA AGRICULTURA E PECUÁRIA, no uso das atribuições que lhes conferem os incisos I, II e IV do parágrafo único do art. 87 da Constituição, e tendo em vista o disposto nos arts. 19 e 42 da Lei nº 14.600, de 19 de junho de 2023, no Anexo I do Decreto nº 11.355, de 1º de janeiro de 2023 e o Decreto nº 11.332, de 1º de janeiro de 2023, resolvem: Art. 1º Fica instituído, no âmbito do Ministério dos Povos Indígenas e do Ministério da Agricultura e Pecuária, o Programa Aldeia Produtiva com os seguintes objetivos: I - fomentar a produção nas comunidades indígenas e o uso sustentável dos recursos naturais de suas terras e territórios; II - promover a participação e governança indígena em processos e iniciativas de gestão ambiental e territorial; III - apoiar projetos voltados à conservação dos biomas, ao uso sustentável dos recursos naturais, à segurança alimentar e à proteção e recuperação ambiental nos territórios indígenas; IV - apoiar projetos voltados para sistemas agrícolas sustentáveis, agroecológicos e agroflorestais, respeitadas as práticas dos povos indígenas; e V - apoiar projetos e iniciativas indígenas de capacitação, formação, intercâmbio de conhecimentos e educação para sustentabilidade, cooperativismo e empreendedorismo dos povos indígenas. Parágrafo único. Os ministérios de que trata o caput poderão articular e desenvolver parcerias com outros órgãos governamentais, com o setor privado e com a sociedade civil para a implementação dos seus objetivos estratégicos, bem como o estabelecimento de regramento próprio relativo aos prazos e condições do Programa Aldeia Produtiva. Art. 2º O Programa Aldeia Produtiva terá os seguintes princípios: I - protagonismo e autonomia sociocultural dos povos indígenas, respeitando a diversidade de gênero e geracional; II - reconhecimento, respeito e valorização das cosmologias, espiritualidades, epistemologias, usos, costumes, línguas, tradições e especificidades de cada povo indígena; III - reconhecimento e apoio ao fortalecimento das organizações sociais e políticas dos povos, garantindo suas expressões e modos próprios de transmissão dos conhecimentos; IV - proteção e valorização dos saberes, práticas e conhecimentos dos povos indígenas e de seus sistemas de manejo e conservação dos recursos naturais; V - cooperativismo e empreendedorismo indígena voltado à promoção e fortalecimento da sustentabilidade econômica e da sociobioeconomia dos povos indígenas; e VI - respeito ao bem viver dos povos indígenas e observância ao direito à consulta livre, prévia e informada. Art. 3º Fica instituído o Comitê Executivo do Programa Aldeia Produtiva, de caráter deliberativo, com a finalidade de coordenar o Programa Aldeia Produtiva. Art. 4º Ao Comitê Executivo do Programa Aldeia Produtiva compete: I - coordenar a elaboração, a implementação, o monitoramento e a avaliação das ações do Programa Aldeia Produtiva, assegurando sua execução de forma articulada entre os ministérios e demais parceiros; II - aprovar diretrizes, estratégias, planos de ação e critérios de seleção de projetos no âmbito do Programa, em consonância com os princípios e objetivos estabelecidos nesta norma; III - promover a articulação interinstitucional entre os órgãos públicos federais, estaduais, distritais e municipais, bem como com organizações da sociedade civil e representantes dos povos indígenas, com vistas ao fortalecimento das ações do Programa; IV - acompanhar a execução orçamentária e financeira do Programa, promovendo a transparência e a eficiência na alocação dos recursos; V - propor normativos complementares, ajustes e aprimoramentos ao funcionamento do Programa; VI - garantir a participação representativa dos povos indígenas na governança do Programa, respeitando sua diversidade e formas próprias de organização social e política; VII - elaborar e aprovar o regimento interno do Comitê Executivo. Art. 5º O Comitê Executivo do Programa Aldeia Produtiva será composto por representantes, titulares e suplentes, dos seguintes órgãos e entidades: I - Ministério dos Povos Indígenas - MPI; II - Ministério da Agricultura e Pecuária - MAPA; III - Ministério do Desenvolvimento Agrário e Agricultura Familiar - MDA; IV - Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome - MDS; V - Ministério do Trabalho e Emprego - MTE; VI - Ministério da Pesca e Aquicultura - MPA; VII - Ministério do Meio Ambiente e Mudança do Clima - MMA; VIII - Fundação Nacional dos Povos Indígenas - Funai; IX - Conselho Nacional de Política Indigenista - CNPI; X - Comitê Gestor da Política Nacional de Gestão Territorial e Ambiental de Terras Indígenas - CG-PNGATI; XI - Conselho Nacional de Segurança Alimentar e Nutricional - Consea; e XII - Comissão Nacional de Agroecologia e Produção Orgânica - CNAPO. § 1º Os membros do Comitê serão indicados pelos titulares dos órgãos e entidades representados e designados em ato conjunto pelos Secretários-Executivos de ambos os Ministérios. § 2º O Comitê será presidido pelo Secretário-Executivo do Ministério dos Povos Indígenas e, na sua ausência, pelo Secretário-Executivo do Ministério da Agricultura e Pecuária. § 3º A Secretaria-Executiva do Comitê ficará a cargo, de forma conjunta, da Secretaria Nacional de Gestão Ambiental e Territorial Indígena e da Secretaria de Desenvolvimento Rural. § 4º O Comitê poderá convidar especialistas de outros órgãos e entidades, públicos e privados, para participar de reuniões específicas, sempre que seus conhecimentos, suas habilidades e suas competências possam ser necessários ao cumprimento de sua finalidade, em caráter eventual e gratuito. Art. 6º O Comitê Executivo do Programa ",
+      "texto_truncated": true,
+      "assina": "",
+      "cargo": "",
+      "page": "32",
+      "edition": "233-E",
+      "url": "https://www.in.gov.br/web/dou/-/ATO PORTARIA INTERMINISTERIAL MP-12362060",
+      "url_pagina_pesquisa": "https://www.in.gov.br/leiturajornal?data=11-12-2026&secao=do1e",
+      "orgao_emissor_hits": [],
+      "strong_keywords": [
+        "planejamento_estrategico"
+      ],
+      "weak_keywords": [
+        "governanca_geral",
+        "inclusao_diversidade",
+        "riscos_projetos",
+        "selos_premios",
+        "sustentabilidade_geral"
+      ],
+      "score": 10,
+      "xml_file": "612_20261211_24744143.xml"
+    },
+    {
+      "id": "52608008",
+      "section": "DO1E",
+      "pub_date": "11/12/2026",
+      "art_type": "Portaria",
+      "art_category": "Ministério do Desenvolvimento Agrário e Agricultura Familiar/Instituto Nacional de Colonização e Reforma Agrária/Gabinete",
+      "identifica": "PORTARIA Nº 2.371, DE 10 DE DEZEMBRO DE 2026",
+      "orgao": "",
+      "ementa": "Institui o Grupo Executivo de Preparação e Resposta aos Eventos Climáticos Extremos no âmbito do Instituto Nacional de Colonização e Reforma Agrária (INCRA).",
+      "titulo": "",
+      "subtitulo": "",
+      "texto_resumo": "PORTARIA Nº 2.371, DE 10 DE DEZEMBRO DE 2026 Institui o Grupo Executivo de Preparação e Resposta aos Eventos Climáticos Extremos no âmbito do Instituto Nacional de Colonização e Reforma Agrária (INCRA). O PRESIDENTE DO INSTITUTO NACIONAL DE COLONIZAÇÃO E REFORMA AGRÁRIA - INCRA, no uso das atribuições que lhe foram conferidas pelos a incisos II e VII do art. 22 do Anexo I ao Decreto nº 11.232, de 10 de outubro de 2022, e suas alterações, e tendo em vista o disposto no Regimento Interno da Autarquia, e Considerando a ocorrência do fenômeno El Niño 2026/2027 e seus impactos sobre os territórios e as populações abrangidos pelas políticas públicas do INCRA; Considerando a necessidade de atuação integrada da Autarquia na prevenção, preparação, resposta, mitigação, recuperação e adaptação diante dos incêndios florestais e demais eventos climáticos extremos; Considerando as decisões proferidas pelo Supremo Tribunal Federal no âmbito da Arguição de Descumprimento de Preceito Fundamental (ADPF) nº 743; Considerando a Ação Civil Pública nº 1080177-92.2026.4.01.3900; Considerando o Plano de Ação do INCRA para Enfrentamento aos Incêndios, constante do Processo Administrativo nº 54000.111950/2026-35; Considerando a aprovação do Regimento Interno do INCRA pela Portaria nº 2.344, de 23 de novembro de 2026, cuja vigência observará o prazo nela previsto, e a estrutura organizacional nele definida; Considerando as diretrizes para elaboração e implementação dos Planos Regionais de Preparação e Resposta aos Impactos do El Niño 2026/2027, estabelecidas pela Nota Técnica nº 4193/2026 e pelo Ofício Circular nº 922/2026/DE, constantes do Processo Administrativo nº 54000.120625/2026-63; resolve: Art. 1º Fica instituído o Grupo Executivo de Preparação e Resposta aos Eventos Climáticos Extremos (GECLIMA), de abrangência nacional, com a finalidade de coordenar, articular e acompanhar as ações institucionais de prevenção, preparação, resposta, mitigação, recuperação e adaptação aos impactos do fenômeno El Niño e de outros eventos climáticos extremos, bem como as medidas de natureza fundiária, ambiental e de proteção territorial relacionadas. Art. 2º Compete ao GECLIMA: I - Estabelecer prioridades, metas, cronogramas e estratégias de atuação integrada das unidades administrativas centrais e descentralizadas; II - Acompanhar a implementação dos Planos Regionais de Preparação e Resposta aos Impactos do El Niño 2026/2027 e das demais ações abrangidas por esta Portaria; III - Promover a integração das informações e dos instrumentos institucionais de monitoramento, inteligência territorial, fiscalização, governança fundiária e desenvolvimento sustentável; IV - Promover a articulação interinstitucional e identificar as necessidades de mobilização de recursos humanos, tecnológicos, logísticos, orçamentários e financeiros; V - Acompanhar as providências administrativas relacionadas às demandas judiciais pertinentes ao seu objeto, em articulação com a Procuradoria Federal Especializada junto ao INCRA; e VI - Avaliar os resultados, identificar entraves à execução das ações e subsidiar a Presidência na adoção das providências necessárias. Art. 3º O GECLIMA será composto pelos titulares das seguintes unidades: I - Diretoria de Gestão Estratégica (DE), que o coordenará; II - Diretoria de Obtenção de Terras (DT); III - Diretoria de Governança da Terra (DF); IV - Diretoria de Desenvolvimento Sustentável (DD); V - Diretoria de Territórios Quilombolas (DQ); e VI - Assessoria de Comunicação Social e Eventos (ASCOM). § 1º Os membros serão representados, em suas ausências e impedimentos, pelos respectivos substitutos legais. § 2º Participarão dos trabalhos do GECLIMA os titulares das coordenações-gerais competentes, os Superintendentes Regionais, os chefes das unidades descentralizadas envolvidas e os pontos focais designados para acompanhamento das ações relativas ao El Niño. § 3º A coordenação do GECLIMA poderá convidar representantes das demais unidades administrativas do INCRA e de outros órgãos e entidades para participar de suas reuniões, observada a legislação aplicável. § 4º A secretaria-executiva do GECLIMA será exercida pela Coordenação-Geral de Planejamento Estratégico (DEP). Art. 4 º As unidades administrativas integrantes do GECLIMA, por intermédio de suas coordenações-gerais e demais unidades competentes, observadas as atribuições estabelecidas no Regimento Interno do INCRA, aprovado pela Portaria nº 2.344, de 23 de novembro de 2026, serão responsáveis pelas seguintes frentes prioritárias de atuação, sem prejuízo do detalhamento a ser definido no plano de trabalho a que se refere o art. 7º: I - Diretoria de Gestão Estratégica (DE), nos termos do art. 32 do Regimento Interno: coordenação-geral, planejamento, monitoramento, inteligência territorial, soluções tecnológicas de suporte e consolidação das necessidades orçamentárias; II - Diretoria de Obtenção de Terras (DT), nos termos do art. 137 do Regimento Interno: fiscalização dos aspectos ambientais da função social da propriedade rural e proteção territorial dos povos e comunidades tradicionais não indígenas e não quilombolas, no âmbito das competências do INCRA; III - Diretoria de Governança da Terra (DF), nos termos do art. 102 do Regimento Interno: intensificação da regularização fundiária em glebas públicas federais das ocupações que atendam aos requisitos legais e ambientais, fiscalização do cumprimento das cláusulas resolutivas dos títulos ainda sujeitos a essas condições, fiscalização cadastral e geocadastramento; IV - Diretoria de Desenvolvimento Sustentável (DD), nos termos do art. 118 do Regimento Interno: prevenção e apoio ao combate aos incêndios florestais nos assentamentos, manejo integrado do fogo, prevenção e adaptação a outros eventos climáticos extremos, mitigação de impactos e recuperação ambiental e produtiva; V - Diretoria de Territórios Quilombolas (DQ), nos termos do art. 148 do Regimento Interno: proteção territorial das comunidades quilombolas e ar",
+      "texto_truncated": true,
+      "assina": "",
+      "cargo": "",
+      "page": "5",
+      "edition": "233-E",
+      "url": "https://www.in.gov.br/web/dou/-/Portaria P NA 2371-12360139",
+      "url_pagina_pesquisa": "https://www.in.gov.br/leiturajornal?data=11-12-2026&secao=do1e",
+      "orgao_emissor_hits": [],
+      "strong_keywords": [
+        "planejamento_estrategico"
+      ],
+      "weak_keywords": [
+        "estatistica_pesquisa",
+        "governanca_geral",
+        "orcamento_estrategia",
+        "riscos_projetos",
+        "selos_premios"
+      ],
+      "score": 10,
+      "xml_file": "612_20261211_24738563.xml"
+    },
+    {
       "id": "52613137",
       "section": "DO1",
       "pub_date": "11/12/2026",
@@ -383,6 +665,102 @@
       "xml_file": "515_20261211_24743450-2.xml"
     },
     {
+      "id": "52635935",
+      "section": "DO1E",
+      "pub_date": "11/12/2026",
+      "art_type": "Decreto numerado",
+      "art_category": "Atos do Poder Executivo",
+      "identifica": "",
+      "orgao": "",
+      "ementa": "",
+      "titulo": "",
+      "subtitulo": "",
+      "texto_resumo": "ANEXO V (Anexo II ao Decreto nº 11.907, de 30 de janeiro de 2024) \"a) QUADRO DEMONSTRATIVO DOS CARGOS EM COMISSÃO E DAS FUNÇÕES DE CONFIANÇA DO MINISTÉRIO DA FAZENDA: UNIDADE CARGO/ FUNÇÃO Nº DENOMINAÇÃO CARGO/FUNÇÃO CCE/FCE 3 Assessor Especial CCE 2.15 1 Diretor de Programa FCE 3.15 1 Assessor CCE 2.13 GABINETE DO MINISTRO 1 Chefe de Gabinete CCE 1.15 Cerimonial 1 Chefe CCE 1.14 Agenda 1 Chefe CCE 1.13 Assessoria 2 Chefe de Assessoria CCE 1.13 Coordenação-Geral 2 Coordenador-Geral CCE 1.13 1 Assessor CCE 2.13 Coordenação 1 Coordenador FCE 1.11 Coordenação 3 Coordenador CCE 1.10 2 Assessor Técnico CCE 2.10 1 Coordenador de Projeto CCE 3.10 2 Assessor Técnico Especializado FCE 4.08 Escritório São Paulo - SP 1 Chefe CCE 1.07 Divisão 4 Chefe CCE 1.07 Divisão 4 Chefe FCE 1.07 3 Assistente CCE 2.07 2 Assistente Técnico FCE 2.07 Serviço 3 Chefe CCE 1.05 Serviço 1 Chefe FCE 1.05 10 Assistente Técnico CCE 2.05 2 Assistente Técnico FCE 2.05 2 Assessor Técnico Especializado FCE 4.05 1 Assessor Técnico Especializado FCE 4.04 1 Assessor Técnico Especializado FCE 4.03 2 Assistente Técnico FCE 2.02 ASSESSORIA ESPECIAL 1 Chefe de Assessoria Especial FCE 1.15 2 Assessor FCE 2.13 1 Assessor Técnico CCE 2.10 1 Assessor Técnico FCE 2.10 ASSESSORIA ESPECIAL PARA ASSUNTOS PARLAMENTARES E FEDERATIVOS 1 Chefe de Assessoria Especial CCE 1.15 Coordenação-Geral 3 Coordenador-Geral CCE 1.13 3 Coordenador de Projeto CCE 3.10 Divisão 3 Chefe CCE 1.07 3 Assistente Técnico CCE 2.05 ASSESSORIA ESPECIAL DE COMUNICAÇÃO SOCIAL 1 Chefe de Assessoria Especial CCE 1.15 Coordenação-Geral 2 Coordenador-Geral CCE 1.13 Coordenação 3 Coordenador CCE 1.10 Coordenação 2 Coordenador FCE 1.10 Divisão 3 Chefe CCE 1.07 Serviço 1 Chefe CCE 1.05 1 Assessor Técnico Especializado FCE 4.02 ASSESSORIA DE PARTICIPAÇÃO SOCIAL E DIVERSIDADE 1 Chefe de Assessoria CCE 1.14 Coordenação 1 Coordenador FCE 1.10 1 Assistente CCE 2.07 1 Assistente Técnico CCE 2.05 ASSESSORIA ESPECIAL DE CONTROLE INTERNO 1 Chefe de Assessoria Especial FCE 1.15 Coordenação-Geral 2 Coordenador-Geral FCE 1.13 Coordenação 1 Coordenador CCE 1.10 CORREGEDORIA 1 Corregedor FCE 1.15 Coordenação 5 Coordenador FCE 1.10 Serviço 1 Chefe FCE 1.06 Núcleo 5 Chefe FCE 1.01 CONSELHO NACIONAL DE POLÍTICA FAZENDÁRIA Secretaria-Executiva 1 Secretário-Executivo CCE 1.15 2 Assessor Técnico CCE 2.10 1 Coordenador de Projeto CCE 3.10 2 Assistente Técnico CCE 2.05 1 Assistente Técnico FCE 2.05 CONSELHO DE RECURSOS DO SISTEMA FINANCEIRO NACIONAL E CONSELHO DE RECURSOS DO SISTEMA NACIONAL DE SEGUROS PRIVADOS, DE PREVIDÊNCIA PRIVADA ABERTA E DE CAPITALIZAÇÃO 1 Presidente FCE 1.15 Secretaria-Geral 1 Secretário FCE 1.13 Coordenação 2 Coordenador FCE 1.10 Divisão 1 Chefe FCE 1.07 Serviço 2 Chefe CCE 1.06 Serviço 3 Chefe FCE 1.05 CONSELHO ADMINISTRATIVO DE RECURSOS FISCAIS 1 Presidente FCE 1.15 Coordenação-Geral 1 Coordenador-Geral FCE 1.13 Presidente de Câmara 6 Presidente FCE 1.10 Coordenação 2 Coordenador FCE 1.10 Assessoria 1 Chefe FCE 1.07 Divisão 8 Chefe FCE 1.07 Presidente de Turma 24 Presidente de Turma FCE 1.05 Serviço 7 Chefe FCE 1.05 Serviço 6 Chefe FCE 1.04 1 Assistente Técnico FCE 2.02 Equipe 15 Chefe FCE 1.01 Setor 1 Chefe FCE 1.01 SECRETARIA-EXECUTIVA 1 Secretário-Executivo CCE 1.18 1 Secretário-Executivo Adjunto CCE 1.17 2 Assessor Especial CCE 2.15 3 Diretor de Programa FCE 3.15 Gabinete 1 Chefe de Gabinete CCE 1.13 Coordenação 1 Coordenador CCE 1.10 Divisão 3 Chefe FCE 1.07 3 Assistente CCE 2.07 Serviço 2 Chefe CCE 1.05 Serviço 2 Chefe FCE 1.05 2 Assistente Técnico CCE 2.05 SUBSECRETARIA DE ASSUNTOS TRIBUTÁRIOS E GESTÃO 1 Subsecretário CCE 1.16 Coordenação-Geral 1 Coordenador-Geral FCE 1.13 1 Assessor FCE 2.13 SUBSECRETARIA DE ASSUNTOS ECONÔMICOS E FISCAIS 1 Subsecretário CCE 1.16 2 Gerente de Projeto FCE 3.13 1 Assessor Técnico FCE 2.10 SUBSECRETARIA DE TRANSFORMAÇÃO ECOLÓGICA 1 Subsecretário FCE 1.15 Coordenação-Geral 2 Coordenador-Geral CCE 1.13 Coordenação-Geral 1 Coordenador-Geral FCE 1.13 Coordenação 1 Coordenador FCE 1.10 OUVIDORIA 1 Ouvidor FCE 1.13 Coordenação 2 Coordenador FCE 1.10 Divisão 2 Chefe FCE 1.07 1 Assessor Técnico Especializado FCE 4.07 2 Assessor Técnico Especializado FCE 4.04 SUBSECRETARIA DE GESTÃO ESTRATÉGICA 1 Subsecretário FCE 1.15 Coordenação-Geral 4 Coordenador-Geral FCE 1.13 1 Assessor CCE 2.13 Coordenação 1 Coordenador CCE 1.10 Coordenação 6 Coordenador FCE 1.10 1 Assessor Técnico FCE 2.10 Divisão 7 Chefe FCE 1.07 Serviço 2 Chefe CCE 1.05 Serviço 1 Chefe FCE 1.05 SUBSECRETARIA DE GESTÃO, TECNOLOGIA DA INFORMAÇÃO E ORÇAMENTO 1 Subsecretário CCE 1.15 Coordenação-Geral 1 Coordenador-Geral CCE 1.13 Coordenação-Geral 6 Coordenador-Geral FCE 1.13 1 Assessor FCE 2.13 Coordenação 1 Coordenador FCE 1.11 2 Assessor Técnico FCE 2.11 Coordenação 3 Coordenador CCE 1.10 Coordenação 14 Coordenador FCE 1.10 Divisão 8 Chefe CCE 1.07 Divisão 26 Chefe FCE 1.07 1 Assistente CCE 2.07 Serviço 3 Chefe CCE 1.05 Serviço 4 Chefe FCE 1.05 PROCURADORIA-GERAL DA FAZENDA NACIONAL 1 Procurador-Geral CCE 1.18 Gabinete 1 Chefe de Gabinete FCE 1.13 1 Assessor FCE 2.13 Divisão 1 Chefe FCE 1.07 Serviço 1 Chefe FCE 1.06 1 Assistente Técnico FCE 2.06 1 Assessor Técnico Especializado FCE 4.05 SUBPROCURADORIA-GERAL DA FAZENDA NACIONAL 1 Subprocurador-Geral FCE 1.15 PROCURADORIA-GERAL ADJUNTA FISCAL, FINANCEIRA E SOCIETÁRIA 1 Procurador-Geral Adjunto FCE 1.15 Coordenação-Geral 3 Coordenador-Geral FCE 1.13 Coordenação 4 Coordenador FCE 1.10 1 Assistente FCE 2.07 Serviço 1 Chefe CCE 1.05 Serviço 1 Chefe FCE 1.05 1 Assessor Técnico Especializado FCE 4.05 1 Assistente Técnico FCE 2.04 1 Assessor Técnico Especializado FCE 4.04",
+      "texto_truncated": false,
+      "assina": "",
+      "cargo": "",
+      "page": "2",
+      "edition": "233-D",
+      "url": "https://www.in.gov.br/web/dou/-/1012_DEC_PR_13202_S1_EXTRA__003_-12360203",
+      "url_pagina_pesquisa": "https://www.in.gov.br/leiturajornal?data=11-12-2026&secao=do1e",
+      "orgao_emissor_hits": [],
+      "strong_keywords": [
+        "planejamento_estrategico"
+      ],
+      "weak_keywords": [
+        "governanca_geral",
+        "inclusao_diversidade",
+        "riscos_projetos",
+        "selos_premios"
+      ],
+      "score": 9,
+      "xml_file": "603_20261211_24738719-3.xml"
+    },
+    {
+      "id": "52614001",
+      "section": "DO1E",
+      "pub_date": "11/12/2026",
+      "art_type": "Portaria",
+      "art_category": "Ministério da Defesa/Comando da Aeronáutica/Gabinete do Comandante",
+      "identifica": "",
+      "orgao": "",
+      "ementa": "",
+      "titulo": "",
+      "subtitulo": "",
+      "texto_resumo": "ANEXO IIIANTECEDENTES Com o advento da Convenção de Aviação Civil Internacional, assinada em sete de dezembro de 1944, na cidade de Chicago, os países signatários, dentre os quais, o Brasil, assumiam o compromisso de promover o desenvolvimento seguro e ordenado da aviação civil internacional, praticando o mais alto grau possível de uniformidade em suas regulamentações nacionais, em relação ao estabelecido por essa Convenção. Em consequência, foi criada a OACI que, no decorrer dos anos, tem emitido Normas e métodos recomendados - SARPS, como Anexos à Convenção, assim como outros documentos de orientação, que passaram a servir como padrões e guias para a implantação das atividades aeronáuticas nos Estados signatários, visando à eficiência e a segurança da aviação civil internacional. Nesse cenário, o Plano Nacional de Segurança Operacional para a Aviação Civil - PNSO, plenamente alinhado aos documentos emitidos pela OACI, visa reafirmar o compromisso das autoridades de aviação civil e aeronáutica com o gerenciamento da segurança da aviação civil brasileira, estabelecendo uma direção estratégica para redução contínua dos riscos operacionais e o aprimoramento da capacidade de gerenciamento da segurança operacional do Brasil, à luz do Programa Brasileiro para a Segurança Operacional da Aviação Civil - PSO-BR. Ademais, o PNSO 2026-2028 constitui um documento de governança do Estado brasileiro, diretamente vinculado ao propósito do país em aprimorar continuamente a segurança operacional da aviação civil, promovendo o transporte de passageiros e cargas de maneira cada vez mais eficaz, segura, resiliente e sustentável. Para tanto, esse Plano identifica questões de segurança operacional prioritárias, define objetivos e metas nacionais, assim como estabelece indicadores de desempenho e apresenta Iniciativas de Melhoria de Segurança Operacional - SEI voltadas ao alcance das metas estabelecidas. A ASOCEA tem como competência o assessoramento do Comandante da Aeronáutica nos assuntos relativos à segurança do Serviço de Navegação Aérea - ANS; a coordenação e o controle das atividades de inspeção da segurança operacional dos ANS, e o gerenciamento do Programa de Vigilância da Segurança Operacional dos ANS, tendo participado ativamente dos trabalhos de elaboração do PSNO, no âmbito do Comitê de Segurança Operacional - CSO brasileiro, junto com representantes da Agência Nacional de Aviação Civil - ANAC, do Centro de Investigação e Prevenção de Acidentes Aeronáuticos - CENIPA e do DECEA. Em decorrência, a ASOCEA editou o presente Programa de Vigilância da Segurança Operacional dos ANS, devidamente alinhado aos compromissos do Brasil dispostos no PNSO 2026-2028, detalhando seus objetivos e ações estratégicas associados às atividades de vigilância dos ANS, em prol da segurança operacional da aviação civil brasileira. Por fim, foram definidos também indicadores de periodicidade e de desempenho das atividades de vigilância, com base na ICA 121-13/2026 - \"Inspeções de Segurança Operacional e de Segurança da Aviação Civil contra Atos de Interferência Ilícita do Sistema de Controle do Espaço Aéreo Brasileiro\", os quais também se relacionam, mesmo que indiretamente, com o PNSO. ANEXO IVSIGLAS, ABREVIATURAS E ACRÔNIMOS Para efeito dessa publicação, são utilizadas as siglas, abreviaturas e acrônimos dispostos na tabela a seguir: AGA Aeródromos, Rotas Aéreas e Auxílios Terrestres AIS Serviço de Informação Aeronáutica ANAC Agência Nacional de Aviação Civil ANS Serviço de Navegação Aérea Art. Artigo ASOCEA Assessoria de Segurança Operacional do Controle do Espaço Aéreo ATC Controle de tráfego Aéreo ATFM Gerenciamento de Fluxo de Tráfego Aéreo ATS Serviços de Tráfego Aéreo CENIPA Centro de Investigação e Prevenção de Acidentes Aeronáuticos CIAC Centro de Instrução de Aviação Civil CMA Abordagem de Monitoramento Contínuo CNS Serviço de Comunicação, Navegação e Vigilância Aeronáutica COA Certificado Operacional de Aeroporto / Certificado Operador Aéreo COMAER Comando da Aeronáutica CSO Comitê de Segurança Operacional CTG Serviço de Cartografia Aeronáutica DCA Diretriz do Comando da Aeronáutica (Publicação) DECEA Departamento de Controle do Espaço Aéreo Doc. Documento (Publicação) DOU Diário Oficial da União DV Desempenho de Vigilância (Indicador) EC Elemento Crítico EI Implementação Efetiva ICA Instrução do Comando da Aeronáutica (Publicação) IFPDS Serviço de Elaboração de Procedimento de Voo por Instrumentos INSPCEA Inspetor do Controle do Espaço Aéreo GABAER Gabinete do Comandante da Aeronáutica GASP Plano Global de Segurança Operacional da Aviação GC3 Assessoria de Organização, Legislação, Ensino, Operações e Espaço Aéreo Kg Quilograma NSCA Norma de Sistema do Comando da Aeronáutica (Publicação) OACI Organização de Aviação Civil Internacional OBMET Serviço de Meteorologia Aeronáutica de Observação Meteorológica OC Objetivo de Contribuição (Indicador) OM Organização de Manutenção PAI Plano Anual de Inspeções PEL Licenças de Pessoal PNSO Plano Nacional de Segurança Operacional para a Aviação Civil PQ Questão de Protocolo PRMET Serviço de Meteorologia Aeronáutica de Previsão Meteorológica PSAC Provedores de Serviço de Aviação Civil PSNA Provedores de Serviço de Navegação Aérea PSO-BR Programa de Segurança Operacional do Brasil PSOE Programa de Segurança Operacional Específico RBAC Regulamento Brasileiro de Aviação Civil (Publicação) SAR Serviço de Busca e Salvamento SARPS Normas e métodos recomendados SEI Iniciativas de Melhoria de Segurança Operacional SISCEAB Sistema de Controle do Espaço Aéreo Brasileiro SMS Sistema de Gerenciamento da Segurança Operacional SSP Programa de Segurança Operacional do Estado USOAP Programa Universal de Auditoria de Supervisão de Segurança Operacional ANEXO VCONCEITUAÇÕES São utilizadas as seguintes conceituações nesta publicação em adição às dispostas na ICA 121-13/2026: ATIVIDADES RELACIONADAS À SEGURANÇA OPERACIONAL DOS ANS DE CLASSE 1: São as atividades ANS que envolvem o serviço de con",
+      "texto_truncated": true,
+      "assina": "",
+      "cargo": "",
+      "page": "4",
+      "edition": "233-E",
+      "url": "https://www.in.gov.br/web/dou/-/PT_1801_GC3_002-12361893",
+      "url_pagina_pesquisa": "https://www.in.gov.br/leiturajornal?data=11-12-2026&secao=do1e",
+      "orgao_emissor_hits": [],
+      "strong_keywords": [
+        "metas_nacionais"
+      ],
+      "weak_keywords": [
+        "estatistica_pesquisa",
+        "governanca_geral",
+        "orcamento_estrategia",
+        "riscos_projetos"
+      ],
+      "score": 9,
+      "xml_file": "612_20261211_24743913-2.xml"
+    },
+    {
+      "id": "52613998",
+      "section": "DO1E",
+      "pub_date": "11/12/2026",
+      "art_type": "Portaria",
+      "art_category": "Ministério da Defesa/Comando da Aeronáutica/Gabinete do Comandante",
+      "identifica": "PORTARIA GABAER/GC3 Nº 1.801, DE 9 DE DEZEMBRO DE 2026",
+      "orgao": "",
+      "ementa": "Aprova a Instrução que dispõe sobre o Programa de Vigilância da Segurança Operacional dos Serviços de Navegação Aérea.",
+      "titulo": "",
+      "subtitulo": "",
+      "texto_resumo": "PORTARIA GABAER/GC3 Nº 1.801, DE 9 DE DEZEMBRO DE 2026 Aprova a Instrução que dispõe sobre o Programa de Vigilância da Segurança Operacional dos Serviços de Navegação Aérea. O COMANDANTE DA AERONÁUTICA, no uso da atribuição que lhe confere o inciso XIV do art. 23, Anexo I, Estrutura Regimental do Comando da Aeronáutica, aprovada pelo Decreto nº 11.237, de 18 de outubro de 2022, e considerando o que consta do Processo nº 67004.001427/2026-11, procedente da Assessoria de Segurança Operacional do Controle do Espaço Aéreo, resolve: Art. 1º Fica aprovada a ICA 63-22 \"Programa de Vigilância da Segurança Operacional dos Serviços de Navegação Aérea\", na forma dos Anexos I a VI. Art. 2º Revoga-se a Portaria GABAER nº 493/GC3, de 21 de abril de 2023, publicada no Diário Oficial da União nº 78, de 25 de abril de 2023 e no Boletim do Comando da Aeronáutica nº 76, de 27 de abril de 2023. Art. 3º Esta Portaria entra em vigor na data de sua publicação. Ten Brig Ar MARCELO KANITZ DAMASCENO ANEXO IPROGRAMA DE VIGILÂNCIA DA SEGURANÇA OPERACIONAL DOS SERVIÇOS DE NAVEGAÇÃO AÉREA (ICA 63-22) CAPÍTULO I DISPOSIÇÕES PRELIMINARES Seção I Finalidade e Âmbito Art. 1º A presente Instrução tem por finalidade estabelecer o Programa de Vigilância da Segurança Operacional dos Serviços de Navegação Aérea da Assessoria de Segurança Operacional do Controle do Espaço Aéreo - ASOCEA, devidamente alinhado às orientações e ações estratégicas contidas na Diretriz do Comando da Aeronáutica - DCA 63-5 \"Programa de Segurança Operacional Específico do Comando da Aeronáutica\", no Plano Nacional de Segurança Operacional para a Aviação Civil - PNSO e na Instrução do Comando da Aeronáutica - ICA 121-13 \"Inspeções de Segurança Operacional e de Segurança da Aviação Civil contra Atos de Interferência Ilícita do Sistema de Controle do Espaço Aéreo Brasileiro\". Art. 2ºEsta Instrução aplica-se às organizações que realizam, direta ou indiretamente, atividades relacionadas aos Serviço de Navegação Aérea - ANS nacionais, envolvendo a regulamentação, a prestação de serviço, a capacitação técnica, a avaliação psicofísica, assim como o gerenciamento e a vigilância da segurança no Sistema de Controle do Espaço Aéreo Brasileiro - SISCEAB. Seção II Objetivos Art. 3º Esta publicação incorpora os objetivos descritos a seguir: I - atualizar o Programa de Vigilância da Segurança Operacional dos Serviços de Navegação Aérea da ASOCEA à luz da nova edição do Plano Nacional de Segurança Operacional para a Aviação Civil - PNSO 2026-2028; II - harmonizar objetivos, metas e indicadores de segurança operacional da ASOCEA aos atuais padrões das inspeções de segurança operacional do SISCEAB, recém modificados pela ICA 121-13; III - disponibilizar os antecedentes da elaboração deste Programa como Anexo III; IV - inserir a relação de siglas, abreviaturas e acrônimos utilizados nesta publicação como Anexo IV; V - fornecer as conceituações empregadas na presente edição como Anexo V; VI- listar as referências bibliográficas mencionadas nesta Instrução como Anexo VI; e VII - implementar os padrões editoriais previstos na Norma de Sistema do Comando da Aeronáutica - NSCA 5-3 \"Norma de Sistema que dispõe sobre as comunicações oficiais e atos normativos no âmbito do Comando da Aeronáutica\". CAPÍTULO II VIGILÂNCIA DA SEGURANÇA OPERACIONAL DOS ANS Seção I Competências Art. 4º De acordo com o Parágrafo Único do art. 18 da Lei Complementar nº 97, de 9 de junho de 1999, que foi corroborada pela Lei Complementar nº 136, de 25 de agosto de 2010, o Comandante da Aeronáutica é a Autoridade Aeronáutica Militar brasileira. Art. 5º Conforme o art. 21, Anexo I, da Estrutura Regimental do Comando da Aeronáutica, aprovada pelo Decreto nº 11.237, de 18 de outubro de 2022, o Departamento de Controle do Espaço Aéreo - DECEA é o órgão central do SISCEAB. Art. 6º Tendo em vista o disposto no Regimento Interno do Comando da Aeronáutica - RICA 20-36, a ASOCEA é um Órgão de Assistência Direta e Imediata ao Comandante da Aeronáutica, a qual compete assessorá-lo nos assuntos relativos à segurança do Serviço de Navegação Aérea; coordenar e controlar as atividades de inspeção do Serviço de Navegação Aérea, no que tange à segurança operacional e à segurança da aviação civil contra atos de interferência ilícita; e gerenciar o Programa de Vigilância da Segurança Operacional e o Programa de Vigilância da Segurança da Aviação Civil Contra Atos de Interferência Ilícita dos Serviços de Navegação Aérea. Art. 7º O Comandante da Aeronáutica aprovou a DCA 63-5, que constitui o Programa de Segurança Operacional Específico do Comando da Aeronáutica - PSOE-COMAER, com a finalidade de estabelecer as diretrizes a serem adotadas no âmbito do Comando da Aeronáutica - COMAER, visando a melhoria contínua da segurança operacional na prestação dos serviços de navegação aérea. Seção II Responsabilidades da ASOCEA Art. 8º De acordo com o previsto no PSOE-COMAER, em relação à segurança operacional, é responsabilidade da ASOCEA: I - exercer a vigilância na prestação dos Serviços de Navegação Aérea por intermédio de inspeções de segurança operacional nos Provedores de Serviço de Navegação Aérea - PSNA e outras atividades de vigilância, com o objetivo de verificar se permanecem cumprindo com os regulamentos emitidos pelo DECEA, após sua homologação, incluindo a avaliação de seus Sistema de Gerenciamento da Segurança Operacional - SMS; II - coordenar e controlar as atividades de inspeção de segurança operacional nos Serviços de Navegação Aérea, devendo para isso contar com um quadro de inspetores habilitados para esse fim; III - estabelecer o Programa de Vigilância da Segurança Operacional dos Serviços de Navegação Aérea, definindo os objetivos e as ações estratégicas em prol da segurança operacional da aviação civil; IV - estabelecer e implementar processos e procedimentos de vigilância continuada, incluindo inspeções, auditorias e monitoramentos, com o objetivo de verificar a manutenção do cumprimento dos requisitos e dos n",
+      "texto_truncated": true,
+      "assina": "",
+      "cargo": "",
+      "page": "1",
+      "edition": "233-E",
+      "url": "https://www.in.gov.br/web/dou/-/PT_1801_GC3_001-12361893",
+      "url_pagina_pesquisa": "https://www.in.gov.br/leiturajornal?data=11-12-2026&secao=do1e",
+      "orgao_emissor_hits": [],
+      "strong_keywords": [
+        "planejamento_estrategico"
+      ],
+      "weak_keywords": [
+        "estatistica_pesquisa",
+        "governanca_geral",
+        "orcamento_estrategia",
+        "riscos_projetos"
+      ],
+      "score": 9,
+      "xml_file": "612_20261211_24743913-1.xml"
+    },
+    {
       "id": "52610120",
       "section": "DO1",
       "pub_date": "11/12/2026",
@@ -412,6 +790,66 @@
       ],
       "score": 8,
       "xml_file": "515_20261211_24739220-1.xml"
+    },
+    {
+      "id": "52635941",
+      "section": "DO1E",
+      "pub_date": "11/12/2026",
+      "art_type": "Decreto numerado",
+      "art_category": "Atos do Poder Executivo",
+      "identifica": "",
+      "orgao": "",
+      "ementa": "",
+      "titulo": "",
+      "subtitulo": "",
+      "texto_resumo": "SUBSECRETARIA DE ARRECADAÇÃO, CADASTROS E ATENDIMENTO 1 Subsecretário FCE 1.15 2 Subsecretário-Adjunto FCE 1.13 Coordenação-Geral 4 Coordenador-Geral FCE 1.13 Coordenação 8 Coordenador FCE 1.10 Centro 3 Chefe FCE 1.10 1 Assessor Técnico FCE 2.10 1 Coordenador de Projeto FCE 3.10 Divisão 27 Chefe FCE 1.07 Gerência 1 Gerente FCE 1.07 Serviço 5 Chefe FCE 1.05 Equipe 7 Chefe FCE 1.05 5 Chefe de Projeto I FCE 3.05 Gerência 1 Gerente FCE 1.03 Seção 1 Chefe FCE 1.03 Equipe 4 Chefe FCE 1.03 SUBSECRETARIA DE TRIBUTAÇÃO E CONTENCIOSO 1 Subsecretário CCE 1.15 Coordenação-Geral 1 Coordenador-Geral CCE 1.13 1 Subsecretário-Adjunto FCE 1.13 Coordenação-Geral 1 Coordenador-Geral FCE 1.13 Coordenação 6 Coordenador FCE 1.10 Centro 2 Chefe FCE 1.10 1 Assessor Técnico FCE 2.10 2 Coordenador de Projeto FCE 3.10 Divisão 22 Chefe FCE 1.07 Centro 2 Chefe FCE 1.07 1 Assistente FCE 2.07 Serviço 8 Chefe FCE 1.05 Câmara Recursal 3 Presidente de Câmara FCE 1.05 Turma 5 Presidente de Turma FCE 1.05 Equipe 1 Chefe FCE 1.05 1 Assistente Técnico FCE 2.05 Seção 1 Chefe FCE 1.03 Gerência 1 Gerente FCE 1.03 Equipe 10 Chefe FCE 1.03 SUBSECRETARIA DE FISCALIZAÇÃO 1 Subsecretário FCE 1.15 1 Subsecretário-Adjunto FCE 1.13 Coordenação-Geral 3 Coordenador-Geral FCE 1.13 Assessoria 1 Chefe de Assessoria FCE 1.10 Coordenação 5 Coordenador FCE 1.10 Escritório Nacional 1 Chefe FCE 1.10 1 Assessor Técnico FCE 2.10 1 Coordenador de Projeto FCE 3.10 Divisão 18 Chefe FCE 1.07 2 Assistente FCE 2.07 2 Assistente Técnico FCE 2.05 Seção 1 Chefe FCE 1.03 Gerência 4 Gerente FCE 1.03 SUBSECRETARIA DE ADMINISTRAÇÃO ADUANEIRA 1 Subsecretário CCE 1.15 1 Subsecretário-Adjunto FCE 1.13 Coordenação-Geral 2 Coordenador-Geral FCE 1.13 Coordenação 5 Coordenador FCE 1.10 1 Assessor Técnico FCE 2.10 1 Coordenador de Projeto FCE 3.10 Divisão 14 Chefe FCE 1.07 Centro Nacional 3 Chefe FCE 1.07 1 Assistente FCE 2.07 1 Assistente Técnico FCE 2.05 Seção 2 Chefe FCE 1.03 Gerência 4 Gerente FCE 1.03 Equipe 13 Chefe FCE 1.03 SUBSECRETARIA DE TECNOLOGIA, DADOS E GESTÃO CORPORATIVA 1 Subsecretário FCE 1.15 Coordenação-Geral 1 Coordenador-Geral CCE 1.13 Centro Nacional 1 Chefe CCE 1.13 1 Subsecretário-Adjunto FCE 1.13 Coordenação-Geral 4 Coordenador-Geral FCE 1.13 Coordenação 1 Coordenador CCE 1.10 Coordenação 13 Coordenador FCE 1.10 2 Assessor Técnico CCE 2.10 1 Assessor Técnico FCE 2.10 1 Coordenador de Projeto FCE 3.10 Divisão 47 Chefe FCE 1.07 Gerência 1 Gerente FCE 1.07 1 Assistente FCE 2.07 Serviço 22 Chefe FCE 1.05 1 Assistente Técnico FCE 2.05 Equipe 6 Chefe FCE 1.04 Seção 2 Chefe FCE 1.03 Gerência 1 Gerente FCE 1.03 Equipe 51 Chefe FCE 1.03 Núcleo 9 Chefe FCE 1.01 6 Assistente I FCE 2.04 25 Assistente I FCE 2.03 Unidades Descentralizadas da Secretaria Especial da Receita Federal do Brasil: Superintendências, Delegacias, Alfândegas, Inspetorias, Agências e Centros Regionais Superintendência Regional com sede em Brasília, Belém, Fortaleza, Recife, Salvador, Belo Horizonte, Rio de Janeiro, São Paulo, Curitiba e Porto Alegre 10 Superintendente CCE 1.13 7 Delegado FCE 1.12 87 Superintendente-Adjunto, Delegado e Chefe de Centro Regional FCE 1.10 6 Delegado FCE 1.09 7 Delegado e Delegado-Adjunto FCE 1.08 188 Delegado, Delegado-Adjunto, Chefe de Divisão e de Centro Regional e Chefe-Adjunto FCE 1.07 12 Delegado-Adjunto, Chefe de Serviço e de Equipe FCE 1.06 822 Delegado, Delegado-Adjunto, Inspetor, Presidente de Turma, Chefe de Serviço e de Equipe e Chefe-Adjunto FCE 1.05 11 Assistente Técnico CCE 2.05 35 Chefe de Seção, de Equipe e de Centro de Atendimento ao Contribuinte FCE 1.04 397 Inspetor, Agente, Chefe de Seção, de Centro de Atendimento ao Contribuinte e de Equipe FCE 1.03 40 Assistente I FCE 2.03 701 Chefe de Centro de Atendimento ao Contribuinte, de Equipe e de Laboratório FCE 1.02 4 Assistente II FCE 2.02 26 Chefe de Posto FCE 1.01 SECRETARIA DO TESOURO NACIONAL 1 Secretário CCE 1.17 1 Secretário-Adjunto CCE 1.15 Gabinete 1 Chefe de Gabinete FCE 1.13 Assessoria 1 Chefe de Assessoria CCE 1.13 Assessoria 2 Chefe de Assessoria FCE 1.13 Coordenação-Geral 1 Coordenador-Geral FCE 1.13 2 Assessor CCE 2.13 1 Assessor FCE 2.13 Coordenação 7 Coordenador FCE 1.10 Gerência 4 Gerente FCE 1.07 Núcleo 5 Chefe FCE 1.05 1 Assistente Técnico CCE 2.05 2 Chefe de Projeto I FCE 3.05 4 Assistente Técnico FCE 2.02 1 Assistente Técnico FCE 2.01 SUBSECRETARIA DE ADMINISTRAÇÃO FINANCEIRA FEDERAL 1 Subsecretário FCE 1.15 Coordenação-Geral 2 Coordenador-Geral FCE 1.13 Coordenação 4 Coordenador FCE 1.10 Gerência 6 Gerente FCE 1.07 6 Chefe de Projeto I FCE 3.05 2 Assistente Técnico FCE 2.02 SUBSECRETARIA DE CONTABILIDADE PÚBLICA 1 Subsecretário FCE 1.15 Coordenação-Geral 3 Coordenador-Geral FCE 1.13 Coordenação 5 Coordenador FCE 1.10 Gerência 7 Gerente FCE 1.07 Núcleo 4 Chefe FCE 1.05 1 Chefe de Projeto I FCE 3.05 1 Assistente Técnico FCE 2.02 1 Assistente Técnico FCE 2.01 SUBSECRETARIA DE PLANEJAMENTO ESTRATÉGICO DA POLÍTICA FISCAL 1 Subsecretário FCE 1.15 Coordenação-Geral 2 Coordenador-Geral FCE 1.13 Coordenação 4 Coordenador FCE 1.10 Gerência 8 Gerente FCE 1.07 Núcleo 3 Chefe FCE 1.05 5 Chefe de Projeto I FCE 3.05 1 Assistente Técnico FCE 2.02 SUBSECRETARIA DE GESTÃO FISCAL 1 Subsecretário FCE 1.15 Coordenação-Geral 3 Coordenador-Geral FCE 1.13 Coordenação 6 Coordenador FCE 1.10 Gerência 13 Gerente FCE 1.07 Núcleo 2 Chefe FCE 1.05 10 Chefe de Projeto I FCE 3.05 2 Assistente Técnico FCE 2.02",
+      "texto_truncated": false,
+      "assina": "",
+      "cargo": "",
+      "page": "5",
+      "edition": "233-D",
+      "url": "https://www.in.gov.br/web/dou/-/1012_DEC_PR_13202_S1_EXTRA__005_-12360203",
+      "url_pagina_pesquisa": "https://www.in.gov.br/leiturajornal?data=11-12-2026&secao=do1e",
+      "orgao_emissor_hits": [],
+      "strong_keywords": [
+        "planejamento_estrategico"
+      ],
+      "weak_keywords": [
+        "orcamento_estrategia",
+        "riscos_projetos"
+      ],
+      "score": 7,
+      "xml_file": "603_20261211_24738719-5.xml"
+    },
+    {
+      "id": "52613662",
+      "section": "DO1E",
+      "pub_date": "11/12/2026",
+      "art_type": "Portaria",
+      "art_category": "Ministério da Educação/Fundação Coordenação de Aperfeiçoamento de Pessoal de Nível Superior/Gabinete",
+      "identifica": "PORTARIA CAPES Nº 490, DE 10 DE DEZEMBRO DE 2026",
+      "orgao": "",
+      "ementa": "Institui a Agenda Nacional para a Formação de Pessoal de Nível Superior.",
+      "titulo": "",
+      "subtitulo": "",
+      "texto_resumo": "PORTARIA CAPES Nº 490, DE 10 DE DEZEMBRO DE 2026 Institui a Agenda Nacional para a Formação de Pessoal de Nível Superior. O PRESIDENTE SUBSTITUTO DA COORDENAÇÃO DE APERFEIÇOAMENTO DE PESSOAL DE NÍVEL SUPERIOR - CAPES, no uso das atribuições que lhe foram conferidas pelo art. 39, do Anexo I, do Estatuto da CAPES, aprovado pelo Decreto nº 12.802, de 26 de dezembro de 2025, e considerando o disposto no processo nº 23038.005013/2026-91, resolve: CAPÍTULO I DISPOSIÇÕES GERAIS, DEFINIÇÕES E PRINCÍPIOS Art. 1º Fica instituída a Agenda Nacional para a Formação de Pessoal de Nível Superior - Agenda Nacional, como política estratégica da CAPES, destinada a monitorar e induzir a formação de mestres e doutores orientada aos desafios, vocações e necessidades estratégicas do País. Art. 2º Para os fins desta Portaria, considera-se: I - capacidades nacionais: mestres e doutores, vinculados aos Programas de Pós-Graduação stricto sensu brasileiros, na qualidade de docentes, titulados ou pós-doutorandos, com potencial de atuação nos temas estratégicos da Agenda Nacional; II - capacidade instalada da pós-graduação: conjunto de mestres e doutores, integrantes das capacidades nacionais, cuja produção intelectual esteja associada a pelo menos um tema estratégico da Agenda Nacional; III - temas estratégicos: temas declarados no âmbito das oficinas estaduais como prioritários ao interesse público, que representem desafios ou potencialidades das Unidades da Federação para atuação de mestres e doutores, e que compõem a Agenda Nacional; IV - oficinas estaduais: instância participativa e interfederativa, coordenada pela CAPES em parceria com o Conselho Nacional das Fundações Estaduais de Amparo à Pesquisa - CONFAP, destinada à definição e atualização dos temas estratégicos que comporão a Agenda Nacional. Art. 3º A Agenda Nacional subsidiará o exercício da competência legal da CAPES de coordenação do Sistema Nacional de Pós-Graduação - SNPG, tendo como objetivos: I - identificar os temas estratégicos, das Unidades da Federação e do País, para os quais há necessidade da atuação de mestres e doutores; II - mapear as capacidades instaladas da pós-graduação stricto sensu brasileira com potencial de atuação nos temas estratégicos; III - identificar lacunas de competências nacionais estratégicas para o País; IV - subsidiar políticas de indução e de fomento para a formação de novas capacidades nacionais; V - apoiar a Avaliação Nacional da Pós-Graduação stricto sensu; VI - fornecer informações para o acompanhamento do Plano Nacional de Pós-Graduação - PNPG; VII - aproximar as capacidades nacionais já existentes dos desafios nacionais, regionais e estaduais; VIII - mapear a atuação profissional de mestres e doutores nos temas estratégicos; IX - contribuir para a redução de assimetrias regionais na pós-graduação brasileira; e X - subsidiar a articulação entre as políticas de pós-graduação e demais políticas nacionais de formação de profissionais para a educação básica. Art. 4º A Agenda Nacional observará os princípios que regem a Administração Pública, os princípios da Lei nº 13.709, de 14 de agosto de 2018 (Lei Geral de Proteção de Dados Pessoais - LGPD), bem como as seguintes diretrizes: I - articulação federativa, mediante a cooperação da CAPES, das Unidades Federativas e das demais instituições envolvidas; II - processo participativo, mediante diálogo coletivo e representativo dos atores locais para identificação dos temas estratégicos das Unidades da Federação; III - interesse público, mediante alinhamento entre as necessidades estratégicas identificadas e as capacidades nacionais existentes ou passíveis de desenvolvimento; IV - utilização ética dos dados e uso responsável de soluções tecnológicas no processamento de informações, observados os princípios da transparência, da supervisão humana e da não discriminação; V - auditabilidade e rastreabilidade das informações e operações; e VI - utilização de dados estritamente necessários ao atendimento das suas finalidades e das competências legais da CAPES. CAPÍTULO II DA GOVERNANÇA DA AGENDA NACIONAL Art. 5º A Agenda Nacional será coordenada pela CAPES, com apoio da Comissão da Agenda Nacional. Art. 6º A Comissão da Agenda Nacional constitui instância permanente, consultiva e estratégica de apoio à coordenação da Agenda Nacional, tendo como competências: I - apoiar a elaboração e o aperfeiçoamento dos instrumentos normativos e orientadores relacionados à Agenda Nacional; II - contribuir para o processo de identificação e atualização dos temas estratégicos; III - apoiar na articulação entre os diferentes atores envolvidos na política; e IV - acompanhar a implementação da política da Agenda Nacional e propor aperfeiçoamentos com base nos resultados observados. Art. 7º A Comissão da Agenda Nacional terá composição paritária entre servidores do quadro permanente da CAPES e membros da sociedade, sendo eles: I - dez servidores do quadro permanente da CAPES, sendo um coordenador e um vice-coordenador da Comissão, um representante de cada diretoria finalística, um representante da Presidência e um representante da Diretoria de Tecnologia da Informação - DTI; II - cinco representantes indicados pelo Conselho Nacional das Fundações Estaduais de Amparo à Pesquisa - CONFAP, sendo um de cada macrorregião; III - dois representantes do Conselho Técnico-Científico da Educação Superior da CAPES; IV - dois representantes do Conselho Técnico-Científico da Educação Básica da CAPES; e V - um representante indicado pelo Fórum Nacional de Pró-Reitoras e Pró-Reitores de Pesquisa e Pós-Graduação - FOPROP. § 1º A designação dos membros e a forma de funcionamento da Comissão serão definidas em portaria específica, pelo Presidente da CAPES. § 2º Os membros designados terão mandato de dois anos, podendo ser reconduzidos pelo mesmo período. CAPÍTULO III DA DEFINIÇÃO E ATUALIZAÇÃO DOS TEMAS ESTRATÉGICOS Art. 8º Os temas estratégicos da Agenda Nacional serão definidos e atualizados nas oficinas estaduais, m",
+      "texto_truncated": true,
+      "assina": "",
+      "cargo": "",
+      "page": "13",
+      "edition": "233-E",
+      "url": "https://www.in.gov.br/web/dou/-/Portaria 490_Institui a Agenda N-12361906",
+      "url_pagina_pesquisa": "https://www.in.gov.br/leiturajornal?data=11-12-2026&secao=do1e",
+      "orgao_emissor_hits": [],
+      "strong_keywords": [
+        "transparencia_integridade"
+      ],
+      "weak_keywords": [
+        "governanca_geral",
+        "selos_premios"
+      ],
+      "score": 7,
+      "xml_file": "612_20261211_24743868.xml"
     },
     {
       "id": "52618558",
