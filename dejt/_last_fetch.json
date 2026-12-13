@@ -1,6 +1,6 @@
 {
-  "run_utc": "2026-12-12T07:51:53Z",
-  "expected_publicacao": "2026-12-12",
+  "run_utc": "2026-12-13T05:12:35Z",
+  "expected_publicacao": "2026-12-13",
   "by_label": {
     "trt17": {
       "label": "trt17",
@@ -17,7 +17,7 @@
       "publicacao": "2026-12-11",
       "date": "2026-12-11",
       "status": "pdf_stale",
-      "expected_publicacao": "2026-12-12",
+      "expected_publicacao": "2026-12-13",
       "size_bytes": 114842,
       "content_type": "application/pdf"
     },
