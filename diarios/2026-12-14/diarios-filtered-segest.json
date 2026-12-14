@@ -1,0 +1,178 @@
+{
+  "run_utc": "2026-12-14T14:35:24Z",
+  "lookback_days": 4,
+  "desde": "2026-12-10",
+  "ate": "2026-12-14",
+  "fontes": {
+    "djen_csjt": {
+      "status": "error",
+      "endpoint": "https://comunicaapi.pje.jus.br/api/v1/comunicacao",
+      "itens_vistos": 0,
+      "fora_da_janela": 0,
+      "selecionados": 0,
+      "probe": [
+        {
+          "url": "https://comunicaapi.pje.jus.br/api/v1/comunicacao?siglaTribunal=CSJT&dataDisponibilizacaoInicio=2026-12-10&dataDisponibilizacaoFim=2026-12-14&pagina=1&itensPorPagina=100",
+          "http": 403,
+          "content_type": "text/html",
+          "bytes": 986,
+          "inicio": "<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.01 Transitional//EN\" \"http://www.w3.org/TR/html4/loose.dtd\"> <HTML><HEAD><META HTTP-EQUIV=\"Content-Type\" CONTENT=\"text/html; charset=iso-8859-1\"> <TITLE>ERROR"
+        }
+      ]
+    },
+    "dje_cnj": {
+      "status": "ok",
+      "endpoint": "https://www.cnj.jus.br/dje/djeletronico?visaoId=tjdf.djeletronico.comum.internet.apresentacao.VisaoDiarioEletronicoInternetPorData",
+      "itens_vistos": 10,
+      "fora_da_janela": 0,
+      "selecionados": 6,
+      "probe": [
+        {
+          "url": "https://www.cnj.jus.br/dje/djeletronico?visaoId=tjdf.djeletronico.comum.internet.apresentacao.VisaoDiarioEletronicoInternetPorData",
+          "http": 200,
+          "content_type": "text/html;charset=ISO-8859-1",
+          "bytes": 13090,
+          "inicio": "                   <!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Transitional//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd\">   <html lang=\"pt\"> <head> \t<title>CNJ - Conselho Nacional d"
+        },
+        {
+          "edicao": {
+            "ano": "2026",
+            "numero": "293",
+            "data": "2026-12-14",
+            "pdf": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ293_2026-ASSINADO.PDF&statusDoDiario=ASSINADO"
+          }
+        },
+        {
+          "pdf_http": 200,
+          "bytes": 768857
+        },
+        {
+          "chars_texto": 303144,
+          "blocos_tematicos": 10
+        }
+      ],
+      "edicao": "293/2026",
+      "data_edicao": "2026-12-14"
+    }
+  },
+  "articles": [
+    {
+      "origem": "dje_cnj",
+      "fonte": "DJE_CNJ",
+      "id": "DJ293_2026#1",
+      "data": "2026-12-14",
+      "tipo": "Diário da Justiça Eletrônico do CNJ",
+      "classe": "",
+      "orgao": "CNJ",
+      "numero_processo": "",
+      "titulo": "DJe CNJ nº 293/2026",
+      "resumo": "A presente nota técnica propõe a estruturação de regime nacional para a cessão de créditos de precatórios, seus ônus e garantias, mediante dois atos normativos separados e complementares: um ato do Conselho Nacional de Justiça, voltado aos efeitos da cessão no regime judicial dos precatórios, e um ato do Banco Central do Brasil, voltado às entidades registradoras, à infraestrutura de registro eletrônico e aos riscos operacionais do ambiente registral. O modelo parte de quatro premissas centrais. A primeira é a preservação da natureza judicial do crédito, que não se converte em título de circulação autônoma nem em ativo desvinculado do procedimento de precatório. A segunda é a exigência de escritura pública para a produção de efeitos perante o tribunal, como instrumento de qualificação jurídica, formalização da vontade informada e geração de dados estruturados. A terceira é a criação de uma camada nacional de rastreabilidade, por meio da Central Nacional vinculada ao SisPreq ou de outra solução aprovada pelo CNJ. A quarta é a atuação complementar das entidades registradoras, sob regulação do Banco Central, para registro eletrônico, integridade temporal, prevenção de duplicidade, conciliação, baixa, trilha de auditoria e serviços informacionais compatíveis com a proteção de dados e a governança pública. A proposta não busca impedir a circulação legítima dos créditos de precatórios. Seu objetivo é assegurar que a circulação ocorra com transparência, rastreabilidade, proteção do ",
+      "texto_truncated": true,
+      "url": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ293_2026-ASSINADO.PDF&statusDoDiario=ASSINADO",
+      "temas": [
+        "governanca",
+        "governanca_geral",
+        "riscos_projetos",
+        "selos_premios"
+      ],
+      "aviso": "tese não extraída: carece de leitura humana do texto integral"
+    },
+    {
+      "origem": "dje_cnj",
+      "fonte": "DJE_CNJ",
+      "id": "DJ293_2026#2",
+      "data": "2026-12-14",
+      "tipo": "Diário da Justiça Eletrônico do CNJ",
+      "classe": "",
+      "orgao": "CNJ",
+      "numero_processo": "",
+      "titulo": "DJe CNJ nº 293/2026",
+      "resumo": "A regulação nacional da cessão de créditos de precatórios tornou-se necessária diante da escala do mercado, da assimetria informacional entre cedentes e adquirentes profissionais, da complexidade operacional enfrentada pelos tribunais, da expansão do mercado secundário, do uso de estruturas financeiras e da existência de riscos relevantes de fraude, duplicidade, conflitos de interesse, captação abusiva e opacidade da cadeia econômica. O modelo proposto procura equilibrar autonomia privada e governança pública. A cessão permanece legítima; o credor preserva sua liberdade de dispor do crédito; e o mercado poderá operar com maior previsibilidade. Contudo, a eficácia perante o tribunal dependerá de escritura pública, registro eletrônico, comunicação estruturada, rastreabilidade, proteção de dados e controle judicial. A solução atribui a cada ator função própria: o tabelião qualifica juridicamente o negócio e documenta a vontade informada, diligenciando pela regularidade processual de existência e validade do crédito; a registradora assegura rastreabilidade, integridade temporal, prevenção de duplicidade, conciliação e baixa; o CNJ governa a Central Nacional, o SisPreq ou solução equivalente; o Banco Central disciplina as entidades registradoras e a infraestrutura de mercado; e o tribunal preserva a competência para conferir eficácia judicial, homologar, registrar, pagar, suspender, sanear e baixar o crédito. A proposta também enfrenta a financeirização opaca do processo judicial.",
+      "texto_truncated": true,
+      "url": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ293_2026-ASSINADO.PDF&statusDoDiario=ASSINADO",
+      "temas": [
+        "governanca",
+        "governanca_geral",
+        "riscos_projetos"
+      ],
+      "aviso": "tese não extraída: carece de leitura humana do texto integral"
+    },
+    {
+      "origem": "dje_cnj",
+      "fonte": "DJE_CNJ",
+      "id": "DJ293_2026#4",
+      "data": "2026-12-14",
+      "tipo": "Diário da Justiça Eletrônico do CNJ",
+      "classe": "",
+      "orgao": "CNJ",
+      "numero_processo": "",
+      "titulo": "DJe CNJ nº 293/2026",
+      "resumo": "e aferir a necessidade, a adequação e a proporcionalidade das adaptações solicitadas, respeitado o reconhecimento legal da condição de pessoa com deficiência. 12. A adoção de critérios específicos de avaliação, quando necessária à remoção de barreiras decorrentes da deficiência, concretiza a igualdade material e não viola, por si só, os princípios da isonomia e da vinculação ao edital, desde que observe parâmetros objetivos, proporcionais e tecnicamente fundamentados. 13. A ausência de previsão editalícia específica não afasta, isoladamente, o direito à adaptação razoável assegurado pela legislação e pela regulamentação do CNJ, mas também não autoriza a criação retrospectiva e casuística de critérios de pontuação após a realização das provas. 14. A definição das adaptações deve ocorrer tão previamente quanto possível, mediante requerimento do candidato, análise fundamentada e documentação da medida, com observância dos procedimentos e prazos aplicáveis e das garantias de objetividade, transparência, impessoalidade e segurança jurídica. 15. A resposta à Consulta possui caráter abstrato e não alcança a análise da regularidade da atuação da banca examinadora nem a situação individual do candidato que originou a controvérsia. IV. DISPOSITIVO E TESE 16. Consulta conhecida e respondida. Tese de julgamento: 1. O art. 4º da Resolução CNJ nº 629/2025 permite a adaptação dos critérios de correção de provas discursivas quando necessária e adequada à remoção de barreiras relacionadas à d",
+      "texto_truncated": true,
+      "url": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ293_2026-ASSINADO.PDF&statusDoDiario=ASSINADO",
+      "temas": [
+        "acessibilidade_inclusao",
+        "inclusao_diversidade",
+        "selos_premios"
+      ],
+      "aviso": "tese não extraída: carece de leitura humana do texto integral"
+    },
+    {
+      "origem": "dje_cnj",
+      "fonte": "DJE_CNJ",
+      "id": "DJ293_2026#5",
+      "data": "2026-12-14",
+      "tipo": "Diário da Justiça Eletrônico do CNJ",
+      "classe": "",
+      "orgao": "CNJ",
+      "numero_processo": "",
+      "titulo": "DJe CNJ nº 293/2026",
+      "resumo": "jurídica destinada à superação de barreiras que dificultem sua participação plena e efetiva na sociedade. A Convenção Internacional sobre os Direitos das Pessoas com Deficiência, incorporada ao ordenamento jurídico brasileiro com equivalência de emenda constitucional, nos termos do art. 5º, § 3º, da Constituição Federal, estabelece que a igualdade de oportunidades pressupõe a adoção de medidas necessárias à eliminação de obstáculos que impeçam o exercício de direitos em condições equivalentes às das demais pessoas. Nesse contexto, a adaptação razoável constitui instrumento de concretização da igualdade material, pois permite a realização de modificações e ajustes necessários e adequados às particularidades da pessoa com deficiência, desde que não imponham ônus desproporcional ou indevido. A Lei Brasileira de Inclusão da Pessoa com Deficiência (Lei nº 13.146/2015), por sua vez, incorporou expressamente esse conceito ao ordenamento jurídico, ao estabelecer, em seu art. 3º, VI, que as adaptações razoáveis compreendem as modificações e os ajustes necessários e adequados para assegurar o exercício de direitos e liberdades fundamentais em igualdade de condições e oportunidades: Art. 3º Para fins de aplicação desta Lei, consideram-se: [...] VI - adaptações razoáveis: adaptações, modificações e ajustes necessários e adequados que não acarretem ônus desproporcional e indevido, quando requeridos em cada caso, a fim de assegurar que a pessoa com deficiência possa gozar ou exercer, em ig",
+      "texto_truncated": true,
+      "url": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ293_2026-ASSINADO.PDF&statusDoDiario=ASSINADO",
+      "temas": [
+        "acessibilidade_inclusao",
+        "inclusao_diversidade"
+      ],
+      "aviso": "tese não extraída: carece de leitura humana do texto integral"
+    },
+    {
+      "origem": "dje_cnj",
+      "fonte": "DJE_CNJ",
+      "id": "DJ293_2026#6",
+      "data": "2026-12-14",
+      "tipo": "Diário da Justiça Eletrônico do CNJ",
+      "classe": "",
+      "orgao": "CNJ",
+      "numero_processo": "",
+      "titulo": "DJe CNJ nº 293/2026",
+      "resumo": "e respectivas bancas de concurso permitir alguma flexibilidade quanto ao local e ao método de arguição nas provas orais dos concursos públicos que promovem. 4. O direito à adaptação razoável para o pleno exercício de direitos e liberdades decorre dos expressos teores da Convenção sobre os Direitos das Pessoas com Deficiência, adotada pelas Nações Unidas, e de seu Protocolo Facultativo, ambos com \"status\" de norma constitucional, bem como do disposto na Lei Brasileira de Inclusão (Lei n. 13.146/2015). 5. A proposta busca garantir o efetivo estímulo à inserção das pessoas com deficiência e, também, daquelas com Transtorno do Espectro Autista no mercado de trabalho, observadas as peculiaridades da deficiência, cumprindo, assim, o disposto nos artigos 34 e 35 da Lei n. 13.146/2015, bem como uma das diretrizes da Política Nacional de Proteção dos Direitos da Pessoa com Transtorno do Espectro Autista, prevista no art. 2º, V, da Lei n. 12.764/2012. 6. Impõe-se garantir margem razoável de liberdade para os futuros editais, haja vista que a solução que melhor atende aos princípios da adaptação razoável, da igualdade e da não- discriminação, por um lado, e da publicidade e eficiência administrativa, por outro, está ligada às circunstâncias dos casos concretos que venham a se apresentar aos tribunais, os quais, dentro de sua autonomia, saberão como proporcionar o melhor juízo de ponderação entre os valores em jogo. IV- Dispositivo e tese 7. Resolução aprovada. Tese de julgamento: Os fut",
+      "texto_truncated": true,
+      "url": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ293_2026-ASSINADO.PDF&statusDoDiario=ASSINADO",
+      "temas": [
+        "acessibilidade_inclusao",
+        "inclusao_diversidade"
+      ],
+      "aviso": "tese não extraída: carece de leitura humana do texto integral"
+    },
+    {
+      "origem": "dje_cnj",
+      "fonte": "DJE_CNJ",
+      "id": "DJ293_2026#7",
+      "data": "2026-12-14",
+      "tipo": "Diário da Justiça Eletrônico do CNJ",
+      "classe": "",
+      "orgao": "CNJ",
+      "numero_processo": "",
+      "titulo": "DJe CNJ nº 293/2026",
+      "resumo": "do comparecimento presencial periódico em seus respectivos planos de trabalho individualizados, consoante os arts. 5º, § 2º, e 6º, § 3º, III, da Resolução CNJ nº 227/2016. 5. A proteção à primeira infância ostenta envergadura constitucional e legal, mas não autoriza a imposição nacional de teto rígido e uniforme de presencialidade periódica desprovido de estudos técnicos, dados estatísticos ou demonstrativos de impacto organizacional na prestação dos serviços judiciários. 6. A compatibilização entre o teletrabalho e os encargos familiares deve ocorrer por meio de análise individualizada pela Administração, mediante a concessão de prazos razoáveis para deslocamento e comparecimento físico, observadas as distâncias, os deslocamentos interestaduais, se for o caso, e a rotina de cuidados com os filhos. IV. DISPOSITIVO E TESE 7. Pedido improcedente. Tese de julgamento: \"1. O regime de teletrabalho não constitui direito subjetivo do servidor e submete-se ao juízo de conveniência e oportunidade da Administração; 2. A proteção à primeira infância e à parentalidade não autoriza a fixação normativa, em âmbito nacional, de teto máximo de cinco dias úteis anuais de comparecimento presencial para servidores em teletrabalho integral; 3. Compete a cada Tribunal fixar a periodicidade de comparecimento presencial no plano individual de trabalho, segundo sua autonomia gerencial e as particularidades do serviço, assegurada a concessão de prazo razoável para convocação presencial\". Legislação re",
+      "texto_truncated": true,
+      "url": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ293_2026-ASSINADO.PDF&statusDoDiario=ASSINADO",
+      "temas": [
+        "estatistica_judiciaria"
+      ],
+      "aviso": "tese não extraída: carece de leitura humana do texto integral"
+    }
+  ],
+  "total_matched": 6
+}

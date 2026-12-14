@@ -1,0 +1,723 @@
+{
+  "run_utc": "2026-12-14T14:35:21Z",
+  "lookback_days": 4,
+  "desde": "2026-12-10",
+  "ate": "2026-12-14",
+  "fontes": {
+    "djen_csjt": {
+      "status": "error",
+      "endpoint": "https://comunicaapi.pje.jus.br/api/v1/comunicacao",
+      "itens_vistos": 0,
+      "fora_da_janela": 0,
+      "selecionados": 0,
+      "probe": [
+        {
+          "url": "https://comunicaapi.pje.jus.br/api/v1/comunicacao?siglaTribunal=CSJT&dataDisponibilizacaoInicio=2026-12-10&dataDisponibilizacaoFim=2026-12-14&pagina=1&itensPorPagina=100",
+          "http": 403,
+          "content_type": "text/html",
+          "bytes": 986,
+          "inicio": "<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.01 Transitional//EN\" \"http://www.w3.org/TR/html4/loose.dtd\"> <HTML><HEAD><META HTTP-EQUIV=\"Content-Type\" CONTENT=\"text/html; charset=iso-8859-1\"> <TITLE>ERROR"
+        }
+      ]
+    },
+    "dje_cnj": {
+      "status": "ok",
+      "endpoint": "https://www.cnj.jus.br/dje/djeletronico?visaoId=tjdf.djeletronico.comum.internet.apresentacao.VisaoDiarioEletronicoInternetPorData",
+      "itens_vistos": 40,
+      "fora_da_janela": 0,
+      "selecionados": 36,
+      "probe": [
+        {
+          "url": "https://www.cnj.jus.br/dje/djeletronico?visaoId=tjdf.djeletronico.comum.internet.apresentacao.VisaoDiarioEletronicoInternetPorData",
+          "http": 200,
+          "content_type": "text/html;charset=ISO-8859-1",
+          "bytes": 13090,
+          "inicio": "                   <!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Transitional//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd\">   <html lang=\"pt\"> <head> \t<title>CNJ - Conselho Nacional d"
+        },
+        {
+          "edicao": {
+            "ano": "2026",
+            "numero": "293",
+            "data": "2026-12-14",
+            "pdf": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ293_2026-ASSINADO.PDF&statusDoDiario=ASSINADO"
+          }
+        },
+        {
+          "pdf_http": 200,
+          "bytes": 768857
+        },
+        {
+          "chars_texto": 303144,
+          "blocos_tematicos": 50
+        }
+      ],
+      "edicao": "293/2026",
+      "data_edicao": "2026-12-14"
+    }
+  },
+  "articles": [
+    {
+      "origem": "dje_cnj",
+      "fonte": "DJE_CNJ",
+      "id": "DJ293_2026#1",
+      "data": "2026-12-14",
+      "tipo": "Diário da Justiça Eletrônico do CNJ",
+      "classe": "",
+      "orgao": "CNJ",
+      "numero_processo": "",
+      "titulo": "DJe CNJ nº 293/2026",
+      "resumo": "O PRESIDENTE DO CONSELHO NACIONAL DE JUSTIÇA (CNJ), no uso de suas atribuições, especialmente as previstas no art. 103-B, § 4º, III, da Constituição Federal e no art. 6º, XIV, do Regimento Interno do Conselho Nacional de Justiça, CONSIDERANDO a competência originária e concorrente do Conselho Nacional de Justiça para processar investigações contra magistrados, servidores e delegatários dos serviços notariais e de registro, independentemente da atuação das Corregedorias-Gerais de Justiça e dos Tribunais locais, expressamente reconhecida pelo Plenário do Supremo Tribunal Federal na apreciação da liminar na ADI nº 4.638/DF; CONSIDERANDO o disposto nos arts. 73, parágrafo único, 74 e 76 do Regimento Interno do Conselho Nacional de Justiça, nos arts. 31 a 36 da Lei nº 8.935/1994, na Lei nº 8.112/1990 e na Lei nº 9.784/1999, bem como na Portaria da Corregedoria Nacional de Justiça nº 11/2022, c/c o art. 14, § 9º, da Resolução CNJ nº 135/2011; CONSIDERANDO que, na inspeção realizada pela Corregedoria Nacional de Justiça no período de 4 a 8 de maio de 2026, em cumprimento à Portaria nº 25, de 7 de abril de 2026, o exame da escrituração contábil do 15º Ofício de Notas da Comarca do Rio de Janeiro/ RJ, em especial do Livro Diário Auxiliar da Receita e da Despesa e dos documentos correlatos, revelou a celebração de diversos contratos de prestação de serviços com pessoas jurídicas constituídas por empregados e prepostos da própria serventia, cujos objetos se limitam a descrições genérica",
+      "texto_truncated": true,
+      "url": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ293_2026-ASSINADO.PDF&statusDoDiario=ASSINADO",
+      "temas": [
+        "tema_servidor_remuneracao"
+      ],
+      "aviso": "tese não extraída: carece de leitura humana do texto integral"
+    },
+    {
+      "origem": "dje_cnj",
+      "fonte": "DJE_CNJ",
+      "id": "DJ293_2026#2",
+      "data": "2026-12-14",
+      "tipo": "Diário da Justiça Eletrônico do CNJ",
+      "classe": "",
+      "orgao": "CNJ",
+      "numero_processo": "",
+      "titulo": "DJe CNJ nº 293/2026",
+      "resumo": "REGULAÇÃO NACIONAL DA CESSÃO, DOS ÔNUS E DAS GARANTIAS INCIDENTES SOBRE CRÉDITOS DE PRECATÓRIOS",
+      "texto_truncated": false,
+      "url": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ293_2026-ASSINADO.PDF&statusDoDiario=ASSINADO",
+      "temas": [
+        "cessao_remocao_permuta"
+      ],
+      "aviso": "tese não extraída: carece de leitura humana do texto integral"
+    },
+    {
+      "origem": "dje_cnj",
+      "fonte": "DJE_CNJ",
+      "id": "DJ293_2026#4",
+      "data": "2026-12-14",
+      "tipo": "Diário da Justiça Eletrônico do CNJ",
+      "classe": "",
+      "orgao": "CNJ",
+      "numero_processo": "",
+      "titulo": "DJe CNJ nº 293/2026",
+      "resumo": "Precatórios. Cessão de créditos. Art. 100, §§ 13 e 14, da Constituição da República. Créditos de natureza comum ou alimentícia, inclusive trabalhistas e previdenciários. Escritura pública obrigatória como condição de eficácia perante os tribunais, sem declaração de nulidade civil abstrata do instrumento particular celebrado entre as partes. Comunicação ao tribunal e ao ente devedor do precatório. Central Nacional de Cessões de Créditos de Precatórios vinculada ao SisPreq. Registro eletrônico por entidade registradora regulada no âmbito do Banco Central do Brasil. Distinção entre qualificação notarial, registro eletrônico e controle judicial. Cessão de direito ou expectativa de direito em formação, cessão de crédito judicial em fase de execução e necessidade de registro eletrônico prévio à homologação judicial. Vedação à comoditização do processo judicial e ao uso de crédito judicial em formação como lastro apto a produzir efeitos perante o tribunal. Resolução CMN n. 5.343 e regulação de FIDCs. Ônus e garantias sobre créditos de precatórios. Cessionário profissional, fundos, veículos de securitização, sociedades de propósito específico, entidades de investimento coletivo e operações equiparadas. Proteção do cedente pessoa natural não profissional. Vedação à aquisição do",
+      "texto_truncated": false,
+      "url": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ293_2026-ASSINADO.PDF&statusDoDiario=ASSINADO",
+      "temas": [
+        "cessao_remocao_permuta"
+      ],
+      "aviso": "tese não extraída: carece de leitura humana do texto integral"
+    },
+    {
+      "origem": "dje_cnj",
+      "fonte": "DJE_CNJ",
+      "id": "DJ293_2026#5",
+      "data": "2026-12-14",
+      "tipo": "Diário da Justiça Eletrônico do CNJ",
+      "classe": "",
+      "orgao": "CNJ",
+      "numero_processo": "",
+      "titulo": "DJe CNJ nº 293/2026",
+      "resumo": "A presente nota técnica propõe a estruturação de regime nacional para a cessão de créditos de precatórios, seus ônus e garantias, mediante dois atos normativos separados e complementares: um ato do Conselho Nacional de Justiça, voltado aos efeitos da cessão no regime judicial dos precatórios, e um ato do Banco Central do Brasil, voltado às entidades registradoras, à infraestrutura de registro eletrônico e aos riscos operacionais do ambiente registral. O modelo parte de quatro premissas centrais. A primeira é a preservação da natureza judicial do crédito, que não se converte em título de circulação autônoma nem em ativo desvinculado do procedimento de precatório. A segunda é a exigência de escritura pública para a produção de efeitos perante o tribunal, como instrumento de qualificação jurídica, formalização da vontade informada e geração de dados estruturados. A terceira é a criação de uma camada nacional de rastreabilidade, por meio da Central Nacional vinculada ao SisPreq ou de outra solução aprovada pelo CNJ. A quarta é a atuação complementar das entidades registradoras, sob regulação do Banco Central, para registro eletrônico, integridade temporal, prevenção de duplicidade, conciliação, baixa, trilha de auditoria e serviços informacionais compatíveis com a proteção de dados e a governança pública. A proposta não busca impedir a circulação legítima dos créditos de precatórios. Seu objetivo é assegurar que a circulação ocorra com transparência, rastreabilidade, proteção do ",
+      "texto_truncated": true,
+      "url": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ293_2026-ASSINADO.PDF&statusDoDiario=ASSINADO",
+      "temas": [
+        "cessao_remocao_permuta"
+      ],
+      "aviso": "tese não extraída: carece de leitura humana do texto integral"
+    },
+    {
+      "origem": "dje_cnj",
+      "fonte": "DJE_CNJ",
+      "id": "DJ293_2026#6",
+      "data": "2026-12-14",
+      "tipo": "Diário da Justiça Eletrônico do CNJ",
+      "classe": "",
+      "orgao": "CNJ",
+      "numero_processo": "",
+      "titulo": "DJe CNJ nº 293/2026",
+      "resumo": "A cessão de créditos de precatórios consolidou-se como instrumento de circulação patrimonial de crédito judicial. Permite ao credor antecipar liquidez e transferir a terceiro, com deságio, o risco do tempo, do cálculo, da atualização, das impugnações e da ordem de pagamento. A Constituição admite a cessão total ou parcial de créditos inscritos em precatórios, independentemente da concordância da entidade devedora, mas condiciona seus efeitos à comunicação ao tribunal de origem e à entidade devedora. Essa disciplina constitucional revela uma tensão estrutural. A cessão é negócio jurídico privado, mas recai sobre crédito submetido ao regime constitucional de pagamento, à ordem cronológica, ao controle do tribunal, ao valor líquido disponível, às constrições incidentes, aos honorários destacados, às retenções legais e às limitações próprias da Fazenda Pública. Não se trata, portanto, de crédito ordinário de circulação plenamente privada. A prática demonstrou que o regime fragmentado é insuficiente. Há assimetria informacional entre credores originários, muitas vezes pessoas naturais vulneráveis, e cessionários profissionais; há dificuldade operacional dos tribunais em reconstruir cadeias complexas de cessões, penhoras, sucessões, reservas, ônus, garantias e pagamentos parciais; e há expansão do mercado secundário, com participação de empresas especializadas, fundos, veículos de investimento, sociedades de propósito específico, intermediários e estruturas contratuais que nem semp",
+      "texto_truncated": true,
+      "url": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ293_2026-ASSINADO.PDF&statusDoDiario=ASSINADO",
+      "temas": [
+        "cessao_remocao_permuta"
+      ],
+      "aviso": "tese não extraída: carece de leitura humana do texto integral"
+    },
+    {
+      "origem": "dje_cnj",
+      "fonte": "DJE_CNJ",
+      "id": "DJ293_2026#7",
+      "data": "2026-12-14",
+      "tipo": "Diário da Justiça Eletrônico do CNJ",
+      "classe": "",
+      "orgao": "CNJ",
+      "numero_processo": "",
+      "titulo": "DJe CNJ nº 293/2026",
+      "resumo": "A audiência pública nacional sobre precatórios reuniu amplo conjunto de manifestações relativas ao Eixo 3, dedicado à cessão de crédito de precatório. O volume de anexos do eixo contempla contribuições de entidades da advocacia, defensoria pública, tabelionatos, infraestruturas de mercado financeiro, empresas atuantes na aquisição de créditos, instituições financeiras, procuradorias públicas, tribunais, institutos especializados e profissionais do setor. As manifestações revelaram convergência quanto à necessidade de maior segurança, transparência e padronização nacional. Também evidenciaram divergências relevantes quanto ao instrumento adequado para alcançar esses objetivos, especialmente em relação à obrigatoriedade da escritura pública, ao papel das infraestruturas de mercado, ao alcance do controle judicial, à forma de tratamento dos créditos anteriores à expedição do requisitório e à intensidade dos deveres informacionais. Um primeiro grupo defendeu maior preservação da autonomia privada e a suficiência, em maior ou menor grau, do instrumento particular, inclusive eletrônico, para formalização da cessão. Nessa linha, sustentou-se que a cessão de direitos creditórios devidos pela Fazenda Pública deveria ser compreendida como categoria ampla, abrangendo créditos reconhecidos ou postulados em juízo, em diferentes fases processuais. Também se advertiu que a imposição generalizada de escritura pública poderia elevar custos e produzir impacto proporcionalmente mais gravoso sob",
+      "texto_truncated": true,
+      "url": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ293_2026-ASSINADO.PDF&statusDoDiario=ASSINADO",
+      "temas": [
+        "cessao_remocao_permuta"
+      ],
+      "aviso": "tese não extraída: carece de leitura humana do texto integral"
+    },
+    {
+      "origem": "dje_cnj",
+      "fonte": "DJE_CNJ",
+      "id": "DJ293_2026#8",
+      "data": "2026-12-14",
+      "tipo": "Diário da Justiça Eletrônico do CNJ",
+      "classe": "",
+      "orgao": "CNJ",
+      "numero_processo": "",
+      "titulo": "DJe CNJ nº 293/2026",
+      "resumo": "pública obrigatória, por razões de uniformidade nacional, proteção do cedente, qualificação documental e redução do custo operacional dos tribunais. Houve ampla convergência quanto à necessidade de informação adequada ao cedente. As contribuições destacaram a importância de o titular conhecer valor atualizado, valor líquido disponível, ônus, penhoras, reservas, honorários, posição na ordem cronológica, regime de pagamento do ente devedor, superpreferência, editais de acordo direto, estimativas de pagamento e parâmetros de mercado. A regulação proposta acolhe esse eixo, impondo quadro-resumo econômico na escritura e admitindo serviços informacionais prestados por registradoras, sem substituição da análise jurídica do advogado. As infraestruturas de mercado financeiro sustentaram a conveniência de atuação complementar das entidades registradoras. Núclea, CERC e B3, com desenhos distintos, enfatizaram a utilidade de registro eletrônico, rastreabilidade, controle de ônus, prevenção de duplicidade, conciliação entre camadas, interoperabilidade com o SisPreq e identificação de beneficiário final. Essas contribuições foram incorporadas à arquitetura do modelo, preservada a premissa de que a fonte judicial de verdade é o tribunal, o SisPreq e a Central Nacional, e não base privada paralela. Empresas atuantes no setor destacaram a função econômica e social da cessão, a existência de concorrência, a importância de preservar a autonomia patrimonial do credor e o risco de reduzir liquide",
+      "texto_truncated": true,
+      "url": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ293_2026-ASSINADO.PDF&statusDoDiario=ASSINADO",
+      "temas": [
+        "cessao_remocao_permuta",
+        "substituicao_fc_cc"
+      ],
+      "aviso": "tese não extraída: carece de leitura humana do texto integral"
+    },
+    {
+      "origem": "dje_cnj",
+      "fonte": "DJE_CNJ",
+      "id": "DJ293_2026#9",
+      "data": "2026-12-14",
+      "tipo": "Diário da Justiça Eletrônico do CNJ",
+      "classe": "",
+      "orgao": "CNJ",
+      "numero_processo": "",
+      "titulo": "DJe CNJ nº 293/2026",
+      "resumo": "A Nota Técnica n. 67/2026, do Centro Nacional de Inteligência da Justiça Federal, ratificou a Nota Técnica CLISP n. 27/2025 e examinou requisitos, procedimentos e limites da cessão de créditos inscritos em precatórios e requisições de pequeno valor na Justiça Federal. O documento identificou aumento significativo das operações de cessão nos anos de 2024 e 2025, atribuído à consolidação de mercado especializado de negociação de créditos devidos pela Fazenda Pública, com repercussões relevantes para a proteção dos credores originários e para a efetividade do sistema de pagamento. A análise local partiu de dados coletados junto ao Tribunal Regional Federal da 3ª Região. Em 2025, foram comunicadas à Presidência daquele Tribunal 2.362 cessões de créditos, das quais 622 foram analisadas especificamente. A nota técnica considerou os achados de relevância nacional, pois a prática de cessão de créditos inscritos em precatórios e RPVs, previdenciários ou não, ocorre em todas as regiões da Justiça Federal. Os dados da amostra revelaram predominância de créditos previdenciários, presença majoritária de pessoas jurídicas especializadas como cessionárias, uso tanto de instrumentos particulares quanto de escrituras públicas e variação significativa das taxas de deságio. A média de deságio identificada foi de 31,32%, com casos extremos superiores a 90%, sinalizando potencial vulnerabilidade do cedente e risco de desproporção ou abusividade em situações específicas. A nota técnica identificou",
+      "texto_truncated": true,
+      "url": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ293_2026-ASSINADO.PDF&statusDoDiario=ASSINADO",
+      "temas": [
+        "cessao_remocao_permuta"
+      ],
+      "aviso": "tese não extraída: carece de leitura humana do texto integral"
+    },
+    {
+      "origem": "dje_cnj",
+      "fonte": "DJE_CNJ",
+      "id": "DJ293_2026#10",
+      "data": "2026-12-14",
+      "tipo": "Diário da Justiça Eletrônico do CNJ",
+      "classe": "",
+      "orgao": "CNJ",
+      "numero_processo": "",
+      "titulo": "DJe CNJ nº 293/2026",
+      "resumo": "A fragmentação atual produz incentivos inadequados. O comprador diligente suporta maior custo de verificação; o comprador menos cauteloso pode operar com instrumentos incompletos; o cedente vulnerável permanece exposto a propostas de difícil compreensão; e o tribunal recebe, ao final, o ônus de sanear uma cadeia negocial já consumada. O modelo reativo precisa ser substituído por modelo preventivo, no qual a cessão nasça qualificada, registrada, rastreável e interoperável. O diagnóstico ora elaborado evidencia dimensão adicional do problema: a financeirização opaca do processo judicial. A incorporação de direito creditório litigado a carteiras de fundos e estruturas de investimento não apenas transfere titularidade econômica, mas altera a natureza",
+      "texto_truncated": false,
+      "url": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ293_2026-ASSINADO.PDF&statusDoDiario=ASSINADO",
+      "temas": [
+        "cessao_remocao_permuta",
+        "substituicao_fc_cc",
+        "tema_servidor_remuneracao"
+      ],
+      "aviso": "tese não extraída: carece de leitura humana do texto integral"
+    },
+    {
+      "origem": "dje_cnj",
+      "fonte": "DJE_CNJ",
+      "id": "DJ293_2026#11",
+      "data": "2026-12-14",
+      "tipo": "Diário da Justiça Eletrônico do CNJ",
+      "classe": "",
+      "orgao": "CNJ",
+      "numero_processo": "",
+      "titulo": "DJe CNJ nº 293/2026",
+      "resumo": "A base constitucional da proposta está no art. 100, §§ 13 e 14, da Constituição. A cessão é admitida independentemente da concordância do devedor, mas seus efeitos dependem de comunicação ao tribunal de origem e à entidade devedora. A norma constitucional não trata o precatório como crédito de circulação plenamente privada; ao contrário, preserva sua vinculação ao tribunal e ao ente devedor. A regulação deve distinguir a eficácia constitucional da cessão, ligada à comunicação ao tribunal e à entidade devedora, dos efeitos administrativos e judiciais perante o tribunal, como habilitação do cessionário, alteração de titularidade, expedição de certidão do valor líquido disponível, pagamento e baixa. A cessão não convalida vícios, não amplia o crédito e não afasta exceções, defesas, impugnações, compensações e retenções oponíveis ao cedente, na forma da legislação aplicável. A comunicação à entidade devedora poderá ocorrer por peticionamento, intimação eletrônica ou comunicação por interoperabilidade, com perfil próprio do ente devedor para recebimento das comunicações e intimações, observada a solução tecnológica aprovada pelo CNJ e a disciplina própria do órgão de representação judicial quando existente. A exigência de escritura pública encontra fundamento na função constitucional e legal dos serviços notariais. A Lei n. 8.935/1994 define os serviços notariais e de registro como organização técnica e administrativa destinada a garantir publicidade, autenticidade, segurança e ef",
+      "texto_truncated": true,
+      "url": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ293_2026-ASSINADO.PDF&statusDoDiario=ASSINADO",
+      "temas": [
+        "cessao_remocao_permuta"
+      ],
+      "aviso": "tese não extraída: carece de leitura humana do texto integral"
+    },
+    {
+      "origem": "dje_cnj",
+      "fonte": "DJE_CNJ",
+      "id": "DJ293_2026#12",
+      "data": "2026-12-14",
+      "tipo": "Diário da Justiça Eletrônico do CNJ",
+      "classe": "",
+      "orgao": "CNJ",
+      "numero_processo": "",
+      "titulo": "DJe CNJ nº 293/2026",
+      "resumo": "O modelo final preserva dois atos normativos separados e complementares. O ato do CNJ deve disciplinar a eficácia da cessão no regime de precatórios, a escritura pública, a comunicação ao ente devedor, o controle judicial, a Central Nacional, a proteção do cedente, a vedação de conflitos de interesse, a questão relativa à cessão de direito ou expectativa de direito, os ônus, garantias, pagamento e baixa. O ato do Banco Central deve disciplinar as registradoras, a infraestrutura de registro, a governança, a segurança, a integridade, a política tarifária, os serviços informacionais compatíveis e os riscos operacionais do ambiente registral. Essa separação evita sobreposição institucional. O CNJ não regula o mercado financeiro nem as condições de funcionamento de entidades registradoras. O Banco Central não decide sobre existência do precatório, titularidade judicial, homologação ou pagamento. As duas esferas se comunicam porque a cadeia de cessão precisa ser, simultaneamente, juridicamente qualificada, eletronicamente rastreável e judicialmente eficaz. A referência à Central Nacional deverá sempre admitir a fórmula “Central Nacional ou outra solução aprovada pelo CNJ”, de modo a permitir soluções intermediárias de implantação e interoperabilidade enquanto a Central Nacional não estiver plenamente operacional.",
+      "texto_truncated": false,
+      "url": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ293_2026-ASSINADO.PDF&statusDoDiario=ASSINADO",
+      "temas": [
+        "cessao_remocao_permuta"
+      ],
+      "aviso": "tese não extraída: carece de leitura humana do texto integral"
+    },
+    {
+      "origem": "dje_cnj",
+      "fonte": "DJE_CNJ",
+      "id": "DJ293_2026#13",
+      "data": "2026-12-14",
+      "tipo": "Diário da Justiça Eletrônico do CNJ",
+      "classe": "",
+      "orgao": "CNJ",
+      "numero_processo": "",
+      "titulo": "DJe CNJ nº 293/2026",
+      "resumo": "A opção regulatória é pela escritura pública obrigatória para todas as cessões de crédito de precatório, inclusive cessões sucessivas entre profissionais. A escritura pública deve operar como primeira camada de proteção e de estruturação dos dados, sem declarar a nulidade civil abstrata do negócio celebrado por instrumento particular entre as partes. O efeito da norma será impedir a produção de efeitos perante o tribunal, para fins de alteração de titularidade, pagamento, certidão, baixa ou habilitação do cessionário, enquanto não observados os requisitos públicos de escritura, registro eletrônico e controle judicial.",
+      "texto_truncated": false,
+      "url": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ293_2026-ASSINADO.PDF&statusDoDiario=ASSINADO",
+      "temas": [
+        "cessao_remocao_permuta"
+      ],
+      "aviso": "tese não extraída: carece de leitura humana do texto integral"
+    },
+    {
+      "origem": "dje_cnj",
+      "fonte": "DJE_CNJ",
+      "id": "DJ293_2026#14",
+      "data": "2026-12-14",
+      "tipo": "Diário da Justiça Eletrônico do CNJ",
+      "classe": "",
+      "orgao": "CNJ",
+      "numero_processo": "",
+      "titulo": "DJe CNJ nº 293/2026",
+      "resumo": "Dessa forma, fica preservada a opção das partes pela realização da cessão de crédito por instrumento particular, mas nessa hipótese o instrumento não poderá ser utilizado para fins de produção de efeitos perante o tribunal. A escritura deverá conter identificação das partes, do precatório, do processo de origem, do juízo da execução, do tribunal, da entidade devedora, do cedente, do cessionário, de eventual intermediário, da cadeia de titularidade, do valor atualizado, do valor líquido disponível, da fração cedida, do preço ajustado, do valor econômico atribuído quando diverso do preço, do deságio, da forma de pagamento, dos ônus, penhoras, reservas de honorários contratuais de patrono originário ou outras reservas legais, sucessões e constrições conhecidas, incumbindo ao tabelião competente a análise da regularidade das informações prestadas pelas partes junto ao processo judicial respectivo, de forma a assegurar a veracidade das informações. Dessa forma, ao tabelião não incumbirá apenas a verificação formal dos dados e a coleta da vontade informada das partes, mas primordialmente garantir que a cessão de crédito se estruture de acordo com um processo existente e que há determinado montante de crédito disponível, observando-se frações e cadeias sucessórias anteriores, quando for o caso. Nas operações estruturadas, a escritura deverá indicar, quando aplicável, o caráter definitivo da transferência, a existência ou inexistência de coobrigação do cedente, obrigação ou opção de ",
+      "texto_truncated": true,
+      "url": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ293_2026-ASSINADO.PDF&statusDoDiario=ASSINADO",
+      "temas": [
+        "cessao_remocao_permuta"
+      ],
+      "aviso": "tese não extraída: carece de leitura humana do texto integral"
+    },
+    {
+      "origem": "dje_cnj",
+      "fonte": "DJE_CNJ",
+      "id": "DJ293_2026#15",
+      "data": "2026-12-14",
+      "tipo": "Diário da Justiça Eletrônico do CNJ",
+      "classe": "",
+      "orgao": "CNJ",
+      "numero_processo": "",
+      "titulo": "DJe CNJ nº 293/2026",
+      "resumo": "A natureza comum ou alimentícia do precatório não impede, por si só, a cessão do crédito. A Constituição admite a cessão de créditos inscritos em precatórios, ressalvando que as prerrogativas pessoais do credor originário não se transferem ao cessionário. Portanto, créditos alimentares, trabalhistas, previdenciários, remuneratórios ou indenizatórios podem ser cedidos quando já requisitados e disponíveis, salvo se houver determinação judicial em sentido diverso. A cautela consiste em impedir que a cessão alcance benefício futuro, prestação vincenda não requisitada, expectativa de crédito, direito personalíssimo ou parcela não integrada ao procedimento de precatório. A cessão deve recair apenas sobre valor requisitado, líquido ou liquidável, sujeito ao controle do tribunal e aos eventos incidentes sobre o precatório. Nos créditos de natureza alimentar, especialmente os previdenciários, a vulnerabilidade do cedente pode justificar cautelas reforçadas de informação, manifestação de vontade, análise de deságio atípico, entrevista reservada e controle de eventuais conflitos de interesse. A natureza alimentar, contudo, não autoriza vedação abstrata à circulação patrimonial do crédito já constituído, salvo norma legal ou entendimento vinculante superveniente do Poder Judiciário em sentido contrário.",
+      "texto_truncated": false,
+      "url": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ293_2026-ASSINADO.PDF&statusDoDiario=ASSINADO",
+      "temas": [
+        "cessao_remocao_permuta"
+      ],
+      "aviso": "tese não extraída: carece de leitura humana do texto integral"
+    },
+    {
+      "origem": "dje_cnj",
+      "fonte": "DJE_CNJ",
+      "id": "DJ293_2026#16",
+      "data": "2026-12-14",
+      "tipo": "Diário da Justiça Eletrônico do CNJ",
+      "classe": "",
+      "orgao": "CNJ",
+      "numero_processo": "",
+      "titulo": "DJe CNJ nº 293/2026",
+      "resumo": "A Central Nacional de Cessões de Créditos de Precatórios será o ponto de convergência da arquitetura. Deverá estar vinculada ao SisPreq, sob governança do CNJ, e permitir interoperabilidade com sistemas dos tribunais, tabelionatos e registradoras. Enquanto não plenamente implantada, poderá ser utilizada outra solução aprovada pelo CNJ, de modo a viabilizar funcionamento progressivo e seguro do modelo. A Central ou solução aprovada deverá funcionar como “fonte da verdade do precatório” e consolidar a cadeia de titularidade, os eventos de negociação, escritura, registro eletrônico, homologação, anotação, cessão, recessão, ônus, garantia, constrição, pagamento, baixa, retificação, cancelamento, inconsistência e comunicação ao ente devedor. Não será concebida como base paralela, mas como camada funcional do ecossistema de precatórios, destinada a reduzir opacidade, permitir conciliação eletrônica, prevenir duplicidades e fornecer ao tribunal informação estruturada antes de alterar titularidade ou realizar pagamento. Tabeliães e registradoras terão acesso às informações necessárias ao desenvolvimento de suas atividades, cuja especificação técnica será feita oportunamente. Dados sensíveis serão preservados em qualquer hipótese. As decisões de disponibilização do próprio crédito ao mercado partirão do interessado e nunca do tribunal. Não haverá acesso globalizado ao banco de dados de precatórios. A Central deverá trabalhar com status distintos, evitando confusão entre negociação, es",
+      "texto_truncated": true,
+      "url": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ293_2026-ASSINADO.PDF&statusDoDiario=ASSINADO",
+      "temas": [
+        "cessao_remocao_permuta"
+      ],
+      "aviso": "tese não extraída: carece de leitura humana do texto integral"
+    },
+    {
+      "origem": "dje_cnj",
+      "fonte": "DJE_CNJ",
+      "id": "DJ293_2026#17",
+      "data": "2026-12-14",
+      "tipo": "Diário da Justiça Eletrônico do CNJ",
+      "classe": "",
+      "orgao": "CNJ",
+      "numero_processo": "",
+      "titulo": "DJe CNJ nº 293/2026",
+      "resumo": "Sugere-se ainda que as registradoras possam prestar ao interessado, de forma exclusiva, serviços de informação econômico-financeira, de mercado e de status objetivo do precatório. O escopo poderá abranger valor atualizado, prazo provável de pagamento, valor estimado na data provável de pagamento, valor e prazo da superpreferência, situação e regime de pagamento do ente devedor, posição na ordem cronológica, existência de edital de acordo direto, formas de realização de acordo com deságio e valor médio do deságio no mercado secundário. As informações virão de fontes oficiais, mas poderão decorrer de análise de crédito. As estimativas deverão conter aviso de limitação, especialmente quanto a alterações legislativas, mudanças de regime, controvérsias supervenientes e limites das projeções. A registradora responderá por erro ou desatualização nos termos da regulação própria. O serviço dependerá de autorização da parte sempre que houver disponibilização de informações individuais ou sensíveis, vedado o uso ou repasse das informações a terceiros, sob pena de descredenciamento da empresa registradora quando houver exploração indevida dos dados. Essa atuação não substitui análise jurídica do advogado. Sem a participação do referido profissional, a registradora não poderá interpretar estratégia processual, avaliar teses jurídicas, emitir parecer jurídico, orientar a condução do processo ou aconselhar juridicamente o credor quanto à conveniência da cessão, mas apenas prestar informaçõe",
+      "texto_truncated": true,
+      "url": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ293_2026-ASSINADO.PDF&statusDoDiario=ASSINADO",
+      "temas": [
+        "cessao_remocao_permuta"
+      ],
+      "aviso": "tese não extraída: carece de leitura humana do texto integral"
+    },
+    {
+      "origem": "dje_cnj",
+      "fonte": "DJE_CNJ",
+      "id": "DJ293_2026#18",
+      "data": "2026-12-14",
+      "tipo": "Diário da Justiça Eletrônico do CNJ",
+      "classe": "",
+      "orgao": "CNJ",
+      "numero_processo": "",
+      "titulo": "DJe CNJ nº 293/2026",
+      "resumo": "14. Financeirização do processo judicial, FIDCs e fundamento material para a disciplina da cessão de direito em formação",
+      "texto_truncated": false,
+      "url": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ293_2026-ASSINADO.PDF&statusDoDiario=ASSINADO",
+      "temas": [
+        "cessao_remocao_permuta"
+      ],
+      "aviso": "tese não extraída: carece de leitura humana do texto integral"
+    },
+    {
+      "origem": "dje_cnj",
+      "fonte": "DJE_CNJ",
+      "id": "DJ293_2026#19",
+      "data": "2026-12-14",
+      "tipo": "Diário da Justiça Eletrônico do CNJ",
+      "classe": "",
+      "orgao": "CNJ",
+      "numero_processo": "",
+      "titulo": "DJe CNJ nº 293/2026",
+      "resumo": "A disciplina da cessão do direito ou expectativa de direito decorrente de ações judiciais enquanto o crédito correspondente não se revestir de liquidez, certeza e exigibilidade deve ser compreendida a partir de um fenômeno mais amplo: a crescente financeirização do processo judicial. A negociação de direitos litigiosos, créditos judiciais em formação, posições processuais, expectativas de crédito ou resultados econômicos de demandas judiciais, especialmente quando estruturada por fundos, veículos de investimento, sociedades de propósito específico, cessões sucessivas, cessões fiduciárias, contratos coligados ou instrumentos de participação econômica, transforma o processo judicial em evento de mercado antes mesmo da formação do precatório. Nessas hipóteses, a cessão deixa de ser apenas ato privado de circulação patrimonial entre cedente e cessionário. A incorporação de um direito creditório litigado à carteira de fundo ou veículo de investimento pode alterar a própria natureza econômica do litígio, pois o resultado do processo passa a repercutir sobre patrimônio escritural, valor de cotas, remuneração de administradores, gestores, consultores, advogados, intermediários e investidores. O processo, embora formalmente continue apresentado ao juízo como controvérsia entre credor e Fazenda Pública, passa a sustentar estrutura econômica mais complexa, frequentemente invisível ao juízo, à parte contrária e ao tribunal de precatórios. O problema central, portanto, é de assimetria inf",
+      "texto_truncated": true,
+      "url": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ293_2026-ASSINADO.PDF&statusDoDiario=ASSINADO",
+      "temas": [
+        "cessao_remocao_permuta",
+        "tema_servidor_remuneracao"
+      ],
+      "aviso": "tese não extraída: carece de leitura humana do texto integral"
+    },
+    {
+      "origem": "dje_cnj",
+      "fonte": "DJE_CNJ",
+      "id": "DJ293_2026#20",
+      "data": "2026-12-14",
+      "tipo": "Diário da Justiça Eletrônico do CNJ",
+      "classe": "",
+      "orgao": "CNJ",
+      "numero_processo": "",
+      "titulo": "DJe CNJ nº 293/2026",
+      "resumo": "consequência é a formação de uma cadeia econômica que pode ser conhecida pelo mercado, mas não pelo juízo que decide, pelo ente devedor que litiga, nem pelo tribunal que futuramente poderá ser chamado a pagar. A preocupação se intensifica nos litígios de alto valor contra a Fazenda Pública. Neles, o crédito judicial pode ser adquirido com deságio relevante, contabilizado por valor nominal, transferido a outro veículo, reclassificado em nova estrutura e utilizado para sustentar sucessivas camadas de valorização. Cada cessão adicional amplia a distância entre o crédito e seu titular econômico real; cada contrato coligado não informado subtrai uma parte da compreensão do negócio; e cada camada financeira aumenta o risco de que a titularidade processual formal não reflita a verdadeira titularidade econômica do crédito. Esse fenômeno também pode afetar a política pública de solução consensual de passivos judiciais. Estruturas que registram o crédito pelo valor de face podem ter incentivos para rejeitar acordos com deságio, ainda que economicamente vantajosos em relação ao preço de aquisição, porque a aceitação do acordo poderia exigir reconhecimento de perda nas camadas que contabilizaram o crédito por valor superior. Assim, a opacidade da cadeia econômica não é apenas problema privado: ela pode produzir efeitos sobre a duração do litígio, a racionalidade do acordo, a atuação da Fazenda Pública e a integridade da função jurisdicional. A regulação do mercado financeiro passou a rec",
+      "texto_truncated": true,
+      "url": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ293_2026-ASSINADO.PDF&statusDoDiario=ASSINADO",
+      "temas": [
+        "cessao_remocao_permuta",
+        "tema_servidor_remuneracao"
+      ],
+      "aviso": "tese não extraída: carece de leitura humana do texto integral"
+    },
+    {
+      "origem": "dje_cnj",
+      "fonte": "DJE_CNJ",
+      "id": "DJ293_2026#21",
+      "data": "2026-12-14",
+      "tipo": "Diário da Justiça Eletrônico do CNJ",
+      "classe": "",
+      "orgao": "CNJ",
+      "numero_processo": "",
+      "titulo": "DJe CNJ nº 293/2026",
+      "resumo": "15. Consequência regulatória: cessão de direito em formação e efeitos perante o processo e o regime de precatórios",
+      "texto_truncated": false,
+      "url": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ293_2026-ASSINADO.PDF&statusDoDiario=ASSINADO",
+      "temas": [
+        "cessao_remocao_permuta"
+      ],
+      "aviso": "tese não extraída: carece de leitura humana do texto integral"
+    },
+    {
+      "origem": "dje_cnj",
+      "fonte": "DJE_CNJ",
+      "id": "DJ293_2026#22",
+      "data": "2026-12-14",
+      "tipo": "Diário da Justiça Eletrônico do CNJ",
+      "classe": "",
+      "orgao": "CNJ",
+      "numero_processo": "",
+      "titulo": "DJe CNJ nº 293/2026",
+      "resumo": "Diante desse diagnóstico, a disciplina da cessão do direito ou expectativa de direito decorrente de ações judiciais enquanto o crédito correspondente não se revestir de liquidez, certeza e exigibilidade não constitui restrição abstrata à circulação de direitos creditórios, mas resposta processual necessária à financeirização opaca de créditos judiciais ainda em formação. A cessão de direito compreende negócios jurídicos celebrados antes da apresentação do requisitório ao tribunal, tendo por objeto direitos litigiosos, créditos judiciais em formação, créditos reconhecidos em título executivo ainda não apresentados como precatório, posições processuais, expectativas de crédito ou resultados econômicos de processo judicial. A regulação deve distinguir os planos de eficácia desses negócios. Eles podem produzir efeitos obrigacionais entre as partes, quando válidos segundo a legislação aplicável. Podem, em determinadas hipóteses, produzir efeitos processuais no processo de origem, conforme o estágio processual. Mas não podem produzir automaticamente efeitos perante o tribunal gestor do precatório futuro, autorizar pagamento ao adquirente, alterar a titularidade do requisitório ou dispensar os controles próprios do regime constitucional de pagamento pela Fazenda Pública. Na fase de conhecimento, a alienação do direito litigioso observa o art. 109 do Código de Processo Civil, de modo que a substituição processual do alienante pelo adquirente depende do consentimento da parte contrári",
+      "texto_truncated": true,
+      "url": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ293_2026-ASSINADO.PDF&statusDoDiario=ASSINADO",
+      "temas": [
+        "cessao_remocao_permuta",
+        "estagio_aprendizagem",
+        "substituicao_fc_cc"
+      ],
+      "aviso": "tese não extraída: carece de leitura humana do texto integral"
+    },
+    {
+      "origem": "dje_cnj",
+      "fonte": "DJE_CNJ",
+      "id": "DJ293_2026#23",
+      "data": "2026-12-14",
+      "tipo": "Diário da Justiça Eletrônico do CNJ",
+      "classe": "",
+      "orgao": "CNJ",
+      "numero_processo": "",
+      "titulo": "DJe CNJ nº 293/2026",
+      "resumo": "A regulação deverá tratar expressamente de ônus e garantias, porque caução, penhor, cessão fiduciária, alienação fiduciária de direito, promessa de garantia, mandato irrevogável, procuração em causa própria ou instrumento equivalente podem funcionar como forma indireta de circulação do crédito. Sem controle, a garantia pode produzir efeitos econômicos semelhantes aos da cessão, sem passar pelos mesmos filtros de transparência e rastreabilidade. A disciplina distinguirá ônus convencional e ônus judicial. O ônus convencional dependerá de escritura pública, comunicação à Central Nacional ou solução aprovada pelo CNJ, registro eletrônico e controle pelo tribunal, sempre limitado ao valor líquido disponível. O ônus judicial, como penhora, bloqueio, reserva ou constrição, será lançado por comunicação judicial ou pelo tribunal, sem necessidade de escritura pública. A garantia não altera, por si só, a titularidade judicial do crédito, não autoriza pagamento ao beneficiário da garantia, não afasta a ordem cronológica e não substitui a decisão do tribunal. A execução da garantia que implique transferência de titularidade, substituição do destinatário do pagamento ou liberação de valores a terceiro deverá observar os requisitos aplicáveis à cessão de crédito de precatório, ressalvada decisão judicial em sentido diverso. Deverão ser previstas hipóteses de baixa ou cancelamento de ônus e garantias, inclusive por pagamento, execução, extinção da obrigação garantida, liberação, decisão judi",
+      "texto_truncated": true,
+      "url": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ293_2026-ASSINADO.PDF&statusDoDiario=ASSINADO",
+      "temas": [
+        "cessao_remocao_permuta",
+        "substituicao_fc_cc"
+      ],
+      "aviso": "tese não extraída: carece de leitura humana do texto integral"
+    },
+    {
+      "origem": "dje_cnj",
+      "fonte": "DJE_CNJ",
+      "id": "DJ293_2026#24",
+      "data": "2026-12-14",
+      "tipo": "Diário da Justiça Eletrônico do CNJ",
+      "classe": "",
+      "orgao": "CNJ",
+      "numero_processo": "",
+      "titulo": "DJe CNJ nº 293/2026",
+      "resumo": "O conceito de cessionário profissional deverá abranger fundos de investimento, veículos de securitização, sociedades de propósito específico, entidades de investimento coletivo, instituições autorizadas e estruturas equivalentes, ainda que sem personalidade jurídica ou constituídas para operação única, quando destinadas à aquisição, administração, estruturação ou alienação de créditos de precatórios ou direitos creditórios deles decorrentes. Serão equiparadas à cessão, para fins da regulação, operações de integralização ou subscrição de cotas ou ações, conferência de bens, permuta, dação em pagamento, contribuição ao capital ou negócio equivalente que transfira o crédito ou atribua a terceiro o resultado",
+      "texto_truncated": false,
+      "url": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ293_2026-ASSINADO.PDF&statusDoDiario=ASSINADO",
+      "temas": [
+        "cessao_remocao_permuta"
+      ],
+      "aviso": "tese não extraída: carece de leitura humana do texto integral"
+    },
+    {
+      "origem": "dje_cnj",
+      "fonte": "DJE_CNJ",
+      "id": "DJ293_2026#25",
+      "data": "2026-12-14",
+      "tipo": "Diário da Justiça Eletrônico do CNJ",
+      "classe": "",
+      "orgao": "CNJ",
+      "numero_processo": "",
+      "titulo": "DJe CNJ nº 293/2026",
+      "resumo": "econômico do crédito. A finalidade é impedir que estruturas sem preço em dinheiro escapem do quadro de transparência da escritura e do registro. Quanto aos intermediários, brokers, captadores, consultores comerciais ou negociadores profissionais, a disciplina proposta deve partir de uma constatação prática: esses agentes frequentemente não figuram como cessionários, não assumem formalmente a titularidade do crédito e, muitas vezes, não se submetem à regulação própria do sistema financeiro, à fiscalização profissional da advocacia ou a regime público específico de controle. Ainda assim, podem exercer papel decisivo na formação da vontade do cedente, na definição do preço, na aproximação com cessionários profissionais, na coleta de documentos, na indicação de canais de formalização e na estruturação econômica da operação. A ausência de disciplina mínima sobre esses agentes cria uma zona de opacidade relevante. O intermediário pode ser o primeiro contato do credor com o mercado secundário, pode deter informações privilegiadas sobre o precatório, pode apresentar proposta em nome de terceiro, pode influenciar a percepção do cedente sobre prazo, risco, valor líquido, deságio e alternativas de recebimento, sem que sua identidade, sua remuneração, seu vínculo com o comprador ou seu interesse econômico sejam claramente revelados. Em mercado marcado por assimetria informacional, essa atuação pode deslocar o poder de decisão do titular do crédito para agentes que controlam a informação ",
+      "texto_truncated": true,
+      "url": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ293_2026-ASSINADO.PDF&statusDoDiario=ASSINADO",
+      "temas": [
+        "tema_servidor_remuneracao"
+      ],
+      "aviso": "tese não extraída: carece de leitura humana do texto integral"
+    },
+    {
+      "origem": "dje_cnj",
+      "fonte": "DJE_CNJ",
+      "id": "DJ293_2026#26",
+      "data": "2026-12-14",
+      "tipo": "Diário da Justiça Eletrônico do CNJ",
+      "classe": "",
+      "orgao": "CNJ",
+      "numero_processo": "",
+      "titulo": "DJe CNJ nº 293/2026",
+      "resumo": "ou da negociação pelo intermediário, bem como a remuneração calculada em percentual do crédito, admitindo-se apenas remuneração em valor fixo, previamente informada e destacada no instrumento. A omissão de informações do intermediário somente será tratada como irregularidade relevante quando comprometer a vontade informada, a identificação do beneficiário econômico, a transparência do preço ou da remuneração, a cadeia de titularidade, a rastreabilidade da operação ou a segurança do pagamento, a critério do tribunal ou juízo competente para homologação da cessão de crédito.",
+      "texto_truncated": false,
+      "url": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ293_2026-ASSINADO.PDF&statusDoDiario=ASSINADO",
+      "temas": [
+        "cessao_remocao_permuta",
+        "tema_servidor_remuneracao"
+      ],
+      "aviso": "tese não extraída: carece de leitura humana do texto integral"
+    },
+    {
+      "origem": "dje_cnj",
+      "fonte": "DJE_CNJ",
+      "id": "DJ293_2026#27",
+      "data": "2026-12-14",
+      "tipo": "Diário da Justiça Eletrônico do CNJ",
+      "classe": "",
+      "orgao": "CNJ",
+      "numero_processo": "",
+      "titulo": "DJe CNJ nº 293/2026",
+      "resumo": "Operações envolvendo entidades beneficentes, filantrópicas, sem fins lucrativos ou pessoas jurídicas que desempenhem atividade de interesse público merecem disciplina reforçada. Nesses casos, a cessão de posição processual, a cessão de direito litigioso, o contrato de participação econômica ou a transferência integral do resultado financeiro do processo para fundos e investidores pode gerar risco de desvio de finalidade, lesão ao patrimônio institucional e captura privada de recursos destinados à finalidade social da entidade. A proposta não proíbe operações legítimas de antecipação de liquidez ou gestão patrimonial por entidades dessa natureza. Exige, contudo, comprovação dos poderes de representação, autorização do órgão estatutário competente quando necessária, demonstração do preço, do deságio, da forma de pagamento e da destinação econômica dos recursos, declaração de compatibilidade do negócio com a finalidade institucional e identificação do adquirente, beneficiário final, fundo, gestor, administrador, intermediário ou veículo envolvido. Quando houver indicadores econômico-financeiros incompatíveis com parâmetros técnicos definidos pelo CNJ ou por padrões estatísticos, como IQR por quartis, ou quando a operação indicar transferência integral do resultado econômico sem contraprestação identificável, a situação deverá gerar análise reforçada pelo tabelião e pelo tribunal, além de eventual comunicação aos órgãos competentes.",
+      "texto_truncated": false,
+      "url": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ293_2026-ASSINADO.PDF&statusDoDiario=ASSINADO",
+      "temas": [
+        "cessao_remocao_permuta"
+      ],
+      "aviso": "tese não extraída: carece de leitura humana do texto integral"
+    },
+    {
+      "origem": "dje_cnj",
+      "fonte": "DJE_CNJ",
+      "id": "DJ293_2026#28",
+      "data": "2026-12-14",
+      "tipo": "Diário da Justiça Eletrônico do CNJ",
+      "classe": "",
+      "orgao": "CNJ",
+      "numero_processo": "",
+      "titulo": "DJe CNJ nº 293/2026",
+      "resumo": "Sugere-se, portanto, que a norma trate o microfracionamento como hipótese de controle judicial da eficácia da cessão, e não como invalidade automática. A cessão parcial continuará possível, mas deverá ser compatível com a rastreabilidade da cadeia, a transparência da titularidade econômica, a eficiência administrativa, a proteção do cedente e a segurança do pagamento. Por fim, a Central Nacional, os tribunais, os tabeliães e as registradoras deverão adotar mecanismos de comunicação institucional quando a operação indicar risco de fraude, simulação, conflito de interesses, lavagem de dinheiro, ocultação de beneficiário final, captação abusiva, desvio de finalidade ou utilização indevida do crédito de precatório. As comunicações poderão ser dirigidas, conforme pertinência, ao Coaf, Ministério Público, Banco Central, CVM, AGU, Receita Federal, tribunais de contas, corregedorias e demais órgãos competentes.",
+      "texto_truncated": false,
+      "url": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ293_2026-ASSINADO.PDF&statusDoDiario=ASSINADO",
+      "temas": [
+        "cessao_remocao_permuta"
+      ],
+      "aviso": "tese não extraída: carece de leitura humana do texto integral"
+    },
+    {
+      "origem": "dje_cnj",
+      "fonte": "DJE_CNJ",
+      "id": "DJ293_2026#29",
+      "data": "2026-12-14",
+      "tipo": "Diário da Justiça Eletrônico do CNJ",
+      "classe": "",
+      "orgao": "CNJ",
+      "numero_processo": "",
+      "titulo": "DJe CNJ nº 293/2026",
+      "resumo": "O momento do pagamento é o teste final da integridade da cadeia. O tribunal deverá pagar ao titular judicial registrado no ambiente nacional, observada a fração cedida, a existência de reservas, honorários, tributos, contribuições, constrições, bloqueios, retenções legais, ônus, garantias e demais eventos incidentes. A conta bancária para pagamento ao cessionário deverá ser previamente cadastrada e vinculada ao titular judicial registrado. O tribunal não deverá transferir valores para intermediários, captadores, representantes sem poderes específicos ou contas incompatíveis com o titular homologado. Havendo divergência entre processo judicial, Central Nacional ou solução aprovada pelo CNJ e registro eletrônico, a fração controvertida deverá ser suspensa até saneamento, sem retirada do precatório da ordem cronológica. Realizado pagamento total ou parcial, utilização, cancelamento, retificação, extinção ou qualquer forma de redução do saldo disponível, deverá haver baixa eletrônica correspondente, com preservação do histórico. A baixa impede que parcela já paga, utilizada, cancelada ou indisponível continue a circular como disponível para nova cessão, garantia ou negociação. A disciplina proposta não altera a legislação tributária, não define hipótese de incidência e não substitui a atuação dos órgãos competentes. Ela exige transparência suficiente para identificação de preço, deságio, custos, valor líquido disponível e informações necessárias à regularização fiscal das partes.",
+      "texto_truncated": true,
+      "url": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ293_2026-ASSINADO.PDF&statusDoDiario=ASSINADO",
+      "temas": [
+        "cessao_remocao_permuta"
+      ],
+      "aviso": "tese não extraída: carece de leitura humana do texto integral"
+    },
+    {
+      "origem": "dje_cnj",
+      "fonte": "DJE_CNJ",
+      "id": "DJ293_2026#30",
+      "data": "2026-12-14",
+      "tipo": "Diário da Justiça Eletrônico do CNJ",
+      "classe": "",
+      "orgao": "CNJ",
+      "numero_processo": "",
+      "titulo": "DJe CNJ nº 293/2026",
+      "resumo": "Os emolumentos notariais devem seguir a disciplina atualmente em vigor, qual seja, a legislação local, as tabelas próprias e a atualização pelos tribunais competentes. O CNJ não fixará tabela nacional de emolumentos. A recomendação técnica limita-se a afirmar diretrizes de transparência, modicidade, informação ao cedente e alocação preferencial de custos ao cessionário, especialmente quando se tratar de cessionário profissional. As tarifas das registradoras serão tratadas em normas próprias do Banco Central. A recomendação terá abordagem principiológica, pois os eventos tarifados são previstos em regulamentação setorial. Como a lógica de atuação das registradoras será concorrencial, espera-se que o mercado pratique preços competitivos para alcançar maior participação, sem prejuízo de transparência, objetividade, não discriminação e compatibilidade com o serviço prestado. Em termos de regras transitórias, deve-se preservar a validade formal das cessões realizadas sob o regime anteriormente vigente em cada tribunal. A escritura pública será obrigatória apenas para cessões celebradas após a entrada em vigor da nova disciplina, observado o escalonamento previsto, salvo se já havia previsão de sua obrigatoriedade na normativa vigente à época da celebração, inclusive em",
+      "texto_truncated": false,
+      "url": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ293_2026-ASSINADO.PDF&statusDoDiario=ASSINADO",
+      "temas": [
+        "cessao_remocao_permuta"
+      ],
+      "aviso": "tese não extraída: carece de leitura humana do texto integral"
+    },
+    {
+      "origem": "dje_cnj",
+      "fonte": "DJE_CNJ",
+      "id": "DJ293_2026#31",
+      "data": "2026-12-14",
+      "tipo": "Diário da Justiça Eletrônico do CNJ",
+      "classe": "",
+      "orgao": "CNJ",
+      "numero_processo": "",
+      "titulo": "DJe CNJ nº 293/2026",
+      "resumo": "A regulação nacional da cessão de créditos de precatórios tornou-se necessária diante da escala do mercado, da assimetria informacional entre cedentes e adquirentes profissionais, da complexidade operacional enfrentada pelos tribunais, da expansão do mercado secundário, do uso de estruturas financeiras e da existência de riscos relevantes de fraude, duplicidade, conflitos de interesse, captação abusiva e opacidade da cadeia econômica. O modelo proposto procura equilibrar autonomia privada e governança pública. A cessão permanece legítima; o credor preserva sua liberdade de dispor do crédito; e o mercado poderá operar com maior previsibilidade. Contudo, a eficácia perante o tribunal dependerá de escritura pública, registro eletrônico, comunicação estruturada, rastreabilidade, proteção de dados e controle judicial. A solução atribui a cada ator função própria: o tabelião qualifica juridicamente o negócio e documenta a vontade informada, diligenciando pela regularidade processual de existência e validade do crédito; a registradora assegura rastreabilidade, integridade temporal, prevenção de duplicidade, conciliação e baixa; o CNJ governa a Central Nacional, o SisPreq ou solução equivalente; o Banco Central disciplina as entidades registradoras e a infraestrutura de mercado; e o tribunal preserva a competência para conferir eficácia judicial, homologar, registrar, pagar, suspender, sanear e baixar o crédito. A proposta também enfrenta a financeirização opaca do processo judicial.",
+      "texto_truncated": true,
+      "url": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ293_2026-ASSINADO.PDF&statusDoDiario=ASSINADO",
+      "temas": [
+        "cessao_remocao_permuta"
+      ],
+      "aviso": "tese não extraída: carece de leitura humana do texto integral"
+    },
+    {
+      "origem": "dje_cnj",
+      "fonte": "DJE_CNJ",
+      "id": "DJ293_2026#32",
+      "data": "2026-12-14",
+      "tipo": "Diário da Justiça Eletrônico do CNJ",
+      "classe": "",
+      "orgao": "CNJ",
+      "numero_processo": "",
+      "titulo": "DJe CNJ nº 293/2026",
+      "resumo": "# Documentos do Eixo 3 da audiência pública nacional sobre precatórios, relativos à cessão de créditos de precatórios.",
+      "texto_truncated": false,
+      "url": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ293_2026-ASSINADO.PDF&statusDoDiario=ASSINADO",
+      "temas": [
+        "cessao_remocao_permuta"
+      ],
+      "aviso": "tese não extraída: carece de leitura humana do texto integral"
+    },
+    {
+      "origem": "dje_cnj",
+      "fonte": "DJE_CNJ",
+      "id": "DJ293_2026#33",
+      "data": "2026-12-14",
+      "tipo": "Diário da Justiça Eletrônico do CNJ",
+      "classe": "",
+      "orgao": "CNJ",
+      "numero_processo": "",
+      "titulo": "DJe CNJ nº 293/2026",
+      "resumo": "N. 0008449-63.2026.2.00.0000 - RECLAMAÇÃO DISCIPLINAR - A: FERNANDO MARTINS NORONHA . Adv(s).: Nao Consta Advogado. R: JOSÉ LUIZ GAVIÃO DE ALMEIDA. Adv(s).: Nao Consta Advogado. R: CLAUDIO AUGUSTO PEDRASSI. Adv(s).: Nao Consta Advogado. R: PAULO MAGALHAES DA COSTA COELHO. Adv(s).: Nao Consta Advogado. R: SILVANA MALANDRINO MOLLO. Adv(s).: Nao Consta Advogado. R: ARMANDO CAMARGO PEREIRA. Adv(s).: Nao Consta Advogado. R: RUBENS RIHL PIRES CORREA. Adv(s).: Nao Consta Advogado. R: MARCELO MARTINS BERTHE. Adv(s).: Nao Consta Advogado. R: LUIS PAULO ALIENDE RIBEIRO. Adv(s).: Nao Consta Advogado. R: VICENTE DE ABREU AMADEI. Adv(s).: Nao Consta Advogado. CONSELHO NACIONAL DE JUSTIÇA Autos RECLAMAÇÃO DISCIPLINAR - 0008449-63.2026.2.00.0000 Requerente FERNANDO MARTINS NORONHA Requerido SILVANA MALANDRINO MOLLO e outros EMENTA RECLAMAÇÃO DISCIPLINAR. INSURGÊNCIA CONTRA DECISÃO JURISDICIONAL. NÃO CABIMENTO. ALEGAÇÕES GENÉRICAS. INEXISTÊNCIA DE INDÍCIOS DE QUE MAGISTRADOS TENHAM DESCUMPRIDO DEVERES FUNCIONAIS OU INCORRIDO EM DESOBEDIÊNCIA ÀS NORMAS ÉTICAS DA MAGISTRATURA. NÃO CABIMENTO. ARQUIVAMENTO SUMÁRIO. DECISÃO Trata-se de RECLAMAÇÃO DISCIPLINAR formulada por FERNANDO MARTINS NORONHA em face dos Desembargadores SILVANA MALANDRINO MOLLO, CLAUDIO AUGUSTO PEDRASSI, JOSÉ LUIZ GAVIÃO DE ALMEIDA, PAULO MAGALHÃES DA COSTA COELHO, ARMANDO CAMARGO PEREIRA, RUBENS RIHL PIRES CORREA, MARCELO MARTINS BERTHE, LUIS PAULO ALIENDE RIBEIRO e VICENTE DE ABREU AMADEI, magistrados vinculados ao Tribunal",
+      "texto_truncated": true,
+      "url": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ293_2026-ASSINADO.PDF&statusDoDiario=ASSINADO",
+      "temas": [
+        "tema_servidor_remuneracao"
+      ],
+      "aviso": "tese não extraída: carece de leitura humana do texto integral"
+    },
+    {
+      "origem": "dje_cnj",
+      "fonte": "DJE_CNJ",
+      "id": "DJ293_2026#34",
+      "data": "2026-12-14",
+      "tipo": "Diário da Justiça Eletrônico do CNJ",
+      "classe": "",
+      "orgao": "CNJ",
+      "numero_processo": "",
+      "titulo": "DJe CNJ nº 293/2026",
+      "resumo": "autonomia assegurada no art. 99 da Constituição Federal. 4. A manutenção de servidores cedidos ou requisitados durante a vigência de concurso público não configura, por si só, ilegalidade ou preterição arbitrária de candidatos aprovados, especialmente quando a Administração comprova a adoção de providências efetivas para recompor gradualmente seu quadro permanente. 5. A redução do contingente de servidores cedidos ou requisitados de 759 para 712, acompanhada de 379 convocações de candidatos aprovados em concurso público nos exercícios de 2025 e 2026, evidencia a atuação concreta do TJRN para ampliar a participação de servidores efetivos e diminuir progressivamente a dependência de força de trabalho externa. 6. O limite de 20% de servidores cedidos ou requisitados, previsto no art. 3º da Resolução CNJ nº 88/2009, deve ser aferido em relação ao quadro funcional do Tribunal em sua integralidade, e não isoladamente por comarca, vara ou mesorregião, conforme entendimento consolidado. 7. A organização do concurso público por mesorregiões não modifica o critério regulamentar de apuração do percentual de servidores cedidos ou requisitados nem impõe a substituição automática de cada servidor cedido por candidato aprovado para a respectiva localidade. 8. O surgimento de vagas durante a validade do concurso público não assegura, por si só, direito subjetivo à nomeação de candidatos aprovados fora do quantitativo inicialmente previsto no edital, sendo necessária a demonstração cabal de p",
+      "texto_truncated": true,
+      "url": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ293_2026-ASSINADO.PDF&statusDoDiario=ASSINADO",
+      "temas": [
+        "substituicao_fc_cc",
+        "tema_servidor_remuneracao"
+      ],
+      "aviso": "tese não extraída: carece de leitura humana do texto integral"
+    },
+    {
+      "origem": "dje_cnj",
+      "fonte": "DJE_CNJ",
+      "id": "DJ293_2026#35",
+      "data": "2026-12-14",
+      "tipo": "Diário da Justiça Eletrônico do CNJ",
+      "classe": "",
+      "orgao": "CNJ",
+      "numero_processo": "",
+      "titulo": "DJe CNJ nº 293/2026",
+      "resumo": "servidores cedidos, não sendo possível presumir a irregularidade generalizada das cessões. Aduz que a Corregedoria Nacional de Justiça, no âmbito do Pedido de Providências nº 0004381-07.2025.2.00.0000, reconheceu o cumprimento de determinações relativas ao cronograma de convocação de candidatos aprovados, ao percentual de servidores efetivos e à redução das designações precárias de Oficiais de Justiça ad hoc. Esclarece que o quantitativo de 1.544 trabalhadores sem concurso próprio, mencionado pelo recorrente, compreende servidores cedidos e empregados terceirizados, submetidos a regimes jurídicos distintos. Afasta, igualmente, a alegação de intempestividade das informações, pois foram apresentadas dentro do prazo reaberto pelo Relator, acompanhadas de documentação pertinente. Por fim, sustenta que a renovação de cessões até 2028 não demonstra intenção de frustrar o aproveitamento dos candidatos aprovados e que o pagamento de auxílio-alimentação aos servidores cedidos não comprova disponibilidade orçamentária para novas nomeações. Assevera que a suspensão imediata de 50% das cessões, associada à imposição de cronograma compulsório de substituição, poderia comprometer o funcionamento das unidades judiciárias, em desconsideração às consequências práticas da medida e às dificuldades reais da gestão administrativa, previstas nos arts. 20 e 22 da Lei de Introdução às Normas do Direito Brasileiro. Ao final, requer o desprovimento integral do recurso administrativo, com a manutenção ",
+      "texto_truncated": true,
+      "url": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ293_2026-ASSINADO.PDF&statusDoDiario=ASSINADO",
+      "temas": [
+        "auxilios_pessoal",
+        "cessao_remocao_permuta",
+        "substituicao_fc_cc"
+      ],
+      "aviso": "tese não extraída: carece de leitura humana do texto integral"
+    },
+    {
+      "origem": "dje_cnj",
+      "fonte": "DJE_CNJ",
+      "id": "DJ293_2026#36",
+      "data": "2026-12-14",
+      "tipo": "Diário da Justiça Eletrônico do CNJ",
+      "classe": "",
+      "orgao": "CNJ",
+      "numero_processo": "",
+      "titulo": "DJe CNJ nº 293/2026",
+      "resumo": "atos de cessão e designação, das funções comissionadas eventualmente exercidas e das atividades efetivamente desempenhadas. Assim, a existência de registros de atos processuais praticados por servidores cedidos não autoriza, sem a necessária demonstração de incompatibilidade funcional, a invalidação indistinta das cessões ou a determinação de substituição automática desses agentes por candidatos aprovados em concurso público. A ausência de comprovação suficiente de irregularidade generalizada não impede, naturalmente, a apuração de situações individualizadas pelos órgãos competentes, caso surjam elementos concretos que evidenciem violação à legislação aplicável. Também não procede a alegação de descumprimento das determinações da Corregedoria Nacional de Justiça. Conforme registrado na decisão recorrida, no âmbito do Pedido de Providências nº 0004381-07.2025.2.00.0000, a Corregedoria Nacional reconheceu o cumprimento de determinações relativas ao cronograma de convocação de candidatos aprovados e ao alcance do percentual de servidores efetivos exigido para a composição da força de trabalho. Esse pronunciamento, associado aos dados referentes às convocações realizadas e à redução do quantitativo de servidores cedidos, demonstra que o Tribunal tem adotado providências efetivas para o cumprimento das diretrizes estabelecidas por este Conselho. A notícia de instauração de inquérito civil pelo Ministério Público estadual, por sua vez, não constitui prova suficiente das irregularid",
+      "texto_truncated": true,
+      "url": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ293_2026-ASSINADO.PDF&statusDoDiario=ASSINADO",
+      "temas": [
+        "cessao_remocao_permuta",
+        "substituicao_fc_cc",
+        "tema_servidor_remuneracao"
+      ],
+      "aviso": "tese não extraída: carece de leitura humana do texto integral"
+    },
+    {
+      "origem": "dje_cnj",
+      "fonte": "DJE_CNJ",
+      "id": "DJ293_2026#37",
+      "data": "2026-12-14",
+      "tipo": "Diário da Justiça Eletrônico do CNJ",
+      "classe": "",
+      "orgao": "CNJ",
+      "numero_processo": "",
+      "titulo": "DJe CNJ nº 293/2026",
+      "resumo": "e aferir a necessidade, a adequação e a proporcionalidade das adaptações solicitadas, respeitado o reconhecimento legal da condição de pessoa com deficiência. 12. A adoção de critérios específicos de avaliação, quando necessária à remoção de barreiras decorrentes da deficiência, concretiza a igualdade material e não viola, por si só, os princípios da isonomia e da vinculação ao edital, desde que observe parâmetros objetivos, proporcionais e tecnicamente fundamentados. 13. A ausência de previsão editalícia específica não afasta, isoladamente, o direito à adaptação razoável assegurado pela legislação e pela regulamentação do CNJ, mas também não autoriza a criação retrospectiva e casuística de critérios de pontuação após a realização das provas. 14. A definição das adaptações deve ocorrer tão previamente quanto possível, mediante requerimento do candidato, análise fundamentada e documentação da medida, com observância dos procedimentos e prazos aplicáveis e das garantias de objetividade, transparência, impessoalidade e segurança jurídica. 15. A resposta à Consulta possui caráter abstrato e não alcança a análise da regularidade da atuação da banca examinadora nem a situação individual do candidato que originou a controvérsia. IV. DISPOSITIVO E TESE 16. Consulta conhecida e respondida. Tese de julgamento: 1. O art. 4º da Resolução CNJ nº 629/2025 permite a adaptação dos critérios de correção de provas discursivas quando necessária e adequada à remoção de barreiras relacionadas à d",
+      "texto_truncated": true,
+      "url": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ293_2026-ASSINADO.PDF&statusDoDiario=ASSINADO",
+      "temas": [
+        "cessao_remocao_permuta"
+      ],
+      "aviso": "tese não extraída: carece de leitura humana do texto integral"
+    }
+  ],
+  "total_matched": 36
+}
