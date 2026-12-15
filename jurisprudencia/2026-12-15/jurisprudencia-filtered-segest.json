@@ -1,0 +1,76 @@
+{
+  "run_utc": "2026-12-15T10:46:30Z",
+  "lookback_days": 7,
+  "desde": "2026-12-08",
+  "fontes": {
+    "stf": {
+      "status": "no_feed",
+      "endpoint": null,
+      "itens_vistos": 0,
+      "fora_da_janela": 0,
+      "selecionados": 0,
+      "probe": [
+        {
+          "url": "https://noticias.stf.jus.br/wp-json/wp/v2/postsnoticias?per_page=100&after=2026-12-08T00:00:00&_fields=id,date,link,title,excerpt",
+          "http": 403,
+          "content_type": "text/html; charset=UTF-8",
+          "bytes": 39,
+          "inicio": "<html>   <h1>403 Forbidden</h1> </html>"
+        },
+        {
+          "url": "https://noticias.stf.jus.br/wp-json/wp/v2/posts?per_page=100&after=2026-12-08T00:00:00&_fields=id,date,link,title,excerpt",
+          "http": 403,
+          "content_type": "text/html; charset=UTF-8",
+          "bytes": 39,
+          "inicio": "<html>   <h1>403 Forbidden</h1> </html>"
+        },
+        {
+          "url": "https://noticias.stf.jus.br/feed/",
+          "http": 403,
+          "content_type": "text/html; charset=UTF-8",
+          "bytes": 39,
+          "inicio": "<html>   <h1>403 Forbidden</h1> </html>"
+        },
+        {
+          "url": "https://noticias.stf.jus.br/wp-json/wp/v2/types",
+          "http": 403,
+          "content_type": "text/html; charset=UTF-8",
+          "bytes": 39,
+          "inicio": "<html>   <h1>403 Forbidden</h1> </html>"
+        },
+        {
+          "url": "https://noticias.stf.jus.br/wp-json/wp/v2/postsnoticias?per_page=3&_fields=id,date,link,title",
+          "http": 403,
+          "content_type": "text/html; charset=UTF-8",
+          "bytes": 39,
+          "inicio": "<html>   <h1>403 Forbidden</h1> </html>"
+        }
+      ]
+    },
+    "stj": {
+      "status": "no_feed",
+      "endpoint": null,
+      "itens_vistos": 0,
+      "fora_da_janela": 0,
+      "selecionados": 0,
+      "probe": [
+        {
+          "url": "https://www.stj.jus.br/sites/portalp/Paginas/RSS.aspx",
+          "http": 403,
+          "content_type": "text/html; charset=UTF-8",
+          "bytes": 13424,
+          "inicio": "<html>\r <style>html,body{margin:0;background-color:#FFFFFF;font-family:arial,sans-serif}.banner{width:100%;background-color:#FFFFFF;padding:15px}.logo{margin-left:23%}.header{padding-top:20px;margin-left:23%;padding-bottom:5px;padding-left:15px;color:#215197;font-weight:bold}.content{padding-top:10p"
+        },
+        {
+          "url": "https://dadosabertos.web.stj.jus.br/dataset/4238da2f-c07b-4c1a-b345-4402accacdcf/resource/df29da13-7d6b-41ba-ad96-cd1a5bbd191c/download/temas.csv",
+          "http": 403,
+          "content_type": "text/html; charset=UTF-8",
+          "bytes": 12310,
+          "inicio": "<html>\r <style>html,body{margin:0;background-color:#FFFFFF;font-family:arial,sans-serif}.banner{width:100%;background-color:#FFFFFF;padding:15px}.logo{margin-left:23%}.header{padding-top:20px;margin-left:23%;padding-bottom:5px;padding-left:15px;color:#215197;font-weight:bold}.content{padding-top:10p"
+        }
+      ]
+    }
+  },
+  "articles": [],
+  "total_matched": 0
+}
