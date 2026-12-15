@@ -1,5 +1,5 @@
 {
-  "run_utc": "2026-12-15T10:46:31Z",
+  "run_utc": "2026-12-15T12:11:41Z",
   "lookback_days": 4,
   "desde": "2026-12-11",
   "ate": "2026-12-15",
@@ -21,25 +21,157 @@
       ]
     },
     "dje_cnj": {
-      "status": "error",
+      "status": "ok",
       "endpoint": "https://www.cnj.jus.br/dje/djeletronico?visaoId=tjdf.djeletronico.comum.internet.apresentacao.VisaoDiarioEletronicoInternetPorData",
-      "itens_vistos": 0,
+      "itens_vistos": 14,
       "fora_da_janela": 0,
-      "selecionados": 0,
+      "selecionados": 6,
       "probe": [
         {
           "url": "https://www.cnj.jus.br/dje/djeletronico?visaoId=tjdf.djeletronico.comum.internet.apresentacao.VisaoDiarioEletronicoInternetPorData",
           "http": 200,
           "content_type": "text/html;charset=ISO-8859-1",
-          "bytes": 9980,
+          "bytes": 13090,
           "inicio": "                   <!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Transitional//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd\">   <html lang=\"pt\"> <head> \t<title>CNJ - Conselho Nacional d"
         },
         {
-          "erro": "tabela da última edição não encontrada (layout mudou?)"
+          "edicao": {
+            "ano": "2026",
+            "numero": "294",
+            "data": "2026-12-15",
+            "pdf": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ294_2026-ASSINADO.PDF&statusDoDiario=ASSINADO"
+          }
+        },
+        {
+          "pdf_http": 200,
+          "bytes": 1098456
+        },
+        {
+          "chars_texto": 709044,
+          "blocos_tematicos": 14
         }
-      ]
+      ],
+      "edicao": "294/2026",
+      "data_edicao": "2026-12-15"
     }
   },
-  "articles": [],
-  "total_matched": 0
+  "articles": [
+    {
+      "origem": "dje_cnj",
+      "fonte": "DJE_CNJ",
+      "id": "DJ294_2026#1",
+      "data": "2026-12-15",
+      "tipo": "Diário da Justiça Eletrônico do CNJ",
+      "classe": "",
+      "orgao": "CNJ",
+      "numero_processo": "",
+      "titulo": "DJe CNJ nº 294/2026",
+      "resumo": "2ª SESSÃO EXTRAORDINÁRIA DE 2026 ATA DA 2ª SESSÃO EXTRAORDINÁRIA (20 de outubro de 2026) Às dez horas e quatro minutos do dia vinte de outubro de dois mil e vinte e seis, reuniu-se o plenário do Conselho Nacional de Justiça - CNJ, em sua sede, localizada no Setor Administração Federal - SAF Sul, Quadra 2, Lotes 5/6, Brasília/DF. Presentes o Presidente Conselheiro Luiz Edson Fachin, Conselheiro Benedito Gonçalves, Conselheira Kátia Magalhães Arruda, Conselheira Jaceguara Dantas da Silva, Conselheira Andréa Cunha Esmeraldo, Conselheiro Paulo Régis Machado Botelho, Conselheiro Fabio Francisco Esteves, Conselheira Noemia Aparecida Garcia Porto, Conselheiro Silvio Amorim Junior, Conselheiro Carlos Vinícius Alves Ribeiro, Conselheira Daiane Nogueira de Lira e Conselheiro Luiz Rodrigo Badaró Almeida de Castro. Ausentes, justificadamente, os Conselheiros Ilan Presser, Ulisses Rabaneda dos Santos e Marcello Terto. Presente a Secretária-Geral do Conselho Nacional de Justiça Clara Mota. Presentes a Subprocuradora-Geral da República Paula Bajer e o representante do Conselho Federal da Ordem dos Advogados do Brasil Luis Claudio Alves Pereira. O Presidente, Ministro Edson Fachin, registrou as seguintes presenças: Juíza Ana Lya Ferraz, Presidente da Associação dos Juízes Federais do Brasil; Juiz Valter Souza Pugliesi, Presidente da Associação Nacional das Magistradas e dos Magistrados da Justiça do Trabalho; Juiz Cristiano Vilhalba Flores, Vice- Presidente de Planejamento Estratégico da Ass",
+      "texto_truncated": true,
+      "url": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ294_2026-ASSINADO.PDF&statusDoDiario=ASSINADO",
+      "temas": [
+        "orcamento_estrategia",
+        "planejamento_estrategico"
+      ],
+      "aviso": "tese não extraída: carece de leitura humana do texto integral"
+    },
+    {
+      "origem": "dje_cnj",
+      "fonte": "DJE_CNJ",
+      "id": "DJ294_2026#3",
+      "data": "2026-12-15",
+      "tipo": "Diário da Justiça Eletrônico do CNJ",
+      "classe": "",
+      "orgao": "CNJ",
+      "numero_processo": "",
+      "titulo": "DJe CNJ nº 294/2026",
+      "resumo": "A presente nota técnica propõe a estruturação de regime nacional para a cessão de créditos de precatórios, seus ônus e garantias, mediante dois atos normativos separados e complementares: um ato do Conselho Nacional de Justiça, voltado aos efeitos da cessão no regime judicial dos precatórios, e um ato do Banco Central do Brasil, voltado às entidades registradoras, à infraestrutura de registro eletrônico e aos riscos operacionais do ambiente registral. O modelo parte de quatro premissas centrais. A primeira é a preservação da natureza judicial do crédito, que não se converte em título de circulação autônoma nem em ativo desvinculado do procedimento de precatório. A segunda é a exigência de escritura pública para a produção de efeitos perante o tribunal, como instrumento de qualificação jurídica, formalização da vontade informada e geração de dados estruturados. A terceira é a criação de uma camada nacional de rastreabilidade, por meio da Central Nacional vinculada ao SisPreq ou de outra solução aprovada pelo CNJ. A quarta é a atuação complementar das entidades registradoras, sob regulação do Banco Central, para registro eletrônico, integridade temporal, prevenção de duplicidade, conciliação, baixa, trilha de auditoria e serviços informacionais compatíveis com a proteção de dados e a governança pública. A proposta não busca impedir a circulação legítima dos créditos de precatórios. Seu objetivo é assegurar que a circulação ocorra com transparência, rastreabilidade, proteção do ",
+      "texto_truncated": true,
+      "url": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ294_2026-ASSINADO.PDF&statusDoDiario=ASSINADO",
+      "temas": [
+        "governanca",
+        "governanca_geral",
+        "riscos_projetos",
+        "selos_premios"
+      ],
+      "aviso": "tese não extraída: carece de leitura humana do texto integral"
+    },
+    {
+      "origem": "dje_cnj",
+      "fonte": "DJE_CNJ",
+      "id": "DJ294_2026#4",
+      "data": "2026-12-15",
+      "tipo": "Diário da Justiça Eletrônico do CNJ",
+      "classe": "",
+      "orgao": "CNJ",
+      "numero_processo": "",
+      "titulo": "DJe CNJ nº 294/2026",
+      "resumo": "A regulação nacional da cessão de créditos de precatórios tornou-se necessária diante da escala do mercado, da assimetria informacional entre cedentes e adquirentes profissionais, da complexidade operacional enfrentada pelos tribunais, da expansão do mercado secundário, do uso de estruturas financeiras e da existência de riscos relevantes de fraude, duplicidade, conflitos de interesse, captação abusiva e opacidade da cadeia econômica. O modelo proposto procura equilibrar autonomia privada e governança pública. A cessão permanece legítima; o credor preserva sua liberdade de dispor do crédito; e o mercado poderá operar com maior previsibilidade. Contudo, a eficácia perante o tribunal dependerá de escritura pública, registro eletrônico, comunicação estruturada, rastreabilidade, proteção de dados e controle judicial. A solução atribui a cada ator função própria: o tabelião qualifica juridicamente o negócio e documenta a vontade informada, diligenciando pela regularidade processual de existência e validade do crédito; a registradora assegura rastreabilidade, integridade temporal, prevenção de duplicidade, conciliação e baixa; o CNJ governa a Central Nacional, o SisPreq ou solução equivalente; o Banco Central disciplina as entidades registradoras e a infraestrutura de mercado; e o tribunal preserva a competência para conferir eficácia judicial, homologar, registrar, pagar, suspender, sanear e baixar o crédito. A proposta também enfrenta a financeirização opaca do processo judicial.",
+      "texto_truncated": true,
+      "url": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ294_2026-ASSINADO.PDF&statusDoDiario=ASSINADO",
+      "temas": [
+        "governanca",
+        "governanca_geral",
+        "riscos_projetos"
+      ],
+      "aviso": "tese não extraída: carece de leitura humana do texto integral"
+    },
+    {
+      "origem": "dje_cnj",
+      "fonte": "DJE_CNJ",
+      "id": "DJ294_2026#6",
+      "data": "2026-12-15",
+      "tipo": "Diário da Justiça Eletrônico do CNJ",
+      "classe": "",
+      "orgao": "CNJ",
+      "numero_processo": "",
+      "titulo": "DJe CNJ nº 294/2026",
+      "resumo": "Interno, para que prestem informações no prazo regimental; (iii) liminarmente, com fundamento nos arts. 25, XI, e 95, I, do Regimento Interno, a sustação da execução da Portaria TJ/RJ n. 1.785/2024, restabelecendo-se provisoriamente o vínculo do Requerente até o julgamento final deste expediente; (iv) no mérito, a procedência do pedido para que, na forma do art. 95, II, do Regimento Interno, seja desconstituída a Portaria TJ/RJ n. 1.785/2024, por ilegalidade, determinando-se ao Tribunal de Justiça do Estado do Rio de Janeiro que se abstenha de produzir ou de manter quaisquer de seus efeitos, inclusive quanto aos ofícios expedidos ao Ministério Público Estadual e à Procuradoria-Geral do Estado com esteio no ato desconstituído, reconhecendo se, para tanto, a condição de delegatário do serviço extrajudicial ostentada pelo Requerente e a consequente inaplicabilidade, à sua hipótese, do regime de prestação de contas que deu origem ao procedimento disciplinar; (v) subsidiariamente, na hipótese de não se acolher a desconstituição integral, que o ato seja revisto, na forma do art. 95, II, do Regimento Interno, para adequar a medida ao regime jurídico efetivamente aplicável ao vínculo mantido pelo Requerente, substituindo-se a demissão pela providência regimentalmente adequada ou por sanção proporcional dentre as previstas nos arts. 32 e 33 da Lei n. 8.935/94; (vi) sucessivamente, caso se entenda necessária a renovação do juízo sancionador na origem, que este Conselho fixe prazo ao Tr",
+      "texto_truncated": true,
+      "url": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ294_2026-ASSINADO.PDF&statusDoDiario=ASSINADO",
+      "temas": [
+        "transparencia_integridade"
+      ],
+      "aviso": "tese não extraída: carece de leitura humana do texto integral"
+    },
+    {
+      "origem": "dje_cnj",
+      "fonte": "DJE_CNJ",
+      "id": "DJ294_2026#9",
+      "data": "2026-12-15",
+      "tipo": "Diário da Justiça Eletrônico do CNJ",
+      "classe": "",
+      "orgao": "CNJ",
+      "numero_processo": "",
+      "titulo": "DJe CNJ nº 294/2026",
+      "resumo": "vínculo funcional cuja preservação era pressuposto para o equacionamento da situação de limbo funcional reconhecida pelo CNJ. 7. A perda do vínculo funcional ocasionou a perda superveniente do objeto da determinação de enquadramento em limbo funcional, sem que isso represente descumprimento do acórdão do Conselho. 8. A discussão sobre a legalidade da demissão e sobre a natureza jurídica do vínculo mantido pelo recorrente demanda discussão própria e específica, na via processual adequada, não podendo ser apreciada nestes autos, cujo objeto já foi apreciado definitivamente pelo Plenário do Conselho. 9. A alegação de descumprimento do acórdão já havia sido analisada e rejeitada em reclamação anterior, na qual se consignou que a condição de interino não integrou o objeto específico do julgamento paradigma. IV. DISPOSITIVO E TESE 10. Recurso desprovido. (CNJ, RA em PP nº 0007428-33.2018.2.00.0000, Rel. Min. Edson Fachin, 9ª Sessão Virtual de 2026, j. 19/6/2026, sem grifos no original). 23. Com efeito, a jurisprudência do CNJ é firme no sentido de que as Corregedorias-Gerais da Justiça dos Tribunais possuem pleno poder correcional sobre os atos praticados pelos delegatários referentes à prestação de contas, escrituração contábil e repasse de valores. Nesse sentido, os seguintes precedentes: DIREITO ADMINISTRATIVO. CONSULTA. ALVARÁ DE LOCALIZAÇÃO E FUNCIONAMENTO. SERVENTIAS EXTRAJUDICIAIS. EXIGÊNCIA. MUNICÍPIOS. POSSIBILIDADE. INEXISTÊNCIA DE SOBREPOSIÇÃO OU CONFLITO DE COMPETÊNCIAS",
+      "texto_truncated": true,
+      "url": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ294_2026-ASSINADO.PDF&statusDoDiario=ASSINADO",
+      "temas": [
+        "transparencia_integridade"
+      ],
+      "aviso": "tese não extraída: carece de leitura humana do texto integral"
+    },
+    {
+      "origem": "dje_cnj",
+      "fonte": "DJE_CNJ",
+      "id": "DJ294_2026#14",
+      "data": "2026-12-15",
+      "tipo": "Diário da Justiça Eletrônico do CNJ",
+      "classe": "",
+      "orgao": "CNJ",
+      "numero_processo": "",
+      "titulo": "DJe CNJ nº 294/2026",
+      "resumo": "III. Razões de decidir 3.1 Na forma do inciso III do artigo 28 do RICNJ, as sugestões apresentadas nos autos devem ser examinadas pela Comissão Permanente de Tecnologia da Informação e Inovação. Em sua maioria, são medidas indicadas na inicial que estão relacionadas ao aprimoramento do processo eletrônico e ostentam caráter eminentemente técnico. 3.2 Propostas para conferir maior transparência e mecanismos de auditoria aos sistemas de processo eletrônico além daqueles estabelecidos pela Resolução CNJ n. 185/2013 devem ser examinados com base nas políticas institucionais do Poder Judiciário e na legalidade, viabilidade técnica, conveniência e oportunidade. Cabe à comissão temática avaliar quais sugestões são passíveis de incorporação ao arcabouço normativo, bem como indicar as propostas que são contempladas pela legislação vigente e descartar aquelas que devem ser reguladas por lei. IV. Dispositivo 4.1 Recurso não provido. (CNJ - PP - Pedido de Providências - 0007566-87.2024.2.00.0000 - Rel. DAIANE NOGUEIRA DE LIRA - 4ª Sessão Virtual de 2025 - julgado em 11/04/2025) Desse modo, cabe ao colegiado temático deste Conselho avaliar se existe tratamento adequado para a matéria e quais sugestões podem ser incorporadas e quais dependem de disciplina legislativa, pois a atuação do CNJ não pode ser pautada pelo modelo proposto pelo interessado. Relativamente ao pedido para realização de audiência pública, deve ser assentado que os artigos 31 e 32 da Lei n. 9.784/1999 preveem a consulta",
+      "texto_truncated": true,
+      "url": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ294_2026-ASSINADO.PDF&statusDoDiario=ASSINADO",
+      "temas": [
+        "governanca",
+        "inovacao_processos",
+        "selos_premios"
+      ],
+      "aviso": "tese não extraída: carece de leitura humana do texto integral"
+    }
+  ],
+  "total_matched": 6
 }

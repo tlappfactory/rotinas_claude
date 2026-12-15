@@ -1,5 +1,5 @@
 {
-  "run_utc": "2026-12-15T10:46:30Z",
+  "run_utc": "2026-12-15T12:11:38Z",
   "lookback_days": 4,
   "desde": "2026-12-11",
   "ate": "2026-12-15",
@@ -21,25 +21,696 @@
       ]
     },
     "dje_cnj": {
-      "status": "error",
+      "status": "ok",
       "endpoint": "https://www.cnj.jus.br/dje/djeletronico?visaoId=tjdf.djeletronico.comum.internet.apresentacao.VisaoDiarioEletronicoInternetPorData",
-      "itens_vistos": 0,
+      "itens_vistos": 40,
       "fora_da_janela": 0,
-      "selecionados": 0,
+      "selecionados": 36,
       "probe": [
         {
           "url": "https://www.cnj.jus.br/dje/djeletronico?visaoId=tjdf.djeletronico.comum.internet.apresentacao.VisaoDiarioEletronicoInternetPorData",
           "http": 200,
           "content_type": "text/html;charset=ISO-8859-1",
-          "bytes": 9980,
+          "bytes": 13090,
           "inicio": "                   <!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Transitional//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd\">   <html lang=\"pt\"> <head> \t<title>CNJ - Conselho Nacional d"
         },
         {
-          "erro": "tabela da última edição não encontrada (layout mudou?)"
+          "edicao": {
+            "ano": "2026",
+            "numero": "294",
+            "data": "2026-12-15",
+            "pdf": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ294_2026-ASSINADO.PDF&statusDoDiario=ASSINADO"
+          }
+        },
+        {
+          "pdf_http": 200,
+          "bytes": 1098456
+        },
+        {
+          "chars_texto": 709044,
+          "blocos_tematicos": 86
         }
-      ]
+      ],
+      "edicao": "294/2026",
+      "data_edicao": "2026-12-15"
     }
   },
-  "articles": [],
-  "total_matched": 0
+  "articles": [
+    {
+      "origem": "dje_cnj",
+      "fonte": "DJE_CNJ",
+      "id": "DJ294_2026#1",
+      "data": "2026-12-15",
+      "tipo": "Diário da Justiça Eletrônico do CNJ",
+      "classe": "",
+      "orgao": "CNJ",
+      "numero_processo": "",
+      "titulo": "DJe CNJ nº 294/2026",
+      "resumo": "2ª SESSÃO EXTRAORDINÁRIA DE 2026 ATA DA 2ª SESSÃO EXTRAORDINÁRIA (20 de outubro de 2026) Às dez horas e quatro minutos do dia vinte de outubro de dois mil e vinte e seis, reuniu-se o plenário do Conselho Nacional de Justiça - CNJ, em sua sede, localizada no Setor Administração Federal - SAF Sul, Quadra 2, Lotes 5/6, Brasília/DF. Presentes o Presidente Conselheiro Luiz Edson Fachin, Conselheiro Benedito Gonçalves, Conselheira Kátia Magalhães Arruda, Conselheira Jaceguara Dantas da Silva, Conselheira Andréa Cunha Esmeraldo, Conselheiro Paulo Régis Machado Botelho, Conselheiro Fabio Francisco Esteves, Conselheira Noemia Aparecida Garcia Porto, Conselheiro Silvio Amorim Junior, Conselheiro Carlos Vinícius Alves Ribeiro, Conselheira Daiane Nogueira de Lira e Conselheiro Luiz Rodrigo Badaró Almeida de Castro. Ausentes, justificadamente, os Conselheiros Ilan Presser, Ulisses Rabaneda dos Santos e Marcello Terto. Presente a Secretária-Geral do Conselho Nacional de Justiça Clara Mota. Presentes a Subprocuradora-Geral da República Paula Bajer e o representante do Conselho Federal da Ordem dos Advogados do Brasil Luis Claudio Alves Pereira. O Presidente, Ministro Edson Fachin, registrou as seguintes presenças: Juíza Ana Lya Ferraz, Presidente da Associação dos Juízes Federais do Brasil; Juiz Valter Souza Pugliesi, Presidente da Associação Nacional das Magistradas e dos Magistrados da Justiça do Trabalho; Juiz Cristiano Vilhalba Flores, Vice- Presidente de Planejamento Estratégico da Ass",
+      "texto_truncated": true,
+      "url": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ294_2026-ASSINADO.PDF&statusDoDiario=ASSINADO",
+      "temas": [
+        "tema_servidor_remuneracao"
+      ],
+      "aviso": "tese não extraída: carece de leitura humana do texto integral"
+    },
+    {
+      "origem": "dje_cnj",
+      "fonte": "DJE_CNJ",
+      "id": "DJ294_2026#3",
+      "data": "2026-12-15",
+      "tipo": "Diário da Justiça Eletrônico do CNJ",
+      "classe": "",
+      "orgao": "CNJ",
+      "numero_processo": "",
+      "titulo": "DJe CNJ nº 294/2026",
+      "resumo": "O Advogado Hallrison Souza Dantas, OAB/RN 4.255, dispensou a sustentação oral na forma do artigo 125, §1º, do Regimento Interno do Conselho Nacional de Justiça. Em seguida, prosseguiu-se no julgamento dos processos pautados, cujos resultados foram registrados abaixo: PEDIDO DE PROVIDÊNCIAS 0003184-80.2026.2.00.0000 Relatora: CONSELHEIRA JACEGUARA DANTAS Requerente: HENRIQUE BALTAZAR VILAR DOS SANTOS Requerido: TRIBUNAL DE JUSTIÇA DO ESTADO DO RIO GRANDE DO NORTE – TJRN Advogados: HALLRISON SOUZA DANTAS - OAB RN4255 ALBERTO EMANUEL ALBERTIN MALTA - OAB DF46056-A e OAB SP456898 ANA LUÍSA VOGADO DE OLIVEIRA - OAB DF59275-A ALINE CRISTINA BENÇÃO - OAB DF74199-S e OAB PR104426 ISABELLE FERNANDA SIMONETTI MECABÔ - OAB DF82701 Assunto: TJRN - Irregularidade - Omissão - Designação - Sessão de Julgamento - Edital de Acesso nº 2/2025-TJRN - Cargo de Desembargador - Antiguidade - Vedação - Recusa - Magistrado mais antigo - Utilização - Critérios - Incisos I, II e III do art. 6º da Resolução nº 19/2025. Decisão: “O Conselho decidiu, por unanimidade: I - ratificar as liminares deferidas; II - julgar procedentes os pedidos e anular a votação que concluiu pela recusa do magistrado requerente no Incidente de Recusa e, por consequência, desconstituir os atos de escolha e promoção dele decorrentes no âmbito do Edital nº 02/2025-TJRN; III - determinar ao TJRN que proceda à imediata promoção e posse do requerente no cargo de Desembargador daquela Corte, na vaga decorrente da aposentadoria do Des",
+      "texto_truncated": true,
+      "url": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ294_2026-ASSINADO.PDF&statusDoDiario=ASSINADO",
+      "temas": [
+        "aposentadoria",
+        "tema_servidor_remuneracao"
+      ],
+      "aviso": "tese não extraída: carece de leitura humana do texto integral"
+    },
+    {
+      "origem": "dje_cnj",
+      "fonte": "DJE_CNJ",
+      "id": "DJ294_2026#4",
+      "data": "2026-12-15",
+      "tipo": "Diário da Justiça Eletrônico do CNJ",
+      "classe": "",
+      "orgao": "CNJ",
+      "numero_processo": "",
+      "titulo": "DJe CNJ nº 294/2026",
+      "resumo": "DÉCIO FLÁVIO GONÇALVES TORRES FREIRE– OAB MG56543, OAB DF1742 e OAB RJ2255 LEONARDO JOSÉ MELO BRANDÃO – OAB MG53684 e OAB RJ225554 LUIZ ADONIS FIGUEIREDO DE OLIVEIRA - OAB RJ241162 DFA – DÉCIO FREIRE SOCIEDADE DE ADVOGADOS - OAB MG00025693 HAMILTON ANTONIO ZARDO NETO - OAB SC62156 MONIQUE LAMBERT DE FARIA - OAB SC71674 JOSÉ DA SILVA MOURA NETO - OAB DF40982 GUSTAVO GRAMACHO BARCELOS - OAB BA72142 Assunto: TJCE - Edital nº 91/2025 - Concurso Público para ingresso na carreira da Magistratura do Estado do Ceará - Revisão - Modelo - Espelhos de correção - Prova de sentença criminal - Ausência - Explicação - Critérios jurídicos. (Vista regimental ao Conselheiro Benedito Gonçalves); e PROCEDIMENTO DE CONTROLE ADMINISTRATIVO 0003421-17.2026.2.00.0000 Relatora: CONSELHEIRA DAIANE NOGUEIRA DE LIRA Requerentes: IVAN DE ALMEIDA GOIS JUNIOR JESICA COLPO LAVARDA ERONILTON CAVALCANTE DE ARAUJO SILVA ANTONIO EDIGLEISON RODRIGUES DE BRITO ADIR MACHADO BANDEIRA BARBARA SANTIAGO PESSOA SINFRONIO TAMARA OLIVEIRA RIOS VILAS BOAS CAROLINA GIULIA IPONEMA GALLUCCI CLARISSA BRASIL DA COSTA OLIVEIRA ENDRIUS CESAR MESQUITA ABRAHAO JOHN LIROW THOMAS MEIRA DE SOUSA LUIZ ALBERTO MAGALHÃES FEITOSA REBECA MELO ROLIM VICTOR DOUGLAS VASCONCELOS DE AZEVEDO FELIPE DOMINGOS JUREMA CARLOS EDUARDO CARVALHO DE MATTOS VIEIRA LEONARDO DUARTE FONSECA COSTA WELLINGTON BERNARDO DE CARVALHO ELIZABETH FERGUSON PIMENTEL REGIVAN NESTOR DE LIMA FRANCISCO FILIPE RAMALHO DE SOUZA RAFAEL NATAN DO NASCIMENTO SILVA DUNIZ ANDRE L",
+      "texto_truncated": true,
+      "url": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ294_2026-ASSINADO.PDF&statusDoDiario=ASSINADO",
+      "temas": [
+        "tema_servidor_remuneracao"
+      ],
+      "aviso": "tese não extraída: carece de leitura humana do texto integral"
+    },
+    {
+      "origem": "dje_cnj",
+      "fonte": "DJE_CNJ",
+      "id": "DJ294_2026#5",
+      "data": "2026-12-15",
+      "tipo": "Diário da Justiça Eletrônico do CNJ",
+      "classe": "",
+      "orgao": "CNJ",
+      "numero_processo": "",
+      "titulo": "DJe CNJ nº 294/2026",
+      "resumo": "TRIBUNAL DE JUSTIÇA DO ESTADO DO CEARÁ - TJCE Interessados: CARISE DIAS ROSA DÁRIO SIQUEIRA CAMPOS JUNIOR DEMITRIUS BRUNO FARIAS VALENTE EVELANE DE ALMEIDA SOARES LARA FIRMINO ELIAS PAMERA LARISSA MENDES DE OLIVEIRA VICTÓRIA MAZZAROLO BARANCELLI Advogados: VAMÁRIO SOARES WANDERLEY DE SOUZA BREDERODES - OAB PE33622, OAB DF69680 e OAB CE49614-A ADEMIR DÉCIO BIANCONI NETO - OAB PE66584 HAMILTON ANTONIO ZARDO NETO - OAB SC62156 MONIQUE LAMBERT DE FARIA - OAB SC71674 DÉCIO FLÁVIO GONÇALVES TORRES FREIRE – OAB MG56543, OAB DF1742 e OAB RJ2255 LEONARDO JOSÉ MELO BRANDÃO – OAB MG53684 e OAB RJ225554 Assunto: TJCE - Edital nº 91/2025 - Concurso Público para ingresso na carreira da Magistratura do Estado do Ceará - Revisão - Irregularidades - Espelhos de correção - Prova escrita e prática - Sentença cível e criminal. (Vista regimental ao Conselheiro Benedito Gonçalves) Decisão: “Após o voto do Conselheiro Benedito Gonçalves (vistor) e da reformulação do voto da Conselheira Relatora, o Conselho, por unanimidade, julgou improcedentes os pedidos, com determinação de remessa do acórdão aos Tribunais, nos termos do voto da Relatora. Ausentes, justificadamente, os Conselheiros Ilan Presser, Ulisses Rabaneda e Marcello Terto. Presidiu o julgamento o Ministro Edson Fachin. Plenário, 20 de outubro de 2026.” Prestou esclarecimento de fato o Advogado Vamário Soares Wanderley de Souza Brederodes – OAB/PE 33.622. Em seguida, prosseguiu-se no julgamento dos processos pautados, cujos resultados foram",
+      "texto_truncated": true,
+      "url": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ294_2026-ASSINADO.PDF&statusDoDiario=ASSINADO",
+      "temas": [
+        "tema_servidor_remuneracao"
+      ],
+      "aviso": "tese não extraída: carece de leitura humana do texto integral"
+    },
+    {
+      "origem": "dje_cnj",
+      "fonte": "DJE_CNJ",
+      "id": "DJ294_2026#6",
+      "data": "2026-12-15",
+      "tipo": "Diário da Justiça Eletrônico do CNJ",
+      "classe": "",
+      "orgao": "CNJ",
+      "numero_processo": "",
+      "titulo": "DJe CNJ nº 294/2026",
+      "resumo": "17ª SESSÃO ORDINÁRIA DE 2026 ATA DA 17ª SESSÃO ORDINÁRIA (27 de outubro de 2026) Às dez horas e cinco minutos do dia vinte e sete de outubro de dois mil e vinte e seis, reuniu-se o plenário do Conselho Nacional de Justiça - CNJ, em sua sede, localizada no Setor Administração Federal - SAF Sul, Quadra 2, Lotes 5/6, Brasília/DF. Presentes o Presidente Conselheiro Luiz Edson Fachin, Conselheiro Benedito Gonçalves, Conselheira Kátia Magalhães Arruda, Conselheira Jaceguara Dantas da Silva, Conselheira Andréa Cunha Esmeraldo, Conselheiro Paulo Régis Machado Botelho, Conselheiro Fabio Francisco Esteves, Conselheiro Ilan Presser, Conselheira Noemia Aparecida Garcia Porto, Conselheiro Silvio Amorim Junior, Conselheiro Carlos Vinícius Alves Ribeiro, Conselheiro Marcello Terto, Conselheira Daiane Nogueira de Lira e Conselheiro Luiz Rodrigo Badaró Almeida de Castro. Ausente, justificadamente, o Conselheiro Ulisses Rabaneda dos Santos. Presente a Secretária-Geral do Conselho Nacional de Justiça Clara Mota. Presentes o Procurador-Geral da República Paulo Gonet Branco e o representante do Conselho Federal da Ordem dos Advogados do Brasil Luis Cláudio Alves Pereira. O Presidente, Ministro Edson Fachin, registrou as seguintes presenças: dos membros do Conselho Nacional do Ministério Público; Juíza Vanessa Mateus, Presidente da Associação dos Magistrados Brasileiros; e Juiz Valter Souza Pugliesi, Presidente da Associação Nacional das Magistradas e dos Magistrados da Justiça do Trabalho. Verifi",
+      "texto_truncated": true,
+      "url": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ294_2026-ASSINADO.PDF&statusDoDiario=ASSINADO",
+      "temas": [
+        "tema_servidor_remuneracao"
+      ],
+      "aviso": "tese não extraída: carece de leitura humana do texto integral"
+    },
+    {
+      "origem": "dje_cnj",
+      "fonte": "DJE_CNJ",
+      "id": "DJ294_2026#7",
+      "data": "2026-12-15",
+      "tipo": "Diário da Justiça Eletrônico do CNJ",
+      "classe": "",
+      "orgao": "CNJ",
+      "numero_processo": "",
+      "titulo": "DJe CNJ nº 294/2026",
+      "resumo": "Requerido: CONSELHO NACIONAL DE JUSTIÇA – CNJ Interessados: FEDERAÇÃO NACIONAL DOS TRABALHADORES E DAS TRABALHADORAS DO JUDICIÁRIO FEDERAL E MINISTÉRIO PÚBLICO DA UNIÃO – FENAJUFE ASSOCIAÇÃO DOS MAGISTRADOS BRASILEIROS - AMB GRUPO DE PESQUISA DIREITOS HUMANOS, DEMOCRACIA E DESIGUALDADE CONSÓRCIO LEI MARIA DA PENHA PELO ENFRENTAMENTO A TODAS AS FORMAS DE VIOLÊNCIA DE GÊNERO CONTRA AS MULHERES REDE FEMINISTA DE ENSINO, PESQUISA E EXTENSÃO EM DIREITO ASSOCIAÇÃO BRASILEIRA DAS MULHERES DE CARREIRA JURÍDICA – ABMCJ ASSOCIAÇÃO DOS JUÍZES FEDERAIS DO BRASIL – AJUFE ANTÍGONA: O TJPR SOMOS TODAS NÓS FONAVID - FÓRUM NACIONAL DE JUÍZAS E JUÍZES DE VIOLÊNCIA DOMÉSTICA E FAMILIAR CONTRA A MULHER FÓRUM INTERNACIONAL DE DIREITO DAS VÍTIMAS - INTERVID INSTITUTO BRASILEIRO DE DIREITO DE FAMÍLIA - IBDFAM GRUPO DE PESQUISA DIREITO, GÊNERO E FAMÍLIAS DEFENSORIA PÚBLICA DO ESTADO DO RIO DE JANEIRO - COORDENADORIA DE DEFESA DOS DIREITOS DA MULHER INSTITUTO NÓS POR ELAS - NPE ASSOCIAÇÃO JUÍZES PARA A DEMOCRACIA – AJD DEFENSORIA PÚBLICA DO ESTADO DO PARANÁ MATRIA - MULHERES ASSOCIADAS, MÃES E TRABALHADORAS DO BRASIL Advogados: RAIMUNDO CEZAR BRITTO ARAGÃO - OAB SE1190, OAB DF32147 e OAB MG140251 ALBERTO EMANUEL ALBERTIN MALTA - OAB DF46056-A e OAB SP456898 EVERTON LUIZ DOS REIS FRANCISCO - OAB SP462676 GABRIELA PERISSINOTTO DE ALMEIDA - OAB SP358916 MARIA EDUARDA SOUZA PORFIRIO - OAB SP512849 JÉSSICA MIRANDA PINHEIRO - OAB RS103744 RAFAELA CAPORAL DANTAS COSTA - OAB RS94559 RUBIA ABS DA CRUZ - OAB R",
+      "texto_truncated": true,
+      "url": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ294_2026-ASSINADO.PDF&statusDoDiario=ASSINADO",
+      "temas": [
+        "tema_servidor_remuneracao"
+      ],
+      "aviso": "tese não extraída: carece de leitura humana do texto integral"
+    },
+    {
+      "origem": "dje_cnj",
+      "fonte": "DJE_CNJ",
+      "id": "DJ294_2026#8",
+      "data": "2026-12-15",
+      "tipo": "Diário da Justiça Eletrônico do CNJ",
+      "classe": "",
+      "orgao": "CNJ",
+      "numero_processo": "",
+      "titulo": "DJe CNJ nº 294/2026",
+      "resumo": "ANDREIA APARECIDA SCHEFFER - OAB SC56750 NATHALYA OLIVEIRA ANANIAS - OAB DF67129 THAIS DOS SANTOS LIMA - OAB SP260458 SORAIA DA ROSA MENDES - OAB DF62320 LUIS GUSTAVO FAGUNDES PURGATO - OAB SP293114 AÍDA LAURETE DE SOUZA - OAB MG210702 Assunto: CNJ - Proposta - Recomendação - Diretrizes para a prevenção, identificação e enfrentamento da violência processual de gênero no âmbito do Poder Judiciário. (Vista regimental ao Conselheiro Carlos Vinícius Alves Ribeiro) Decisão: “O Conselho, por maioria, aprovou Recomendação, nos termos do voto da Relatora. Vencido, parcialmente, o Conselheiro Carlos Vinícius Alves Ribeiro, nos termos do voto de Sua Excelência. Ausente, justificadamente, o Conselheiro Ulisses Rabaneda. Presidiu o julgamento o Ministro Edson Fachin. Plenário, 27 de outubro de 2026.” Sustentaram oralmente: pela Antígona: o TJPR Somos Todas Nós, pelo Fórum Internacional de Direito das Vítimas e pela Associação Brasileira das Mulheres de Carreira Jurídica, a magistrada Vivian Cristiane Eisenberg de Almeida Sobreiro; e, pela Defensoria Pública do Estado do Rio de Janeiro, a defensora Helena Zani Morgado. Em seguida, prosseguiu-se no julgamento dos processos pautados, cujos resultados foram registrados abaixo: PROCESSO ADMINISTRATIVO DISCIPLINAR 0007029-33.2020.2.00.0000 Relator: CONSELHEIRO RODRIGO BADARÓ Requerente: CONSELHO NACIONAL DE JUSTIÇA - CNJ Requeridos: GESIVALDO NASCIMENTO BRITTO JOSÉ OLEGÁRIO MONÇÃO CALDAS MARIA DA GRAÇA OSÓRIO PIMENTEL LEAL MARIA DO SOCORRO BAR",
+      "texto_truncated": true,
+      "url": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ294_2026-ASSINADO.PDF&statusDoDiario=ASSINADO",
+      "temas": [
+        "tema_servidor_remuneracao"
+      ],
+      "aviso": "tese não extraída: carece de leitura humana do texto integral"
+    },
+    {
+      "origem": "dje_cnj",
+      "fonte": "DJE_CNJ",
+      "id": "DJ294_2026#10",
+      "data": "2026-12-15",
+      "tipo": "Diário da Justiça Eletrônico do CNJ",
+      "classe": "",
+      "orgao": "CNJ",
+      "numero_processo": "",
+      "titulo": "DJe CNJ nº 294/2026",
+      "resumo": "ASSOCIAÇÃO DOS MAGISTRADOS BRASILEIROS - AMB Advogados: DANIEL SENNA STRAND - OAB SP359656 e OAB BA23836 ALBERTO EMANUEL ALBERTIN MALTA - OAB DF46056-A e OAB SP456898 ANA LUÍSA VOGADO DE OLIVEIRA - OAB DF59275-A ALINE CRISTINA BENÇÃO - OAB DF74199-S e OAB PR104426 ISABELLE FERNANDA SIMONETTI MECABÔ - OAB DF82701 Assunto: Revisão - Resolução nº 185/CNJ - Processo Judicial Eletrônico - PJe - Reconhecimento - Validade - Assinatura digital - Portal GOV.BR - Procurações - Status - Certificação digital - Chaves Públicas Brasileira - ICP-Brasil. (Vista regimental ao Conselheiro Fabio Esteves); e PEDIDO DE PROVIDÊNCIAS 0002269-31.2026.2.00.0000 Relatora: CONSELHEIRA NOEMIA PORTO Requerente: MACHADO E COSTA ADVOCACIA Requeridos: TRIBUNAL DE JUSTIÇA DO DISTRITO FEDERAL E DOS TERRITÓRIOS - TJDFT TRIBUNAL REGIONAL FEDERAL DA 6ª REGIÃO - TRF 6 TRIBUNAL DE JUSTIÇA DO ESTADO DE SÃO PAULO - TJSP TRIBUNAL DE JUSTIÇA DO ESTADO DO RIO DE JANEIRO - TJRJ TRIBUNAL DE JUSTIÇA DO ESTADO DE MINAS GERAIS - TJMG TRIBUNAL DE JUSTIÇA DO ESTADO DO ESPÍRITO SANTO - TJES TRIBUNAL DE JUSTIÇA DO ESTADO DO RIO GRANDE DO SUL - TJRS TRIBUNAL DE JUSTIÇA DO ESTADO DE RONDÔNIA - TJRO TRIBUNAL DE JUSTIÇA DO ESTADO DE RORAIMA - TJRR TRIBUNAL DE JUSTIÇA DO ESTADO DE SANTA CATARINA - TJSC TRIBUNAL DE JUSTIÇA DO ESTADO DO PARANÁ - TJPR TRIBUNAL DE JUSTIÇA DO ESTADO DA BAHIA - TJBA TRIBUNAL DE JUSTIÇA DO ESTADO DE PERNAMBUCO - TJPE TRIBUNAL DE JUSTIÇA DO ESTADO DO CEARÁ - TJCE TRIBUNAL DE JUSTIÇA DO ESTADO DO MARANHÃO - ",
+      "texto_truncated": true,
+      "url": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ294_2026-ASSINADO.PDF&statusDoDiario=ASSINADO",
+      "temas": [
+        "tema_servidor_remuneracao"
+      ],
+      "aviso": "tese não extraída: carece de leitura humana do texto integral"
+    },
+    {
+      "origem": "dje_cnj",
+      "fonte": "DJE_CNJ",
+      "id": "DJ294_2026#11",
+      "data": "2026-12-15",
+      "tipo": "Diário da Justiça Eletrônico do CNJ",
+      "classe": "",
+      "orgao": "CNJ",
+      "numero_processo": "",
+      "titulo": "DJe CNJ nº 294/2026",
+      "resumo": "TRIBUNAL REGIONAL FEDERAL DA 5ª REGIÃO - TRF 5 Interessados: ASSOCIAÇÃO NACIONAL DE ENFRENTAMENTO A LITIGÂNCIA ABUSIVA – ANELA NÚCLEO DE MONITORAMENTO DE PERFIL DE DEMANDAS - NUMOPEDE/TJDFT Advogados: MARIANA COSTA - OAB GO50426 DANILO HENRIQUE ALMEIDA MACHADO - OAB GO56253 LUCIANO BENETTI TIMM - OAB RS37400 Assunto: Revisão - Resolução nº 185/CNJ - Processo Judicial Eletrônico - PJe - Reconhecimento - Validade - Assinatura digital - Portal GOV.BR - Procurações - Status - Certificação digital - Chaves Públicas Brasileira - ICP-Brasil. (Vista regimental ao Conselheiro Fabio Esteves) Decisão: “O Conselho, por unanimidade, julgou procedente, no limite da fundamentação, os pedidos formulados no PCA 0009342-88.2025.2.00.0000 e no PP 0002269-31.2026.2.00.0000, nos termos do voto da Relatora. Ausente, justificadamente, o Conselheiro Ulisses Rabaneda. Presidiu o julgamento o Ministro Edson Fachin. Plenário, 27 de outubro de 2026.” Sustentaram oralmente: em nome próprio, o Requerente Daniel Senna Strand – OAB/SP 359.656; pela Interessada Associação dos Magistrados Brasileiros, a Advogada Aline Cristina Bênção – OAB/DF 74.199; e, pela Interessada Associação Nacional de Enfrentamento à Litigância Abusiva, o Advogado Wilton Gutemberg da Cruz Pires Júnio – OAB/PI 22.883. Em seguida, prosseguiu-se no julgamento dos processos pautados, cujos resultados foram registrados abaixo: ATO NORMATIVO 0008577-83.2026.2.00.0000 Relatora: CONSELHEIRA ANDRÉA CUNHA ESMERALDO Requerente: CONSELHO NACIONAL",
+      "texto_truncated": true,
+      "url": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ294_2026-ASSINADO.PDF&statusDoDiario=ASSINADO",
+      "temas": [
+        "tema_servidor_remuneracao"
+      ],
+      "aviso": "tese não extraída: carece de leitura humana do texto integral"
+    },
+    {
+      "origem": "dje_cnj",
+      "fonte": "DJE_CNJ",
+      "id": "DJ294_2026#12",
+      "data": "2026-12-15",
+      "tipo": "Diário da Justiça Eletrônico do CNJ",
+      "classe": "",
+      "orgao": "CNJ",
+      "numero_processo": "",
+      "titulo": "DJe CNJ nº 294/2026",
+      "resumo": "18ª SESSÃO ORDINÁRIA DE 2026 ATA DA 18ª SESSÃO ORDINÁRIA (10 de novembro de 2026) Às dez horas e três minutos do dia dez de novembro de dois mil e vinte e seis, reuniu-se o plenário do Conselho Nacional de Justiça - CNJ, em sua sede, localizada no Setor Administração Federal - SAF Sul, Quadra 2, Lotes 5/6, Brasília/DF. Presentes o Presidente Conselheiro Luiz Edson Fachin, Conselheiro Benedito Gonçalves, Conselheira Kátia Magalhães Arruda, Conselheira Jaceguara Dantas da Silva, Conselheira Andréa Cunha Esmeraldo, Conselheiro Paulo Régis Machado Botelho, Conselheiro Fabio Francisco Esteves, Conselheiro Ilan Presser, Conselheira Noemia Aparecida Garcia Porto, Conselheiro Silvio Amorim Junior, Conselheiro Carlos Vinícius Alves Ribeiro, Conselheiro Marcello Terto, Conselheira Daiane Nogueira de Lira e Conselheiro Luiz Rodrigo Badaró Almeida de Castro. Ausente, justificadamente, o Conselheiro Ulisses Rabaneda dos Santos. Presente a Secretária-Geral do Conselho Nacional de Justiça Clara Mota. Presentes o Subprocurador-Geral da República José Adonis Callou de Araújo Sá e o Vice-Presidente do Conselho Federal da Ordem dos Advogados do Brasil, Felipe Sarmento Cordeiro. O Presidente, Ministro Edson Fachin, registrou as seguintes presenças: Juiz Valter Souza Pugliesi, Presidente da Associação Nacional das Magistradas e dos Magistrados da Justiça do Trabalho; Juíza Eunice Haddad, Presidente da Associação dos Magistrados do Rio de Janeiro; Juiz Thiago Massad, Presidente da Associação Pauli",
+      "texto_truncated": true,
+      "url": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ294_2026-ASSINADO.PDF&statusDoDiario=ASSINADO",
+      "temas": [
+        "tema_servidor_remuneracao"
+      ],
+      "aviso": "tese não extraída: carece de leitura humana do texto integral"
+    },
+    {
+      "origem": "dje_cnj",
+      "fonte": "DJE_CNJ",
+      "id": "DJ294_2026#13",
+      "data": "2026-12-15",
+      "tipo": "Diário da Justiça Eletrônico do CNJ",
+      "classe": "",
+      "orgao": "CNJ",
+      "numero_processo": "",
+      "titulo": "DJe CNJ nº 294/2026",
+      "resumo": "CONSELHO NACIONAL DE JUSTIÇA – CNJ Requerido: CONSELHO NACIONAL DE JUSTIÇA – CNJ Assunto: Proposta - Resolução - Estabelecimento de parâmetros gerais para a cessão de créditos de precatórios no âmbito do Poder Judiciário. Decisão: “O Conselho, por unanimidade, aprovou a Resolução, nos termos do voto da Relatora. Ausente, justificadamente, o Conselheiro Ulisses Rabaneda. Presidiu o julgamento o Ministro Edson Fachin. Plenário, 10 de novembro de 2026.” Fez uso da palavra o Vice-Presidente do Conselho Federal da Ordem dos Advogados do Brasil, Felipe Sarmento Cordeiro. Às onze horas e dez minutos, o representante do Conselho Federal da Ordem dos Advogados do Brasil Luis Cláudio Alves Pereira passou a integrar os trabalhos. Em seguida, prosseguiu-se no julgamento dos processos pautados, cujos resultados foram registrados abaixo: ATO NORMATIVO 0007084-71.2026.2.00.0000 Relatora: CONSELHEIRA DAIANE NOGUEIRA DE LIRA Requerente: CONSELHO NACIONAL DE JUSTIÇA - CNJ Requerido: CONSELHO NACIONAL DE JUSTIÇA – CNJ Assunto: Proposta - Resolução - Instituição - Política Judiciária Nacional para o Tratamento Adequado e Uniforme da Judicialização Previdenciária e Assistencial (PJ-Prev) - Programa AceleraPrev. Decisão: “O Conselho, por unanimidade, aprovou a Resolução, nos termos do voto da Relatora. Ausente, justificadamente, o Conselheiro Ulisses Rabaneda. Presidiu o julgamento o Ministro Edson Fachin. Plenário, 10 de novembro de 2026.” Em seguida, prosseguiu-se no julgamento conjunto das Recl",
+      "texto_truncated": true,
+      "url": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ294_2026-ASSINADO.PDF&statusDoDiario=ASSINADO",
+      "temas": [
+        "cessao_remocao_permuta"
+      ],
+      "aviso": "tese não extraída: carece de leitura humana do texto integral"
+    },
+    {
+      "origem": "dje_cnj",
+      "fonte": "DJE_CNJ",
+      "id": "DJ294_2026#14",
+      "data": "2026-12-15",
+      "tipo": "Diário da Justiça Eletrônico do CNJ",
+      "classe": "",
+      "orgao": "CNJ",
+      "numero_processo": "",
+      "titulo": "DJe CNJ nº 294/2026",
+      "resumo": "Relator: CONSELHEIRO BENEDITO GONÇALVES Requerente: TRIBUNAL REGIONAL DO TRABALHO DA 16ª REGIÃO - TRT 16 Requerido: JAMES MAGNO ARAÚJO FARIAS Assunto: TRT 16ª Região - Cumprimento - Resolução nº 135/CNJ - PA-TRT16-SEI nº 000002489/2023 - Abertura - Processo Administrativo Disciplinar - RD nº 0000273-55.2023.2.00.0500. Decisão: “O Conselho, por unanimidade, decidiu pela instauração de processo administrativo disciplinar em desfavor do requerido, aprovando desde logo a portaria de instauração do PAD, nos termos do voto do Relator. Declararam suspeição os Conselheiros Kátia Arruda e Paulo Régis Machado Botelho. Ausente, justificadamente, o Conselheiro Ulisses Rabaneda. Presidiu o julgamento o Ministro Edson Fachin. Plenário, 10 de novembro de 2026.” Sustentou oralmente pelo requerido, a Advogada Samara de Oliveira Santos Léda, OAB/DF 23.867. Em seguida, prosseguiu-se no julgamento dos processos pautados, cujos resultados foram registrados abaixo: CONSULTA 0002968-22.2026.2.00.0000 Relator: CONSELHEIRO CARLOS VINÍCIUS ALVES RIBEIRO Requerente: ASSOCIAÇÃO NACIONAL DOS MAGISTRADOS ESTADUAIS - ANAMAGES Requerido: CONSELHO NACIONAL DE JUSTIÇA - CNJ Advogado: CRISTOVAM DIONÍSIO DE BARROS CAVALCANTI JUNIOR - OAB MG130440-A Assunto: CNJ - Interpretação - Art. 2º, VI, da Resolução nº 603/CNJ - Vedação - Participação - Magistrados estaduais - Permuta - Tribunais de justiça - Iminência - Aposentadoria - Saneamento - Ambiguidade - Modalidades possíveis - Compulsória por idade ou voluntária ",
+      "texto_truncated": true,
+      "url": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ294_2026-ASSINADO.PDF&statusDoDiario=ASSINADO",
+      "temas": [
+        "aposentadoria",
+        "cessao_remocao_permuta",
+        "tema_servidor_remuneracao"
+      ],
+      "aviso": "tese não extraída: carece de leitura humana do texto integral"
+    },
+    {
+      "origem": "dje_cnj",
+      "fonte": "DJE_CNJ",
+      "id": "DJ294_2026#17",
+      "data": "2026-12-15",
+      "tipo": "Diário da Justiça Eletrônico do CNJ",
+      "classe": "",
+      "orgao": "CNJ",
+      "numero_processo": "",
+      "titulo": "DJe CNJ nº 294/2026",
+      "resumo": "REGULAÇÃO NACIONAL DA CESSÃO, DOS ÔNUS E DAS GARANTIAS INCIDENTES SOBRE CRÉDITOS DE PRECATÓRIOS",
+      "texto_truncated": false,
+      "url": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ294_2026-ASSINADO.PDF&statusDoDiario=ASSINADO",
+      "temas": [
+        "cessao_remocao_permuta"
+      ],
+      "aviso": "tese não extraída: carece de leitura humana do texto integral"
+    },
+    {
+      "origem": "dje_cnj",
+      "fonte": "DJE_CNJ",
+      "id": "DJ294_2026#18",
+      "data": "2026-12-15",
+      "tipo": "Diário da Justiça Eletrônico do CNJ",
+      "classe": "",
+      "orgao": "CNJ",
+      "numero_processo": "",
+      "titulo": "DJe CNJ nº 294/2026",
+      "resumo": "12. Registro eletrônico, entidades registradoras e atuação do Banco Central............................... 13. Serviços informacionais e ambiente voluntário de oferta ao mercado..................................... 14. Financeirização do processo judicial, FIDCs e fundamento material para a disciplina da cessão de direito em formação 15. Consequência regulatória: cessão de direito em formação e efeitos perante o processo e o regime de precatórios 16. Ônus e garantias incidentes sobre créditos de precatórios...................................................... 17. Cessionários profissionais, operações equiparadas e intermediários...................................... 18. Vedação à aquisição por advogado em conflito de interesses................................................. 19. Entidades beneficentes, filantrópicas e pessoas jurídicas de interesse público...................... 20. Transparência estatística, alertas, microfracionamento e comunicações institucionais.......... 21. Pagamento, baixa e repercussões tributárias.......................................................................... 22. Custos, tarifas e regras transitórias......................................................................................... 23. Conclusão................................................................................................................................. Referências documentais, bibliográficas e normativas consideradas.............................................",
+      "texto_truncated": false,
+      "url": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ294_2026-ASSINADO.PDF&statusDoDiario=ASSINADO",
+      "temas": [
+        "cessao_remocao_permuta"
+      ],
+      "aviso": "tese não extraída: carece de leitura humana do texto integral"
+    },
+    {
+      "origem": "dje_cnj",
+      "fonte": "DJE_CNJ",
+      "id": "DJ294_2026#19",
+      "data": "2026-12-15",
+      "tipo": "Diário da Justiça Eletrônico do CNJ",
+      "classe": "",
+      "orgao": "CNJ",
+      "numero_processo": "",
+      "titulo": "DJe CNJ nº 294/2026",
+      "resumo": "Precatórios. Cessão de créditos. Art. 100, §§ 13 e 14, da Constituição da República. Créditos de natureza comum ou alimentícia, inclusive trabalhistas e previdenciários. Escritura pública obrigatória como condição de eficácia perante os tribunais, sem declaração de nulidade civil abstrata do instrumento particular celebrado entre as partes. Comunicação ao tribunal e ao ente devedor do precatório. Central Nacional de Cessões de Créditos de Precatórios vinculada ao SisPreq. Registro eletrônico por entidade registradora regulada no âmbito do Banco Central do Brasil. Distinção entre qualificação notarial, registro eletrônico e controle judicial. Cessão de direito ou expectativa de direito em formação, cessão de crédito judicial em fase de execução e necessidade de registro eletrônico prévio à homologação judicial. Vedação à comoditização do processo judicial e ao uso de crédito judicial em formação como lastro apto a produzir efeitos perante o tribunal. Resolução CMN n. 5.343 e regulação de FIDCs. Ônus e garantias sobre créditos de precatórios. Cessionário profissional, fundos, veículos de securitização, sociedades de propósito específico, entidades de investimento coletivo e operações equiparadas. Proteção do cedente pessoa natural não profissional. Vedação à aquisição do crédito por advogado em situação objetiva de conflito de interesses. Tratamento de intermediários, brokers e negociadores profissionais. Proteção de entidades filantrópicas e de interesse público. Proteção de d",
+      "texto_truncated": true,
+      "url": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ294_2026-ASSINADO.PDF&statusDoDiario=ASSINADO",
+      "temas": [
+        "cessao_remocao_permuta"
+      ],
+      "aviso": "tese não extraída: carece de leitura humana do texto integral"
+    },
+    {
+      "origem": "dje_cnj",
+      "fonte": "DJE_CNJ",
+      "id": "DJ294_2026#20",
+      "data": "2026-12-15",
+      "tipo": "Diário da Justiça Eletrônico do CNJ",
+      "classe": "",
+      "orgao": "CNJ",
+      "numero_processo": "",
+      "titulo": "DJe CNJ nº 294/2026",
+      "resumo": "A presente nota técnica propõe a estruturação de regime nacional para a cessão de créditos de precatórios, seus ônus e garantias, mediante dois atos normativos separados e complementares: um ato do Conselho Nacional de Justiça, voltado aos efeitos da cessão no regime judicial dos precatórios, e um ato do Banco Central do Brasil, voltado às entidades registradoras, à infraestrutura de registro eletrônico e aos riscos operacionais do ambiente registral. O modelo parte de quatro premissas centrais. A primeira é a preservação da natureza judicial do crédito, que não se converte em título de circulação autônoma nem em ativo desvinculado do procedimento de precatório. A segunda é a exigência de escritura pública para a produção de efeitos perante o tribunal, como instrumento de qualificação jurídica, formalização da vontade informada e geração de dados estruturados. A terceira é a criação de uma camada nacional de rastreabilidade, por meio da Central Nacional vinculada ao SisPreq ou de outra solução aprovada pelo CNJ. A quarta é a atuação complementar das entidades registradoras, sob regulação do Banco Central, para registro eletrônico, integridade temporal, prevenção de duplicidade, conciliação, baixa, trilha de auditoria e serviços informacionais compatíveis com a proteção de dados e a governança pública. A proposta não busca impedir a circulação legítima dos créditos de precatórios. Seu objetivo é assegurar que a circulação ocorra com transparência, rastreabilidade, proteção do ",
+      "texto_truncated": true,
+      "url": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ294_2026-ASSINADO.PDF&statusDoDiario=ASSINADO",
+      "temas": [
+        "cessao_remocao_permuta"
+      ],
+      "aviso": "tese não extraída: carece de leitura humana do texto integral"
+    },
+    {
+      "origem": "dje_cnj",
+      "fonte": "DJE_CNJ",
+      "id": "DJ294_2026#21",
+      "data": "2026-12-15",
+      "tipo": "Diário da Justiça Eletrônico do CNJ",
+      "classe": "",
+      "orgao": "CNJ",
+      "numero_processo": "",
+      "titulo": "DJe CNJ nº 294/2026",
+      "resumo": "A cessão de créditos de precatórios consolidou-se como instrumento de circulação patrimonial de crédito judicial. Permite ao credor antecipar liquidez e transferir a terceiro, com deságio, o risco do tempo, do cálculo, da atualização, das impugnações e da ordem de pagamento. A Constituição admite a cessão total ou parcial de créditos inscritos em precatórios, independentemente da concordância da entidade devedora, mas condiciona seus efeitos à comunicação ao tribunal de origem e à entidade devedora.",
+      "texto_truncated": false,
+      "url": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ294_2026-ASSINADO.PDF&statusDoDiario=ASSINADO",
+      "temas": [
+        "cessao_remocao_permuta"
+      ],
+      "aviso": "tese não extraída: carece de leitura humana do texto integral"
+    },
+    {
+      "origem": "dje_cnj",
+      "fonte": "DJE_CNJ",
+      "id": "DJ294_2026#22",
+      "data": "2026-12-15",
+      "tipo": "Diário da Justiça Eletrônico do CNJ",
+      "classe": "",
+      "orgao": "CNJ",
+      "numero_processo": "",
+      "titulo": "DJe CNJ nº 294/2026",
+      "resumo": "Essa disciplina constitucional revela uma tensão estrutural. A cessão é negócio jurídico privado, mas recai sobre crédito submetido ao regime constitucional de pagamento, à ordem cronológica, ao controle do tribunal, ao valor líquido disponível, às constrições incidentes, aos honorários destacados, às retenções legais e às limitações próprias da Fazenda Pública. Não se trata, portanto, de crédito ordinário de circulação plenamente privada. A prática demonstrou que o regime fragmentado é insuficiente. Há assimetria informacional entre credores originários, muitas vezes pessoas naturais vulneráveis, e cessionários profissionais; há dificuldade operacional dos tribunais em reconstruir cadeias complexas de cessões, penhoras, sucessões, reservas, ônus, garantias e pagamentos parciais; e há expansão do mercado secundário, com participação de empresas especializadas, fundos, veículos de investimento, sociedades de propósito específico, intermediários e estruturas contratuais que nem sempre chegam ao juízo de forma transparente. O problema regulatório, portanto, não está na cessão em si. A cessão pode ser instrumento legítimo de liquidez. O problema está na opacidade, na falta de informação padronizada, na ausência de registro nacional, na dificuldade de identificação do beneficiário econômico final, na circulação de direitos judiciais antes da apresentação do precatório, no uso de instrumentos indiretos para contornar a disciplina pública e na transferência ao momento do pagamento d",
+      "texto_truncated": true,
+      "url": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ294_2026-ASSINADO.PDF&statusDoDiario=ASSINADO",
+      "temas": [
+        "cessao_remocao_permuta"
+      ],
+      "aviso": "tese não extraída: carece de leitura humana do texto integral"
+    },
+    {
+      "origem": "dje_cnj",
+      "fonte": "DJE_CNJ",
+      "id": "DJ294_2026#23",
+      "data": "2026-12-15",
+      "tipo": "Diário da Justiça Eletrônico do CNJ",
+      "classe": "",
+      "orgao": "CNJ",
+      "numero_processo": "",
+      "titulo": "DJe CNJ nº 294/2026",
+      "resumo": "A audiência pública nacional sobre precatórios reuniu amplo conjunto de manifestações relativas ao Eixo 3, dedicado à cessão de crédito de precatório. O volume de anexos do eixo contempla contribuições de entidades da advocacia, defensoria pública, tabelionatos, infraestruturas de mercado financeiro, empresas atuantes na aquisição de créditos, instituições financeiras, procuradorias públicas, tribunais, institutos especializados e profissionais do setor. As manifestações revelaram convergência quanto à necessidade de maior segurança, transparência e padronização nacional. Também evidenciaram divergências relevantes quanto ao instrumento adequado para alcançar esses objetivos, especialmente em relação à obrigatoriedade da escritura pública, ao papel das infraestruturas de mercado, ao alcance do controle judicial, à forma de tratamento dos créditos anteriores à expedição do requisitório e à intensidade dos deveres informacionais. Um primeiro grupo defendeu maior preservação da autonomia privada e a suficiência, em maior ou menor grau, do instrumento particular, inclusive eletrônico, para formalização da cessão. Nessa linha, sustentou-se que a cessão de direitos creditórios devidos pela Fazenda Pública deveria ser compreendida como categoria ampla, abrangendo créditos reconhecidos ou postulados em juízo, em diferentes fases processuais. Também se advertiu que a imposição generalizada de escritura pública poderia elevar custos e produzir impacto proporcionalmente mais gravoso sob",
+      "texto_truncated": true,
+      "url": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ294_2026-ASSINADO.PDF&statusDoDiario=ASSINADO",
+      "temas": [
+        "cessao_remocao_permuta"
+      ],
+      "aviso": "tese não extraída: carece de leitura humana do texto integral"
+    },
+    {
+      "origem": "dje_cnj",
+      "fonte": "DJE_CNJ",
+      "id": "DJ294_2026#24",
+      "data": "2026-12-15",
+      "tipo": "Diário da Justiça Eletrônico do CNJ",
+      "classe": "",
+      "orgao": "CNJ",
+      "numero_processo": "",
+      "titulo": "DJe CNJ nº 294/2026",
+      "resumo": "A Nota Técnica n. 67/2026, do Centro Nacional de Inteligência da Justiça Federal, ratificou a Nota Técnica CLISP n. 27/2025 e examinou requisitos, procedimentos e limites da cessão de créditos inscritos em precatórios e requisições de pequeno valor na Justiça Federal. O",
+      "texto_truncated": false,
+      "url": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ294_2026-ASSINADO.PDF&statusDoDiario=ASSINADO",
+      "temas": [
+        "cessao_remocao_permuta"
+      ],
+      "aviso": "tese não extraída: carece de leitura humana do texto integral"
+    },
+    {
+      "origem": "dje_cnj",
+      "fonte": "DJE_CNJ",
+      "id": "DJ294_2026#25",
+      "data": "2026-12-15",
+      "tipo": "Diário da Justiça Eletrônico do CNJ",
+      "classe": "",
+      "orgao": "CNJ",
+      "numero_processo": "",
+      "titulo": "DJe CNJ nº 294/2026",
+      "resumo": "documento identificou aumento significativo das operações de cessão nos anos de 2024 e 2025, atribuído à consolidação de mercado especializado de negociação de créditos devidos pela Fazenda Pública, com repercussões relevantes para a proteção dos credores originários e para a efetividade do sistema de pagamento. A análise local partiu de dados coletados junto ao Tribunal Regional Federal da 3ª Região. Em 2025, foram comunicadas à Presidência daquele Tribunal 2.362 cessões de créditos, das quais 622 foram analisadas especificamente. A nota técnica considerou os achados de relevância nacional, pois a prática de cessão de créditos inscritos em precatórios e RPVs, previdenciários ou não, ocorre em todas as regiões da Justiça Federal. Os dados da amostra revelaram predominância de créditos previdenciários, presença majoritária de pessoas jurídicas especializadas como cessionárias, uso tanto de instrumentos particulares quanto de escrituras públicas e variação significativa das taxas de deságio. A média de deságio identificada foi de 31,32%, com casos extremos superiores a 90%, sinalizando potencial vulnerabilidade do cedente e risco de desproporção ou abusividade em situações específicas. A nota técnica identificou riscos que coincidem com os eixos centrais da presente proposta: falta de informação adequada ao cedente sobre o valor real do crédito e as implicações da cessão; ausência de informações no processo judicial sobre parâmetros econômicos do negócio; conflitos de interesse",
+      "texto_truncated": true,
+      "url": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ294_2026-ASSINADO.PDF&statusDoDiario=ASSINADO",
+      "temas": [
+        "cessao_remocao_permuta"
+      ],
+      "aviso": "tese não extraída: carece de leitura humana do texto integral"
+    },
+    {
+      "origem": "dje_cnj",
+      "fonte": "DJE_CNJ",
+      "id": "DJ294_2026#26",
+      "data": "2026-12-15",
+      "tipo": "Diário da Justiça Eletrônico do CNJ",
+      "classe": "",
+      "orgao": "CNJ",
+      "numero_processo": "",
+      "titulo": "DJe CNJ nº 294/2026",
+      "resumo": "A base constitucional da proposta está no art. 100, §§ 13 e 14, da Constituição. A cessão é admitida independentemente da concordância do devedor, mas seus efeitos dependem de comunicação ao tribunal de origem e à entidade devedora. A norma constitucional não trata o precatório como crédito de circulação plenamente privada; ao contrário, preserva sua vinculação ao tribunal e ao ente devedor. A regulação deve distinguir a eficácia constitucional da cessão, ligada à comunicação ao tribunal e à entidade devedora, dos efeitos administrativos e judiciais perante o tribunal, como habilitação do cessionário, alteração de titularidade, expedição de certidão do valor líquido disponível, pagamento e baixa. A cessão não convalida vícios, não amplia o crédito e não afasta exceções, defesas, impugnações, compensações e retenções oponíveis ao cedente, na forma da legislação aplicável. A comunicação à entidade devedora poderá ocorrer por peticionamento, intimação eletrônica ou comunicação por interoperabilidade, com perfil próprio do ente devedor para recebimento das comunicações e intimações, observada a solução tecnológica aprovada pelo CNJ e a disciplina própria do órgão de representação judicial quando existente. A exigência de escritura pública encontra fundamento na função constitucional e legal dos serviços notariais. A Lei n. 8.935/1994 define os serviços notariais e de registro como organização técnica e administrativa destinada a garantir publicidade, autenticidade, segurança e ef",
+      "texto_truncated": true,
+      "url": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ294_2026-ASSINADO.PDF&statusDoDiario=ASSINADO",
+      "temas": [
+        "cessao_remocao_permuta"
+      ],
+      "aviso": "tese não extraída: carece de leitura humana do texto integral"
+    },
+    {
+      "origem": "dje_cnj",
+      "fonte": "DJE_CNJ",
+      "id": "DJ294_2026#27",
+      "data": "2026-12-15",
+      "tipo": "Diário da Justiça Eletrônico do CNJ",
+      "classe": "",
+      "orgao": "CNJ",
+      "numero_processo": "",
+      "titulo": "DJe CNJ nº 294/2026",
+      "resumo": "dos atos jurídicos. O art. 6º-A da mesma lei reforça a pertinência do modelo ao prever comunicação notarial de negociação de precatórios e acesso dos tabeliães a dados necessários à regular cessão. A integração com o Banco Central decorre da necessidade de disciplinar a infraestrutura eletrônica de registro da cadeia de cessões, ônus e garantias, especialmente quando utilizada por participantes profissionais e instituições sujeitas ao ambiente regulado do Sistema Financeiro Nacional. A atuação do Banco Central decorre da competência que lhe é atribuída pela Lei nº 12.810/2013, e não incide sobre o processo judicial, mas sobre as entidades registradoras, a integridade dos registros, a segurança operacional, a interoperabilidade, a prevenção de duplicidade, as tarifas e o encerramento ordenado de atividades. A referência à CVM, ao CMN e à Resolução CMN n. 5.343, de 24 de setembro de 2026, é relevante para delimitar a zona de contato entre mercado de capitais e processo judicial. A regulação de fundos pode disciplinar quem assume o risco e como esse risco é divulgado, mas não obriga o Poder Judiciário a reconhecer expectativa de crédito, direito litigioso ou posição processual como precatório, garantia judicialmente eficaz ou posição apta a pagamento.",
+      "texto_truncated": false,
+      "url": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ294_2026-ASSINADO.PDF&statusDoDiario=ASSINADO",
+      "temas": [
+        "cessao_remocao_permuta"
+      ],
+      "aviso": "tese não extraída: carece de leitura humana do texto integral"
+    },
+    {
+      "origem": "dje_cnj",
+      "fonte": "DJE_CNJ",
+      "id": "DJ294_2026#28",
+      "data": "2026-12-15",
+      "tipo": "Diário da Justiça Eletrônico do CNJ",
+      "classe": "",
+      "orgao": "CNJ",
+      "numero_processo": "",
+      "titulo": "DJe CNJ nº 294/2026",
+      "resumo": "O modelo final preserva dois atos normativos separados e complementares. O ato do CNJ deve disciplinar a eficácia da cessão no regime de precatórios, a escritura pública, a comunicação ao ente devedor, o controle judicial, a Central Nacional, a proteção do cedente, a vedação de conflitos de interesse, a questão relativa à cessão de direito ou expectativa de direito, os ônus, garantias, pagamento e baixa. O ato do Banco Central deve disciplinar as registradoras, a infraestrutura de registro, a governança, a segurança, a integridade, a política tarifária, os serviços informacionais compatíveis e os riscos operacionais do ambiente registral. Essa separação evita sobreposição institucional. O CNJ não regula o mercado financeiro nem as condições de funcionamento de entidades registradoras. O Banco Central não decide sobre existência do precatório, titularidade judicial, homologação ou pagamento. As duas esferas se comunicam porque a cadeia de cessão precisa ser, simultaneamente, juridicamente qualificada, eletronicamente rastreável e judicialmente eficaz. A referência à Central Nacional deverá sempre admitir a fórmula “Central Nacional ou outra solução aprovada pelo CNJ”, de modo a permitir soluções intermediárias de implantação e interoperabilidade enquanto a Central Nacional não estiver plenamente operacional.",
+      "texto_truncated": false,
+      "url": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ294_2026-ASSINADO.PDF&statusDoDiario=ASSINADO",
+      "temas": [
+        "cessao_remocao_permuta"
+      ],
+      "aviso": "tese não extraída: carece de leitura humana do texto integral"
+    },
+    {
+      "origem": "dje_cnj",
+      "fonte": "DJE_CNJ",
+      "id": "DJ294_2026#29",
+      "data": "2026-12-15",
+      "tipo": "Diário da Justiça Eletrônico do CNJ",
+      "classe": "",
+      "orgao": "CNJ",
+      "numero_processo": "",
+      "titulo": "DJe CNJ nº 294/2026",
+      "resumo": "A opção regulatória é pela escritura pública obrigatória para todas as cessões de crédito de precatório, inclusive cessões sucessivas entre profissionais. A escritura pública deve operar como primeira camada de proteção e de estruturação dos dados, sem declarar a nulidade civil abstrata do negócio celebrado por instrumento particular entre as partes. O efeito da norma será impedir a produção de efeitos perante o tribunal, para fins de alteração de titularidade, pagamento, certidão, baixa ou habilitação do cessionário, enquanto não observados os requisitos públicos de escritura, registro eletrônico e controle judicial. Dessa forma, fica preservada a opção das partes pela realização da cessão de crédito por instrumento particular, mas nessa hipótese o instrumento não poderá ser utilizado para fins de produção de efeitos perante o tribunal. A escritura deverá conter identificação das partes, do precatório, do processo de origem, do juízo da execução, do tribunal, da entidade devedora, do cedente, do cessionário, de eventual intermediário, da cadeia de titularidade, do valor atualizado, do valor líquido disponível, da fração cedida, do preço ajustado, do valor econômico atribuído quando diverso do preço, do deságio, da forma de pagamento, dos ônus, penhoras, reservas de honorários contratuais de patrono originário ou outras reservas legais, sucessões e constrições conhecidas, incumbindo ao tabelião competente a análise da regularidade das informações prestadas pelas partes junto ",
+      "texto_truncated": true,
+      "url": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ294_2026-ASSINADO.PDF&statusDoDiario=ASSINADO",
+      "temas": [
+        "cessao_remocao_permuta"
+      ],
+      "aviso": "tese não extraída: carece de leitura humana do texto integral"
+    },
+    {
+      "origem": "dje_cnj",
+      "fonte": "DJE_CNJ",
+      "id": "DJ294_2026#30",
+      "data": "2026-12-15",
+      "tipo": "Diário da Justiça Eletrônico do CNJ",
+      "classe": "",
+      "orgao": "CNJ",
+      "numero_processo": "",
+      "titulo": "DJe CNJ nº 294/2026",
+      "resumo": "A natureza comum ou alimentícia do precatório não impede, por si só, a cessão do crédito. A Constituição admite a cessão de créditos inscritos em precatórios, ressalvando que as prerrogativas pessoais do credor originário não se transferem ao cessionário. Portanto, créditos alimentares, trabalhistas, previdenciários, remuneratórios ou indenizatórios podem ser cedidos quando já requisitados e disponíveis, salvo se houver determinação judicial em sentido diverso. A cautela consiste em impedir que a cessão alcance benefício futuro, prestação vincenda não requisitada, expectativa de crédito, direito personalíssimo ou parcela não integrada ao procedimento de precatório. A cessão deve recair apenas sobre valor requisitado, líquido ou liquidável, sujeito ao controle do tribunal e aos eventos incidentes sobre o precatório. Nos créditos de natureza alimentar, especialmente os previdenciários, a vulnerabilidade do cedente pode justificar cautelas reforçadas de informação, manifestação de vontade, análise de deságio atípico, entrevista reservada e controle de eventuais conflitos de interesse. A natureza alimentar, contudo, não autoriza vedação abstrata à circulação patrimonial do crédito já constituído, salvo norma legal ou entendimento vinculante superveniente do Poder Judiciário em sentido contrário.",
+      "texto_truncated": false,
+      "url": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ294_2026-ASSINADO.PDF&statusDoDiario=ASSINADO",
+      "temas": [
+        "cessao_remocao_permuta"
+      ],
+      "aviso": "tese não extraída: carece de leitura humana do texto integral"
+    },
+    {
+      "origem": "dje_cnj",
+      "fonte": "DJE_CNJ",
+      "id": "DJ294_2026#31",
+      "data": "2026-12-15",
+      "tipo": "Diário da Justiça Eletrônico do CNJ",
+      "classe": "",
+      "orgao": "CNJ",
+      "numero_processo": "",
+      "titulo": "DJe CNJ nº 294/2026",
+      "resumo": "A Central Nacional de Cessões de Créditos de Precatórios será o ponto de convergência da arquitetura. Deverá estar vinculada ao SisPreq, sob governança do CNJ, e permitir interoperabilidade com sistemas dos tribunais, tabelionatos e registradoras. Enquanto não plenamente implantada, poderá ser utilizada outra solução aprovada pelo CNJ, de modo a viabilizar funcionamento progressivo e seguro do modelo. A Central ou solução aprovada deverá funcionar como “fonte da verdade do precatório” e consolidar a cadeia de titularidade, os eventos de negociação, escritura, registro eletrônico, homologação, anotação, cessão, recessão, ônus, garantia, constrição, pagamento, baixa, retificação, cancelamento, inconsistência e comunicação ao ente devedor. Não será concebida como base paralela, mas como camada funcional do ecossistema de precatórios, destinada a reduzir opacidade, permitir conciliação eletrônica, prevenir duplicidades e fornecer ao tribunal informação estruturada antes de alterar titularidade ou realizar pagamento. Tabeliães e registradoras terão acesso às informações necessárias ao desenvolvimento de suas atividades, cuja especificação técnica será feita oportunamente. Dados sensíveis serão preservados em qualquer hipótese. As decisões de disponibilização do próprio crédito ao mercado partirão do interessado e nunca do tribunal. Não haverá acesso globalizado ao banco de dados de precatórios. A Central deverá trabalhar com status distintos, evitando confusão entre negociação, es",
+      "texto_truncated": true,
+      "url": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ294_2026-ASSINADO.PDF&statusDoDiario=ASSINADO",
+      "temas": [
+        "cessao_remocao_permuta"
+      ],
+      "aviso": "tese não extraída: carece de leitura humana do texto integral"
+    },
+    {
+      "origem": "dje_cnj",
+      "fonte": "DJE_CNJ",
+      "id": "DJ294_2026#32",
+      "data": "2026-12-15",
+      "tipo": "Diário da Justiça Eletrônico do CNJ",
+      "classe": "",
+      "orgao": "CNJ",
+      "numero_processo": "",
+      "titulo": "DJe CNJ nº 294/2026",
+      "resumo": "houver disponibilização de informações individuais ou sensíveis, vedado o uso ou repasse das informações a terceiros, sob pena de descredenciamento da empresa registradora quando houver exploração indevida dos dados. Essa atuação não substitui análise jurídica do advogado. Sem a participação do referido profissional, a registradora não poderá interpretar estratégia processual, avaliar teses jurídicas, emitir parecer jurídico, orientar a condução do processo ou aconselhar juridicamente o credor quanto à conveniência da cessão, mas apenas prestar informações ao interessado como forma de conferir transparência ao sistema. As registradoras também poderão disponibilizar ambiente voluntário para oferta do crédito ao mercado, mediante manifestação expressa do credor. O modelo que se sugere será por camadas: primeira camada com dados genéricos, globais e agregados; manifestação de interesse; match; aceite do credor; liberação progressiva de informações detalhadas; e, somente após novo aceite, contato específico para negociação. A identidade do credor somente será revelada após match e aceite. Haverá termos de confidencialidade por camadas, rastreabilidade integral, vedação de assédio comercial e vedação de atuação da registradora como intermediária e recomendadora de preço ou proposta. A proposta busca assegurar ao titular do crédito, caso assim deseje, a possibilidade de submeter voluntariamente seu precatório a um ambiente de mercado mais amplo, transparente e competitivo. Com isso",
+      "texto_truncated": true,
+      "url": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ294_2026-ASSINADO.PDF&statusDoDiario=ASSINADO",
+      "temas": [
+        "cessao_remocao_permuta"
+      ],
+      "aviso": "tese não extraída: carece de leitura humana do texto integral"
+    },
+    {
+      "origem": "dje_cnj",
+      "fonte": "DJE_CNJ",
+      "id": "DJ294_2026#33",
+      "data": "2026-12-15",
+      "tipo": "Diário da Justiça Eletrônico do CNJ",
+      "classe": "",
+      "orgao": "CNJ",
+      "numero_processo": "",
+      "titulo": "DJe CNJ nº 294/2026",
+      "resumo": "14. Financeirização do processo judicial, FIDCs e fundamento material para a disciplina da cessão de direito em formação",
+      "texto_truncated": false,
+      "url": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ294_2026-ASSINADO.PDF&statusDoDiario=ASSINADO",
+      "temas": [
+        "cessao_remocao_permuta"
+      ],
+      "aviso": "tese não extraída: carece de leitura humana do texto integral"
+    },
+    {
+      "origem": "dje_cnj",
+      "fonte": "DJE_CNJ",
+      "id": "DJ294_2026#34",
+      "data": "2026-12-15",
+      "tipo": "Diário da Justiça Eletrônico do CNJ",
+      "classe": "",
+      "orgao": "CNJ",
+      "numero_processo": "",
+      "titulo": "DJe CNJ nº 294/2026",
+      "resumo": "A disciplina da cessão do direito ou expectativa de direito decorrente de ações judiciais enquanto o crédito correspondente não se revestir de liquidez, certeza e exigibilidade deve ser compreendida a partir de um fenômeno mais amplo: a crescente financeirização do processo judicial. A negociação de direitos litigiosos, créditos judiciais em formação, posições processuais, expectativas de crédito ou resultados econômicos de demandas judiciais, especialmente quando estruturada por fundos, veículos de investimento, sociedades de propósito específico, cessões sucessivas, cessões fiduciárias, contratos coligados ou instrumentos de participação econômica, transforma o processo judicial em evento de mercado antes mesmo da formação do precatório. Nessas hipóteses, a cessão deixa de ser apenas ato privado de circulação patrimonial entre cedente e cessionário. A incorporação de um direito creditório litigado à carteira de fundo ou veículo de investimento pode alterar a própria natureza econômica do litígio, pois o resultado do processo passa a repercutir sobre patrimônio escritural, valor de cotas, remuneração de administradores, gestores, consultores, advogados, intermediários e investidores. O processo, embora formalmente continue apresentado ao juízo como controvérsia entre credor e Fazenda Pública, passa a sustentar estrutura econômica mais complexa, frequentemente invisível ao juízo, à parte contrária e ao tribunal de precatórios. O problema central, portanto, é de assimetria inf",
+      "texto_truncated": true,
+      "url": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ294_2026-ASSINADO.PDF&statusDoDiario=ASSINADO",
+      "temas": [
+        "cessao_remocao_permuta",
+        "tema_servidor_remuneracao"
+      ],
+      "aviso": "tese não extraída: carece de leitura humana do texto integral"
+    },
+    {
+      "origem": "dje_cnj",
+      "fonte": "DJE_CNJ",
+      "id": "DJ294_2026#35",
+      "data": "2026-12-15",
+      "tipo": "Diário da Justiça Eletrônico do CNJ",
+      "classe": "",
+      "orgao": "CNJ",
+      "numero_processo": "",
+      "titulo": "DJe CNJ nº 294/2026",
+      "resumo": "do Conselho Nacional de Justiça deve recair sobre os efeitos processuais e administrativos dessas operações perante o juízo, o tribunal gestor do precatório, o ente devedor e o procedimento de pagamento. É nesse ponto que se situa o fundamento material da disciplina da cessão do direito ou expectativa de direito decorrente de ações judiciais enquanto o crédito correspondente não se revestir de liquidez, certeza e exigibilidade. O objetivo não é proibir a circulação privada de direitos creditórios nem declarar, em abstrato, a nulidade civil de negócios celebrados antes da apresentação do requisitório. O objetivo é impedir que direitos litigiosos, créditos judiciais em formação, expectativas de crédito, posições processuais ou resultados econômicos de processos judiciais sejam tratados, perante o Poder Judiciário, como frações cedíveis de precatório, garantias eficazes sobre precatório, ativos registrados ou posições aptas a pagamento antes da apresentação do requisitório e do controle pelo tribunal competente. A vedação à comoditização do processo judicial, portanto, não impede o desenvolvimento de mercado legítimo de cessão de créditos de precatórios. O que se busca impedir é a conversão do processo judicial em ativo padronizado, opaco, fracionável e circulável fora da governança do Poder Judiciário, com posterior imposição ao juízo ou ao tribunal de uma cadeia econômica já consumada. O crédito de precatório pode circular; o processo judicial em formação não pode ser tratado ",
+      "texto_truncated": true,
+      "url": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ294_2026-ASSINADO.PDF&statusDoDiario=ASSINADO",
+      "temas": [
+        "cessao_remocao_permuta"
+      ],
+      "aviso": "tese não extraída: carece de leitura humana do texto integral"
+    },
+    {
+      "origem": "dje_cnj",
+      "fonte": "DJE_CNJ",
+      "id": "DJ294_2026#36",
+      "data": "2026-12-15",
+      "tipo": "Diário da Justiça Eletrônico do CNJ",
+      "classe": "",
+      "orgao": "CNJ",
+      "numero_processo": "",
+      "titulo": "DJe CNJ nº 294/2026",
+      "resumo": "15. Consequência regulatória: cessão de direito em formação e efeitos perante o processo e o regime de precatórios",
+      "texto_truncated": false,
+      "url": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ294_2026-ASSINADO.PDF&statusDoDiario=ASSINADO",
+      "temas": [
+        "cessao_remocao_permuta"
+      ],
+      "aviso": "tese não extraída: carece de leitura humana do texto integral"
+    },
+    {
+      "origem": "dje_cnj",
+      "fonte": "DJE_CNJ",
+      "id": "DJ294_2026#37",
+      "data": "2026-12-15",
+      "tipo": "Diário da Justiça Eletrônico do CNJ",
+      "classe": "",
+      "orgao": "CNJ",
+      "numero_processo": "",
+      "titulo": "DJe CNJ nº 294/2026",
+      "resumo": "A consequência processual mínima é a recomposição da transparência perante o juízo. A admissão do cessionário, a substituição processual ou o reconhecimento de efeitos perante o procedimento de precatório devem pressupor a revelação, nos autos ou em ambiente eletrônico controlado, do instrumento integral de cessão, dos contratos coligados, do preço efetivamente pago ou valor econômico atribuído ao crédito, da cadeia completa de cessões anteriores, da identificação do beneficiário final e dos agentes profissionais envolvidos na estruturação da operação. A disciplina da cessão de direito em formação, portanto, preserva a validade obrigacional dos negócios privados quando compatíveis com a legislação aplicável, mas impede que tais negócios produzam efeitos automáticos perante o tribunal de precatórios, autorizem pagamento ao adquirente ou sirvam para contornar a escritura pública, o registro eletrônico, a transparência da cadeia econômica, a identificação do beneficiário final e o controle judicial. A finalidade é permitir a circulação legítima do crédito sem admitir que o processo judicial em formação seja convertido em ativo opaco, negociado fora da governança do Poder Judiciário e posteriormente imposto ao tribunal como fato consumado.",
+      "texto_truncated": false,
+      "url": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ294_2026-ASSINADO.PDF&statusDoDiario=ASSINADO",
+      "temas": [
+        "cessao_remocao_permuta",
+        "substituicao_fc_cc"
+      ],
+      "aviso": "tese não extraída: carece de leitura humana do texto integral"
+    },
+    {
+      "origem": "dje_cnj",
+      "fonte": "DJE_CNJ",
+      "id": "DJ294_2026#38",
+      "data": "2026-12-15",
+      "tipo": "Diário da Justiça Eletrônico do CNJ",
+      "classe": "",
+      "orgao": "CNJ",
+      "numero_processo": "",
+      "titulo": "DJe CNJ nº 294/2026",
+      "resumo": "A regulação deverá tratar expressamente de ônus e garantias, porque caução, penhor, cessão fiduciária, alienação fiduciária de direito, promessa de garantia, mandato irrevogável, procuração em causa própria ou instrumento equivalente podem funcionar como forma indireta de circulação do crédito. Sem controle, a garantia pode produzir efeitos econômicos semelhantes aos da cessão, sem passar pelos mesmos filtros de transparência e rastreabilidade. A disciplina distinguirá ônus convencional e ônus judicial. O ônus convencional dependerá de escritura pública, comunicação à Central Nacional ou solução aprovada pelo CNJ, registro eletrônico e controle pelo tribunal, sempre limitado ao valor líquido disponível. O ônus judicial, como penhora, bloqueio, reserva ou constrição, será lançado por comunicação judicial ou pelo tribunal, sem necessidade de escritura pública. A garantia não altera, por si só, a titularidade judicial do crédito, não autoriza pagamento ao beneficiário da garantia, não afasta a ordem cronológica e não substitui a decisão do tribunal. A execução da garantia que implique transferência de titularidade, substituição do destinatário do pagamento ou liberação de valores a terceiro deverá observar os requisitos aplicáveis à cessão de crédito de precatório, ressalvada decisão judicial em sentido diverso. Deverão ser previstas hipóteses de baixa ou cancelamento de ônus e garantias, inclusive por pagamento, execução, extinção da obrigação garantida, liberação, decisão judi",
+      "texto_truncated": true,
+      "url": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ294_2026-ASSINADO.PDF&statusDoDiario=ASSINADO",
+      "temas": [
+        "cessao_remocao_permuta",
+        "substituicao_fc_cc"
+      ],
+      "aviso": "tese não extraída: carece de leitura humana do texto integral"
+    },
+    {
+      "origem": "dje_cnj",
+      "fonte": "DJE_CNJ",
+      "id": "DJ294_2026#39",
+      "data": "2026-12-15",
+      "tipo": "Diário da Justiça Eletrônico do CNJ",
+      "classe": "",
+      "orgao": "CNJ",
+      "numero_processo": "",
+      "titulo": "DJe CNJ nº 294/2026",
+      "resumo": "O conceito de cessionário profissional deverá abranger fundos de investimento, veículos de securitização, sociedades de propósito específico, entidades de investimento coletivo, instituições autorizadas e estruturas equivalentes, ainda que sem personalidade jurídica ou constituídas para operação única, quando destinadas à aquisição, administração, estruturação ou alienação de créditos de precatórios ou direitos creditórios deles decorrentes. Serão equiparadas à cessão, para fins da regulação, operações de integralização ou subscrição de cotas ou ações, conferência de bens, permuta, dação em pagamento, contribuição ao capital ou negócio equivalente que transfira o crédito ou atribua a terceiro o resultado econômico do crédito. A finalidade é impedir que estruturas sem preço em dinheiro escapem do quadro de transparência da escritura e do registro. Quanto aos intermediários, brokers, captadores, consultores comerciais ou negociadores profissionais, a disciplina proposta deve partir de uma constatação prática: esses agentes frequentemente não figuram como cessionários, não assumem formalmente a titularidade do crédito e, muitas vezes, não se submetem à regulação própria do sistema financeiro, à fiscalização profissional da advocacia ou a regime público específico de controle. Ainda assim, podem exercer papel decisivo na formação da vontade do cedente, na definição do preço, na aproximação com cessionários profissionais, na coleta de documentos, na indicação de canais de formaliz",
+      "texto_truncated": true,
+      "url": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ294_2026-ASSINADO.PDF&statusDoDiario=ASSINADO",
+      "temas": [
+        "cessao_remocao_permuta"
+      ],
+      "aviso": "tese não extraída: carece de leitura humana do texto integral"
+    },
+    {
+      "origem": "dje_cnj",
+      "fonte": "DJE_CNJ",
+      "id": "DJ294_2026#40",
+      "data": "2026-12-15",
+      "tipo": "Diário da Justiça Eletrônico do CNJ",
+      "classe": "",
+      "orgao": "CNJ",
+      "numero_processo": "",
+      "titulo": "DJe CNJ nº 294/2026",
+      "resumo": "A solução adequada, contudo, deve ser calibrada. Não se pretende criar, por ato do CNJ, profissão nova, autorização administrativa para brokers ou regime sancionatório geral de atividade econômica não tipificada. A competência do Conselho deve incidir sobre os efeitos da intermediação no procedimento de precatório: se a cessão pretende produzir efeitos perante o tribunal, alterar titularidade, habilitar cessionário, permitir pagamento ou integrar a cadeia registrada, a presença de intermediário remunerado deve ser declarada, documentada e rastreável. Assim, os dados do intermediário deverão constar da escritura pública de cessão, com identificação completa, CPF ou CNPJ, beneficiário final quando pessoa jurídica, vínculo com cedente, cessionário, advogado, fundo, gestor, administrador, consultor, registradora ou veículo de investimento, além da indicação de quem suporta sua remuneração. Essas informações deverão ser comunicadas à Central Nacional, submetendo-se a deveres mínimos de transparência e rastreabilidade. O intermediário não poderá receber diretamente o valor do precatório, o preço da cessão ou qualquer parcela da negociação destinada ao cedente. Também não poderá figurar como destinatário do pagamento judicial, indicar conta bancária para recebimento de valores do precatório ou receber recursos em nome do titular do crédito. A separação entre o fluxo financeiro do crédito e a remuneração do intermediário é medida essencial para preservar a segurança do pagamento, evi",
+      "texto_truncated": true,
+      "url": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ294_2026-ASSINADO.PDF&statusDoDiario=ASSINADO",
+      "temas": [
+        "cessao_remocao_permuta",
+        "tema_servidor_remuneracao"
+      ],
+      "aviso": "tese não extraída: carece de leitura humana do texto integral"
+    }
+  ],
+  "total_matched": 36
 }

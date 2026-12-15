@@ -1,12 +1,12 @@
 {
-  "run_utc": "2026-12-15T10:46:32Z",
+  "run_utc": "2026-12-15T12:11:44Z",
   "lookback_days": 7,
   "desde": "2026-12-08",
   "fontes": {
     "cnj": {
       "status": "ok",
       "endpoint": "https://www.cnj.jus.br/wp-json/wp/v2/posts",
-      "itens_vistos": 35,
+      "itens_vistos": 36,
       "fora_da_janela": 0,
       "selecionados": 0,
       "probe": [
@@ -14,17 +14,17 @@
           "url": "https://www.cnj.jus.br/wp-json/wp/v2/posts?per_page=100&after=2026-12-08T00:00:00&_fields=id,date,link,title,excerpt",
           "http": 200,
           "content_type": "application/json; charset=UTF-8",
-          "bytes": 27694,
-          "inicio": "[{\"id\":440418,\"date\":\"2026-12-14T18:42:07\",\"link\":\"https:\\/\\/www.cnj.jus.br\\/fachin-defende-politicas-de-reintegracao-de-egressos-para-reducao-de-violencia\\/\",\"title\":{\"rendered\":\"Fachin defende pol\\u00edticas de reintegra\\u00e7\\u00e3o de egressos para redu\\u00e7\\u00e3o de viol\\u00eancia\"},\"excerpt\""
+          "bytes": 28461,
+          "inicio": "[{\"id\":440438,\"date\":\"2026-12-15T08:00:14\",\"link\":\"https:\\/\\/www.cnj.jus.br\\/criterios-do-ranking-da-transparencia-2027-reunem-12-itens-de-avaliacao\\/\",\"title\":{\"rendered\":\"Crit\\u00e9rios do Ranking da Transpar\\u00eancia 2027 re\\u00fanem 12 itens de avalia\\u00e7\\u00e3o\"},\"excerpt\":{\"rendered\":\"<p>Do"
         },
         {
           "amostra_titulos": [
+            "Critérios do Ranking da Transparência 2027 reúnem 12 itens de avaliação",
             "Fachin defende políticas de reintegração de egressos para redução de violência",
             "Brasil vai compartilhar experiências de modernização da Justiça com países de língua portu",
             "Bens apreendidos pela Receita poderão ser encaminhados pela Justiça para ações sociais",
             "Prazo de inscrições para o Edital do Programa Conecta de nacionalização de soluções tecnol",
-            "Novas regras para controle financeiro e fiscalização tributária dos cartórios já estão em ",
-            "Limite de avaliações e remuneração: propostas buscam qualificar comissões de heteroidentif"
+            "Novas regras para controle financeiro e fiscalização tributária dos cartórios já estão em "
           ]
         }
       ]
