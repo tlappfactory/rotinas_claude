@@ -1,0 +1,402 @@
+{
+  "date": "2026-12-16",
+  "total_xml_files": 680,
+  "matched_articles": 12,
+  "discarded_individual_acts": {
+    "total": 15,
+    "by_section": {
+      "DO2": 15
+    }
+  },
+  "parse_errors": [],
+  "strong_keyword_tags": [
+    "planejamento_estrategico",
+    "metas_nacionais",
+    "governanca",
+    "transparencia_integridade",
+    "gestao_riscos",
+    "gestao_projetos",
+    "estatistica_judiciaria",
+    "pesquisas_institucionais",
+    "sustentabilidade",
+    "acessibilidade_inclusao"
+  ],
+  "weak_keyword_tags": [
+    "estatistica_pesquisa",
+    "inovacao_processos",
+    "governanca_geral",
+    "riscos_projetos",
+    "sustentabilidade_geral",
+    "selos_premios",
+    "inclusao_diversidade",
+    "orcamento_estrategia"
+  ],
+  "priority_orgaos": [
+    "csjt",
+    "conselho superior da justica do trabalho",
+    "cnj",
+    "conselho nacional de justica",
+    "trt da 17",
+    "tribunal regional do trabalho da 17",
+    "controladoria-geral da uniao",
+    "controladoria geral da uniao"
+  ],
+  "articles": [
+    {
+      "id": "52671631",
+      "section": "DO2",
+      "pub_date": "16/12/2026",
+      "art_type": "Portaria",
+      "art_category": "Poder Judiciário/Tribunal Regional do Trabalho da 14ª Região/Tribunal Pleno/Presidência/Diretoria-Geral",
+      "identifica": "PORTARIA GP Nº 1.607, DE 14 DE DEZEMBRO DE 2026",
+      "orgao": "",
+      "ementa": "",
+      "titulo": "",
+      "subtitulo": "",
+      "texto_resumo": "PORTARIA GP Nº 1.607, DE 14 DE DEZEMBRO DE 2026 O PRESIDENTE DO TRIBUNAL REGIONAL DO TRABALHO DA 14ª REGIÃO, no uso de suas atribuições legais e regimentais, CONSIDERANDO o disposto no art. 27, inciso XXVII, do Regimento Interno deste Tribunal; CONSIDERANDO a Resolução Administrativa n.º 119, de 27/10/2026, que aprovou o Planejamento Estratégico Participativo deste Regional para o sexênio 2027-2032 (PEP INOVA-TRT14); CONSIDERANDO os instrumentos de gestão instituídos e suas derivações, quais dependem de pessoas, sistemas, recursos, conhecimento para efetivo gerenciamento dos resultados, em consonância a missão, visão de futuro, e valores institucionais registrados no mapa estratégico deste Regional - 2021/2026; CONSIDERANDO a importância e relevância do capital humano, suas competências habilidades e atitudes para a execução da estratégia e do fortalecimento da cultura organizacional e a maturidade da governança do TRT 14 Região; CONSIDERANDO as Portarias Conjuntas PRE/COR - 01 e 07/2025 do TRT14, que aprovaram as diretrizes e pilares da gestão para execução no biênio 2025/2026; CONSIDERANDO o que consta nos autos do Proad 755/2025, que trata da necessidade estratégica de execução integral dos recursos de pessoal para resguardar o teto orçamentário do Tribunal no ciclo de 2026; CONSIDERANDO a importância de se manter um quadro lotacional e de funções executado com a devida aderência ao Regulamento Geral das Secretarias, resolve: Art. 1º DESIGNAR, em caráter excepcional e temporário, a servidora VANESSA GABRIELA SOUZA PINTO, Técnico Judiciário, Área Administrativa, Classe A, Padrão 1, lotada na Secretaria de Governança e Gestão Estratégica, pertencente ao Quadro Permanente de Pessoal deste Tribunal, para exercer a função comissionada de Assistente de Juiz(íza) Substituto(a), FC-6, da Divisão de Apoio Judiciário de 1º Grau. Art. 2º DETERMINAR que os efeitos da presente portaria ocorram a partir da data de publicação, até ulterior deliberação. Des. ILSON ALVES PEQUENO JUNIOR",
+      "texto_truncated": false,
+      "assina": "",
+      "cargo": "",
+      "page": "76",
+      "edition": "236",
+      "url": "https://www.in.gov.br/web/dou/-/Port 1607-26-12372033",
+      "url_pagina_pesquisa": "https://www.in.gov.br/leiturajornal?data=16-12-2026&secao=do2",
+      "orgao_emissor_hits": [],
+      "strong_keywords": [
+        "governanca",
+        "planejamento_estrategico"
+      ],
+      "weak_keywords": [
+        "governanca_geral",
+        "orcamento_estrategia"
+      ],
+      "score": 12,
+      "xml_file": "529_20261216_24756688.xml"
+    },
+    {
+      "id": "52686158",
+      "section": "DO2",
+      "pub_date": "16/12/2026",
+      "art_type": "Portaria",
+      "art_category": "Ministério da Ciência, Tecnologia e Inovação/Gabinete da Ministra",
+      "identifica": "PORTARIA MCTI Nº 894, DE 15 DE DEZEMBRO DE 2026",
+      "orgao": "",
+      "ementa": "",
+      "titulo": "",
+      "subtitulo": "",
+      "texto_resumo": "PORTARIA MCTI Nº 894, DE 15 DE DEZEMBRO DE 2026 A MINISTRA DE ESTADO DA CIÊNCIA, TECNOLOGIA E INOVAÇÃO, no uso da competência que lhe foi delegada pelo inciso I do art. 6º do Decreto nº 9.794, de 14 de maio de 2019, tendo em vista o disposto na Portaria MGI nº 8.376, de 3 de outubro de 2025, publicada no Diário Oficial da União (DOU) de mesma data, Seção 1, edição Extra, e retificada no DOU de 14 de novembro de 2025, nos Editais de abertura do Concurso Público Nacional Unificado do Governo Federal para provimento de vagas e formação de lista de espera nº 1, nº 2, nº 3, nº 5, nº 6 e nº 7, de 10 de janeiro de 2024, publicados no DOU de mesma data, conforme autorização concedida pela Portaria GM/MGI nº 1.369, de 6 de abril de 2023, publicada no DOU do dia 10 subsequente, de acordo com os Editais de homologação dos resultados finais nº 38, nº 39, nº 40, nº 42, nº 43 e nº 44, de 6 de março de 2025, publicados no DOU do dia 7 seguinte, e, ainda, o que consta nos Processos Administrativos nº 01245.008482/2025-01, nº 01245.012746/2025-12, nº 01340.004176/2026-90, nº 01201.000243/2026-91, nº 01206.000434/2026-11, nº 01204.000211/2026-66 , nº 01209.000391/2026-36, nº 01202.000448/2026-67, nº 01280.000897/2026-82, nº 01340.004972/2026-22, nº 01242.000563/2026-65, nº 01302.000655/2026-93, nº 01302.000436/2026-12, nº 01340.004391/2026-91, nº 01245.008160/2026-34, nº 01245.011976/2026-45, nº 01242.000733/2026-10, nº 01245.012769/2026-16, nº 01201.000734/2026-32, nº 01201.000765/2026-93, nº 01340.006081/2026-19, nº 01202.000567/2026-10, nº 01245.008083/2026-12 e nº 01245.013531/2026-08, resolve: Art. 1º Nomear, em caráter efetivo, nos termos do inciso I do art. 9º da Lei nº 8.112, de 11 de dezembro de 1990, no cargo de Analista em Ciência e Tecnologia, da Carreira de Gestão Planejamento e Infraestrutura em Ciência e Tecnologia, de que trata a Lei nº 8.691, de 28 de julho de 1993, para lotação na Administração Central e Unidades de Pesquisa, na forma do disposto no Anexo I desta Portaria, os candidatos habilitados em lista de espera no concurso público promovido pelo Ministério da Gestão e da Inovação em Serviços Públicos e realizado pela Fundação Cesgranrio. Art. 2º A documentação obrigatória para a posse está disponível no Portal do Servidor, em https://www.gov.br/servidor/pt-br/acesso-a-informacao/faq/sou-gov.br/ingresso-de-servidores/documentacao-obrigatoria. Parágrafo único. A documentação deverá ser apresentada pela plataforma digital SOUGOV.BR, seguindo as orientações do Manual do Ingressante, disponível em https://www.gov.br/servidor/pt-br/acesso-a-informacao/faq/sou-gov.br/ingresso-de-servidores/ManualdoIngressanteviaSOUGOV.BR.pdf. Art. 3º Para fins de realização de inspeção médica oficial, em atendimento ao disposto no art. 14 da Lei nº 8.112, de 1990, os candidatos providenciarão, às suas expensas, os exames médicos abaixo relacionados: I - avaliação clínica abrangendo a anamnese, realização de exames de sanidade física e mental; e II - avaliação dos seguintes exames complementares básicos: a) hemograma completo com plaquetas; b) tipagem sanguínea ABO e fator RH; c) glicemia de jejum; d) creatinina; e) Lipidograma (colesterol total e triglicérides); f) AST (Transaminase Glutâmica Oxalacética - TGO); g) ALT (Transaminase Glutâmica Pirúvica - TGP); e h) EAS § 1º Os exames mencionados no inciso II somente terão validade se realizados até sessenta dias antes da data de sua apresentação à inspeção médica oficial. § 2º A inspeção médica de que trata o caput deste artigo visa à emissão do atestado declaratório de aptidão ou inaptidão física e mental para a investidura no cargo público, documento obrigatório para posse. § 3º A inspeção médica oficial de que trata o caput poderá ser realizada, de acordo com o disposto no § 1º do art. 2º da portaria SRT/MGI nº 4.515, de 26 de junho de 2024, publicada no DOU do dia 27 subsequente, por: I - servidores públicos federais: ocupantes de cargo efetivo de Médico, e de Médico do Trabalho; investidos na função de Perito do Subsistema Integrado de Atenção à Saúde do Servidor Público Federal (SIASS); integrantes das carreiras de Perito Médico Federal, de Supervisor Médico-Pericial e de Perito Médico da Previdência Social, de que tratam as Leis nºs 11.907, de 2 de fevereiro de 2009, 9.620, de 2 de abril de 1998, e 10.876, de 2 de junho de 2004; II - médicos militares, quando o candidato já possuir vínculo com as Forças Armadas, as Polícias Militares ou o Corpo de Bombeiros; e III - profissional médico vinculado ao Sistema Único de Saúde (SUS), das esferas federal, estadual, distrital ou municipal. Art. 4º A posse do candidato deverá ocorrer no prazo de 30 (trinta) dias, contados da publicação deste ato no Diário Oficial da União, conforme dispõe o § 1º do art. 13 da Lei nº 8.112, de 1990. Art. 5º Ficam estabelecidos os endereços eletrônicos constantes no Anexo II como o canal oficial em caso de dúvidas. Art. 6º Esta Portaria entra em vigor na data de sua publicação. LUCIANA SANTOS ANEXO I Relação dos candidatos na seguinte ordem: bloco temático, especialidade, nome do candidato, CPF, classificação, tipo de concorrência (Ampla Concorrência - Ampla, Negro, Pessoas com Deficiência - PCD), lotação, localidade de exercício e código de vaga. BLOCO 1 - INFRAESTRUTURA, EXATAS E ENGENHARIA (B1-07-A) Especialidade: Engenharia NOME CPF CLASSIFICAÇÃO CONCORRÊNCIA LOTAÇÃO EXERCÍCIO COD. VAGA VANESSA DA CRUZ CASTELO BRANCO xxx.220.827-xx 1 Ampla INPA Manaus/AM 414119 (B1-07-B) Especialidade: Engenharia Civil NOME CPF CLASSIFICAÇÃO CONCORRÊNCIA LOTAÇÃO EXERCÍCIO COD. VAGA LUCAS SALOMAO RAEL DE MORAIS xxx.587.541-xx 1 Ampla LNA Itajubá/MG 744338 NAYGUEL RICHEL DE SOUZA LIMA xxx.986.803-xx 2 Ampla INPA Manaus/AM 414289 FELIPE OLIVEIRA FERNANDES xxx.628.162-xx 1 Negro INPE São José dos Campos/SP 413756 (B1-07-C) Especialidade: Engenharias e Ciências Exatas NOME CPF CLASSIFICAÇÃO CONCORRÊNCIA LOTAÇÃO EXERCÍCIO COD. VAGA LETICIA LONGHI GOMES xxx.825.981-xx 1 Ampla MCTI/AC Brasília/DF ",
+      "texto_truncated": true,
+      "assina": "",
+      "cargo": "",
+      "page": "8",
+      "edition": "236",
+      "url": "https://www.in.gov.br/web/dou/-/2 GM - Portaria 894 - Nomeacao d-12376816",
+      "url_pagina_pesquisa": "https://www.in.gov.br/leiturajornal?data=16-12-2026&secao=do2",
+      "orgao_emissor_hits": [],
+      "strong_keywords": [
+        "acessibilidade_inclusao"
+      ],
+      "weak_keywords": [
+        "inclusao_diversidade",
+        "inovacao_processos",
+        "orcamento_estrategia"
+      ],
+      "score": 8,
+      "xml_file": "529_20261216_24762436.xml"
+    },
+    {
+      "id": "52671781",
+      "section": "DO2",
+      "pub_date": "16/12/2026",
+      "art_type": "Portaria",
+      "art_category": "Poder Judiciário/Tribunal Regional do Trabalho da 14ª Região/Tribunal Pleno/Presidência/Diretoria-Geral",
+      "identifica": "PORTARIA GP Nº 1.603, DE 14 DE DEZEMBRO DE 2026",
+      "orgao": "",
+      "ementa": "",
+      "titulo": "",
+      "subtitulo": "",
+      "texto_resumo": "PORTARIA GP Nº 1.603, DE 14 DE DEZEMBRO DE 2026 O PRESIDENTE DO TRIBUNAL REGIONAL DO TRABALHO DA 14ª REGIÃO, no uso de suas atribuições legais e regimentais, CONSIDERANDO o disposto no art. 27, inciso XXVII, do Regimento Interno deste Tribunal; CONSIDERANDO a Resolução Administrativa n.º 119, de 27/10/2026, que aprovou o Planejamento Estratégico Participativo deste Regional para o sexênio 2027-2032 (PEP INOVA-TRT14); CONSIDERANDO os instrumentos de gestão instituídos e suas derivações, quais dependem de pessoas, sistemas, recursos, conhecimento para efetivo gerenciamento dos resultados, em consonância a missão, visão de futuro, e valores institucionais registrados no mapa estratégico deste Regional - 2021/2026; CONSIDERANDO a importância e relevância do capital humano, suas competências habilidades e atitudes para a execução da estratégia e do fortalecimento da cultura organizacional e a maturidade da governança do TRT 14 Região; CONSIDERANDO as Portarias Conjuntas PRE/COR - 01 e 07/2025 do TRT14, que aprovaram as diretrizes e pilares da gestão para execução no biênio 2025/2026; CONSIDERANDO o que consta nos autos do Proad 755/2025, que trata da necessidade estratégica de execução integral dos recursos de pessoal para resguardar o teto orçamentário do Tribunal no ciclo de 2026; CONSIDERANDO a importância de se manter um quadro lotacional e de funções executado com a devida aderência ao Regulamento Geral das Secretarias, resolve: Art. 1º DESIGNAR, em caráter excepcional e temporário, a servidora NEURA EUGENIA DE OLIVEIRA, Técnico Judiciário, Área Administrativa, Classe C, Padrão 13, lotada no Gabinete do(a) Juiz(íza) Titular da 4ª Vara do Trabalho de Porto Velho/RO, pertencente ao Quadro Permanente de Pessoal deste Tribunal, para exercer a função comissionada de Assistente de Juiz(íza), FC-6, da Vara do Trabalho de Sena Madureira/AC. Art. 2º DETERMINAR que os efeitos da presente portaria ocorram a partir da data de publicação, até ulterior deliberação. Des. ILSON ALVES PEQUENO JUNIOR",
+      "texto_truncated": false,
+      "assina": "",
+      "cargo": "",
+      "page": "76",
+      "edition": "236",
+      "url": "https://www.in.gov.br/web/dou/-/Port 1603-26-12372033",
+      "url_pagina_pesquisa": "https://www.in.gov.br/leiturajornal?data=16-12-2026&secao=do2",
+      "orgao_emissor_hits": [],
+      "strong_keywords": [
+        "planejamento_estrategico"
+      ],
+      "weak_keywords": [
+        "governanca_geral",
+        "orcamento_estrategia"
+      ],
+      "score": 7,
+      "xml_file": "529_20261216_24756772.xml"
+    },
+    {
+      "id": "52671676",
+      "section": "DO2",
+      "pub_date": "16/12/2026",
+      "art_type": "Portaria",
+      "art_category": "Poder Judiciário/Tribunal Regional do Trabalho da 14ª Região/Tribunal Pleno/Presidência/Diretoria-Geral",
+      "identifica": "PORTARIA GP Nº 1.604, DE 14 DE DEZEMBRO DE 2026",
+      "orgao": "",
+      "ementa": "",
+      "titulo": "",
+      "subtitulo": "",
+      "texto_resumo": "PORTARIA GP Nº 1.604, DE 14 DE DEZEMBRO DE 2026 O PRESIDENTE DO TRIBUNAL REGIONAL DO TRABALHO DA 14ª REGIÃO, no uso de suas atribuições legais e regimentais, CONSIDERANDO o disposto no art. 27, inciso XXVII, do Regimento Interno deste Tribunal; CONSIDERANDO a Resolução Administrativa n.º 119, de 27/10/2026, que aprovou o Planejamento Estratégico Participativo deste Regional para o sexênio 2027-2032 (PEP INOVA-TRT14); CONSIDERANDO os instrumentos de gestão instituídos e suas derivações, quais dependem de pessoas, sistemas, recursos, conhecimento para efetivo gerenciamento dos resultados, em consonância a missão, visão de futuro, e valores institucionais registrados no mapa estratégico deste Regional - 2021/2026; CONSIDERANDO a importância e relevância do capital humano, suas competências habilidades e atitudes para a execução da estratégia e do fortalecimento da cultura organizacional e a maturidade da governança do TRT 14 Região; CONSIDERANDO as Portarias Conjuntas PRE/COR - 01 e 07/2025 do TRT14, que aprovaram as diretrizes e pilares da gestão para execução no biênio 2025/2026; CONSIDERANDO o que consta nos autos do Proad 755/2025, que trata da necessidade estratégica de execução integral dos recursos de pessoal para resguardar o teto orçamentário do Tribunal no ciclo de 2026; CONSIDERANDO a importância de se manter um quadro lotacional e de funções executado com a devida aderência ao Regulamento Geral das Secretarias, resolve: Art. 1º DESIGNAR, em caráter excepcional e temporário, a servidora MARILENE DE SOUZA E SILVA, Técnico Judiciário, Área Administrativa, Classe C, Padrão 13, lotada no Núcleo de Material e Patrimônio, pertencente ao Quadro Permanente de Pessoal deste Tribunal, para exercer a função comissionada de Assistente de Juiz(íza), FC-6, da Vara do Trabalho de Epitaciolândia/AC. Art. 2º DETERMINAR que os efeitos da presente portaria ocorram a partir da data de publicação, até ulterior deliberação. Des. ILSON ALVES PEQUENO JUNIOR",
+      "texto_truncated": false,
+      "assina": "",
+      "cargo": "",
+      "page": "76",
+      "edition": "236",
+      "url": "https://www.in.gov.br/web/dou/-/Port 1604-26-12372033",
+      "url_pagina_pesquisa": "https://www.in.gov.br/leiturajornal?data=16-12-2026&secao=do2",
+      "orgao_emissor_hits": [],
+      "strong_keywords": [
+        "planejamento_estrategico"
+      ],
+      "weak_keywords": [
+        "governanca_geral",
+        "orcamento_estrategia"
+      ],
+      "score": 7,
+      "xml_file": "529_20261216_24756771.xml"
+    },
+    {
+      "id": "52671748",
+      "section": "DO2",
+      "pub_date": "16/12/2026",
+      "art_type": "Portaria",
+      "art_category": "Poder Judiciário/Tribunal Regional do Trabalho da 14ª Região/Tribunal Pleno/Presidência/Diretoria-Geral",
+      "identifica": "PORTARIA GP Nº 1.605, DE 14 DE DEZEMBRO DE 2026",
+      "orgao": "",
+      "ementa": "",
+      "titulo": "",
+      "subtitulo": "",
+      "texto_resumo": "PORTARIA GP Nº 1.605, DE 14 DE DEZEMBRO DE 2026 O PRESIDENTE DO TRIBUNAL REGIONAL DO TRABALHO DA 14ª REGIÃO, no uso de suas atribuições legais e regimentais, CONSIDERANDO o disposto no art. 27, inciso XXVII, do Regimento Interno deste Tribunal; CONSIDERANDO a Resolução Administrativa n.º 119, de 27/10/2026, que aprovou o Planejamento Estratégico Participativo deste Regional para o sexênio 2027-2032 (PEP INOVA-TRT14); CONSIDERANDO os instrumentos de gestão instituídos e suas derivações, quais dependem de pessoas, sistemas, recursos, conhecimento para efetivo gerenciamento dos resultados, em consonância a missão, visão de futuro, e valores institucionais registrados no mapa estratégico deste Regional - 2021/2026; CONSIDERANDO a importância e relevância do capital humano, suas competências habilidades e atitudes para a execução da estratégia e do fortalecimento da cultura organizacional e a maturidade da governança do TRT 14 Região; CONSIDERANDO as Portarias Conjuntas PRE/COR - 01 e 07/2025 do TRT14, que aprovaram as diretrizes e pilares da gestão para execução no biênio 2025/2026; CONSIDERANDO o que consta nos autos do Proad 755/2025, que trata da necessidade estratégica de execução integral dos recursos de pessoal para resguardar o teto orçamentário do Tribunal no ciclo de 2026; CONSIDERANDO a importância de se manter um quadro lotacional e de funções executado com a devida aderência ao Regulamento Geral das Secretarias, resolve: Art. 1º DESIGNAR, em caráter excepcional e temporário, o servidor DOMÊNICO ANDREY SÓCRATES RODOLFO VALENTINO SANTOS ALENCAR, Analista Judiciário, Área Administrativa, Especialidade: Contabilidade, Classe A, Padrão 1, lotado na Secretaria de Orçamento e Finanças/Seção de Contabilidade e Informações Gerenciais, pertencente ao Quadro Permanente de Pessoal deste Tribunal, para exercer a função comissionada de Assistente de Juiz(íza), FC-6, da Vara do Trabalho de Feijó/AC. Art. 2º DETERMINAR que os efeitos da presente portaria ocorram a partir da data de publicação, até ulterior deliberação. Des. ILSON ALVES PEQUENO JUNIOR",
+      "texto_truncated": false,
+      "assina": "",
+      "cargo": "",
+      "page": "76",
+      "edition": "236",
+      "url": "https://www.in.gov.br/web/dou/-/Port 1605-26-12372033",
+      "url_pagina_pesquisa": "https://www.in.gov.br/leiturajornal?data=16-12-2026&secao=do2",
+      "orgao_emissor_hits": [],
+      "strong_keywords": [
+        "planejamento_estrategico"
+      ],
+      "weak_keywords": [
+        "governanca_geral",
+        "orcamento_estrategia"
+      ],
+      "score": 7,
+      "xml_file": "529_20261216_24756770.xml"
+    },
+    {
+      "id": "52671532",
+      "section": "DO2",
+      "pub_date": "16/12/2026",
+      "art_type": "Portaria",
+      "art_category": "Poder Judiciário/Tribunal Regional do Trabalho da 14ª Região/Tribunal Pleno/Presidência/Diretoria-Geral",
+      "identifica": "PORTARIA GP Nº 1.606, DE 14 DE DEZEMBRO DE 2026",
+      "orgao": "",
+      "ementa": "",
+      "titulo": "",
+      "subtitulo": "",
+      "texto_resumo": "PORTARIA GP Nº 1.606, DE 14 DE DEZEMBRO DE 2026 O PRESIDENTE DO TRIBUNAL REGIONAL DO TRABALHO DA 14ª REGIÃO, no uso de suas atribuições legais e regimentais, CONSIDERANDO o disposto no art. 27, inciso XXVII, do Regimento Interno deste Tribunal; CONSIDERANDO a Resolução Administrativa n.º 119, de 27/10/2026, que aprovou o Planejamento Estratégico Participativo deste Regional para o sexênio 2027-2032 (PEP INOVA-TRT14); CONSIDERANDO os instrumentos de gestão instituídos e suas derivações, quais dependem de pessoas, sistemas, recursos, conhecimento para efetivo gerenciamento dos resultados, em consonância a missão, visão de futuro, e valores institucionais registrados no mapa estratégico deste Regional - 2021/2026; CONSIDERANDO a importância e relevância do capital humano, suas competências habilidades e atitudes para a execução da estratégia e do fortalecimento da cultura organizacional e a maturidade da governança do TRT 14 Região; CONSIDERANDO as Portarias Conjuntas PRE/COR - 01 e 07/2025 do TRT14, que aprovaram as diretrizes e pilares da gestão para execução no biênio 2025/2026; CONSIDERANDO o que consta nos autos do Proad 755/2025, que trata da necessidade estratégica de execução integral dos recursos de pessoal para resguardar o teto orçamentário do Tribunal no ciclo de 2026; CONSIDERANDO a importância de se manter um quadro lotacional e de funções executado com a devida aderência ao Regulamento Geral das Secretarias, resolve: Art. 1º DESIGNAR, em caráter excepcional e temporário, a servidora ALEXSANDRA MARIA GOMES DA SILVA, Analista Judiciário, Área Administrativa, Especialidade: Contabilidade, Classe A, Padrão 1, lotada na Secretaria de Orçamento e Finanças/Seção de Análise e Orientação Contábil, pertencente ao Quadro Permanente de Pessoal deste Tribunal, para exercer a função comissionada de Assistente de Juiz(íza) Substituto(a), FC-6, da Divisão de Apoio Judiciário de 1º Grau. Art. 2º DETERMINAR que os efeitos da presente portaria ocorram a partir da data de publicação, até ulterior deliberação. Des. ILSON ALVES PEQUENO JUNIOR",
+      "texto_truncated": false,
+      "assina": "",
+      "cargo": "",
+      "page": "76",
+      "edition": "236",
+      "url": "https://www.in.gov.br/web/dou/-/Port 1606-26-12372033",
+      "url_pagina_pesquisa": "https://www.in.gov.br/leiturajornal?data=16-12-2026&secao=do2",
+      "orgao_emissor_hits": [],
+      "strong_keywords": [
+        "planejamento_estrategico"
+      ],
+      "weak_keywords": [
+        "governanca_geral",
+        "orcamento_estrategia"
+      ],
+      "score": 7,
+      "xml_file": "529_20261216_24756769.xml"
+    },
+    {
+      "id": "52671700",
+      "section": "DO2",
+      "pub_date": "16/12/2026",
+      "art_type": "Portaria",
+      "art_category": "Poder Judiciário/Tribunal Regional do Trabalho da 14ª Região/Tribunal Pleno/Presidência/Diretoria-Geral",
+      "identifica": "PORTARIA GP Nº 1.608, DE 14 DE DEZEMBRO DE 2026",
+      "orgao": "",
+      "ementa": "",
+      "titulo": "",
+      "subtitulo": "",
+      "texto_resumo": "PORTARIA GP Nº 1.608, DE 14 DE DEZEMBRO DE 2026 O PRESIDENTE DO TRIBUNAL REGIONAL DO TRABALHO DA 14ª REGIÃO, no uso de suas atribuições legais e regimentais, CONSIDERANDO o disposto no art. 27, inciso XXVII, do Regimento Interno deste Tribunal; CONSIDERANDO a Resolução Administrativa n.º 119, de 27/10/2026, que aprovou o Planejamento Estratégico Participativo deste Regional para o sexênio 2027-2032 (PEP INOVA-TRT14); CONSIDERANDO os instrumentos de gestão instituídos e suas derivações, quais dependem de pessoas, sistemas, recursos, conhecimento para efetivo gerenciamento dos resultados, em consonância a missão, visão de futuro, e valores institucionais registrados no mapa estratégico deste Regional - 2021/2026; CONSIDERANDO a importância e relevância do capital humano, suas competências habilidades e atitudes para a execução da estratégia e do fortalecimento da cultura organizacional e a maturidade da governança do TRT 14 Região; CONSIDERANDO as Portarias Conjuntas PRE/COR - 01 e 07/2025 do TRT14, que aprovaram as diretrizes e pilares da gestão para execução no biênio 2025/2026; CONSIDERANDO o que consta nos autos do Proad 755/2025, que trata da necessidade estratégica de execução integral dos recursos de pessoal para resguardar o teto orçamentário do Tribunal no ciclo de 2026; CONSIDERANDO a importância de se manter um quadro lotacional e de funções executado com a devida aderência ao Regulamento Geral das Secretarias, resolve: Art. 1º DESIGNAR, em caráter excepcional e temporário, a servidora JOSIANE SCHEREDER AZEVEDO, Analista Judiciário, Área Judiciária, Classe A, Padrão 1, lotada no Gabinete do Desembargador do Trabalho Ilson Alves Pequeno Junior, pertencente ao Quadro Permanente de Pessoal deste Tribunal, para exercer a função comissionada de Assistente Especial de Desembargador, FC-5, do Gabinete do Desembargador do Trabalho Ilson Alves Pequeno Junior. Art. 2º DETERMINAR que os efeitos da presente portaria ocorram a partir da data de publicação, até ulterior deliberação. Des. ILSON ALVES PEQUENO JUNIOR",
+      "texto_truncated": false,
+      "assina": "",
+      "cargo": "",
+      "page": "76",
+      "edition": "236",
+      "url": "https://www.in.gov.br/web/dou/-/Port 1608-26-12372033",
+      "url_pagina_pesquisa": "https://www.in.gov.br/leiturajornal?data=16-12-2026&secao=do2",
+      "orgao_emissor_hits": [],
+      "strong_keywords": [
+        "planejamento_estrategico"
+      ],
+      "weak_keywords": [
+        "governanca_geral",
+        "orcamento_estrategia"
+      ],
+      "score": 7,
+      "xml_file": "529_20261216_24756687.xml"
+    },
+    {
+      "id": "52680310",
+      "section": "DO2",
+      "pub_date": "16/12/2026",
+      "art_type": "Portaria",
+      "art_category": "Ministério da Cultura/Gabinete do Ministro",
+      "identifica": "Portaria MinC nº 733, DE 15 DE DEZEMBRO DE 2026",
+      "orgao": "",
+      "ementa": "",
+      "titulo": "",
+      "subtitulo": "",
+      "texto_resumo": "Portaria MinC nº 733, DE 15 DE DEZEMBRO DE 2026 A MINISTRA DE ESTADO DA CULTURA, no uso da atribuição que lhe confere o art. 87, parágrafo único, inciso I, da Constituição, tendo em vista o disposto no art. 9º, § 1º, do Decreto nº 12.916, de 30 de março de 2026, e nos arts. 11 e 13 da Portaria Conjunta MinC/Funarte nº 2, de 9 de junho de 2026, e considerando o que consta do Processo nº 01400.043841/2026-17, resolve: Art. 1º O Comitê Gestor do Programa Brasil das Artes, de caráter consultivo e deliberativo, com a finalidade de orientar a execução do Programa Brasil das Artes e a implementação da Política Nacional das Artes - PNA, observará as competências estabelecidas no art. 12 da Portaria Conjunta MinC/Funarte nº 2, de 9 de junho de 2026, especialmente quanto à articulação institucional, ao monitoramento, à avaliação e à aprovação dos planos de ação do Programa Brasil das Artes. Art. 2º O Comitê Gestor será coordenado pela Fundação Nacional de Artes - Funarte e composto pelos seguintes representantes titulares e suplentes: I - Gabinete da Ministra da Cultura: a) titular: Carlos Beyrodt Paiva Neto; b) suplente: Mirela Oliva Girardi; II - Secretaria-Executiva do MinC: a) titular: Rebeca Brandão Vargas; b) suplente: Fabrício Antenor Pereira; III - Subsecretaria de Gestão Estratégica: a) titular: Sofia Leonor Von Mettenheim; b) suplente: Letícia Nery de Figueiredo; IV - Subsecretaria de Espaços e Equipamentos Culturais: a) titular: Ana Lúcia Canetti; b) suplente: Nicolle Malta Pontes Freire; V - Assessoria Especial de Assuntos Internacionais: a) titular: Bruno Henrique Rodrigues de Melo; b) suplente: Vinícius Gürtler da Rosa; VI - Secretaria de Formação Artística e Cultural, Livro e Leitura: a) titular: Igor Ximenes Graciano; b) suplente: Alexandre Falcão de Araújo; VII - Secretaria do Audiovisual: a) titular: Milena Silvino Evangelista; b) suplente: Beatriz Souza Vilela; VIII - Secretaria de Economia Criativa: a) titular: Andrea Guimarães; b) suplente: Carolina dos Santos Batista; IX - Secretaria de Fomento e Incentivo à Cultura: a) titular: Thiago Rocha Leandro; b) suplente: Teresa Cristina Rocha Azevedo de Oliveira; X - Secretaria de Direitos Autorais e Intelectuais: a) titular: Monica Oliveira de Lima; b) suplente: Ilana Rodrigues Jardim; XI - Secretaria de Articulação Federativa e Comitês de Cultura: a) titular: Daniel Barbosa Balabram; b) suplente: Vinicius Prado Januzzi; XII - Secretaria de Cidadania e Diversidade Cultural: a) titular: Giselle Dupin; b) suplente: Sybele Avelino Pereira; XIII - Agência Nacional do Cinema - Ancine: a) titular: André Henrique Guimarães Maia; b) suplente: Rodrigo Albuquerque Camargo; XIV - Instituto do Patrimônio Histórico e Artístico Nacional - Iphan: a) titular: Rafael Barros Gomes; b) suplente: Ana Carolina Nascimento; XV - Instituto Brasileiro de Museus - Ibram: a) titular: Daniela Matera do Monte Lins; b) suplente: Ana Paula Gorni Bittencourt; XVI - Fundação Biblioteca Nacional - FBN: a) titular: Diana Ramos; b) suplente: Monica Carneiro Alves; XVII - Fundação Casa de Rui Barbosa: a) titular: Andréa Terra de Onofre; b) suplente: Karen Goldberg Eppinghaus; XVIII - Fundação Cultural Palmares: a) titular: Nelson Luiz Rigaud Mendes; b) suplente: Suellen Martins Nobre; XIX - Fundação Nacional de Artes - Funarte: a) titular: Leonardo Lessa de Mendonça; b) suplente: Luísa Vasconcelos Hardman. § 1º O suplente substituirá o titular em suas ausências e seus impedimentos. § 2º As substituições de representantes serão formalizadas mediante indicação da autoridade máxima da unidade ou entidade representada e publicadas em ato da Presidência da Funarte. Art. 3º Compete à Coordenação do Comitê Gestor: I - convocar e presidir as reuniões; II - aprovar a pauta dos trabalhos; III - coordenar a elaboração do plano anual de trabalho; e IV - encaminhar deliberações e recomendações decorrentes das reuniões. Art. 4º O Comitê Gestor reunir-se-á ordinariamente a cada três meses e, extraordinariamente, por convocação da Coordenação ou por solicitação da maioria absoluta de seus membros. Art. 5º As reuniões do Comitê Gestor ocorrerão por meio de videoconferência, podendo, excepcionalmente, ser realizadas de forma presencial por orientação da Funarte e aprovação do Ministério da Cultura, observada a disponibilidade orçamentária. Art. 6º O quórum de reunião do Comitê Gestor e o quórum de aprovação serão de maioria simples. Art. 7º A critério da Coordenação ou por decisão da maioria simples do Comitê Gestor, poderão ser convidados representantes de outros órgãos e entidades públicas e privadas, e da sociedade civil, para participar de suas reuniões ou para subsidiar tecnicamente suas atividades, de acordo com questões específicas às respectivas áreas de atuação, sem direito a voto. Art. 8º O Comitê Gestor elaborará diagnóstico periódico das políticas, programas, projetos e ações voltados ao fomento e ao desenvolvimento do campo artístico, com a finalidade de subsidiar o monitoramento, a avaliação e o aprimoramento da PNA e do Programa Brasil das Artes. Art. 9º Esta Portaria entra em vigor na data de sua publicação. MARGARETH MENEZES DA PURIFICAÇÃO",
+      "texto_truncated": false,
+      "assina": "",
+      "cargo": "",
+      "page": "11",
+      "edition": "236",
+      "url": "https://www.in.gov.br/web/dou/-/ATO Portaria MinC nA 733-12375591",
+      "url_pagina_pesquisa": "https://www.in.gov.br/leiturajornal?data=16-12-2026&secao=do2",
+      "orgao_emissor_hits": [],
+      "strong_keywords": [
+        "planejamento_estrategico"
+      ],
+      "weak_keywords": [
+        "inclusao_diversidade",
+        "riscos_projetos"
+      ],
+      "score": 7,
+      "xml_file": "529_20261216_24761026.xml"
+    },
+    {
+      "id": "52681402",
+      "section": "DO2",
+      "pub_date": "16/12/2026",
+      "art_type": "Portaria",
+      "art_category": "Poder Judiciário/Tribunal Regional do Trabalho da 14ª Região/Tribunal Pleno/Presidência/Diretoria-Geral",
+      "identifica": "PORTARIA GP Nº 1.613, DE 15 DE DEZEMBRO DE 2026",
+      "orgao": "",
+      "ementa": "",
+      "titulo": "",
+      "subtitulo": "",
+      "texto_resumo": "PORTARIA GP Nº 1.613, DE 15 DE DEZEMBRO DE 2026 O PRESIDENTE DO TRIBUNAL REGIONAL DO TRABALHO DA 14ª REGIÃO, no uso de suas atribuições legais e regimentais, CONSIDERANDO o disposto no art. 27, inciso XXVII, bem como no art. 29, inciso VII, do Regimento Interno deste Tribunal; CONSIDERANDO a Resolução Administrativa nº 061, de 25 de maio de 2021, que aprova o Plano Estratégico do TRT da 14ª Região para o sexênio 2021/2026; CONSIDERANDO os instrumentos de gestão instituídos e suas derivações, quais dependem de pessoas, sistemas, recursos, conhecimento para efetivo gerenciamento dos resultados, em consonância a missão, visão de futuro, e valores institucionais registrados no mapa estratégico deste Regional - 2021/2026; CONSIDERANDO a importância e relevância do capital humano, suas competências habilidades e atitudes para a execução da estratégia e do fortalecimento da cultura organizacional e a maturidade da governança do TRT 14 Região; CONSIDERANDO as Portarias Conjuntas PRE/COR - 01 e 07/2025 do TRT14, que aprovaram as diretrizes e pilares da gestão para execução no biênio 2025/2026; CONSIDERANDO o Edital de Seleção Interna nº 018/2026, que se refere à Seleção Interna por Competências - Assistente 5 - FC-05 da Secretaria Unificada de Porto Velho/Divisão de Liquidação do Polo Regional de Porto Velho/RO, em regime presencial, instaurado em cumprimento a despacho presidencial exarado no PROAD nº 6318/2026 (doc. 24); CONSIDERANDO o item 12.2 do Edital nº 018/2026, que atribuiu ao servidor aprovado a responsabilidade pelas despesas decorrentes de eventual mudança de sede, por ocasião da movimentação; CONSIDERANDO o despacho presidencial juntado ao Proad 7107/2026, doc 19, resolve: DESIGNAR o servidor RAMON CUJUI FREITAS, Técnico Judiciário / Área Administrativa, Classe: C, Padrão: 13, lotado na Divisão de Liquidação do Polo Regional de Porto Velho, pertencente ao Quadro Permanente de Pessoal deste Tribunal, para exercer a função comissionada de de Assistente 5 - FC-05 da Secretaria Unificada de Porto Velho/Divisão de Liquidação do Pólo Regional de Porto Velho/RO, com efeitos a partir da publicação. Des. ILSON ALVES PEQUENO JUNIOR",
+      "texto_truncated": false,
+      "assina": "",
+      "cargo": "",
+      "page": "76",
+      "edition": "236",
+      "url": "https://www.in.gov.br/web/dou/-/Port 1613-26-12375941",
+      "url_pagina_pesquisa": "https://www.in.gov.br/leiturajornal?data=16-12-2026&secao=do2",
+      "orgao_emissor_hits": [],
+      "strong_keywords": [
+        "planejamento_estrategico"
+      ],
+      "weak_keywords": [
+        "governanca_geral"
+      ],
+      "score": 6,
+      "xml_file": "529_20261216_24761489.xml"
+    },
+    {
+      "id": "52678533",
+      "section": "DO2",
+      "pub_date": "16/12/2026",
+      "art_type": "Portaria",
+      "art_category": "Banco Central do Brasil/Área de Assuntos Internacionais e de Gestão de Risco Corporativo",
+      "identifica": "PORTARIA Nº 128.557, DE 15 DE DEZEMBRO DE 2026",
+      "orgao": "",
+      "ementa": "",
+      "titulo": "",
+      "subtitulo": "",
+      "texto_resumo": "PORTARIA Nº 128.557, DE 15 DE DEZEMBRO DE 2026 O DIRETOR DE ASSUNTOS INTERNACIONAIS E DE GESTÃO DE RISCOS CORPORATIVOS DO BANCO CENTRAL DO BRASIL, no uso da atribuição que lhe confere o art. 13, inciso V, alínea \"a\", do Regimento Interno do Banco Central, anexo à Resolução BCB nº 340, de 21 de setembro de 2023, publicada no Diário Oficial de 25 de setembro de 2023, resolve: Art. 1º Fica designado o servidor EMERSON ERIK SCHMITZ, matrícula 2.897.019-5, para substituir a função comissionada de Chefe de Unidade, sigla FDE-1, no Departamento de Assuntos Internacionais (Derin), no dia 18 de dezembro, e no período de 21 a 24 de dezembro de 2026, em virtude do impedimento do titular. Art. 2º Fica designado o servidor OLAVO LINS ROMANO PEREIRA, matrícula 7.707.564-1, para substituir a função comissionada de Chefe de Unidade, sigla FDE-1, no Departamento de Assuntos Internacionais (Derin), no período de 28 de dezembro de 2026 a 14 de janeiro de 2027, em virtude do impedimento do titular. Art. 3º Esta Portaria entra em vigor na data de sua publicação. PAULO PICCHETTI",
+      "texto_truncated": false,
+      "assina": "",
+      "cargo": "",
+      "page": "64",
+      "edition": "236",
+      "url": "https://www.in.gov.br/web/dou/-/Portaria 128.557-12374726",
+      "url_pagina_pesquisa": "https://www.in.gov.br/leiturajornal?data=16-12-2026&secao=do2",
+      "orgao_emissor_hits": [],
+      "strong_keywords": [
+        "gestao_riscos"
+      ],
+      "weak_keywords": [
+        "riscos_projetos"
+      ],
+      "score": 6,
+      "xml_file": "529_20261216_24760004.xml"
+    },
+    {
+      "id": "52671745",
+      "section": "DO2",
+      "pub_date": "16/12/2026",
+      "art_type": "Portaria",
+      "art_category": "Ministério dos Direitos Humanos e da Cidadania/Gabinete da Ministra",
+      "identifica": "PORTARIA Nº 3.633, DE 14 DE DEZEMBRO DE 2026",
+      "orgao": "",
+      "ementa": "",
+      "titulo": "",
+      "subtitulo": "",
+      "texto_resumo": "PORTARIA Nº 3.633, DE 14 DE DEZEMBRO DE 2026 A MINISTRA DE ESTADO DOS DIREITOS HUMANOS E DA CIDADANIA, no uso da atribuição que lhe confere os incisos I e II do parágrafo único do art. 87 da Constituição Federal, e considerando o disposto no §§2º e 5º do Art. 3º do Decreto nº 12.411, de 14 de março de 2025, resolve: Art. 1º A Portaria nº 2.049, de 13 de novembro de 2025, publicada no Diário Oficial da União de 14 de novembro de 2025, referente à designação dos representantes governamentais do Conselho Nacional dos Direitos da Pessoa com Deficiência - CONADE, no triênio 2025-2028, passa a vigorar com as seguintes alterações: \"Art. 1º .................................................................. ................................................................................. XVIII - Representantes dos Conselhos Estaduais ou Distrital dos Direitos da Pessoa com Deficiência: a) Titular: Sidnei Pavesi; e ................................................................................. ........................................................................\" (NR) Art. 2º Esta Portaria entra em vigor na data de sua publicação. JANINE MELLO",
+      "texto_truncated": false,
+      "assina": "",
+      "cargo": "",
+      "page": "24",
+      "edition": "236",
+      "url": "https://www.in.gov.br/web/dou/-/PORTARIA NA 3.633 DE 14 DE DEZEM-12371872",
+      "url_pagina_pesquisa": "https://www.in.gov.br/leiturajornal?data=16-12-2026&secao=do2",
+      "orgao_emissor_hits": [],
+      "strong_keywords": [
+        "acessibilidade_inclusao"
+      ],
+      "weak_keywords": [
+        "inclusao_diversidade"
+      ],
+      "score": 6,
+      "xml_file": "529_20261216_24756518.xml"
+    },
+    {
+      "id": "52687308",
+      "section": "DO2",
+      "pub_date": "16/12/2026",
+      "art_type": "Portaria",
+      "art_category": "Ministério da Educação/Fundo Nacional de Desenvolvimento da Educação",
+      "identifica": "PORTARIA FNDE N° 1.124, DE 15 DE DEZEMBRO DE 2026",
+      "orgao": "",
+      "ementa": "",
+      "titulo": "",
+      "subtitulo": "",
+      "texto_resumo": "PORTARIA FNDE N° 1.124, DE 15 DE DEZEMBRO DE 2026 A PRESIDENTE DO FUNDO NACIONAL DE DESENVOLVIMENTO DA EDUCAÇÃO, no uso de suas atribuições conferidas pela Portaria nº 1.819, de 11 de setembro de 2023, considerando o constante dos autos do processo nº 23034.033516/2026-96,resolve: Rescindir, consensualmente, a partir de 16 de dezembro de 2026, o Contrato nº 065/2025, firmado em 17 de março de 2025, e posteriormente prorrogado em 17 de março de 2026, com ISABELA LOPES DO NASCIMENTO CIRIACO, Matrícula SIAPE nº ***6007, para a prestação de serviços técnicos por tempo determinado, no posto de Analista de Prestação de Contas, no Fundo Nacional de Desenvolvimento da Educação - FNDE. FERNANDA MARA DE OLIVEIRA MACEDO CARNEIRO PACOBAHYBA",
+      "texto_truncated": false,
+      "assina": "",
+      "cargo": "",
+      "page": "25",
+      "edition": "236",
+      "url": "https://www.in.gov.br/web/dou/-/PORTARIA N 1.124_24762510-12376844",
+      "url_pagina_pesquisa": "https://www.in.gov.br/leiturajornal?data=16-12-2026&secao=do2",
+      "orgao_emissor_hits": [],
+      "strong_keywords": [
+        "transparencia_integridade"
+      ],
+      "weak_keywords": [],
+      "score": 5,
+      "xml_file": "529_20261216_24762510.xml"
+    }
+  ]
+}

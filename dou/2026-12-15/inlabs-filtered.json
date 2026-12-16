@@ -1,7 +1,7 @@
 {
   "date": "2026-12-15",
-  "total_xml_files": 1132,
-  "matched_articles": 133,
+  "total_xml_files": 1161,
+  "matched_articles": 134,
   "discarded_individual_acts": {
     "total": 70,
     "by_section": {
@@ -2316,6 +2316,35 @@
       ],
       "score": 6,
       "xml_file": "515_20261215_24755814-2.xml"
+    },
+    {
+      "id": "52649731",
+      "section": "DO1E",
+      "pub_date": "15/12/2026",
+      "art_type": "Portaria",
+      "art_category": "Ministério dos Transportes/Departamento Nacional de Infraestrutura de Transportes/Diretoria Colegiada",
+      "identifica": "PORTARIA Nº 6.054, DE 10 DE DEZEMBRO DE 2026",
+      "orgao": "",
+      "ementa": "Define procedimentos para a cessão e a utilização de dados de infraestrutura de transportes rodoviários, ferroviários e aquaviários contidos em sistemas e arquivos sob responsabilidade do Departamento Nacional de Infraestrutura de Transportes - DNIT, para fins de execução de políticas públicas e de realização de estudos por órgão de pesquisa.",
+      "titulo": "",
+      "subtitulo": "",
+      "texto_resumo": "PORTARIA Nº 6.054, DE 10 DE DEZEMBRO DE 2026 Define procedimentos para a cessão e a utilização de dados de infraestrutura de transportes rodoviários, ferroviários e aquaviários contidos em sistemas e arquivos sob responsabilidade do Departamento Nacional de Infraestrutura de Transportes - DNIT, para fins de execução de políticas públicas e de realização de estudos por órgão de pesquisa. A DIRETORIA COLEGIADA DO DEPARTAMENTO NACIONAL DE INFRAESTRUTURA DE TRANSPORTES - DNIT, representada pelo Diretor-Geral substituto, no uso das atribuições que lhe foram conferidas pelos arts. 12 e 174 do Regimento Interno do DNIT, aprovado pela Resolução/CONSAD nº 39, de 17 de novembro de 2020, publicada no Diário Oficial da União - DOU de 19 de novembro de 2020, tendo em vista o disposto na Lei nº 12.527, de 18 de novembro de 2011, na Lei nº 13.709, de 14 de agosto de 2018, no Decreto n. 10.046, de 9 de outubro de 2019 e em observância ao art. 4º, caput, inciso I, alínea \"c\", item 2, do Decreto n. 12.002, de 22 de abril de 2024, o constante do Relato DG nº 25/2026, incluído na Ata da 49ª Reunião Ordinária da Diretoria Colegiada, realizada em 08 de dezembro de 2026, e o disposto no Processo nº 50600.019306/2026-96, resolve: CAPÍTULO I DISPOSIÇÕES PRELIMINARES Art. 1º Esta Portaria dispõe sobre a regulamentação da cessão e da utilização de dados de infraestrutura de transportes rodoviários, ferroviários e aquaviários contidos em sistemas e arquivos sob gestão e responsabilidade do Departamento Nacional de Infraestrutura de Transportes - DNIT, que contenham ou não dados pessoais, para execução de políticas públicas e realização de estudos por órgão de pesquisa. Art. 2º Para fins do disposto nesta Portaria, entende-se por: I - cessão - ato administrativo pelo qual o DNIT autoriza e disponibiliza o acesso a dados de sua base técnica, sem implicar na alteração da natureza ou do nível de acesso dos dados; II - dados pessoais - informações relacionadas a pessoa natural identificada ou identificável; III - dados de infraestrutura - conjunto de dados técnicos relativos a estudos de viabilidade, anteprojetos, projetos, obras e operações de engenharia, levantamentos e diários de obras rodoviárias, ferroviárias e aquaviárias; IV - titular - pessoa natural a quem se referem os dados pessoais que são objeto de tratamento; V - tratamento - toda operação realizada com dados, como as que se referem a coleta, produção, recepção, classificação, utilização, acesso, reprodução, transmissão, distribuição, processamento, arquivamento, armazenamento, eliminação, avaliação ou controle da informação, modificação, comunicação, transferência, difusão ou extração; VI - pseudonimização - tratamento por meio do qual um dado perde a possibilidade de associação, direta ou indireta, a um indivíduo, senão pelo uso de informação adicional mantida separadamente pelo controlador em ambiente controlado e seguro; VII - anonimização - utilização de meios técnicos razoáveis e disponíveis no momento do tratamento, por meio dos quais um dado perde a possibilidade de associação, direta ou indireta, a um indivíduo; VIII - eliminação - exclusão de dado ou de conjunto de dados armazenados em banco de dados, independentemente do procedimento empregado; IX - uso compartilhado de dados - comunicação, difusão, transferência internacional, interconexão de dados pessoais ou tratamento compartilhado de bancos de dados pessoais por órgãos e entidades públicos no cumprimento de suas competências legais, ou entre esses e entes privados, reciprocamente, com autorização específica, para uma ou mais modalidades de tratamento permitidas por esses entes públicos, ou entre entes privados; X - órgão de pesquisa - órgão ou entidade da administração pública direta ou indireta ou pessoa jurídica de direito privado sem fins lucrativos, legalmente constituída sob as leis brasileiras, com sede e foro no País, que inclua em sua missão institucional ou em seu objetivo social ou estatutário a pesquisa básica ou aplicada de caráter histórico, científico, tecnológico ou estatístico; e. XI - documento preparatório - documento formal utilizado como fundamento da tomada de decisão ou de ato administrativo, a exemplo de pareceres e notas técnicas. Art. 3º A cessão e a utilização de dados de sistemas e arquivos tratados nesta Portaria serão pautadas pelo respeito à autodeterminação informativa e à privacidade do titular e pelo dever de proteção e de controle de informações sigilosas, nos termos da Lei nº 13.709, de 14 de agosto de 2018 e da Lei nº 12.527, de 18 de novembro de 2011 e da Política de Privacidade e Proteção de Dados Pessoais do DNIT. CAPÍTULO II DOS PRINCÍPIOS E FINALIDADES PARA A CESSÃO DE DADOS Art. 4º A cessão e a utilização de dados de sistemas e arquivos tratados nesta Portaria devem observar os seguintes princípios: I - finalidade: realização do tratamento para propósitos legítimos, específicos, explícitos e informados ao titular, sem possibilidade de tratamento posterior de forma incompatível com essas finalidades; II - adequação: compatibilidade do tratamento com as finalidades informadas ao titular, de acordo com o contexto do tratamento; III - necessidade: limitação do tratamento ao mínimo necessário para a realização de suas finalidades, com abrangência dos dados pertinentes, proporcionais e não excessivos em relação às finalidades do tratamento de dados; IV - segurança: utilização de medidas técnicas e administrativas aptas a proteger os dados de acessos não autorizados e de situações acidentais ou ilícitas de destruição, perda, alteração, comunicação ou difusão; V - prevenção: adoção de medidas para prevenir a ocorrência de danos em virtude do tratamento de dados pessoais; VI - não discriminação: impossibilidade de realização do tratamento para fins discriminatórios ilícitos ou abusivos; e VII - responsabilização e prestação de contas: demonstração, pelo agente, da adoção de medidas eficazes e capazes de comprovar a observância e o cumprimento das normas de p",
+      "texto_truncated": true,
+      "assina": "",
+      "cargo": "",
+      "page": "27",
+      "edition": "235-A",
+      "url": "https://www.in.gov.br/web/dou/-/DG - Portaria 6054.2026-12367555",
+      "url_pagina_pesquisa": "https://www.in.gov.br/leiturajornal?data=15-12-2026&secao=do1e",
+      "orgao_emissor_hits": [],
+      "strong_keywords": [
+        "cessao_remocao_permuta"
+      ],
+      "weak_keywords": [
+        "substituicao_fc_cc"
+      ],
+      "score": 6,
+      "xml_file": "600_20261215_24751227.xml"
     },
     {
       "id": "52651786",
