@@ -1,5 +1,5 @@
 {
-  "run_utc": "2026-12-16T07:27:53Z",
+  "run_utc": "2026-12-16T21:37:43Z",
   "lookback_days": 4,
   "desde": "2026-12-12",
   "ate": "2026-12-16",
@@ -21,25 +21,140 @@
       ]
     },
     "dje_cnj": {
-      "status": "error",
+      "status": "ok",
       "endpoint": "https://www.cnj.jus.br/dje/djeletronico?visaoId=tjdf.djeletronico.comum.internet.apresentacao.VisaoDiarioEletronicoInternetPorData",
-      "itens_vistos": 0,
+      "itens_vistos": 10,
       "fora_da_janela": 0,
-      "selecionados": 0,
+      "selecionados": 5,
       "probe": [
         {
           "url": "https://www.cnj.jus.br/dje/djeletronico?visaoId=tjdf.djeletronico.comum.internet.apresentacao.VisaoDiarioEletronicoInternetPorData",
           "http": 200,
           "content_type": "text/html;charset=ISO-8859-1",
-          "bytes": 9980,
+          "bytes": 13088,
           "inicio": "                   <!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Transitional//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd\">   <html lang=\"pt\"> <head> \t<title>CNJ - Conselho Nacional d"
         },
         {
-          "erro": "tabela da última edição não encontrada (layout mudou?)"
+          "edicao": {
+            "ano": "2026",
+            "numero": "295",
+            "data": "2026-12-16",
+            "pdf": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ295_2026-ASSINADO.PDF&statusDoDiario=ASSINADO"
+          }
+        },
+        {
+          "pdf_http": 200,
+          "bytes": 523319
+        },
+        {
+          "chars_texto": 144728,
+          "blocos_tematicos": 10
         }
-      ]
+      ],
+      "edicao": "295/2026",
+      "data_edicao": "2026-12-16"
     }
   },
-  "articles": [],
-  "total_matched": 0
+  "articles": [
+    {
+      "origem": "dje_cnj",
+      "fonte": "DJE_CNJ",
+      "id": "DJ295_2026#1",
+      "data": "2026-12-16",
+      "tipo": "Diário da Justiça Eletrônico do CNJ",
+      "classe": "",
+      "orgao": "CNJ",
+      "numero_processo": "",
+      "titulo": "DJe CNJ nº 295/2026",
+      "resumo": "SEÇÃO I DA POLÍTICA JUDICIÁRIA NACIONAL DE EFICIÊNCIA TRIBUTÁRIA E FISCAL Art. 1º Fica instituída a Política Judiciária Nacional de Eficiência Tributária e Fiscal, resultante da Política Judiciária Nacional de Tratamento Adequado à Alta Litigiosidade do Contencioso Tributário, instituída pela Resolução CNJ nº 471/2022, e das medidas de tratamento racional e eficiente das execuções fiscais, instituídas pela Resolução CNJ nº 547/2024, com a finalidade de assegurar a todas as pessoas o direito à solução efetiva dos conflitos tributários e fiscais, mediante a promoção da celeridade, da eficiência administrativa e do acesso à justiça. Art. 2º São objetivos da Política Judiciária Nacional de Eficiência Tributária e Fiscal: I - prevenir e reduzir a alta litigiosidade do contencioso tributário e fiscal, administrativo e judicial; II - racionalizar e imprimir eficiência à tramitação das demandas tributárias e das execuções fiscais em curso no Poder Judiciário; III - fomentar a atuação cooperativa entre o Poder Judiciário, as administrações tributárias, as procuradorias públicas, a advocacia pública e privada e os contribuintes; IV - estimular a autocomposição e outros meios adequados de solução de conflitos tributários e fiscais; V - promover a desjudicialização de demandas tributárias e fiscais de baixo valor ou com baixa perspectiva de êxito; e VI - assegurar acompanhamento estatístico unificado e transparência ativa quanto aos resultados da Política. Art. 3º Na implementação da Pol",
+      "texto_truncated": true,
+      "url": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ295_2026-ASSINADO.PDF&statusDoDiario=ASSINADO",
+      "temas": [
+        "selos_premios",
+        "transparencia_integridade"
+      ],
+      "aviso": "tese não extraída: carece de leitura humana do texto integral"
+    },
+    {
+      "origem": "dje_cnj",
+      "fonte": "DJE_CNJ",
+      "id": "DJ295_2026#2",
+      "data": "2026-12-16",
+      "tipo": "Diário da Justiça Eletrônico do CNJ",
+      "classe": "",
+      "orgao": "CNJ",
+      "numero_processo": "",
+      "titulo": "DJe CNJ nº 295/2026",
+      "resumo": "CAPÍTULO I DO COMITÊ GESTOR NACIONAL Art. 8º A Presidência do Conselho Nacional de Justiça instituirá, por meio de portaria, o Comitê Gestor Nacional da Política Judiciária Nacional de Eficiência Tributária e Fiscal, como órgão central de governança, coordenação, supervisão e acompanhamento da Política de que trata esta Resolução. Art. 9º Compete ao Comitê Gestor Nacional: I - coordenar a implementação, o desenvolvimento e o monitoramento da Política Judiciária Nacional de Eficiência Tributária e Fiscal em âmbito nacional; II - fomentar estudos e pesquisas visando à prevenção e à solução eficiente de demandas fiscais e tributárias; III - propor a edição de atos normativos e instrumentos de cooperação necessários à consecução da Política; IV - monitorar os indicadores estatísticos das demandas tributárias e da execução fiscal; V - coordenar a articulação interinstitucional com as Procuradorias, a Ordem dos Advogados do Brasil, as Defensorias Públicas, o Ministério Público e demais entes públicos e privados interessados; VI - incentivar e monitorar a celebração, pelos tribunais, de protocolos institucionais e de acordos de cooperação técnica relacionados à Política; VII - identificar, sistematizar e difundir boas práticas relativas à eficiência tributária e fiscal; e VIII - elaborar relatório anual de acompanhamento da Política, a ser submetido à Presidência do CNJ e publicado na página institucional da política, disponível no Portal eletrônico do CNJ. Art. 10. Para as ações de",
+      "texto_truncated": true,
+      "url": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ295_2026-ASSINADO.PDF&statusDoDiario=ASSINADO",
+      "temas": [
+        "estatistica_judiciaria",
+        "estatistica_pesquisa",
+        "governanca_geral",
+        "inovacao_processos"
+      ],
+      "aviso": "tese não extraída: carece de leitura humana do texto integral"
+    },
+    {
+      "origem": "dje_cnj",
+      "fonte": "DJE_CNJ",
+      "id": "DJ295_2026#4",
+      "data": "2026-12-16",
+      "tipo": "Diário da Justiça Eletrônico do CNJ",
+      "classe": "",
+      "orgao": "CNJ",
+      "numero_processo": "",
+      "titulo": "DJe CNJ nº 295/2026",
+      "resumo": "SEÇÃO IV DA AVALIAÇÃO, PRESTAÇÃO DE CONTAS E REVISÃO DA POLÍTICA Art. 19. O Comitê Gestor Nacional elaborará relatório anual de execução da Política. Art. 20. O relatório conterá avaliação do cumprimento das metas, evolução dos indicadores, diagnóstico da litigiosidade, resultados alcançados e propostas de aperfeiçoamento.",
+      "texto_truncated": false,
+      "url": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ295_2026-ASSINADO.PDF&statusDoDiario=ASSINADO",
+      "temas": [
+        "estatistica_pesquisa",
+        "orcamento_estrategia",
+        "transparencia_integridade"
+      ],
+      "aviso": "tese não extraída: carece de leitura humana do texto integral"
+    },
+    {
+      "origem": "dje_cnj",
+      "fonte": "DJE_CNJ",
+      "id": "DJ295_2026#5",
+      "data": "2026-12-16",
+      "tipo": "Diário da Justiça Eletrônico do CNJ",
+      "classe": "",
+      "orgao": "CNJ",
+      "numero_processo": "",
+      "titulo": "DJe CNJ nº 295/2026",
+      "resumo": "SEÇÃO V DO PRÊMIO EFICIÊNCIA TRIBUTÁRIA E FISCAL Art. 21. Fica instituído o Prêmio Eficiência Tributária e Fiscal, voltado às práticas do contencioso tributário judicial e administrativo e da gestão das execuções fiscais, destinado a selecionar, premiar e disseminar ações, projetos ou programas inovadores e eficazes destinados ao tratamento adequado da alta litigiosidade tributária e fiscal. Art. 22. O Prêmio terá periodicidade anual e será regulamentado por meio de edital publicado em portaria da Presidência do CNJ, que definirá a inscrição, a forma de apresentação da prática, o cronograma, a comissão avaliadora, os recursos e demais condições, observado o disposto nesta Resolução. Parágrafo único. O Comitê Gestor Nacional ficará responsável pela organização do Prêmio de que trata esta seção. Art. 23. São objetivos do Prêmio Eficiência Tributária e Fiscal: I - aprimorar a prestação jurisdicional em matéria tributária e fiscal; II - incentivar mecanismos de cooperação entre o Poder Judiciário, o Fisco e os contribuintes; III - implementar a autocomposição tributária e outros métodos judiciais e extrajudiciais de resolução de conflitos; IV - reconhecer e disseminar boas práticas voltadas à transparência ativa, ao intercâmbio de informações e às ações de capacitação; V - promover a conscientização dos integrantes do Poder Judiciário e da sociedade quanto à aplicação da legislação tributária; VI - fomentar o debate e buscar soluções acerca do impacto da economia digital no Direi",
+      "texto_truncated": true,
+      "url": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ295_2026-ASSINADO.PDF&statusDoDiario=ASSINADO",
+      "temas": [
+        "inovacao_processos",
+        "riscos_projetos",
+        "selos_premios",
+        "transparencia_integridade"
+      ],
+      "aviso": "tese não extraída: carece de leitura humana do texto integral"
+    },
+    {
+      "origem": "dje_cnj",
+      "fonte": "DJE_CNJ",
+      "id": "DJ295_2026#10",
+      "data": "2026-12-16",
+      "tipo": "Diário da Justiça Eletrônico do CNJ",
+      "classe": "",
+      "orgao": "CNJ",
+      "numero_processo": "",
+      "titulo": "DJe CNJ nº 295/2026",
+      "resumo": "indígena, a autoridade judicial observará a correspondência entre o tronco linguístico, a família e a variante regional da pessoa indígena e os do profissional designado, bem como o reconhecimento comunitário e a relação de confiança. § 1º A autoridade judicial poderá consultar o Cadastro Nacional de Intérpretes e Tradutores de Línguas Indígenas do Poder Judiciário - CNITI para a localização de profissionais habilitados. § 2º A autoridade judicial poderá nomear intérprete ou tradutor que não esteja inscrito no CNITI, assegurada a garantia da acessibilidade linguística. § 3º Inexistindo profissional com correspondência linguística e comunitária adequada, a autoridade judicial: I - registrará a circunstância em decisão fundamentada; II - adotará a solução que melhor resguarde a compreensão da pessoa indígena; e III - comunicará o fato ao FONEPI, para fins de priorização no recrutamento e na formação.\" (NR) \"Art. 15-B. Nos atos processuais que envolvam mulher indígena em situação de violência doméstica, familiar ou de gênero, a autoridade competente dará preferência à designação de intérprete ou tradutora do sexo feminino, sempre que disponível.\" (NR) \"Art. 16. ................................................................................. § 4º A dispensa de intérprete dependerá de manifestação livre e informada da pessoa indígena, facultada a assistência jurídica e a manifestação da comunidade. § 5º A dispensa de intérprete será excepcional e condicionada a decisão fundamenta",
+      "texto_truncated": true,
+      "url": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ295_2026-ASSINADO.PDF&statusDoDiario=ASSINADO",
+      "temas": [
+        "acessibilidade_inclusao"
+      ],
+      "aviso": "tese não extraída: carece de leitura humana do texto integral"
+    }
+  ],
+  "total_matched": 5
 }

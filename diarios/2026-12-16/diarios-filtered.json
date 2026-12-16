@@ -1,5 +1,5 @@
 {
-  "run_utc": "2026-12-16T07:27:51Z",
+  "run_utc": "2026-12-16T21:37:41Z",
   "lookback_days": 4,
   "desde": "2026-12-12",
   "ate": "2026-12-16",
@@ -21,25 +21,113 @@
       ]
     },
     "dje_cnj": {
-      "status": "error",
+      "status": "ok",
       "endpoint": "https://www.cnj.jus.br/dje/djeletronico?visaoId=tjdf.djeletronico.comum.internet.apresentacao.VisaoDiarioEletronicoInternetPorData",
-      "itens_vistos": 0,
+      "itens_vistos": 9,
       "fora_da_janela": 0,
-      "selecionados": 0,
+      "selecionados": 4,
       "probe": [
         {
           "url": "https://www.cnj.jus.br/dje/djeletronico?visaoId=tjdf.djeletronico.comum.internet.apresentacao.VisaoDiarioEletronicoInternetPorData",
           "http": 200,
           "content_type": "text/html;charset=ISO-8859-1",
-          "bytes": 9980,
+          "bytes": 13088,
           "inicio": "                   <!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Transitional//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd\">   <html lang=\"pt\"> <head> \t<title>CNJ - Conselho Nacional d"
         },
         {
-          "erro": "tabela da última edição não encontrada (layout mudou?)"
+          "edicao": {
+            "ano": "2026",
+            "numero": "295",
+            "data": "2026-12-16",
+            "pdf": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ295_2026-ASSINADO.PDF&statusDoDiario=ASSINADO"
+          }
+        },
+        {
+          "pdf_http": 200,
+          "bytes": 523319
+        },
+        {
+          "chars_texto": 144728,
+          "blocos_tematicos": 9
         }
-      ]
+      ],
+      "edicao": "295/2026",
+      "data_edicao": "2026-12-16"
     }
   },
-  "articles": [],
-  "total_matched": 0
+  "articles": [
+    {
+      "origem": "dje_cnj",
+      "fonte": "DJE_CNJ",
+      "id": "DJ295_2026#3",
+      "data": "2026-12-16",
+      "tipo": "Diário da Justiça Eletrônico do CNJ",
+      "classe": "",
+      "orgao": "CNJ",
+      "numero_processo": "",
+      "titulo": "DJe CNJ nº 295/2026",
+      "resumo": "CAPÍTULO II DOS COMITÊS GESTORES LOCAIS Art. 12. Os Tribunais de Justiça Estaduais e os Tribunais Regionais Federais deverão instituir comitês gestores locais responsáveis por implementar, no âmbito de sua competência, a Política Judiciária Nacional de Eficiência Tributária e Fiscal, em conformidade com as diretrizes estabelecidas nesta Resolução. § 1º Os comitês locais mencionados no caput deverão ser compostos por, no mínimo, três magistradas ou magistrados com jurisdição e conhecimento na temática fiscal ou tributária. § 2º Os comitês locais mencionados no caput deverão contar também com uma magistrada indicada ou um magistrado indicado pela Coordenadora ou pelo Coordenador do Núcleo Permanente de Métodos Consensuais de Solução de Conflitos (NUPEMEC), independentemente de sua competência ou conhecimento específico na matéria. § 3º Os comitês locais poderão contar com representantes das procuradorias fazendárias municipais, estaduais e da União, da Ordem dos Advogados do Brasil (OAB), dos Tribunais de Contas, de especialistas e de pesquisadoras e pesquisadores.",
+      "texto_truncated": false,
+      "url": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ295_2026-ASSINADO.PDF&statusDoDiario=ASSINADO",
+      "temas": [
+        "tema_servidor_remuneracao"
+      ],
+      "aviso": "tese não extraída: carece de leitura humana do texto integral"
+    },
+    {
+      "origem": "dje_cnj",
+      "fonte": "DJE_CNJ",
+      "id": "DJ295_2026#4",
+      "data": "2026-12-16",
+      "tipo": "Diário da Justiça Eletrônico do CNJ",
+      "classe": "",
+      "orgao": "CNJ",
+      "numero_processo": "",
+      "titulo": "DJe CNJ nº 295/2026",
+      "resumo": "Altera a Resolução CNJ nº 343, de 9 de setembro de 2020, que institui condições especiais de trabalho para magistradas e magistrados e servidoras e servidores com deficiência, necessidades especiais ou doença grave ou que sejam pais ou responsáveis por dependentes nessa mesma condição e dá outras providências, para dar nova redação aos incisos II e III e ao parágrafo único do art. 1º-A e ao inciso II e ao § 1º do art. 4º-A.",
+      "texto_truncated": false,
+      "url": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ295_2026-ASSINADO.PDF&statusDoDiario=ASSINADO",
+      "temas": [
+        "tema_servidor_remuneracao"
+      ],
+      "aviso": "tese não extraída: carece de leitura humana do texto integral"
+    },
+    {
+      "origem": "dje_cnj",
+      "fonte": "DJE_CNJ",
+      "id": "DJ295_2026#5",
+      "data": "2026-12-16",
+      "tipo": "Diário da Justiça Eletrônico do CNJ",
+      "classe": "",
+      "orgao": "CNJ",
+      "numero_processo": "",
+      "titulo": "DJe CNJ nº 295/2026",
+      "resumo": "da Justiça Gratuita. O cancelamento da distribuição na hipótese do art. 290 do CPC não ensejará cobrança de taxas\". [5] Constituição do Estado da Bahia. \"Art. 134 - São partes legítimas para propor ação direta de inconstitucionalidade de lei ou ato normativo Estadual ou Municipal em face desta Constituição: (...) IV - o Conselho Seccional da Ordem dos Advogados do Brasil (...)\". N. 0009946-15.2026.2.00.0000 - PROCEDIMENTO DE CONTROLE ADMINISTRATIVO - A: CLEUZA VIANA DA SILVA. Adv(s).: SC20187 - CLEUZA VIANA DA SILVA. R: TRIBUNAL DE JUSTIÇA DO ESTADO DA BAHIA - TJBA. Adv(s).: Nao Consta Advogado. R: FUNDACAO GETULIO VARGAS. Adv(s).: Nao Consta Advogado. PODER JUDICIÁRIO CONSELHO NACIONAL DE JUSTIÇA PROCESSO: 0009946-15.2026.2.00.0000 CLASSE: PROCEDIMENTO DE CONTROLE ADMINISTRATIVO (11891) POLO ATIVO: CLEUZA VIANA DA SILVA REPRESENTANTES POLO ATIVO: CLEUZA VIANA DA SILVA - SC20187 POLO PASSIVO: TRIBUNAL DE JUSTIÇA DO ESTADO DA BAHIA - TJBA e outros DECISÃO Trata-se de Procedimento de Controle Administrativo, com pedido liminar, formulado por CLEUZA VIANA DA SILVA em face do TRIBUNAL DE JUSTIÇA DO ESTADO DA BAHIA (TJBA) e da FUNDAÇÃO GETULIO VARGAS (FGV), no qual questiona a regularidade da correção das provas práticas de sentença do concurso público para ingresso na magistratura baiana, regido pelo Edital nº 01/2026. A requerente questiona o prazo de correção das sentenças, sobretudo em relação aos oito candidatos habilitados após o julgamento dos recursos da prova discursiva, ",
+      "texto_truncated": true,
+      "url": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ295_2026-ASSINADO.PDF&statusDoDiario=ASSINADO",
+      "temas": [
+        "tema_servidor_remuneracao"
+      ],
+      "aviso": "tese não extraída: carece de leitura humana do texto integral"
+    },
+    {
+      "origem": "dje_cnj",
+      "fonte": "DJE_CNJ",
+      "id": "DJ295_2026#8",
+      "data": "2026-12-16",
+      "tipo": "Diário da Justiça Eletrônico do CNJ",
+      "classe": "",
+      "orgao": "CNJ",
+      "numero_processo": "",
+      "titulo": "DJe CNJ nº 295/2026",
+      "resumo": "- NÃO OCORRÊNCIA DA VIOLVAÇÃO À COISA JULGADA PROVIMENTO PARCIAL DO AGRAVO REGIMENTAL DO ESTADO DO ESPÍRITO SANTO IMPROVIMENTO DO AGRAVO INTERPOSTO PELA APES. 01 . A fixação dos parâmetros claros para o recálculo dos valores dos precatórios referentes à trimestralidade não ofende a soberania da coisa julgada, diante da não previsão no título judicial das balizas para a realização do cálculo do quantum condenatório, ao mesmo tempo que não contém vedação do limite temporal de sua incidência. Precedentes jurisprudenciais. 02. O termo a quo para apuração dos valores é a data da impetração e o termo ad quem a ser considerado é a data em que houve a absorção das diferenças salariais pelos aumentos posteriores concedidos pelo Estado. 03. Acréscimos legais: correção monetária , a partir do vencimento de cada parcela, observando-se o manual de atualização monetária do Poder Judiciário deste Estado; juros de mora de 1% a.m. compostos desde a notificação da autoridade coatora até 03.03.1991 (art. 3º do Decreto Lei nº 2.322/87) e, no mesmo percentual, porém computados de forma simples, entre 04.03.1991 e 26.08.2001 (art. 38 da Lei 8.177/91); 0,5% a.m. entre 27.08.2001 até o pagamento (art. 1º-S da Lei 9.494/97; sem incidência de juros entre 02 de julho do ano de expedição do precatório e 31 de dezembro do ano subsequente, em acato à Sumula 17 do STF. Vistos, relatados e discutidos os presentes autos, ACORDA o Egrégio Tribunal de Justiça, à unanimidade, CONHEÇO dos AGRAVOS REGIMENTAIS int",
+      "texto_truncated": true,
+      "url": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ295_2026-ASSINADO.PDF&statusDoDiario=ASSINADO",
+      "temas": [
+        "tema_servidor_remuneracao"
+      ],
+      "aviso": "tese não extraída: carece de leitura humana do texto integral"
+    }
+  ],
+  "total_matched": 4
 }

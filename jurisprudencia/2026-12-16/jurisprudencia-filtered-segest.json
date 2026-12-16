@@ -1,5 +1,5 @@
 {
-  "run_utc": "2026-12-16T07:27:49Z",
+  "run_utc": "2026-12-16T21:37:38Z",
   "lookback_days": 7,
   "desde": "2026-12-09",
   "fontes": {
@@ -50,7 +50,7 @@
     "stj": {
       "status": "ok",
       "endpoint": "https://dadosabertos.web.stj.jus.br/dataset/4238da2f-c07b-4c1a-b345-4402accacdcf/resource/df29da13-7d6b-41ba-ad96-cd1a5bbd191c/download/temas.csv",
-      "itens_vistos": 18,
+      "itens_vistos": 19,
       "fora_da_janela": 7,
       "selecionados": 0,
       "probe": [
@@ -66,7 +66,7 @@
           "url": "https://dadosabertos.web.stj.jus.br/dataset/4238da2f-c07b-4c1a-b345-4402accacdcf/resource/df29da13-7d6b-41ba-ad96-cd1a5bbd191c/download/temas.csv",
           "http": 200,
           "content_type": "text/csv",
-          "bytes": 2642969,
+          "bytes": 2643753,
           "inicio": "sequencialPrecedente,tipoPrecedente,numeroPrecedente,dataPrimeiraAfetacao,dataJulgamento,dataPublicacaoAcordao,situacao,informacoesComplementares,questaoSubmetidaAJulgamento,teseFirmada,anotacoesNUGEPNAC,delimitacaoJulgado,entendimentoAnterior,referenciaLegislativa,referenciaSumular,sumulaOriginada,"
         },
         {
@@ -94,7 +94,7 @@
             "numeroRepercussaoGeralSTF",
             "descricaoRepercussaoGeral"
           ],
-          "linhas": 2434,
+          "linhas": 2435,
           "amostra": [
             {
               "sequencialPrecedente": "4350",
@@ -265,6 +265,12 @@
         {
           "mais_recentes": [
             {
+              "data": "2026-12-15",
+              "tipo": "",
+              "numero": "1501",
+              "situacao": "Relevância reconhecida"
+            },
+            {
               "data": "2026-12-14",
               "tipo": "",
               "numero": "1498",
@@ -286,12 +292,6 @@
               "data": "2026-12-10",
               "tipo": "",
               "numero": "1491",
-              "situacao": "Relevância reconhecida"
-            },
-            {
-              "data": "2026-12-10",
-              "tipo": "",
-              "numero": "1496",
               "situacao": "Relevância reconhecida"
             }
           ]
