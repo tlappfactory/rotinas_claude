@@ -1,0 +1,119 @@
+{
+  "date": "2026-12-17",
+  "sources": {
+    "trt17": {
+      "status": "ok",
+      "pdf_size_kb": 136,
+      "pdf_text_chars": 14569,
+      "total_atos_detectados": 4,
+      "matched_atos": 4,
+      "headers_sample": [
+        "ATO TRT 17ª PRESI Nº 104/2026",
+        "ATO TRT 17ª PRESI Nº 105/2026",
+        "Ato SECOR N° 111/2026",
+        "ATO PRESI SECOR Nº 97/2026"
+      ]
+    },
+    "csjt": {
+      "status": "no_pdf"
+    },
+    "tst": {
+      "status": "ok",
+      "pdf_size_kb": 110,
+      "pdf_text_chars": 15160,
+      "total_atos_detectados": 5,
+      "matched_atos": 1,
+      "headers_sample": [
+        "ATO GDGSET.GP Nº 769, DE 15 DE DEZEMBRO DE 2026",
+        "ATO TST.GP N° 763, DE 14 DE DEZEMBRO DE 2026",
+        "ATO GDGSET.GP Nº 768, DE 15 DE DEZEMBRO DE 2026",
+        "ATO TST.GP N° 762, DE 14 DE DEZEMBRO DE 2026",
+        "ATO TST.GP N° 761, DE 14 DE dezembro DE 2026"
+      ]
+    }
+  },
+  "total_matched": 5,
+  "strong_keyword_tags": [
+    "aposentadoria",
+    "pensao",
+    "abono_permanencia",
+    "reversao_aposentado",
+    "averbacao_tempo",
+    "acumulacao_cargos",
+    "teto_remuneratorio",
+    "isencao_ir",
+    "quintos_anuenios_ats",
+    "funpresp",
+    "auxilios_pessoal",
+    "licenca_saude",
+    "licencas_servidor",
+    "ajuda_custo_transporte",
+    "insalubridade_periculosidade",
+    "cessao_remocao_permuta",
+    "tributario_folha"
+  ],
+  "weak_keyword_tags": [
+    "substituicao_fc_cc",
+    "competencias_capacitacao",
+    "teletrabalho_jornada",
+    "estagio_aprendizagem",
+    "folha_esocial"
+  ],
+  "articles": [
+    {
+      "source": "tst",
+      "orgao": "Tribunal Superior do Trabalho",
+      "identifica": "ATO TST.GP N° 762, DE 14 DE DEZEMBRO DE 2026",
+      "text_resumo": "ATO TST.GP N° 762, DE 14 DE DEZEMBRO DE 2026\n                                                 Convoca o Excelentíssimo Desembargador João Pedro Silvestrin, integrante do Tribunal Regional do\n                                                 Trabalho da 4ª Região, para atuar no Tribunal Superior do Trabalho.\n\n\n  O PRESIDENTE DO TRIBUNAL SUPERIOR DO TRABALHO, no uso de suas atribuições legais e regimentais, ad referendum do Órgão Especial,\n  considerando a aposentadoria da Excelentíssima Ministra Dora Maria da Costa, ocorrida em 1º de fevereiro de 2026;\n  considerando a remoção da Excelentíssima Ministra Maria Helena Mallmann para a Subseção II da Seção Especializada em Dissídios Individuais,\n  em 12 de fevereiro de 2026;\n  considerando a existência de vaga ainda não provida na Subseção I da Seção Especializada em Dissídios Individuais; e\n  considerando a necessidade de assegurar a regular composição dos órgãos judicantes e a continuidade da prestação jurisdicional,\n  RESOLVE:\n  Art. 1º Convocar o Excelentíssimo Desembargador JOÃO PEDRO SILVESTRIN, integrante do Tribunal Regional do Trabalho da 4ª Região, para\n  atuar na Subseção I da Seção Especializada em Dissídios Individuais e na 7ª Turma deste Tribunal Superior, no período de 1º de fevereiro a 30 de\n  junho de 2027, inclusive, ou até o dia imediatamente anterior à posse de quem vier a suceder a Excelentíssima Ministra Dora Maria da Costa, caso\n  a posse ocorra antes do término do referido período.\n  Art. 2º Este Ato entra em vigor na data de sua publicação.\n\n\n                                                                 VIEIRA DE MELLO FILHO\n                                                                    Ministro Presidente\n\n\n\n                                                             Secretaria-Geral Judiciária\n                                                                         Ato\n                                                                      Ato_Pres",
+      "text_truncated": false,
+      "strong_keywords": [
+        "aposentadoria",
+        "cessao_remocao_permuta"
+      ],
+      "weak_keywords": [],
+      "score": 20
+    },
+    {
+      "source": "trt17",
+      "orgao": "Tribunal Regional do Trabalho da 17ª Região",
+      "identifica": "ATO TRT 17ª PRESI Nº 105/2026",
+      "text_resumo": "ATO TRT 17ª PRESI Nº 105/2026\n\n\n\n\n                                                                         Faculta aos advogados o uso de paletó e gravata no exercício profissional,\n                                                                         dentro das dependências do Tribunal Regional do Trabalho da 17ª Região, 1.ª\n                                                                         e 2ª instâncias, até o dia 20 de março de 2027.\n\n\n\n\n                                       A DESEMBARGADORA-PRESIDENTE DO TRIBUNAL REGIONAL DO TRABALHO DA 17.ª REGIÃO, no uso\n                       de suas atribuições legais e regimentais,\n\n                                        CONSIDERANDO o disposto no inciso XIII do artigo 42 do Regimento Interno deste Tribunal;\n\n                                        CONSIDERANDO as altas temperaturas atingidas durante o verão no Estado do Espírito Santo;\n\n                                        CONSIDERANDO que tal quadro interfere no bem-estar e na saúde dos advogados que atuam nas unidades\n                       judiciárias de nosso Estado;\n\n                                     CONSIDERANDO que a indumentária imposta aos advogados pelo uso e costume (paletó e gravata) agrava\n                       sobremaneira as condições de insalubridade geradas pelo intenso calor;\n\n                                     CONSIDERANDO que o Conselho Nacional de Justiça, ao analisar o Pedido de Providências nº 0001086-\n                       50.2011.5.17.0000, afirmou que deve ficar a critério dos Tribunais definir os trajes dos advogados dentro de suas instalações;\n                       e\n\n                                      CONSIDERANDO, por fim, o requerimento apresentado à Presidência deste Tribunal pela Associação\n                       Espírito-Santense dos Advogados Trabalhistas (AESAT);\n\n\n\n\n                                                                                    RESOLVE\n\n\n\n                                      Art. 1.º Facultar aos advogados o uso de paletó e gravata no exercício profissional, dentro das dependências\n                       do Tribunal Regional do Trabalho da 17.ª Região, 1.ª e 2.ª instâncias, até o dia 20 de março de 2027.\n\n                                     Parágrafo Único. Para os termos deste artigo, entende-se por exercício profissional a prática de atos\n                       processuais em cartórios, despachos com magistrados, audiências, sustentações orais e afins.\n\n                                      Art. 2.º Os advogados que optarem por não usar as peças mencionadas no art. 1.º deverão se apresentar com\n                       calças e camisas sociais.\n\n                                        Art. 3.º Este Ato entra em vigor na data de sua publicação.\n\n\n\n\nCódigo para aferir autenticidade deste caderno: 243298\n\f    4608/2026                                               Tribunal Regional do Trabalho da 17ª Região                                         4\n    Data da Disponibilização: Quarta-feira, 16 de Dezembro de 2026\n\n\n\n\n                                      Publique-se no Diário Eletrônico da Justiça do Trabalho (DEJT) - Caderno Administrativo do Tribunal Regional\n                       do Trabalho da 17.ª Região.\n\n\n\n\n                                                                 Desembargadora Alzenir Bollesi de Plá Loeffler\n\n                                                                          Desembargadora-Presidente\n\n\n\n\n                          Documento assinado eletronicamente por Alzenir Bollesi De Plá Loeffler, Desembargadora Presidente, em 15/12/2026,\n                          às 17:24, conforme art. 1º, III, \"b\", da Lei 11.419/2006.\n\n\n\n\n                         A autenticidade do documento pode ser conferida no site https://www.trt17.jus.br/principal/documentos/autenticidade\n                         informando o código verificador 1367121 e o código CRC B84DE5BA.\n\n\n\n\n                                              SECRETARIA DE CORREGEDORIA REGIONAL\n                                                                 Ata\n                                                   Ata Correição Ordinária SECOR\n                                                Publicação DEJT SEI - Ata de Correição\n  Ata de Correição\n\n\n\n  Anexo 1: Ata de Correição Ordinária - 13ª Vara do Trabalho de Vitória\n\n\n\n\nCódigo para aferir autenticidade deste caderno: 243298\n\f    4608/2026                                               Tribunal Regional do Trabalho da 17ª Região                                     5\n    Data da Disponibilização: Quarta-feira, 16 de Dezembro de 2026\n\n\n\n\n                                                                       Ato\n                                                                       Ato\n                                                            Publicação DEJT SEI - Ato",
+      "text_truncated": false,
+      "strong_keywords": [
+        "insalubridade_periculosidade"
+      ],
+      "weak_keywords": [],
+      "score": 15
+    },
+    {
+      "source": "trt17",
+      "orgao": "Tribunal Regional do Trabalho da 17ª Região",
+      "identifica": "ATO PRESI SECOR Nº 97/2026",
+      "text_resumo": "ATO PRESI SECOR Nº 97/2026\n\n\n\n\n                                     A DESEMBARGADORA-PRESIDENTE E CORREGEDORA DO TRIBUNAL REGIONAL DO TRABALHO DA\n                       17.ª REGIÃO, no uso de suas atribuições legais e regimentais e\n\n                                         CONSIDERANDO o período de gozo de férias da Juíza Substituta Ivy D’Lourdes Malacarne no ano de 2027,\n                       resolve\n\n\n\n\n                                                                                   DESIGNAR\n\n\n\n\n                       IVY D’LOURDES MALACARNE, Juíza do Trabalho Substituta, para atuar na 11ª Vara do Trabalho de Vitória conforme tabela\n                       abaixo, fazendo-se cessar, no período, em relação à Magistrada, os efeitos do ATO PRESI SECOR Nº 95/2026, que trata das\n                       designações dos Juízes Substitutos sem designação contínua e por prazo indeterminado no primeiro semestre de 2027:\n\n\n                        PERÍODO                                                                ATUAÇÃO\n\n\n                        07/01 a 20/01/2027                                                     Titular em exercício\n\n                        21/01 a 05/02/2027                                                     Férias\n\n                        06/02 a 10/02/2027                                                     Titular em exercício\n\n\n\n\nCódigo para aferir autenticidade deste caderno: 243298\n\f    4608/2026                                               Tribunal Regional do Trabalho da 17ª Região                                        6\n    Data da Disponibilização: Quarta-feira, 16 de Dezembro de 2026\n\n\n\n\n                        11/02 a 25/02/2027                                                     Férias\n\n                        26/02 a 05/04/2027                                                     Titular em exercício\n\n                        06/04 a 20/04/2027                                                     Férias\n\n                        21/04 a 11/05/2027                                                     Titular em exercício\n\n                        12/05 a 26/05/2027                                                     Férias\n\n\n                        27/05 a 01/08/2027                                                     Titular em exercício\n\n\n\n\n                        Publique-se.\n\n\n\n\n                                                                          Alzenir Bollesi de Plá Loeffler\n\n                                                                  Desembargadora-Presidente e Corregedora\n\n\n\n\n                          Documento assinado eletronicamente por Alzenir Bollesi De Plá Loeffler, Desembargadora Presidente, em 15/12/2026,\n                          às 18:19, conforme art. 1º, III, \"b\", da Lei 11.419/2006.\n\n\n\n\n                         A autenticidade do documento pode ser conferida no site https://www.trt17.jus.br/principal/documentos/autenticidade\n                         informando o código verificador 1367033 e o código CRC E434A924.\n\n\n\n\n                                                                   Relatório\n                                                           Relatório ESTATÍSTICA\n                                                        Publicação DEJT SEI - Relatório\n  Relatório\n  Anexo 1: Desempenho dos Oficiais de Justiça - Novembro/2026\n\n\n\n\nCódigo para aferir autenticidade deste caderno: 243298\n\f    4608/2026                                               Tribunal Regional do Trabalho da 17ª Região   7\n    Data da Disponibilização: Quarta-feira, 16 de Dezembro de 2026\n\n\n\n\n                                                        Publicação DEJT SEI - Relatório\n  Relatório\n  Anexo 1: Desempenho dos Oficiais de Justiça - Outubro/2026 (Republicação)\n\n\n\n                                                   REPUBLICAÇÃO EM RAZÃO DE ERRO MATERIAL\n\n\n\n\n                                                                           ÍNDICE\n\n\n   SECRETARIA GERAL DA PRESIDÊNCIA                                     1\n    Ato                                                                1\n     Ato PRESI                                                         1\n   SECRETARIA DE CORREGEDORIA                                          4\n   REGIONAL\n    Ata                                                                4\n     Ata Correição Ordinária SECOR                                     4\n    Ato                                                                5\n     Ato                                                               5\n    Relatório                                                          6\n     Relatório ESTATÍSTICA                                             6\n\n\n\n\nCódigo para aferir autenticidade deste caderno: 243298",
+      "text_truncated": false,
+      "strong_keywords": [],
+      "weak_keywords": [],
+      "score": 10
+    },
+    {
+      "source": "trt17",
+      "orgao": "Tribunal Regional do Trabalho da 17ª Região",
+      "identifica": "ATO TRT 17ª PRESI Nº 104/2026",
+      "text_resumo": "ATO TRT 17ª PRESI Nº 104/2026\n\n\n\n\n                                                                                   Indica os Desembargadores redatores designados e os\n                                                                                   fornecedores de voto condutor no mês de JANEIRO de 2027.\n\n\n\n                       A DESEMBARGADORA NO EXERCÍCIO DA PRESIDÊNCIA DO TRIBUNAL REGIONAL DO TRABALHO DA 17.ª REGIÃO,\n                       no uso de suas atribuições legais e regimentais,\n\n\n\n\n                       CONSIDERANDO o disposto no inciso III do artigo 15 do Regimento Interno deste Tribunal; e\n\n\n\n\n                       CONSIDERANDO o disposto nos §2º e §3º do artigo 147, ambos do Regimento Interno deste Tribunal,\n\n\n\n\n                                                                              RESOLVE\n\n\n\n\nCódigo para aferir autenticidade deste caderno: 243298\n\f    4608/2026                                               Tribunal Regional do Trabalho da 17ª Região                                         2\n    Data da Disponibilização: Quarta-feira, 16 de Dezembro de 2026\n\n\n\n\n                       Art. 1º Será observada a seguinte lista de Desembargadores redatores designados e os fornecedores de voto condutor do\n                       mês de JANEIRO 2027:\n\n                       Tribunal Pleno: Desembargadora Fátima Gomes Ferreira\n\n                       1ª Turma: Desembargador Valdir Donizetti Caixeta\n\n                       2ª Turma: Juiz Convocado Ney Alvares Pimenta Filho\n\n                       3ª Turma: Desembargadora Daniele Corrêa Santa Catarina\n\n\n\n\n                       Art. 2º Este Ato entra em vigor na data de sua publicação.\n\n\n\n                       Publique-se no Diário Eletrônico da Justiça do Trabalho (DEJT) - Caderno Administrativo do Tribunal Regional do Trabalho da\n                       17ª Região.\n\n\n\n\n                                                                 Desembargadora Alzenir Bollesi de Plá Loeffler\n\n                                                                          Desembargadora-Presidente\n\n\n\n\n                          Documento assinado eletronicamente por Alzenir Bollesi De Plá Loeffler, Desembargadora Presidente, em 11/12/2026,\n                          às 18:48, conforme art. 1º, III, \"b\", da Lei 11.419/2006.\n\n\n\n\n                         A autenticidade do documento pode ser conferida no site https://www.trt17.jus.br/principal/documentos/autenticidade\n                         informando o código verificador 1366360 e o código CRC 46AF3FEA.\n\n\n\n\nCódigo para aferir autenticidade deste caderno: 243298\n\f    4608/2026                                               Tribunal Regional do Trabalho da 17ª Região                                           3\n    Data da Disponibilização: Quarta-feira, 16 de Dezembro de 2026\n\n\n\n\n                                                 Publicação DEJT SEI - Ato da Presidência\n  Ato da Presidência",
+      "text_truncated": false,
+      "strong_keywords": [],
+      "weak_keywords": [],
+      "score": 10
+    },
+    {
+      "source": "trt17",
+      "orgao": "Tribunal Regional do Trabalho da 17ª Região",
+      "identifica": "Ato SECOR N° 111/2026",
+      "text_resumo": "Ato SECOR N° 111/2026\n\n\n\n\n                                                           TRIBUNAL REGIONAL DO TRABALHO DA 17ª REGIÃO\n\n                                                                 SECOR – Secretaria da Corregedoria Regional\n\n\n\n\n                       Processo: 0000029-98.2026.5.17.0500\n\n                       Assunto(s): Normatização. Regulamentação\n\n                       Especificação: ATOS PRESI SECOR 2026\n\n                       Interessado(s):",
+      "text_truncated": false,
+      "strong_keywords": [],
+      "weak_keywords": [],
+      "score": 10
+    }
+  ]
+}
