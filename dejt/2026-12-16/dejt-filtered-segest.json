@@ -5,29 +5,13 @@
       "status": "no_pdf"
     },
     "csjt": {
-      "status": "ok",
-      "pdf_size_kb": 124,
-      "pdf_text_chars": 28925,
-      "total_atos_detectados": 10,
-      "matched_atos": 2,
-      "headers_sample": [
-        "ATO CONJUNTO TST.CSJT.GP N.º 82, DE 14 DE DEZEMBRO DE 2026",
-        "ATO CONJUNTO TST.CSJT.CGJT N.º 83, DE 14 DE DEZEMBRO DE 2026",
-        "ATO CSJT.GP.SG.SEJUR N.º 24, DE 31 DE MARÇO DE 2026.* (Republicação)",
-        "ATO CONJUNTO TST.CSJT.GP N.º 78, de 9 de DEZEMBRO de 2026.",
-        "ATO CONJUNTO TST.CSJT.GP N.º 79, de 9 de dezembro de 2026.",
-        "ATO CSJT.GP.SG.SETIC N.º 165, DE 9 DE DEZEMBRO de 2026.",
-        "Resolução CSJT nº 425, de 28 de outubro de 2025, e nos atos normativos que a com",
-        "ATO CSJT.GP.SG.SETIC Nº 63/2021* (Republicação)",
-        "Ato CSJT.GP.SG.SETIC nº 34/2023)",
-        "Resolução CSJT nº 425, de 28 de outubro de 2025, e nos atos normativos que a com"
-      ]
+      "status": "no_pdf"
     },
     "tst": {
       "status": "no_pdf"
     }
   },
-  "total_matched": 2,
+  "total_matched": 0,
   "strong_keyword_tags": [
     "planejamento_estrategico",
     "metas_nacionais",
@@ -50,35 +34,5 @@
     "inclusao_diversidade",
     "orcamento_estrategia"
   ],
-  "articles": [
-    {
-      "source": "csjt",
-      "orgao": "Conselho Superior da Justiça do Trabalho",
-      "identifica": "Ato CSJT.GP.SG.SETIC nº 34/2023)",
-      "text_resumo": "Ato CSJT.GP.SG.SETIC nº 34/2023)\n\n\n\nCódigo para aferir autenticidade deste caderno: 243265\n\f    4607/2026                                                Conselho Superior da Justiça do Trabalho                                                7\n    Data da Disponibilização: Terça-feira, 15 de Dezembro de 2026\n\n\n\n\n  A PRESIDENTE DO CONSELHO SUPERIOR DA JUSTIÇA DO TRABALHO, no uso de suas atribuições regimentais,\n\n\n  considerando a Resolução CNJ nº 396, de 7 de junho de 2021, que institui a Estratégia Nacional de Segurança Cibernética do Poder Judiciário -\n  ENSEC-PJ; considerando o disposto na Resolução CSJT nº 292, de 20 de maio de 2021, que dispõe sobre a Política de Governança de\n  Tecnologia da Informação e Comunicação do Conselho Superior da Justiça do Trabalho;\n\n\n  RESOLVE:\n\n\n  Art. 1º É instituído o Subcomitê Nacional de Segurança Cibernética (SNSEC). (Redação alterada pelo art. 1º do Ato CSJT.GP.SG.SETIC nº\n  34/2023)\n\n\n  Art. 2º O SNSEC tem caráter permanente e possui as seguintes atribuições: (Redação alterada pelo art. 1º do Ato CSJT.GP.SG.SETIC nº\n  34/2023)\n\n\n  I - realizar estudos técnicos, pesquisas, levantamentos e análises atinentes à segurança da informação;\n\n\n  II - prestar assessoria técnica aos órgãos da Justiça do Trabalho nas áreas de sua competência, por intermédio da Secretaria de Tecnologia da\n  Informação e Comunicação do CSJT - SETIC;\n\n\n  III - elaborar propostas de normativos e de projetos, estudos técnicos preliminares, termos de referência ou projetos básicos, relatórios e pareceres\n  pertinentes a sua área de atuação; (Redação alterada pelo art. 1º do Ato CSJT.GP.SG.SETIC nº 34/2023)\n\n\n  IV – propor protocolos de gerenciamento de crises cibernéticas, de prevenção a incidentes cibernéticos e de investigação para ilícitos cibernéticos.\n\n\n  Art. 3º A composição do Subcomitê Nacional de Segurança Cibernética (SNSEC), bem como a designação de seu coordenador e vice-\n  coordenador, serão definidas por ato da Presidência do Conselho Superior da Justiça do Trabalho. (Redação alterada pelo Ato\n  CSJT.GP.SG.SETIC nº 165/2026)\n\n\n  Art. 3º-A Para o desenvolvimento dos trabalhos, o Subcomitê terá como Unidade de Apoio Executivo (UAE) a Secretaria de Tecnologia da\n  Informação e Comunicação do CSJT. (Redação inserida pelo art. 2º do Ato CSJT.GP.SG.SETIC nº 34/2023)\n\n\n  Parágrafo único. O Subcomitê deverá observar as diretrizes de governança de tecnologia da informação e comunicação estabelecidas na",
-      "text_truncated": false,
-      "strong_keywords": [
-        "governanca"
-      ],
-      "weak_keywords": [
-        "governanca_geral",
-        "riscos_projetos"
-      ],
-      "score": 17
-    },
-    {
-      "source": "csjt",
-      "orgao": "Conselho Superior da Justiça do Trabalho",
-      "identifica": "ATO CSJT.GP.SG.SETIC N.º 165, DE 9 DE DEZEMBRO de 2026.",
-      "text_resumo": "ATO CSJT.GP.SG.SETIC N.º 165, DE 9 DE DEZEMBRO de 2026.\n\n                                                                                                                        Altera o Ato CSJT.GP.SG.SETIC nº 63, de 28 de julho\n                                                                                                                        de 2021, que institui o Subcomitê Nacional de\n                                                                                                                        Segurança Cibernética (SNSEC).\n\n\n\n\n  O PRESIDENTE DO CONSELHO SUPERIOR DA JUSTIÇA DO TRABALHO, no uso de suas atribuições legais e regimentais,\n\n  considerando a Resolução CSJT nº 425, de 28 de outubro de 2025, que dispõe sobre a Política de Governança de Tecnologia da Informação e\n  Comunicação da Justiça do Trabalho de primeiro e segundo graus e revogou a Resolução CSJT nº 292, de 20 de maio de 2021; e\n\n  considerando o teor do Processo Administrativo SEI n.º 6001906/2023-00,\n\n\n\n  RESOLVE\n\n\n\n  Art. 1º O Ato CSJT.GP.SG.SETIC nº 63, de 28 de julho de 2021, passa a vigorar com as seguintes alterações:\n\n   \"Art. 3º A composição do Subcomitê Nacional de Segurança Cibernética (SNSEC), bem como a designação de seu coordenador e vice-\n  coordenador, serão definidas por ato da Presidência do Conselho Superior da Justiça do Trabalho.\" (NR)\n\n   \"Art. 3º-A. ......................................................................................................\n\n  Parágrafo único. O Subcomitê deverá observar as diretrizes de governança de tecnologia da informação e comunicação estabelecidas na",
-      "text_truncated": false,
-      "strong_keywords": [
-        "governanca"
-      ],
-      "weak_keywords": [
-        "governanca_geral"
-      ],
-      "score": 16
-    }
-  ]
+  "articles": []
 }

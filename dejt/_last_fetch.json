@@ -1,6 +1,6 @@
 {
-  "run_utc": "2026-12-16T22:45:09Z",
-  "expected_publicacao": "2026-12-16",
+  "run_utc": "2026-12-17T14:34:27Z",
+  "expected_publicacao": "2026-12-17",
   "by_label": {
     "trt17": {
       "label": "trt17",
@@ -16,9 +16,10 @@
       "disponibilizacao": "2026-12-15",
       "publicacao": "2026-12-16",
       "date": "2026-12-16",
-      "status": "ok",
-      "path": "dejt/2026-12-16/csjt.pdf",
-      "size_bytes": 127094
+      "status": "pdf_stale",
+      "expected_publicacao": "2026-12-17",
+      "size_bytes": 127094,
+      "content_type": "application/pdf"
     },
     "tst": {
       "label": "tst",
