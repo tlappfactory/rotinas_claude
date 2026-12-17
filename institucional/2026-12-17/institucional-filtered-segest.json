@@ -1,12 +1,12 @@
 {
-  "run_utc": "2026-12-17T18:19:48Z",
+  "run_utc": "2026-12-17T19:59:35Z",
   "lookback_days": 7,
   "desde": "2026-12-10",
   "fontes": {
     "cnj": {
       "status": "ok",
       "endpoint": "https://www.cnj.jus.br/wp-json/wp/v2/posts",
-      "itens_vistos": 52,
+      "itens_vistos": 53,
       "fora_da_janela": 0,
       "selecionados": 0,
       "probe": [
@@ -14,17 +14,17 @@
           "url": "https://www.cnj.jus.br/wp-json/wp/v2/posts?per_page=100&after=2026-12-10T00:00:00&_fields=id,date,link,title,excerpt",
           "http": 200,
           "content_type": "application/json; charset=UTF-8",
-          "bytes": 41313,
-          "inicio": "[{\"id\":441841,\"date\":\"2026-12-17T15:03:15\",\"link\":\"https:\\/\\/www.cnj.jus.br\\/cnj-disponibiliza-relatorio-sobre-centrais-de-vagas-do-socioeducativo\\/\",\"title\":{\"rendered\":\"CNJ disponibiliza relat\\u00f3rio sobre Centrais de Vagas do socioeducativo\"},\"excerpt\":{\"rendered\":\"<p>Presentes em 25 unidades d"
+          "bytes": 42075,
+          "inicio": "[{\"id\":441882,\"date\":\"2026-12-17T16:44:19\",\"link\":\"https:\\/\\/www.cnj.jus.br\\/convergencias-corregedoria-nacional-de-justica-conhece-programas-e-projetos-do-amapa\\/\",\"title\":{\"rendered\":\"Converg\\u00eancias: Corregedoria Nacional de Justi\\u00e7a conhece programas e projetos do Amap\\u00e1\"},\"excerpt\":{"
         },
         {
           "amostra_titulos": [
+            "Convergências: Corregedoria Nacional de Justiça conhece programas e projetos do Amapá",
             "CNJ disponibiliza relatório sobre Centrais de Vagas do socioeducativo",
             "Alvará judicial protege crianças da exploração comercial nas redes sociais",
-            "Magistrados que atuam na área ambiental reúne-se em Brasília para discutir novas ferrament",
+            "Magistrados que atuam na área ambiental reúnem-se em Brasília para discutir novas ferramen",
             "Núcleo 4.0 do TRT-SC supera em 680% média de audiências de instrução por vara",
-            "TJAM inaugura Centro de Práticas Pedagógicas que abrigará atividades da Esmam e da Ejud",
-            "Moradia Legal do TJPE entrega 253 títulos de propriedade em Itaíba"
+            "TJAM inaugura Centro de Práticas Pedagógicas que abrigará atividades da Esmam e da Ejud"
           ]
         }
       ]
