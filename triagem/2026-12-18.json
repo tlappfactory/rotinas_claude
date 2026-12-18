@@ -1,0 +1,11 @@
+{
+ "data": "2026-12-18",
+ "timestamp": "18/12/2026, 11h35 (Brasília)",
+ "aviso": {"destaque": true, "texto": "A edição de 18/12/2026 das fontes oficiais ainda não estava disponível no fechamento desta rotina. Não há atos novos além dos já informados no Boletim de 17/12/2026."},
+ "alto": [],
+ "medio": [],
+ "informativo": [],
+ "monitoramento": [],
+ "fontes_ok": "Nenhuma fonte com edição nova de 18/12/2026. Permanecem os registros do Boletim de 17/12/2026 (DOU Seção 2 de 16/12/2026; DEJT Caderno Administrativo TRT-17 e TST, publicação de 17/12/2026; DJe do CNJ nº 296/2026; acórdãos do TCU até a sessão de 17/12/2026), sem atos adicionais.",
+ "fontes_sem_retorno": "DOU de 17/12/2026 e de 18/12/2026: edição não consultada pela rotina automatizada — conferência manual (in.gov.br/leiturajornal). DEJT publicação de 18/12/2026 (TRT-17, CSJT e TST): edição não consultada — conferência manual em diario.jt.jus.br. DJEN (CSJT), STF e STJ: não consultados pela rotina automatizada — conferência manual (comunica.pje.jus.br; noticias.stf.jus.br; stj.jus.br)."
+}
