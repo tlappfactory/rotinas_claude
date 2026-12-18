@@ -1,0 +1,579 @@
+{
+  "run_utc": "2026-12-18T18:06:31Z",
+  "lookback_days": 4,
+  "desde": "2026-12-14",
+  "ate": "2026-12-18",
+  "fontes": {
+    "djen_csjt": {
+      "status": "error",
+      "endpoint": "https://comunicaapi.pje.jus.br/api/v1/comunicacao",
+      "itens_vistos": 0,
+      "fora_da_janela": 0,
+      "selecionados": 0,
+      "probe": [
+        {
+          "url": "https://comunicaapi.pje.jus.br/api/v1/comunicacao?siglaTribunal=CSJT&dataDisponibilizacaoInicio=2026-12-14&dataDisponibilizacaoFim=2026-12-18&pagina=1&itensPorPagina=100",
+          "http": 403,
+          "content_type": "text/html",
+          "bytes": 986,
+          "inicio": "<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.01 Transitional//EN\" \"http://www.w3.org/TR/html4/loose.dtd\"> <HTML><HEAD><META HTTP-EQUIV=\"Content-Type\" CONTENT=\"text/html; charset=iso-8859-1\"> <TITLE>ERROR"
+        }
+      ]
+    },
+    "dje_cnj": {
+      "status": "ok",
+      "endpoint": "https://www.cnj.jus.br/dje/djeletronico?visaoId=tjdf.djeletronico.comum.internet.apresentacao.VisaoDiarioEletronicoInternetPorData",
+      "itens_vistos": 40,
+      "fora_da_janela": 0,
+      "selecionados": 28,
+      "probe": [
+        {
+          "url": "https://www.cnj.jus.br/dje/djeletronico?visaoId=tjdf.djeletronico.comum.internet.apresentacao.VisaoDiarioEletronicoInternetPorData",
+          "http": 200,
+          "content_type": "text/html;charset=ISO-8859-1",
+          "bytes": 13090,
+          "inicio": "                   <!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Transitional//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd\">   <html lang=\"pt\"> <head> \t<title>CNJ - Conselho Nacional d"
+        },
+        {
+          "edicao": {
+            "ano": "2026",
+            "numero": "299",
+            "data": "2026-12-18",
+            "pdf": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ299_2026-ASSINADO.PDF&statusDoDiario=ASSINADO"
+          }
+        },
+        {
+          "pdf_http": 200,
+          "bytes": 1469091
+        },
+        {
+          "chars_texto": 1367545,
+          "blocos_tematicos": 122
+        }
+      ],
+      "edicao": "299/2026",
+      "data_edicao": "2026-12-18"
+    }
+  },
+  "articles": [
+    {
+      "origem": "dje_cnj",
+      "fonte": "DJE_CNJ",
+      "id": "DJ299_2026#2",
+      "data": "2026-12-18",
+      "tipo": "Diário da Justiça Eletrônico do CNJ",
+      "classe": "",
+      "orgao": "CNJ",
+      "numero_processo": "",
+      "titulo": "DJe CNJ nº 299/2026",
+      "resumo": "Art. 1º Instituir Grupo de Trabalho com a finalidade de elaborar proposta de Protocolo de Atuação do Sistema de Justiça diante do Assédio Judicial contra Jornalistas, Comunicadores e Defensores de Direitos Humanos, voltado a magistrados, membros do Ministério Público e defensores públicos. Art. 2º O Grupo de Trabalho será integrado pelos seguintes membros: I - Daiane Lira, Conselheira supervisora da Política de Comunicação no Poder Judiciário, que o presidirá; II - Camila Monteiro Pullin, Juíza Auxiliar da Presidência do CNJ e coordenadora da política, que exercerá a coordenação executiva; III - Julio José Araújo Junior, Procurador da República, representante do Ministério Público Federal – Procuradoria Federal dos Direitos do Cidadão (PFDC); IV - Charlene Nagae, representante do Instituto Tornavoz; V - Letícia Klein, representante da Associação Brasileira de Jornalismo Investigativo (ABRAJI); VI - Simone Lahorgue, professora da Fundação Getulio Vargas (FGV) Direito Rio; VII - Rafael Mafei, professor da Universidade de São Paulo (USP); VIII - George Marmelstein, Secretário-Geral da Escola Nacional de Formação e Aperfeiçoamento de Magistrados (Enfam); IX - Tom Alexandre Brandão, magistrado do Tribunal de Justiça do Estado de São Paulo (TJSP); X - Luciano Quadrado de Moraes, servidor do gabinete da Conselheira Daiane Lira, que exercerá a secretaria-executiva. § 1º A participação dos integrantes será voluntária, em caráter honorífico e não remunerado. § 2º O Grupo de Trabalho po",
+      "texto_truncated": true,
+      "url": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ299_2026-ASSINADO.PDF&statusDoDiario=ASSINADO",
+      "temas": [
+        "tema_servidor_remuneracao"
+      ],
+      "aviso": "tese não extraída: carece de leitura humana do texto integral"
+    },
+    {
+      "origem": "dje_cnj",
+      "fonte": "DJE_CNJ",
+      "id": "DJ299_2026#3",
+      "data": "2026-12-18",
+      "tipo": "Diário da Justiça Eletrônico do CNJ",
+      "classe": "",
+      "orgao": "CNJ",
+      "numero_processo": "",
+      "titulo": "DJe CNJ nº 299/2026",
+      "resumo": "se encontrem implementados os requisitos para a aposentadoria voluntária. III. Razões de decidir 3. A Comissão Permanente de Eficiência Operacional, Infraestrutura e Gestão de Pessoas apresentou Parecer Técnico acerca dos questionamentos suscitados nos autos, no qual entendeu que o impedimento relativo à iminência de aposentadoria, previsto no art. 2º, VI, da Resolução CNJ nº 603/2024, alcança tanto as hipóteses de aposentadoria compulsória quanto aquelas em que já se encontrem implementados os requisitos para a aposentadoria voluntária. 4. A vedação à candidatura à permuta entre tribunais por magistrados(as) que estejam a até 5 (cinco) anos da aposentadoria visa evitar desequilíbrios atuariais e custos administrativos para o tribunal de destino, bem como preservar a continuidade do serviço público e impedir distorções relacionadas a vantagens remuneratórias e previdenciárias locais, obstando que a movimentação horizontal seja utilizada de forma estratégica para a obtenção de benefícios específicos e configuradora de desvio de finalidade, independentemente de a aposentadoria decorrer do preenchimento dos requisitos para a concessão voluntária ou do atingimento da idade para o afastamento compulsório da atividade judicante. 5. A aposentadoria voluntária constitui faculdade jurídica cujo exercício depende exclusivamente da manifestação de vontade do magistrado. Entretanto, o implemento dos requisitos para a aposentadoria faz surgir a possibilidade de seu exercício a qualquer te",
+      "texto_truncated": true,
+      "url": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ299_2026-ASSINADO.PDF&statusDoDiario=ASSINADO",
+      "temas": [
+        "aposentadoria",
+        "cessao_remocao_permuta",
+        "tema_servidor_remuneracao"
+      ],
+      "aviso": "tese não extraída: carece de leitura humana do texto integral"
+    },
+    {
+      "origem": "dje_cnj",
+      "fonte": "DJE_CNJ",
+      "id": "DJ299_2026#4",
+      "data": "2026-12-18",
+      "tipo": "Diário da Justiça Eletrônico do CNJ",
+      "classe": "",
+      "orgao": "CNJ",
+      "numero_processo": "",
+      "titulo": "DJe CNJ nº 299/2026",
+      "resumo": "a seguir. Conforme assinalado pela Comissão, este Conselho buscou, por ocasião da votação da norma (Ato nº 0008059-64.2024.2.00.0000), delinear a aposentadoria por tempo de contribuição como a modalidade impeditiva da permuta entre magistrados. Contudo, a expressão \"por tempo de contribuição\" não foi reproduzida na redação final da Resolução, circunstância que indica uma escolha redacional consciente, apta a conferir interpretação mais ampla ao conceito de aposentadoria. Desse modo, o impedimento não se restringiria exclusivamente às hipóteses de aposentadoria voluntária. Restou evidente que a vedação à candidatura à permuta entre tribunais por magistrados(as) que estejam a até 5 (cinco) anos da aposentadoria visa evitar desequilíbrios atuariais e custos administrativos para o tribunal de destino, bem como preservar a continuidade do serviço público e impedir distorções relacionadas a vantagens remuneratórias e previdenciárias locais, obstando que a movimentação horizontal seja utilizada de forma estratégica para a obtenção de benefícios específicos e configuradora de desvio de finalidade, independentemente de a aposentadoria decorrer do preenchimento dos requisitos para a concessão voluntária ou do atingimento da idade para o afastamento compulsório da atividade judicante. Embora a consulente sustente que a consideração do simples implemento dos requisitos legais deslocaria o fato jurídico de incidência da vedação da efetiva proximidade da aposentadoria para a mera possibili",
+      "texto_truncated": true,
+      "url": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ299_2026-ASSINADO.PDF&statusDoDiario=ASSINADO",
+      "temas": [
+        "aposentadoria",
+        "averbacao_tempo",
+        "cessao_remocao_permuta",
+        "tema_servidor_remuneracao"
+      ],
+      "aviso": "tese não extraída: carece de leitura humana do texto integral"
+    },
+    {
+      "origem": "dje_cnj",
+      "fonte": "DJE_CNJ",
+      "id": "DJ299_2026#5",
+      "data": "2026-12-18",
+      "tipo": "Diário da Justiça Eletrônico do CNJ",
+      "classe": "",
+      "orgao": "CNJ",
+      "numero_processo": "",
+      "titulo": "DJe CNJ nº 299/2026",
+      "resumo": "automaticamente privado da possibilidade de buscar melhores condições de convivência familiar, desde que a movimentação seja compatível com o interesse público. Essa compreensão não representa privilégio individual, mas reconhecimento de que a gestão de pessoas no Poder Judiciário deve conciliar eficiência administrativa, dignidade da pessoa humana e proteção à família. Sob a perspectiva da isonomia, prevista no art. 5º, caput, da Constituição Federal, a diferenciação entre magistrados deve guardar relação objetiva e proporcional com a finalidade administrativa perseguida. A mera aquisição do direito à aposentadoria voluntária não demonstra, isoladamente, menor comprometimento institucional ou risco concreto à continuidade da prestação jurisdicional, tampouco significa que todos os magistrados nessa condição possuam idêntica perspectiva de permanência na carreira. À luz dessas considerações, entendo que a interpretação mais consentânea com a finalidade da norma e com os princípios da razoabilidade e da proporcionalidade é aquela que restringe o impedimento à permuta ao período quinquenal antecedente à aposentadoria compulsória. A delimitação da restrição à aposentadoria compulsória encontra, ainda, parâmetro de razoabilidade na própria disciplina constitucional de acesso aos tribunais. O art. 101 da Constituição Federal estabelece idade inferior a 70 anos para a escolha dos Ministros do Supremo Tribunal Federal, cuja aposentadoria compulsória ocorre aos 75 anos. Embora se tra",
+      "texto_truncated": true,
+      "url": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ299_2026-ASSINADO.PDF&statusDoDiario=ASSINADO",
+      "temas": [
+        "aposentadoria",
+        "cessao_remocao_permuta",
+        "tema_servidor_remuneracao"
+      ],
+      "aviso": "tese não extraída: carece de leitura humana do texto integral"
+    },
+    {
+      "origem": "dje_cnj",
+      "fonte": "DJE_CNJ",
+      "id": "DJ299_2026#6",
+      "data": "2026-12-18",
+      "tipo": "Diário da Justiça Eletrônico do CNJ",
+      "classe": "",
+      "orgao": "CNJ",
+      "numero_processo": "",
+      "titulo": "DJe CNJ nº 299/2026",
+      "resumo": "definitiva; a declaração de nulidade da prova objetiva na modalidade de remoção, com a aplicação de nova prova ou, de forma subsidiária, a eliminação da nota mínima para os candidatos às vagas de remoção; a determinação de apresentação de diversos documentos que comprovam a disparidade entre as provas de provimento e remoção aplicadas; o reconhecimento da ilegalidade da cláusula de barreira imposta aos candidatos com deficiência e, por fim, a retificação do cronograma do concurso. Caroline Alves Brant e Outros pedem habilitação como terceiros interessados (id 6509272), pugnando pela impossibilidade de flexibilização da comprovação de aprovação no Exame Nacional de Cartórios (ENAC), sob pena de violação aos princípios da vinculação ao edital e segurança jurídica. A Associação dos Povos Indígenas Moradores de Altamira - Pará (AIMA) também requereu a sua habilitação como terceira interessada, ao argumento de que as irregularidades convergentes atingem, direta e indiretamente, os candidatos indígenas representados pela entidade (id 6513518). Em seguida, a Educafro Brasil também solicitou habilitação, porquanto representante da população negra e defensora da pauta étnica, atuando em defesa do cumprimento da Resolução CNJ n. 203/2015 (id 6514503). Na decisão de id 6518738, acolhi os pedidos de ingresso no feito e determinei a intimação do TJPA para que prestasse informações. O TJPA prestou informações aos ids 6523439 - 6523443. Com a finalidade de evitar maiores prejuízos aos inter",
+      "texto_truncated": true,
+      "url": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ299_2026-ASSINADO.PDF&statusDoDiario=ASSINADO",
+      "temas": [
+        "cessao_remocao_permuta"
+      ],
+      "aviso": "tese não extraída: carece de leitura humana do texto integral"
+    },
+    {
+      "origem": "dje_cnj",
+      "fonte": "DJE_CNJ",
+      "id": "DJ299_2026#9",
+      "data": "2026-12-18",
+      "tipo": "Diário da Justiça Eletrônico do CNJ",
+      "classe": "",
+      "orgao": "CNJ",
+      "numero_processo": "",
+      "titulo": "DJe CNJ nº 299/2026",
+      "resumo": "FILHO em desfavor de JUÍZO DO 1º JUIZADO ESPECIAL CÍVEL DA COMARCA DE RONDONÓPOLIS - MT. No caso, faz-se necessária a apresentação da cópia do andamento processual completo e atualizado do processo apontado como moroso para comprovar o excesso de prazo alegado (consulta processual obtida no portal do tribunal ou a certidão emitida pela secretaria do tribunal, contendo, no mínimo, o número do processo, o nome das partes, o juízo e a data do último impulso processual). Registre-se que, nos termos dos artigos 15, 17 e 22 do Regulamento Geral da Corregedoria Nacional de Justiça, será determinado o arquivamento sumário da representação quando o pedido estiver desacompanhado dos documentos exigidos. Ante o exposto, intime-se a parte requerente para, no prazo de 5 (cinco) dias, juntar aos autos a documentação acima especificada, sob pena de arquivamento sumário do presente expediente. Brasília, data registrada no sistema. Ministro BENEDITO GONÇALVES Corregedor Nacional de Justiça N. 0003605-70.2026.2.00.0000 - PEDIDO DE PROVIDÊNCIAS - A: EDSON AUGUSTO FERREIRA ALCANTARA. Adv(s).: MG97650 - EDSON AUGUSTO FERREIRA ALCANTARA. R: TRIBUNAL DE JUSTIÇA DO ESTADO DE MINAS GERAIS - TJMG. Adv(s).: Nao Consta Advogado. T: ASSOCIAÇÃO DOS MAGISTRADOS BRASILEIROS - AMB. Adv(s).: DFDF0046056A - ALBERTO EMANUEL ALBERTIN MALTA. T: CONSELHO FEDERAL DA ORDEM DOS ADVOGADOS DO BRASIL - CFOAB. Adv(s).: DF39915 - PRISCILLA LISBOA PEREIRA, GOGO0029362A - PRISCILLA LISBOA PEREIRA, GOGO0029362A - PRISCILLA L",
+      "texto_truncated": true,
+      "url": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ299_2026-ASSINADO.PDF&statusDoDiario=ASSINADO",
+      "temas": [
+        "tema_servidor_remuneracao"
+      ],
+      "aviso": "tese não extraída: carece de leitura humana do texto integral"
+    },
+    {
+      "origem": "dje_cnj",
+      "fonte": "DJE_CNJ",
+      "id": "DJ299_2026#11",
+      "data": "2026-12-18",
+      "tipo": "Diário da Justiça Eletrônico do CNJ",
+      "classe": "",
+      "orgao": "CNJ",
+      "numero_processo": "",
+      "titulo": "DJe CNJ nº 299/2026",
+      "resumo": "Intimem-se. À Secretaria Processual para as providências cabíveis. Após, arquive-se. Brasília, data registrada pelo sistema. Ministro BENEDITO GONÇALVES Corregedor Nacional de Justiça N. 0008700-81.2026.2.00.0000 - PARECER DE MÉRITO SOBRE ANTEPROJETO DE LEI - A: CORREGEDORIA GERAL DA JUSTIÇA DO ESTADO DE SÃO PAULO - CGJSP. Adv(s).: Nao Consta Advogado. R: CONSELHO NACIONAL DE JUSTIÇA - CNJ. Adv(s).: Nao Consta Advogado. PODER JUDICIÁRIO CONSELHO NACIONAL DE JUSTIÇA PROCESSO: 0008700-81.2026.2.00.0000 CLASSE: PARECER DE MÉRITO SOBRE ANTEPROJETO DE LEI (11890) POLO ATIVO: CORREGEDORIA GERAL DA JUSTIÇA DO ESTADO DE SÃO PAULO - CGJSP POLO PASSIVO: CONSELHO NACIONAL DE JUSTIÇA - CNJ EMENTA PARECER DE MÉRITO SOBRE ANTEPROJETO DE LEI. RESOLUÇÃO CNJ Nº 609/2024. TRIBUNAL DE JUSTIÇA DO ESTADO DE SÃO PAULO. REORGANIZAÇÃO DO REGISTRO CIVIL DAS PESSOAS NATURAIS. OFÍCIO UNIFICADO DE REGISTROS PÚBLICOS (OURP). ACUMULAÇÃO DE REGISTRO CIVIL E REGISTRO DE IMÓVEIS. ART. 26, PARÁGRAFO ÚNICO, DA LEI Nº 8.935/1994. EXTINÇÃO DE SERVENTIAS DISTRITAIS. ART. 44, §§ 2º E 3º, DA LEI Nº 8.935/1994. ADICIONAL DE CUSTO OPERACIONAL. PARECER FAVORÁVEL COM RECOMENDAÇÃO. DECISÃO Trata-se de anteprojeto de lei encaminhado pelo Tribunal de Justiça do Estado de São Paulo (TJSP), por intermédio da Corregedoria-Geral da Justiça (CGJ/SP), para a emissão de parecer de mérito nos termos do art. 1º da Resolução CNJ nº 609/2024 (Id 6806077 e 6806078). O anteprojeto dispõe sobre a reorganização de serventias extrajudici",
+      "texto_truncated": true,
+      "url": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ299_2026-ASSINADO.PDF&statusDoDiario=ASSINADO",
+      "temas": [
+        "tema_servidor_remuneracao"
+      ],
+      "aviso": "tese não extraída: carece de leitura humana do texto integral"
+    },
+    {
+      "origem": "dje_cnj",
+      "fonte": "DJE_CNJ",
+      "id": "DJ299_2026#12",
+      "data": "2026-12-18",
+      "tipo": "Diário da Justiça Eletrônico do CNJ",
+      "classe": "",
+      "orgao": "CNJ",
+      "numero_processo": "",
+      "titulo": "DJe CNJ nº 299/2026",
+      "resumo": "Magalhães Arruda, Jaceguara Dantas, Andréa Cunha Esmeraldo, Paulo Régis Machado Botelho, Fabio Esteves, Ilan Presser, Noemia Porto, Silvio Amorim, Carlos Vinícius Alves Ribeiro, Ulisses Rabaneda, Marcello Terto, Daiane Nogueira de Lira e Rodrigo Badaró. Conselho Nacional de Justiça Autos: PROCEDIMENTO DE CONTROLE ADMINISTRATIVO - 0005806-06.2024.2.00.0000 Requerente: JULIO CESAR COUTINHO GONTIJO Requerido: TRIBUNAL DE JUSTIÇA DO ESTADO DE MINAS GERAIS - TJMG RELATÓRIO Trata-se de julgamento conjunto dos Procedimentos de Controle Administrativo (PCAs) 0005532-42.2024.2.00.0000, 0005806-06.2024.2.00.0000, 0006124-86.2024.2.00.0000, 0006575-14.2024.2.00.0000, 0006645-31.2024.2.00.0000, 0007772-04.2024.2.00.0000 e 0001767-29.2025.2.00.0000, bem como dos Pedidos de Providências (PPs) 0002070-43.2025.2.00.0000 e 0006236-21.2025.2.00.0000, nos quais se discute, basicamente, a situação de delegatários de serventias extrajudiciais do Estado de Minas Gerais nomeados após a Constituição da República de 1988, sem prévia aprovação em concurso público de provas e títulos. Os feitos foram reunidos por prevenção, tendo em vista a conexão por identidade material. Para facilitar a análise, cumpre apresentar um breve resumo da tese jurídica central em comum, seguido do relatório de cada feito separadamente, iniciando- se pelos pedidos de providência, já que têm alcance mais abrangente, porquanto englobam todas as delegações cuja investidura ocorreu sem a observância da exigência constitucional ",
+      "texto_truncated": true,
+      "url": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ299_2026-ASSINADO.PDF&statusDoDiario=ASSINADO",
+      "temas": [
+        "tema_servidor_remuneracao"
+      ],
+      "aviso": "tese não extraída: carece de leitura humana do texto integral"
+    },
+    {
+      "origem": "dje_cnj",
+      "fonte": "DJE_CNJ",
+      "id": "DJ299_2026#13",
+      "data": "2026-12-18",
+      "tipo": "Diário da Justiça Eletrônico do CNJ",
+      "classe": "",
+      "orgao": "CNJ",
+      "numero_processo": "",
+      "titulo": "DJe CNJ nº 299/2026",
+      "resumo": "Justiça reconhecer a inconstitucionalidade incidental (não abstrata) e declarar as vacâncias das serventias assim outorgadas. Em suas razões, afirmou estar inscrito no certâme em questão após ter sido aprovado no Exame Nacional dos Cartórios (ENAC) e teceu considerações acerca da situação dos cartórios do Estado Mineiro, apontando que haveria 276 (duzentas e setenta e seis) serventias mineiras cujos responsáveis foram designados por ato efetivo do Governador, com base no art. 66 da ADCT da Constituição Estadual, em ofensa ao disposto ao art. 263, § 3º, da Constituição da República/88, além de contrariar a Resolução CNJ n. 80/2009 e o entendimento firmado pelo Supremo Tribunal Federal na ADI 4.300/DF. Sustentou, com base nesse entendimento, que \"[e]ventuais investiduras sem concurso público (de provimento ou de remoção), mesmo que estivessem em conformidade com a legislação estadual e que tenham sido implementadas antes do advento da Lei nº 8.935/94, são inconstitucionais\". Defendeu a competência do CNJ ao declarar vagas as serventias providas em desconformidade com a Constituição de 1988 por meio da Resolução n. 80/09, discorrendo longamente sobre suas atribuições constitucionais, normativas e regimentais. Ressaltou, ainda, que a exigência de prévia aprovação em concurso também deve ser observada para efeito da acumulação de serventias prevista na Lei Complementar Estadual n. 166/2022, em conformidade com o entendimento firmado pelo STF na ADI 7655-SP/2024. Com base nessas al",
+      "texto_truncated": true,
+      "url": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ299_2026-ASSINADO.PDF&statusDoDiario=ASSINADO",
+      "temas": [
+        "cessao_remocao_permuta",
+        "tema_servidor_remuneracao"
+      ],
+      "aviso": "tese não extraída: carece de leitura humana do texto integral"
+    },
+    {
+      "origem": "dje_cnj",
+      "fonte": "DJE_CNJ",
+      "id": "DJ299_2026#14",
+      "data": "2026-12-18",
+      "tipo": "Diário da Justiça Eletrônico do CNJ",
+      "classe": "",
+      "orgao": "CNJ",
+      "numero_processo": "",
+      "titulo": "DJe CNJ nº 299/2026",
+      "resumo": "antes referida, na condição de terceira interessada, pelos mesmos argumentos já relatados, que apresentou manifestações posteriores (Ids. 5793749, 6060446, 6370417 e 6604577). Despacho do Exmo. Sr. Corregedor Nacional de Justiça (Id. 6393383), reportando-se ao parecer lançado nos autos do Pedido de Providências n° 0002070-43.2025.2.00.0000. Deduzido pedido liminar superveniente (Id. 6696049), que foi indeferido (Id. 6708010). PCA 0005806-06.2024.2.00.0000: Procedimento de Controle Administrativo (PCA) instaurado por Júlio César Coutinho Gontijo, Oficial de Registro Civil das Pessoas Naturais, Interdições e Tutelas da Comarca de Carmo do Paranaíba/MG, objetivando ver reconhecida a irregularidade do provimento do 1º Tabelionato de Notas da Comarca de Carmo do Paranaíba/MG. Para tanto, sustentou a inconstitucionalidade da outorga de delegação da referida unidade cartorária em nome de Jussara Marcia Resende, em 28/11/1990, por ato do Governador de Minas Gerais, com fundamento no art. 66 do ADCT da Constituição Estadual Mineira (já revogado pela EC n. 69/2004), sem prévia aprovação em concurso público para o exercício da função, contrariando o disposto no art. 236, § 3º, da Constituição/88. Aduziu que a referida serventia teria sido declarada vaga pela Resolução CNJ n. 80/2009, cuja validade foi reconhecida na decisão proferida na Ação Direta de Inconstitucionalidade (ADI) 4.300/DF. No mais, reproduziu praticamente os mesmos argumentos já relatos, com base no referido julgamento, ",
+      "texto_truncated": true,
+      "url": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ299_2026-ASSINADO.PDF&statusDoDiario=ASSINADO",
+      "temas": [
+        "tema_servidor_remuneracao"
+      ],
+      "aviso": "tese não extraída: carece de leitura humana do texto integral"
+    },
+    {
+      "origem": "dje_cnj",
+      "fonte": "DJE_CNJ",
+      "id": "DJ299_2026#15",
+      "data": "2026-12-18",
+      "tipo": "Diário da Justiça Eletrônico do CNJ",
+      "classe": "",
+      "orgao": "CNJ",
+      "numero_processo": "",
+      "titulo": "DJe CNJ nº 299/2026",
+      "resumo": "delegação. De conseguinte, pleiteou a sua acumulação à serventia titularizada pelo postulante (Registro de Títulos e Documentos e Civil das Pessoas Jurídicas de Diamantina/MG), nos termos do ART 300-D da Lei Complementar 59/2001 de MG e art. 5º da Resolução nº 1.011/2022 do Órgão Especial do Tribunal de Justiça de MG. O TJMG prestou informações (Ids. 5796926), reportando-se ao parecer já lançado nos autos do PCA nº 0005532-42.2024.2.00.0000, as quais foram refutadas pela parte autora (Id. 5816552). Na sequência, registre-se que foram juntadas inúmeras petições pela requerente (Ids. 5819401, 5907170, 6156935, 6195146 e 6794028) e encaminhado o feito à Corregedoria Nacional de Justiça para parecer (Id. 5903750). Por fim, foi admitido o ingresso da ASSOCIAÇÃO DOS NOTÁRIOS E REGISTRADORES, DELEGADOS EFETIVOS, CONFORME ARTIGO 66, § 2º, DOS ATOS DAS DISPOSIÇÕES CONSTITUCIONAIS TRANSITÓRIAS DA CONSTITUIÇÃO DO ESTADO DE MINAS GERAIS, como terceira interessada, que apresentou diversas manifestações posteriores (Ids. 5797821, 5826063, 6058653, 6231199, 6370431, 6604745 e 6623874). PCA 0006645-31.2024.2.00.0000: Procedimento apresentado por Gabriela Oliveira Silva Vasconcelos e Outros, na condição de aprovados no Concurso Público de Provas e Títulos de Outorga das Delegações das Serventias Extrajudiciais do Estado de Minas Gerais (Edital 2019), objetivando a declaração de vacância das serventias extrajudiciais de Registros de Imóveis das Comarcas de Bonfim/MG, Camanducaia/MG, Carmo do C",
+      "texto_truncated": true,
+      "url": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ299_2026-ASSINADO.PDF&statusDoDiario=ASSINADO",
+      "temas": [
+        "tema_servidor_remuneracao"
+      ],
+      "aviso": "tese não extraída: carece de leitura humana do texto integral"
+    },
+    {
+      "origem": "dje_cnj",
+      "fonte": "DJE_CNJ",
+      "id": "DJ299_2026#16",
+      "data": "2026-12-18",
+      "tipo": "Diário da Justiça Eletrônico do CNJ",
+      "classe": "",
+      "orgao": "CNJ",
+      "numero_processo": "",
+      "titulo": "DJe CNJ nº 299/2026",
+      "resumo": "de decidir. 3. A ação judicial anterior e pendente que põe em causa a validade da mesma outorga impede o conhecimento do pedido de vacância e de suas consequências. O impedimento alcança também a pretensão de acumulação que depende da invalidação da mesma outorga, ainda que haja diversidade de partes. A suspensão do processo judicial mantém o impedimento. A extinção definitiva de ações judiciais sem exame do mérito permite a apreciação administrativa, observados os demais pressupostos. 4. A ação de Palma e o IRDR sobre a legitimidade da associação autora não abrangem todos os títulos mineiros. A improcedência definitiva da ação coletiva estadual do Ministério Público deve ser observada nos limites do que se decidiu. O julgamento não validou individualmente as 539 investiduras ali relacionadas. 5. A ADI 4.300/DF vincula a fiscalização do provimento desde 5.10.1988. A autoridade signatária não dispensa a verificação da data da vaga, da natureza do título e do concurso. Cabe ao TJMG decidir cada situação, observado o contraditório. A revisão de decisão nominativa do CNJ depende de prévia submissão ao órgão nacional. As novas vagas autônomas destinam-se ao concurso subsequente. Compete ao Tribunal aplicar as regras de acumulação. IV. Dispositivo e tese. 6. Quatro PCAs integralmente não conhecidos. Três PCAs conhecidos em parte e, na parte conhecida, parcialmente procedentes. Pedidos de providências estaduais parcialmente conhecidos e, nessa extensão, parcialmente procedentes. Det",
+      "texto_truncated": true,
+      "url": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ299_2026-ASSINADO.PDF&statusDoDiario=ASSINADO",
+      "temas": [
+        "tema_servidor_remuneracao"
+      ],
+      "aviso": "tese não extraída: carece de leitura humana do texto integral"
+    },
+    {
+      "origem": "dje_cnj",
+      "fonte": "DJE_CNJ",
+      "id": "DJ299_2026#17",
+      "data": "2026-12-18",
+      "tipo": "Diário da Justiça Eletrônico do CNJ",
+      "classe": "",
+      "orgao": "CNJ",
+      "numero_processo": "",
+      "titulo": "DJe CNJ nº 299/2026",
+      "resumo": "notariais e de registro e exige concurso público de provas e títulos para ingresso na atividade por provimento ou remoção (art. 236, §§ 1º e 3º). A fiscalização dos órgãos judiciários responsáveis por esses serviços insere-se na competência deste Conselho (art. 103-B, § 4º, II e III). No julgamento da ADI 4.300/DF, em 7 de agosto de 2024, o Supremo Tribunal Federal reafirmou a incidência da exigência de concurso desde 5 de outubro de 1988, inclusive no período anterior à Lei nº 8.935/1994. A longa duração do exercício não supre a falta de concurso exigido diretamente pela Constituição. O parágrafo único do art. 91 do Regimento Interno ressalva, precisamente, a hipótese de afronta direta à Constituição. O art. 66, § 2º, do ADCT mineiro, posteriormente revogado pela EC estadual nº 69/2004, não constitui fundamento jurídico suficiente para converter substituição em titularidade após 5 de outubro de 1988. O fato de o governador haver assinado a outorga, porém, não demonstra por si só a inexistência de concurso. Deve-se verificar em qual unidade e em que qualidade o interessado ingressou, quando se abriu a vaga, a que cargo se referia eventual certame e qual ato lhe atribuiu a titularidade. A aprovação como escrevente não equivale à aprovação para o ofício de titular. Também importa estabelecer a cronologia da legislação mineira. A Lei nº 13.724, de 20 de outubro de 2000, regulamentou o art. 66, § 2º, do ADCT estadual e serviu de fundamento ao provimento governamental de 10 de out",
+      "texto_truncated": true,
+      "url": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ299_2026-ASSINADO.PDF&statusDoDiario=ASSINADO",
+      "temas": [
+        "cessao_remocao_permuta",
+        "substituicao_fc_cc",
+        "tema_servidor_remuneracao"
+      ],
+      "aviso": "tese não extraída: carece de leitura humana do texto integral"
+    },
+    {
+      "origem": "dje_cnj",
+      "fonte": "DJE_CNJ",
+      "id": "DJ299_2026#18",
+      "data": "2026-12-18",
+      "tipo": "Diário da Justiça Eletrônico do CNJ",
+      "classe": "",
+      "orgao": "CNJ",
+      "numero_processo": "",
+      "titulo": "DJe CNJ nº 299/2026",
+      "resumo": "recriada, ainda não instalada, e o TJMG identificou regime próprio para a hipótese de vacância. Caberá observar o art. 300-L, § 4º, da LC mineira nº 59/2001 e, em procedimento próprio, deliberar sobre eventual desinstalação, destinação do acervo e continuidade do serviço. Não se pode antecipar sua anexação ao RTD/RCPJ de Arcos (Parecer CGJ nº 2.708/2024 e Decisão CGJ nº 26.067/2024, Id. 5768437, pp. 158-165). PCA 0005806-06.2024.2.00.0000 ? Carmo do Paranaíba. A certidão registra a outorga do 1º Tabelionato de Notas a Jussara Márcia Resende em 28 de novembro de 1990 e o exercício em 12 de dezembro (Id. 5732132). A ACP 0035353-72.2013.8.13.0143 foi ajuizada pela ANDECC em 3 de setembro de 2013 e contém pedido específico contra a titular. Houve sentença de parcial procedência em 24 de outubro de 2018, apelação de Jussara e suspensão do recurso. O próprio requerente Júlio figura como interessado na instância recursal. O PCA foi protocolado em setembro de 2024. A entrega das atribuições ao Registro Civil pressupõe desconstituir a outorga ainda discutida em juízo. Não conheço do procedimento (Ids. 5768587, p. 2, 5768591/92 e 6870008, item 39). PCA 0006124-86.2024.2.00.0000 ? Ouro Fino. A própria Ana Cristina Rafful ajuizou, em 26 de junho de 2024, a ação 5156307-45.2024.8.13.0024 contra o Estado e Rita de Cássia Vicentini Quaglia de Carvalho. Pediu a anulação da outorga, a vacância do Registro de Imóveis e sua acumulação ao serviço que titulariza. A tutela foi indeferida em 10 de ",
+      "texto_truncated": true,
+      "url": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ299_2026-ASSINADO.PDF&statusDoDiario=ASSINADO",
+      "temas": [
+        "tema_servidor_remuneracao"
+      ],
+      "aviso": "tese não extraída: carece de leitura humana do texto integral"
+    },
+    {
+      "origem": "dje_cnj",
+      "fonte": "DJE_CNJ",
+      "id": "DJ299_2026#22",
+      "data": "2026-12-18",
+      "tipo": "Diário da Justiça Eletrônico do CNJ",
+      "classe": "",
+      "orgao": "CNJ",
+      "numero_processo": "",
+      "titulo": "DJe CNJ nº 299/2026",
+      "resumo": "do governador, então, nunca teve base jurídica para sequer existir no plano da constitucionalidade. No quadro resumido pelo Órgão Censor Nacional, a referida norma estadual é materialmente incompatível com a Constituição Federal, teve sua eficácia retroagida a zero pela cautelar do STF e, ao fim, foi retirada do ordenamento. Não subsiste, pois, qualquer manto jurídico que possa ter amparado as delegações literalmente doadas por ato do Chefe do Executivo Estadual. Em acréscimo, a Corregedoria Nacional de Justiça enumera mais um vício de competência, consubstanciado na inconstitucionalidade absoluta de qualquer entendimento que admita que um ato de governador, desprovido de qualquer base constitucional, possa convalidar ou gerar efeitos. Veja-se (Id. 6393248 - PP 0002070-43.2025.2.00.0000): Há, ainda, um vício adicional de competência. A Constituição, tal como uniformizado pela ADI 4.300, atribui ao Poder Judiciário a realização dos concursos e a investidura nas serventias, sem participação do Poder Executivo. Mesmo que se abstraísse, por hipótese, a invalidade intrínseca da Lei nº 13.724/2000, atos de \"delegação efetiva\" praticados diretamente pelo Governador após 1988 padecem de incompetência absoluta da autoridade outorgante, o que reforça a natureza insanável da nulidade. Assim, sob qualquer ângulo ? material (ausência de concurso), formal (incompetência) e hierárquico (colisão com a Constituição, suspensão ex tunc e posterior revogação da lei estadual) ?, os provimentos la",
+      "texto_truncated": true,
+      "url": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ299_2026-ASSINADO.PDF&statusDoDiario=ASSINADO",
+      "temas": [
+        "tema_servidor_remuneracao"
+      ],
+      "aviso": "tese não extraída: carece de leitura humana do texto integral"
+    },
+    {
+      "origem": "dje_cnj",
+      "fonte": "DJE_CNJ",
+      "id": "DJ299_2026#24",
+      "data": "2026-12-18",
+      "tipo": "Diário da Justiça Eletrônico do CNJ",
+      "classe": "",
+      "orgao": "CNJ",
+      "numero_processo": "",
+      "titulo": "DJe CNJ nº 299/2026",
+      "resumo": "Benedito Gonçalves, Kátia Magalhães Arruda, Jaceguara Dantas, Andréa Cunha Esmeraldo, Paulo Régis Machado Botelho, Fabio Esteves, Ilan Presser, Noemia Porto, Silvio Amorim, Carlos Vinícius Alves Ribeiro, Ulisses Rabaneda, Marcello Terto, Daiane Nogueira de Lira e Rodrigo Badaró. Conselho Nacional de Justiça Autos: PROCEDIMENTO DE CONTROLE ADMINISTRATIVO - 0006124-86.2024.2.00.0000 Requerente: ANA CRISTINA RAFFUL Requerido: TRIBUNAL DE JUSTICA DO ESTADO DE MINAS GERAIS RELATÓRIO Trata-se de julgamento conjunto dos Procedimentos de Controle Administrativo (PCAs) 0005532-42.2024.2.00.0000, 0005806-06.2024.2.00.0000, 0006124-86.2024.2.00.0000, 0006575-14.2024.2.00.0000, 0006645-31.2024.2.00.0000, 0007772-04.2024.2.00.0000 e 0001767-29.2025.2.00.0000, bem como dos Pedidos de Providências (PPs) 0002070-43.2025.2.00.0000 e 0006236-21.2025.2.00.0000, nos quais se discute, basicamente, a situação de delegatários de serventias extrajudiciais do Estado de Minas Gerais nomeados após a Constituição da República de 1988, sem prévia aprovação em concurso público de provas e títulos. Os feitos foram reunidos por prevenção, tendo em vista a conexão por identidade material. Para facilitar a análise, cumpre apresentar um breve resumo da tese jurídica central em comum, seguido do relatório de cada feito separadamente, iniciando- se pelos pedidos de providência, já que têm alcance mais abrangente, porquanto englobam todas as delegações cuja investidura ocorreu sem a observância da exigência const",
+      "texto_truncated": true,
+      "url": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ299_2026-ASSINADO.PDF&statusDoDiario=ASSINADO",
+      "temas": [
+        "tema_servidor_remuneracao"
+      ],
+      "aviso": "tese não extraída: carece de leitura humana do texto integral"
+    },
+    {
+      "origem": "dje_cnj",
+      "fonte": "DJE_CNJ",
+      "id": "DJ299_2026#25",
+      "data": "2026-12-18",
+      "tipo": "Diário da Justiça Eletrônico do CNJ",
+      "classe": "",
+      "orgao": "CNJ",
+      "numero_processo": "",
+      "titulo": "DJe CNJ nº 299/2026",
+      "resumo": "Justiça reconhecer a inconstitucionalidade incidental (não abstrata) e declarar as vacâncias das serventias assim outorgadas. Em suas razões, afirmou estar inscrito no certâme em questão após ter sido aprovado no Exame Nacional dos Cartórios (ENAC) e teceu considerações acerca da situação dos cartórios do Estado Mineiro, apontando que haveria 276 (duzentas e setenta e seis) serventias mineiras cujos responsáveis foram designados por ato efetivo do Governador, com base no art. 66 da ADCT da Constituição Estadual, em ofensa ao disposto ao art. 263, § 3º, da Constituição da República/88, além de contrariar a Resolução CNJ n. 80/2009 e o entendimento firmado pelo Supremo Tribunal Federal na ADI 4.300/DF. Sustentou, com base nesse entendimento, que \"[e]ventuais investiduras sem concurso público (de provimento ou de remoção), mesmo que estivessem em conformidade com a legislação estadual e que tenham sido implementadas antes do advento da Lei nº 8.935/94, são inconstitucionais\". Defendeu a competência do CNJ ao declarar vagas as serventias providas em desconformidade com a Constituição de 1988 por meio da Resolução n. 80/09, discorrendo longamente sobre suas atribuições constitucionais, normativas e regimentais. Ressaltou, ainda, que a exigência de prévia aprovação em concurso também deve ser observada para efeito da acumulação de serventias prevista na Lei Complementar Estadual n. 166/2022, em conformidade com o entendimento firmado pelo STF na ADI 7655-SP/2024. Com base nessas al",
+      "texto_truncated": true,
+      "url": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ299_2026-ASSINADO.PDF&statusDoDiario=ASSINADO",
+      "temas": [
+        "cessao_remocao_permuta",
+        "tema_servidor_remuneracao"
+      ],
+      "aviso": "tese não extraída: carece de leitura humana do texto integral"
+    },
+    {
+      "origem": "dje_cnj",
+      "fonte": "DJE_CNJ",
+      "id": "DJ299_2026#26",
+      "data": "2026-12-18",
+      "tipo": "Diário da Justiça Eletrônico do CNJ",
+      "classe": "",
+      "orgao": "CNJ",
+      "numero_processo": "",
+      "titulo": "DJe CNJ nº 299/2026",
+      "resumo": "antes referida, na condição de terceira interessada, pelos mesmos argumentos já relatados, que apresentou manifestações posteriores (Ids. 5793749, 6060446, 6370417 e 6604577). Despacho do Exmo. Sr. Corregedor Nacional de Justiça (Id. 6393383), reportando-se ao parecer lançado nos autos do Pedido de Providências n° 0002070-43.2025.2.00.0000. Deduzido pedido liminar superveniente (Id. 6696049), que foi indeferido (Id. 6708010). PCA 0005806-06.2024.2.00.0000: Procedimento de Controle Administrativo (PCA) instaurado por Júlio César Coutinho Gontijo, Oficial de Registro Civil das Pessoas Naturais, Interdições e Tutelas da Comarca de Carmo do Paranaíba/MG, objetivando ver reconhecida a irregularidade do provimento do 1º Tabelionato de Notas da Comarca de Carmo do Paranaíba/MG. Para tanto, sustentou a inconstitucionalidade da outorga de delegação da referida unidade cartorária em nome de Jussara Marcia Resende, em 28/11/1990, por ato do Governador de Minas Gerais, com fundamento no art. 66 do ADCT da Constituição Estadual Mineira (já revogado pela EC n. 69/2004), sem prévia aprovação em concurso público para o exercício da função, contrariando o disposto no art. 236, § 3º, da Constituição/88. Aduziu que a referida serventia teria sido declarada vaga pela Resolução CNJ n. 80/2009, cuja validade foi reconhecida na decisão proferida na Ação Direta de Inconstitucionalidade (ADI) 4.300/DF. No mais, reproduziu praticamente os mesmos argumentos já relatos, com base no referido julgamento, ",
+      "texto_truncated": true,
+      "url": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ299_2026-ASSINADO.PDF&statusDoDiario=ASSINADO",
+      "temas": [
+        "tema_servidor_remuneracao"
+      ],
+      "aviso": "tese não extraída: carece de leitura humana do texto integral"
+    },
+    {
+      "origem": "dje_cnj",
+      "fonte": "DJE_CNJ",
+      "id": "DJ299_2026#27",
+      "data": "2026-12-18",
+      "tipo": "Diário da Justiça Eletrônico do CNJ",
+      "classe": "",
+      "orgao": "CNJ",
+      "numero_processo": "",
+      "titulo": "DJe CNJ nº 299/2026",
+      "resumo": "delegação. De conseguinte, pleiteou a sua acumulação à serventia titularizada pelo postulante (Registro de Títulos e Documentos e Civil das Pessoas Jurídicas de Diamantina/MG), nos termos do ART 300-D da Lei Complementar 59/2001 de MG e art. 5º da Resolução nº 1.011/2022 do Órgão Especial do Tribunal de Justiça de MG. O TJMG prestou informações (Ids. 5796926), reportando-se ao parecer já lançado nos autos do PCA nº 0005532-42.2024.2.00.0000, as quais foram refutadas pela parte autora (Id. 5816552). Na sequência, registre-se que foram juntadas inúmeras petições pela requerente (Ids. 5819401, 5907170, 6156935, 6195146 e 6794028) e encaminhado o feito à Corregedoria Nacional de Justiça para parecer (Id. 5903750). Por fim, foi admitido o ingresso da ASSOCIAÇÃO DOS NOTÁRIOS E REGISTRADORES, DELEGADOS EFETIVOS, CONFORME ARTIGO 66, § 2º, DOS ATOS DAS DISPOSIÇÕES CONSTITUCIONAIS TRANSITÓRIAS DA CONSTITUIÇÃO DO ESTADO DE MINAS GERAIS, como terceira interessada, que apresentou diversas manifestações posteriores (Ids. 5797821, 5826063, 6058653, 6231199, 6370431, 6604745 e 6623874). PCA 0006645-31.2024.2.00.0000: Procedimento apresentado por Gabriela Oliveira Silva Vasconcelos e Outros, na condição de aprovados no Concurso Público de Provas e Títulos de Outorga das Delegações das Serventias Extrajudiciais do Estado de Minas Gerais (Edital 2019), objetivando a declaração de vacância das serventias extrajudiciais de Registros de Imóveis das Comarcas de Bonfim/MG, Camanducaia/MG, Carmo do C",
+      "texto_truncated": true,
+      "url": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ299_2026-ASSINADO.PDF&statusDoDiario=ASSINADO",
+      "temas": [
+        "tema_servidor_remuneracao"
+      ],
+      "aviso": "tese não extraída: carece de leitura humana do texto integral"
+    },
+    {
+      "origem": "dje_cnj",
+      "fonte": "DJE_CNJ",
+      "id": "DJ299_2026#28",
+      "data": "2026-12-18",
+      "tipo": "Diário da Justiça Eletrônico do CNJ",
+      "classe": "",
+      "orgao": "CNJ",
+      "numero_processo": "",
+      "titulo": "DJe CNJ nº 299/2026",
+      "resumo": "de decidir. 3. A ação judicial anterior e pendente que põe em causa a validade da mesma outorga impede o conhecimento do pedido de vacância e de suas consequências. O impedimento alcança também a pretensão de acumulação que depende da invalidação da mesma outorga, ainda que haja diversidade de partes. A suspensão do processo judicial mantém o impedimento. A extinção definitiva de ações judiciais sem exame do mérito permite a apreciação administrativa, observados os demais pressupostos. 4. A ação de Palma e o IRDR sobre a legitimidade da associação autora não abrangem todos os títulos mineiros. A improcedência definitiva da ação coletiva estadual do Ministério Público deve ser observada nos limites do que se decidiu. O julgamento não validou individualmente as 539 investiduras ali relacionadas. 5. A ADI 4.300/DF vincula a fiscalização do provimento desde 5.10.1988. A autoridade signatária não dispensa a verificação da data da vaga, da natureza do título e do concurso. Cabe ao TJMG decidir cada situação, observado o contraditório. A revisão de decisão nominativa do CNJ depende de prévia submissão ao órgão nacional. As novas vagas autônomas destinam-se ao concurso subsequente. Compete ao Tribunal aplicar as regras de acumulação. IV. Dispositivo e tese. 6. Quatro PCAs integralmente não conhecidos. Três PCAs conhecidos em parte e, na parte conhecida, parcialmente procedentes. Pedidos de providências estaduais parcialmente conhecidos e, nessa extensão, parcialmente procedentes. Det",
+      "texto_truncated": true,
+      "url": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ299_2026-ASSINADO.PDF&statusDoDiario=ASSINADO",
+      "temas": [
+        "tema_servidor_remuneracao"
+      ],
+      "aviso": "tese não extraída: carece de leitura humana do texto integral"
+    },
+    {
+      "origem": "dje_cnj",
+      "fonte": "DJE_CNJ",
+      "id": "DJ299_2026#29",
+      "data": "2026-12-18",
+      "tipo": "Diário da Justiça Eletrônico do CNJ",
+      "classe": "",
+      "orgao": "CNJ",
+      "numero_processo": "",
+      "titulo": "DJe CNJ nº 299/2026",
+      "resumo": "notariais e de registro e exige concurso público de provas e títulos para ingresso na atividade por provimento ou remoção (art. 236, §§ 1º e 3º). A fiscalização dos órgãos judiciários responsáveis por esses serviços insere-se na competência deste Conselho (art. 103-B, § 4º, II e III). No julgamento da ADI 4.300/DF, em 7 de agosto de 2024, o Supremo Tribunal Federal reafirmou a incidência da exigência de concurso desde 5 de outubro de 1988, inclusive no período anterior à Lei nº 8.935/1994. A longa duração do exercício não supre a falta de concurso exigido diretamente pela Constituição. O parágrafo único do art. 91 do Regimento Interno ressalva, precisamente, a hipótese de afronta direta à Constituição. O art. 66, § 2º, do ADCT mineiro, posteriormente revogado pela EC estadual nº 69/2004, não constitui fundamento jurídico suficiente para converter substituição em titularidade após 5 de outubro de 1988. O fato de o governador haver assinado a outorga, porém, não demonstra por si só a inexistência de concurso. Deve-se verificar em qual unidade e em que qualidade o interessado ingressou, quando se abriu a vaga, a que cargo se referia eventual certame e qual ato lhe atribuiu a titularidade. A aprovação como escrevente não equivale à aprovação para o ofício de titular. Também importa estabelecer a cronologia da legislação mineira. A Lei nº 13.724, de 20 de outubro de 2000, regulamentou o art. 66, § 2º, do ADCT estadual e serviu de fundamento ao provimento governamental de 10 de out",
+      "texto_truncated": true,
+      "url": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ299_2026-ASSINADO.PDF&statusDoDiario=ASSINADO",
+      "temas": [
+        "cessao_remocao_permuta",
+        "substituicao_fc_cc",
+        "tema_servidor_remuneracao"
+      ],
+      "aviso": "tese não extraída: carece de leitura humana do texto integral"
+    },
+    {
+      "origem": "dje_cnj",
+      "fonte": "DJE_CNJ",
+      "id": "DJ299_2026#30",
+      "data": "2026-12-18",
+      "tipo": "Diário da Justiça Eletrônico do CNJ",
+      "classe": "",
+      "orgao": "CNJ",
+      "numero_processo": "",
+      "titulo": "DJe CNJ nº 299/2026",
+      "resumo": "recriada, ainda não instalada, e o TJMG identificou regime próprio para a hipótese de vacância. Caberá observar o art. 300-L, § 4º, da LC mineira nº 59/2001 e, em procedimento próprio, deliberar sobre eventual desinstalação, destinação do acervo e continuidade do serviço. Não se pode antecipar sua anexação ao RTD/RCPJ de Arcos (Parecer CGJ nº 2.708/2024 e Decisão CGJ nº 26.067/2024, Id. 5768437, pp. 158-165). PCA 0005806-06.2024.2.00.0000 ? Carmo do Paranaíba. A certidão registra a outorga do 1º Tabelionato de Notas a Jussara Márcia Resende em 28 de novembro de 1990 e o exercício em 12 de dezembro (Id. 5732132). A ACP 0035353-72.2013.8.13.0143 foi ajuizada pela ANDECC em 3 de setembro de 2013 e contém pedido específico contra a titular. Houve sentença de parcial procedência em 24 de outubro de 2018, apelação de Jussara e suspensão do recurso. O próprio requerente Júlio figura como interessado na instância recursal. O PCA foi protocolado em setembro de 2024. A entrega das atribuições ao Registro Civil pressupõe desconstituir a outorga ainda discutida em juízo. Não conheço do procedimento (Ids. 5768587, p. 2, 5768591/92 e 6870008, item 39). PCA 0006124-86.2024.2.00.0000 ? Ouro Fino. A própria Ana Cristina Rafful ajuizou, em 26 de junho de 2024, a ação 5156307-45.2024.8.13.0024 contra o Estado e Rita de Cássia Vicentini Quaglia de Carvalho. Pediu a anulação da outorga, a vacância do Registro de Imóveis e sua acumulação ao serviço que titulariza. A tutela foi indeferida em 10 de ",
+      "texto_truncated": true,
+      "url": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ299_2026-ASSINADO.PDF&statusDoDiario=ASSINADO",
+      "temas": [
+        "tema_servidor_remuneracao"
+      ],
+      "aviso": "tese não extraída: carece de leitura humana do texto integral"
+    },
+    {
+      "origem": "dje_cnj",
+      "fonte": "DJE_CNJ",
+      "id": "DJ299_2026#34",
+      "data": "2026-12-18",
+      "tipo": "Diário da Justiça Eletrônico do CNJ",
+      "classe": "",
+      "orgao": "CNJ",
+      "numero_processo": "",
+      "titulo": "DJe CNJ nº 299/2026",
+      "resumo": "do governador, então, nunca teve base jurídica para sequer existir no plano da constitucionalidade. No quadro resumido pelo Órgão Censor Nacional, a referida norma estadual é materialmente incompatível com a Constituição Federal, teve sua eficácia retroagida a zero pela cautelar do STF e, ao fim, foi retirada do ordenamento. Não subsiste, pois, qualquer manto jurídico que possa ter amparado as delegações literalmente doadas por ato do Chefe do Executivo Estadual. Em acréscimo, a Corregedoria Nacional de Justiça enumera mais um vício de competência, consubstanciado na inconstitucionalidade absoluta de qualquer entendimento que admita que um ato de governador, desprovido de qualquer base constitucional, possa convalidar ou gerar efeitos. Veja-se (Id. 6393248 - PP 0002070-43.2025.2.00.0000): Há, ainda, um vício adicional de competência. A Constituição, tal como uniformizado pela ADI 4.300, atribui ao Poder Judiciário a realização dos concursos e a investidura nas serventias, sem participação do Poder Executivo. Mesmo que se abstraísse, por hipótese, a invalidade intrínseca da Lei nº 13.724/2000, atos de \"delegação efetiva\" praticados diretamente pelo Governador após 1988 padecem de incompetência absoluta da autoridade outorgante, o que reforça a natureza insanável da nulidade. Assim, sob qualquer ângulo ? material (ausência de concurso), formal (incompetência) e hierárquico (colisão com a Constituição, suspensão ex tunc e posterior revogação da lei estadual) ?, os provimentos la",
+      "texto_truncated": true,
+      "url": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ299_2026-ASSINADO.PDF&statusDoDiario=ASSINADO",
+      "temas": [
+        "tema_servidor_remuneracao"
+      ],
+      "aviso": "tese não extraída: carece de leitura humana do texto integral"
+    },
+    {
+      "origem": "dje_cnj",
+      "fonte": "DJE_CNJ",
+      "id": "DJ299_2026#36",
+      "data": "2026-12-18",
+      "tipo": "Diário da Justiça Eletrônico do CNJ",
+      "classe": "",
+      "orgao": "CNJ",
+      "numero_processo": "",
+      "titulo": "DJe CNJ nº 299/2026",
+      "resumo": "Edson Fachin. Plenário Virtual, 4 de dezembro de 2026. Votaram os Excelentíssimos Conselheiros Edson Fachin, Benedito Gonçalves, Kátia Magalhães Arruda, Jaceguara Dantas, Andréa Cunha Esmeraldo, Paulo Régis Machado Botelho, Fabio Esteves, Ilan Presser, Noemia Porto, Silvio Amorim, Carlos Vinícius Alves Ribeiro, Ulisses Rabaneda, Marcello Terto, Daiane Nogueira de Lira e Rodrigo Badaró. Conselho Nacional de Justiça Autos: PROCEDIMENTO DE CONTROLE ADMINISTRATIVO - 0006575-14.2024.2.00.0000 Requerente: MICHELLY PEREIRA MELO Requerido: TRIBUNAL DE JUSTIÇA DO ESTADO DE MINAS GERAIS - TJMG RELATÓRIO Trata-se de julgamento conjunto dos Procedimentos de Controle Administrativo (PCAs) 0005532-42.2024.2.00.0000, 0005806-06.2024.2.00.0000, 0006124-86.2024.2.00.0000, 0006575-14.2024.2.00.0000, 0006645-31.2024.2.00.0000, 0007772-04.2024.2.00.0000 e 0001767-29.2025.2.00.0000, bem como dos Pedidos de Providências (PPs) 0002070-43.2025.2.00.0000 e 0006236-21.2025.2.00.0000, nos quais se discute, basicamente, a situação de delegatários de serventias extrajudiciais do Estado de Minas Gerais nomeados após a Constituição da República de 1988, sem prévia aprovação em concurso público de provas e títulos. Os feitos foram reunidos por prevenção, tendo em vista a conexão por identidade material. Para facilitar a análise, cumpre apresentar um breve resumo da tese jurídica central em comum, seguido do relatório de cada feito separadamente, iniciando- se pelos pedidos de providência, já que têm alcance",
+      "texto_truncated": true,
+      "url": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ299_2026-ASSINADO.PDF&statusDoDiario=ASSINADO",
+      "temas": [
+        "tema_servidor_remuneracao"
+      ],
+      "aviso": "tese não extraída: carece de leitura humana do texto integral"
+    },
+    {
+      "origem": "dje_cnj",
+      "fonte": "DJE_CNJ",
+      "id": "DJ299_2026#37",
+      "data": "2026-12-18",
+      "tipo": "Diário da Justiça Eletrônico do CNJ",
+      "classe": "",
+      "orgao": "CNJ",
+      "numero_processo": "",
+      "titulo": "DJe CNJ nº 299/2026",
+      "resumo": "oferecer tais serventias em certame público nem promover a retificação do Edital n. 1/2024, senão que competiria ao Conselho Nacional de Justiça reconhecer a inconstitucionalidade incidental (não abstrata) e declarar as vacâncias das serventias assim outorgadas. Em suas razões, afirmou estar inscrito no certâme em questão após ter sido aprovado no Exame Nacional dos Cartórios (ENAC) e teceu considerações acerca da situação dos cartórios do Estado Mineiro, apontando que haveria 276 (duzentas e setenta e seis) serventias mineiras cujos responsáveis foram designados por ato efetivo do Governador, com base no art. 66 da ADCT da Constituição Estadual, em ofensa ao disposto ao art. 263, § 3º, da Constituição da República/88, além de contrariar a Resolução CNJ n. 80/2009 e o entendimento firmado pelo Supremo Tribunal Federal na ADI 4.300/DF. Sustentou, com base nesse entendimento, que \"[e]ventuais investiduras sem concurso público (de provimento ou de remoção), mesmo que estivessem em conformidade com a legislação estadual e que tenham sido implementadas antes do advento da Lei nº 8.935/94, são inconstitucionais\". Defendeu a competência do CNJ ao declarar vagas as serventias providas em desconformidade com a Constituição de 1988 por meio da Resolução n. 80/09, discorrendo longamente sobre suas atribuições constitucionais, normativas e regimentais. Ressaltou, ainda, que a exigência de prévia aprovação em concurso também deve ser observada para efeito da acumulação de serventias previ",
+      "texto_truncated": true,
+      "url": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ299_2026-ASSINADO.PDF&statusDoDiario=ASSINADO",
+      "temas": [
+        "cessao_remocao_permuta",
+        "tema_servidor_remuneracao"
+      ],
+      "aviso": "tese não extraída: carece de leitura humana do texto integral"
+    },
+    {
+      "origem": "dje_cnj",
+      "fonte": "DJE_CNJ",
+      "id": "DJ299_2026#38",
+      "data": "2026-12-18",
+      "tipo": "Diário da Justiça Eletrônico do CNJ",
+      "classe": "",
+      "orgao": "CNJ",
+      "numero_processo": "",
+      "titulo": "DJe CNJ nº 299/2026",
+      "resumo": "encaminhado o feito à Corregedoria Nacional de Justiça para parecer (Id. 5779768). Houve também o pedido de ingresso da mesma associação antes referida, na condição de terceira interessada, pelos mesmos argumentos já relatados, que apresentou manifestações posteriores (Ids. 5793749, 6060446, 6370417 e 6604577). Despacho do Exmo. Sr. Corregedor Nacional de Justiça (Id. 6393383), reportando-se ao parecer lançado nos autos do Pedido de Providências n° 0002070-43.2025.2.00.0000. Deduzido pedido liminar superveniente (Id. 6696049), que foi indeferido (Id. 6708010). PCA 0005806-06.2024.2.00.0000: Procedimento de Controle Administrativo (PCA) instaurado por Júlio César Coutinho Gontijo, Oficial de Registro Civil das Pessoas Naturais, Interdições e Tutelas da Comarca de Carmo do Paranaíba/MG, objetivando ver reconhecida a irregularidade do provimento do 1º Tabelionato de Notas da Comarca de Carmo do Paranaíba/MG. Para tanto, sustentou a inconstitucionalidade da outorga de delegação da referida unidade cartorária em nome de Jussara Marcia Resende, em 28/11/1990, por ato do Governador de Minas Gerais, com fundamento no art. 66 do ADCT da Constituição Estadual Mineira (já revogado pela EC n. 69/2004), sem prévia aprovação em concurso público para o exercício da função, contrariando o disposto no art. 236, § 3º, da Constituição/88. Aduziu que a referida serventia teria sido declarada vaga pela Resolução CNJ n. 80/2009, cuja validade foi reconhecida na decisão proferida na Ação Direta de ",
+      "texto_truncated": true,
+      "url": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ299_2026-ASSINADO.PDF&statusDoDiario=ASSINADO",
+      "temas": [
+        "tema_servidor_remuneracao"
+      ],
+      "aviso": "tese não extraída: carece de leitura humana do texto integral"
+    },
+    {
+      "origem": "dje_cnj",
+      "fonte": "DJE_CNJ",
+      "id": "DJ299_2026#39",
+      "data": "2026-12-18",
+      "tipo": "Diário da Justiça Eletrônico do CNJ",
+      "classe": "",
+      "orgao": "CNJ",
+      "numero_processo": "",
+      "titulo": "DJe CNJ nº 299/2026",
+      "resumo": "declaração incidental de inconstitucionalidade do art. 66 do ADCT da Constituição Estadual de Minas Gerais, para fins de perda da mencionada delegação. De conseguinte, pleiteou a sua acumulação à serventia titularizada pelo postulante (Registro de Títulos e Documentos e Civil das Pessoas Jurídicas de Diamantina/MG), nos termos do ART 300-D da Lei Complementar 59/2001 de MG e art. 5º da Resolução nº 1.011/2022 do Órgão Especial do Tribunal de Justiça de MG. O TJMG prestou informações (Ids. 5796926), reportando-se ao parecer já lançado nos autos do PCA nº 0005532-42.2024.2.00.0000, as quais foram refutadas pela parte autora (Id. 5816552). Na sequência, registre-se que foram juntadas inúmeras petições pela requerente (Ids. 5819401, 5907170, 6156935, 6195146 e 6794028) e encaminhado o feito à Corregedoria Nacional de Justiça para parecer (Id. 5903750). Por fim, foi admitido o ingresso da ASSOCIAÇÃO DOS NOTÁRIOS E REGISTRADORES, DELEGADOS EFETIVOS, CONFORME ARTIGO 66, § 2º, DOS ATOS DAS DISPOSIÇÕES CONSTITUCIONAIS TRANSITÓRIAS DA CONSTITUIÇÃO DO ESTADO DE MINAS GERAIS, como terceira interessada, que apresentou diversas manifestações posteriores (Ids. 5797821, 5826063, 6058653, 6231199, 6370431, 6604745 e 6623874). PCA 0006645-31.2024.2.00.0000: Procedimento apresentado por Gabriela Oliveira Silva Vasconcelos e Outros, na condição de aprovados no Concurso Público de Provas e Títulos de Outorga das Delegações das Serventias Extrajudiciais do Estado de Minas Gerais (Edital 2019), obj",
+      "texto_truncated": true,
+      "url": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ299_2026-ASSINADO.PDF&statusDoDiario=ASSINADO",
+      "temas": [
+        "tema_servidor_remuneracao"
+      ],
+      "aviso": "tese não extraída: carece de leitura humana do texto integral"
+    },
+    {
+      "origem": "dje_cnj",
+      "fonte": "DJE_CNJ",
+      "id": "DJ299_2026#40",
+      "data": "2026-12-18",
+      "tipo": "Diário da Justiça Eletrônico do CNJ",
+      "classe": "",
+      "orgao": "CNJ",
+      "numero_processo": "",
+      "titulo": "DJe CNJ nº 299/2026",
+      "resumo": "conferidas pelo governador ou pela Presidência do TJMG e a quem compete decidir a vacância, a acumulação e a oferta em concurso. III. Razões de decidir. 3. A ação judicial anterior e pendente que põe em causa a validade da mesma outorga impede o conhecimento do pedido de vacância e de suas consequências. O impedimento alcança também a pretensão de acumulação que depende da invalidação da mesma outorga, ainda que haja diversidade de partes. A suspensão do processo judicial mantém o impedimento. A extinção definitiva de ações judiciais sem exame do mérito permite a apreciação administrativa, observados os demais pressupostos. 4. A ação de Palma e o IRDR sobre a legitimidade da associação autora não abrangem todos os títulos mineiros. A improcedência definitiva da ação coletiva estadual do Ministério Público deve ser observada nos limites do que se decidiu. O julgamento não validou individualmente as 539 investiduras ali relacionadas. 5. A ADI 4.300/DF vincula a fiscalização do provimento desde 5.10.1988. A autoridade signatária não dispensa a verificação da data da vaga, da natureza do título e do concurso. Cabe ao TJMG decidir cada situação, observado o contraditório. A revisão de decisão nominativa do CNJ depende de prévia submissão ao órgão nacional. As novas vagas autônomas destinam-se ao concurso subsequente. Compete ao Tribunal aplicar as regras de acumulação. IV. Dispositivo e tese. 6. Quatro PCAs integralmente não conhecidos. Três PCAs conhecidos em parte e, na parte co",
+      "texto_truncated": true,
+      "url": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ299_2026-ASSINADO.PDF&statusDoDiario=ASSINADO",
+      "temas": [
+        "tema_servidor_remuneracao"
+      ],
+      "aviso": "tese não extraída: carece de leitura humana do texto integral"
+    }
+  ],
+  "total_matched": 28
+}
