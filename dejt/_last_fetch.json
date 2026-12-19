@@ -1,33 +1,33 @@
 {
-  "run_utc": "2026-12-18T19:59:50Z",
-  "expected_publicacao": "2026-12-18",
+  "run_utc": "2026-12-19T17:34:34Z",
+  "expected_publicacao": "2026-12-19",
   "by_label": {
     "trt17": {
       "label": "trt17",
-      "disponibilizacao": "2026-12-17",
-      "publicacao": "2026-12-18",
-      "date": "2026-12-18",
+      "disponibilizacao": "2026-12-18",
+      "publicacao": "2026-12-21",
+      "date": "2026-12-21",
       "status": "ok",
-      "path": "dejt/2026-12-18/trt17.pdf",
-      "size_bytes": 171297
+      "path": "dejt/2026-12-21/trt17.pdf",
+      "size_bytes": 1380806
     },
     "csjt": {
       "label": "csjt",
-      "disponibilizacao": "2026-12-17",
-      "publicacao": "2026-12-18",
-      "date": "2026-12-18",
+      "disponibilizacao": "2026-12-18",
+      "publicacao": "2026-12-21",
+      "date": "2026-12-21",
       "status": "ok",
-      "path": "dejt/2026-12-18/csjt.pdf",
-      "size_bytes": 107779
+      "path": "dejt/2026-12-21/csjt.pdf",
+      "size_bytes": 4738173
     },
     "tst": {
       "label": "tst",
-      "disponibilizacao": "2026-12-17",
-      "publicacao": "2026-12-18",
-      "date": "2026-12-18",
+      "disponibilizacao": "2026-12-18",
+      "publicacao": "2026-12-21",
+      "date": "2026-12-21",
       "status": "ok",
-      "path": "dejt/2026-12-18/tst.pdf",
-      "size_bytes": 111085
+      "path": "dejt/2026-12-21/tst.pdf",
+      "size_bytes": 113909
     }
   }
 }
