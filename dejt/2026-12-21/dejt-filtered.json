@@ -63,23 +63,10 @@
       ]
     },
     "tst": {
-      "status": "ok",
-      "pdf_size_kb": 111,
-      "pdf_text_chars": 13557,
-      "total_atos_detectados": 7,
-      "matched_atos": 1,
-      "headers_sample": [
-        "ATO GDGSET.GP Nº 776, DE 17 DE DEZEMBRO DE 2026",
-        "ATO GDGSET.GP Nº 780, DE 17 DE DEZEMBRO DE 2026",
-        "ATO GDGSET.GP Nº 777, DE 17 DE DEZEMBRO DE 2026",
-        "ATO GDGSET.GP Nº 778, DE 17 DE DEZEMBRO DE 2026",
-        "ATO GDGSET.GP Nº 781, DE 17 DE DEZEMBRO DE 2026",
-        "ATO GDGSET.GP Nº 779, DE 17 DE DEZEMBRO DE 2026",
-        "RESOLUÇÃO ADMINISTRATIVA Nº 3.033, DE 14 DE DEZEMBRO DE 2026."
-      ]
+      "status": "no_pdf"
     }
   },
-  "total_matched": 42,
+  "total_matched": 41,
   "strong_keyword_tags": [
     "aposentadoria",
     "pensao",
@@ -173,18 +160,6 @@
       "text_truncated": false,
       "strong_keywords": [
         "auxilios_pessoal"
-      ],
-      "weak_keywords": [],
-      "score": 15
-    },
-    {
-      "source": "tst",
-      "orgao": "Tribunal Superior do Trabalho",
-      "identifica": "RESOLUÇÃO ADMINISTRATIVA Nº 3.033, DE 14 DE DEZEMBRO DE 2026.",
-      "text_resumo": "RESOLUÇÃO ADMINISTRATIVA Nº 3.033, DE 14 DE DEZEMBRO DE 2026.\n\n                                                                              Referenda o despacho proferido no Processo Administrativo SEI nº\n                                                                              6008730/2026-00, relativo ao pagamento da Parcela de Valorização por\n                                                                              Tempo de Antiguidade na Carreira – PVTAC aos pensionistas de Ministros.\n\n\n  O EGRÉGIO PLENO DO TRIBUNAL SUPERIOR DO TRABALHO, em Sessão Ordinária hoje realizada, sob a Presidência do Excelentíssimo\n  Senhor Ministro Luiz Philippe Vieira de Mello Filho, presentes os Excelentíssimos Senhores Ministros Ives Gandra da Silva Martins Filho, Maria\n  Cristina Irigoyen Peduzzi, Lelio Bentes Corrêa, Mauricio Godinho Delgado, Augusto César Leite de Carvalho, Delaíde Alves Miranda Arantes,\n  Hugo Carlos Scheuermann, Alexandre de Souza Agra Belmonte, Douglas Alencar Rodrigues, Maria Helena Mallmann, Breno Medeiros, Alexandre\n  Luiz Ramos, Evandro Pereira Valadão Lopes, Amaury Rodrigues Pinto Junior, Alberto Bastos Balazeiro, Morgana de Almeida, Sergio Pinto\n  Martins, Liana Chaib, Antônio Fabrício de Matos Gonçalves e Margareth Rodrigues Costa, e a Excelentíssima Senhora Teresa Cristina D’Almeida\n  Basteiro, Vice-Procuradora-Geral do Trabalho,\n\n  RESOLVE\n\n  Referendar o despacho proferido em 2 de dezembro de 2026 pelo Excelentíssimo Senhor Ministro Presidente do Tribunal, no Processo\n  Administrativo SEI nº 6008730/2026-00, que determinou que o pagamento da Parcela de Valorização por Tempo de Antiguidade na Carreira –\n  PVTAC aos pensionistas de Ministros seja efetuado de forma integral, observada a respectiva cota-parte, tendo por base de cálculo o subsídio do\n  cargo, com efeitos financeiros retroativos ao início da implementação da vantagem neste Tribunal, ocorrida em maio de 2026.\n\n  Publique-se.\n\n\n\n                                                          LUIZ PHILIPPE VIEIRA DE MELLO FILHO\n\n                                                   Ministro Presidente do Tribunal Superior do Trabalho\n\n\n\n\n                                                                              ÍNDICE\n\n\n   Presidência                                                            1\n    Ato                                                                   1\n     Ato_Pres                                                             1\n   Secretaria do Tribunal Pleno, do Órgão                                 3\n   Especial e da Seção Especializada em\n   Dissídios Coletivos\n    Resolução                                                             3\n     Resolução Administrativa                                             3\n\n\n\n\nCódigo para aferir autenticidade deste caderno: 243386",
-      "text_truncated": false,
-      "strong_keywords": [
-        "pensao"
       ],
       "weak_keywords": [],
       "score": 15

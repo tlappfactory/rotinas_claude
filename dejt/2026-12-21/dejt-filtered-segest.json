@@ -63,20 +63,7 @@
       ]
     },
     "tst": {
-      "status": "ok",
-      "pdf_size_kb": 111,
-      "pdf_text_chars": 13557,
-      "total_atos_detectados": 7,
-      "matched_atos": 0,
-      "headers_sample": [
-        "ATO GDGSET.GP Nº 776, DE 17 DE DEZEMBRO DE 2026",
-        "ATO GDGSET.GP Nº 780, DE 17 DE DEZEMBRO DE 2026",
-        "ATO GDGSET.GP Nº 777, DE 17 DE DEZEMBRO DE 2026",
-        "ATO GDGSET.GP Nº 778, DE 17 DE DEZEMBRO DE 2026",
-        "ATO GDGSET.GP Nº 781, DE 17 DE DEZEMBRO DE 2026",
-        "ATO GDGSET.GP Nº 779, DE 17 DE DEZEMBRO DE 2026",
-        "RESOLUÇÃO ADMINISTRATIVA Nº 3.033, DE 14 DE DEZEMBRO DE 2026."
-      ]
+      "status": "no_pdf"
     }
   },
   "total_matched": 44,
