@@ -1,0 +1,12 @@
+{
+  "run_utc": "2026-12-21T21:38:59Z",
+  "lookback_days": 14,
+  "cutoff_date": "2026-12-07",
+  "endpoint": "https://dados-abertos.apps.tcu.gov.br/api/acordao/recupera-acordaos",
+  "pages_fetched": 3,
+  "items_seen": 1000,
+  "min_date_seen": "2026-11-17",
+  "max_date_seen": "2026-12-02",
+  "total_matched": 0,
+  "articles": []
+}

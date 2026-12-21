@@ -1,0 +1,610 @@
+{
+  "run_utc": "2026-12-21T21:39:10Z",
+  "lookback_days": 4,
+  "desde": "2026-12-17",
+  "ate": "2026-12-21",
+  "fontes": {
+    "djen_csjt": {
+      "status": "error",
+      "endpoint": "https://comunicaapi.pje.jus.br/api/v1/comunicacao",
+      "itens_vistos": 0,
+      "fora_da_janela": 0,
+      "selecionados": 0,
+      "probe": [
+        {
+          "url": "https://comunicaapi.pje.jus.br/api/v1/comunicacao?siglaTribunal=CSJT&dataDisponibilizacaoInicio=2026-12-17&dataDisponibilizacaoFim=2026-12-21&pagina=1&itensPorPagina=100",
+          "http": 403,
+          "content_type": "text/html",
+          "bytes": 986,
+          "inicio": "<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.01 Transitional//EN\" \"http://www.w3.org/TR/html4/loose.dtd\"> <HTML><HEAD><META HTTP-EQUIV=\"Content-Type\" CONTENT=\"text/html; charset=iso-8859-1\"> <TITLE>ERROR"
+        }
+      ]
+    },
+    "dje_cnj": {
+      "status": "ok",
+      "endpoint": "https://www.cnj.jus.br/dje/djeletronico?visaoId=tjdf.djeletronico.comum.internet.apresentacao.VisaoDiarioEletronicoInternetPorData",
+      "itens_vistos": 38,
+      "fora_da_janela": 0,
+      "selecionados": 30,
+      "probe": [
+        {
+          "url": "https://www.cnj.jus.br/dje/djeletronico?visaoId=tjdf.djeletronico.comum.internet.apresentacao.VisaoDiarioEletronicoInternetPorData",
+          "http": 200,
+          "content_type": "text/html;charset=ISO-8859-1",
+          "bytes": 13090,
+          "inicio": "                   <!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Transitional//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd\">   <html lang=\"pt\"> <head> \t<title>CNJ - Conselho Nacional d"
+        },
+        {
+          "edicao": {
+            "ano": "2026",
+            "numero": "303",
+            "data": "2026-12-21",
+            "pdf": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ303_2026-ASSINADO.PDF&statusDoDiario=ASSINADO"
+          }
+        },
+        {
+          "pdf_http": 200,
+          "bytes": 775894
+        },
+        {
+          "chars_texto": 292130,
+          "blocos_tematicos": 38
+        }
+      ],
+      "edicao": "303/2026",
+      "data_edicao": "2026-12-21"
+    }
+  },
+  "articles": [
+    {
+      "origem": "dje_cnj",
+      "fonte": "DJE_CNJ",
+      "id": "DJ303_2026#1",
+      "data": "2026-12-21",
+      "tipo": "Diário da Justiça Eletrônico do CNJ",
+      "classe": "",
+      "orgao": "CNJ",
+      "numero_processo": "",
+      "titulo": "DJe CNJ nº 303/2026",
+      "resumo": "Às dez horas e oito minutos do dia dezessete de novembro de dois mil e vinte e seis, reuniu-se o plenário do Conselho Nacional de Justiça - CNJ, em sua sede, localizada no Setor Administração Federal - SAF Sul, Quadra 2, Lotes 5/6, Brasília/DF. Presentes o Presidente Conselheiro Luiz Edson Fachin, Conselheiro Benedito Gonçalves, Conselheira Kátia Magalhães Arruda, Conselheira Jaceguara Dantas da Silva, Conselheiro Fabio Francisco Esteves, Conselheiro Ilan Presser, Conselheira Noemia Aparecida Garcia Porto, Conselheiro Silvio Amorim Junior, Conselheiro Marcello Terto, Conselheira Daiane Nogueira de Lira e Conselheiro Luiz Rodrigo Badaró Almeida de Castro. A Conselheira Andréa Cunha Esmeraldo participou por videoconferência. Ausentes, justificadamente, os Conselheiros Paulo Régis Machado Botelho, Carlos Vinícius Alves Ribeiro e Ulisses Rabaneda dos Santos. Presente a Secretária-Geral do Conselho Nacional de Justiça Clara Mota. Presentes o Subprocurador-Geral da República José Adonis Callou de Araújo Sá e a Secretária-Geral do Conselho Federal da Ordem dos Advogados do Brasil, Roseline Rabelo de Jesus Morais. O Presidente, Ministro Edson Fachin, registrou as seguintes presenças: Juiz Cristiano Vilhalba Flores, Vice-Presidente de Planejamento Estratégico da Associação dos Magistrados Brasileiros; Juiz Valter Souza Pugliesi, Presidente da Associação Nacional das Magistradas e dos Magistrados da Justiça do Trabalho; Juiz Régis de Souza Araujo, Diretor de Assuntos Legislativos da As",
+      "texto_truncated": true,
+      "url": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ303_2026-ASSINADO.PDF&statusDoDiario=ASSINADO",
+      "temas": [
+        "tema_servidor_remuneracao"
+      ],
+      "aviso": "tese não extraída: carece de leitura humana do texto integral"
+    },
+    {
+      "origem": "dje_cnj",
+      "fonte": "DJE_CNJ",
+      "id": "DJ303_2026#2",
+      "data": "2026-12-21",
+      "tipo": "Diário da Justiça Eletrônico do CNJ",
+      "classe": "",
+      "orgao": "CNJ",
+      "numero_processo": "",
+      "titulo": "DJe CNJ nº 303/2026",
+      "resumo": "CAIO RIOEI YAMAGUCHI FERREIRA - OAB SP315210 THAIS CRISTINA BEZERRA TAVARES - OAB SP494735 Assunto: TJES - Revisão - Pena - Remoção compulsória - PAD n.º 0003614-48.2022.8.08.0000 - Ausência de quórum - Desproporcionalidade. Decisão: “O Conselho, por unanimidade, julgou improcedente o pedido, nos termos do voto do Relator. Ausentes, justificadamente, os Conselheiros Paulo Régis Machado Botelho, Carlos Vinícius Alves Ribeiro e Ulisses Rabaneda. Presidiu o julgamento o Ministro Edson Fachin. Plenário, 17 de novembro de 2026.” Sustentou oralmente pelo Requerente, o Advogado Caio Rioei Yamaguchi Ferreira - OAB/SP 315.210. Em seguida, prosseguiu-se no julgamento dos processos pautados, cujos resultados foram registrados abaixo: REVISÃO DISCIPLINAR 0006594-20.2024.2.00.0000 Relator: CONSELHEIRO ILAN PRESSER Requerente: VALERIANO CEZÁRIO BOLZAN Requerido: TRIBUNAL DE JUSTIÇA DO ESTADO DO ESPÍRITO SANTO – TJES Advogados: ANDERSON BEZERRA LOPES - OAB SP274537 CAIO RIOEI YAMAGUCHI FERREIRA - OAB SP315210 THAIS CRISTINA BEZERRA TAVARES - OAB SP494735 Assunto: TJES - Revisão - Penalidade - Aposentadoria compulsória - Magistrado - PAD n.º 0003612-78.2022.8.08.0000 (PJe n.º 0000458-76.2022.2.00.0808) - Parcialidade - Cerceamento de defesa - Suspeição de testemunhas. Decisão: “Após a antecipação da parte dispositiva do voto pelo Relator, no sentido da improcedência do pedido, e da sustentação oral pelo requente, o Conselho, por unanimidade, suspendeu o julgamento para retomá-lo em sessão se",
+      "texto_truncated": true,
+      "url": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ303_2026-ASSINADO.PDF&statusDoDiario=ASSINADO",
+      "temas": [
+        "aposentadoria",
+        "cessao_remocao_permuta",
+        "tema_servidor_remuneracao"
+      ],
+      "aviso": "tese não extraída: carece de leitura humana do texto integral"
+    },
+    {
+      "origem": "dje_cnj",
+      "fonte": "DJE_CNJ",
+      "id": "DJ303_2026#3",
+      "data": "2026-12-21",
+      "tipo": "Diário da Justiça Eletrônico do CNJ",
+      "classe": "",
+      "orgao": "CNJ",
+      "numero_processo": "",
+      "titulo": "DJe CNJ nº 303/2026",
+      "resumo": "abertura do Mês Nacional do Júri realizou-se no Tribunal de Justiça de Goiás. Estivemos presentes com o Conselheiro Carlos Vinícius, além, claro, do Presidente do Tribunal de Justiça daquele estado, o Desembargador Leandro Crispim. Merece destaque o esforço constante dos tribunais para enfrentar esse estoque processual. A equipe do CNJ realizou visitas a diversos tribunais para discutir as melhores iniciativas e otimizar o julgamento desse tipo de crime. Os encontros contaram com a participação de todos os atores envolvidos: o Ministério Público, a Defensoria Pública, a OAB, órgãos de segurança pública e órgãos periciais. E, apenas para ilustrar, nós temos aproximadamente 200.000 processos em curso, dos quais 17.000 há mais de 15 anos. Esse é um esforço que precisa continuar para fazermos frente a esse acervo. Esses números revelam que o Mês Nacional do Júri não pode ser compreendido apenas como um esforço concentrado para melhoria de indicadores de produtividade. Mais do que resultados quantitativos, representa o fortalecimento da atuação coordenada e estratégica do sistema de Justiça, a reunir magistrados e servidores, Ministério Público, Defensoria, Advocacia e as instituições envolvidas na persecução penal. A iniciativa contribui para conferir visibilidade à realidade dos processos de homicídio, identificar gargalos estruturais e estimular a disseminação de boas práticas de gestão e organização judiciária. Trata-se de uma política que ultrapassa a realização de um esforço",
+      "texto_truncated": true,
+      "url": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ303_2026-ASSINADO.PDF&statusDoDiario=ASSINADO",
+      "temas": [
+        "tema_servidor_remuneracao"
+      ],
+      "aviso": "tese não extraída: carece de leitura humana do texto integral"
+    },
+    {
+      "origem": "dje_cnj",
+      "fonte": "DJE_CNJ",
+      "id": "DJ303_2026#4",
+      "data": "2026-12-21",
+      "tipo": "Diário da Justiça Eletrônico do CNJ",
+      "classe": "",
+      "orgao": "CNJ",
+      "numero_processo": "",
+      "titulo": "DJe CNJ nº 303/2026",
+      "resumo": "RECURSOS ADMINISTRATIVOS NO PEDIDO DE PROVIDÊNCIAS 0006398-60.2018.2.00.0000 Relator: CONSELHEIRO BENEDITO GONÇALVES Requerente: PEDRO VALLS FEU ROSA Requerido: TRIBUNAL DE JUSTIÇA DO ESTADO DO ESPÍRITO SANTO – TJES Interessados: ESTADO DO ESPÍRITO SANTO ASSOCIAÇÃO DOS PROCURADORES DO ESTADO DO ESPÍRITO SANTO - APES SINDICATO DOS SERVIDORES PÚBLICOS DO PODER JUDICIÁRIO NO ESTADO DO ESPÍRITO SANTO - SINDIJUDICIÁRIO - ES SINDICATO DOS TRABALHADORES E SERVIDORES PÚBLICOS DO ESTADO DO ESPÍRITO SANTO - SINDIPÚBLICOS SINDIUPES - SINDICATO DOS TRABALHADORES EM EDUCAÇÃO PÚBLICA DO ESPÍRITO SANTO ASSOCIAÇÃO DOS SUBTENENTES E SARGENTOS DA POLÍCIA MILITAR E BOMBEIRO MILITAR DO ESTADO DO ESPÍRITO SANTO - ASSES Advogado: ALEXANDRE NOGUEIRA ALVES - OAB ES7030 CLÁUDIO PENEDO MADUREIRA - OAB ES11377 LUIZ HENRIQUE MIGUEL PAVAN - OAB ES14943 LUIZ CLÁUDIO SILVA ALLEMAND - OAB ES7142 e OABDF59037 MARCEL BRITZ - OAB RJ106946 ROBERTO ANTONIO BUSATO - OAB PR7680 e OAB DF28208 SÉRGIO FERRAZ - OAB RJ10217, OAB DF320-A, OAB SP127336-A e OAB ES428-A VANIA DO SOCORRO BARRETO GUERREIRO - OAB RJ052687 CRISTIANE DE SOUZA SIMÕES - OAB RJ177790 ERICH ENDRILLO SANTOS SIMAS - OAB DF15853 HERALDO PEREIRA DE CARVALHO - OAB DF20000 JOSÉ GERALDO PINTO JÚNIOR – OAB ES8778 MÔNICA PERIN ROCHA E MOURA - OAB ES8647-A BARROSO FONTELLES, BARCELLOS, MENDONÇA E ADVOGADOS ESCRITÓRIO DE ADVOCACIA – OAB DF1528/09 FELIPE MONNERAT SOLON DE PONTES RODRIGUES - OAB RJ147325 RAFAEL BARROSO FONTELLES - OAB RJ119910 JOÃO VITOR BARROS",
+      "texto_truncated": true,
+      "url": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ303_2026-ASSINADO.PDF&statusDoDiario=ASSINADO",
+      "temas": [
+        "tema_servidor_remuneracao"
+      ],
+      "aviso": "tese não extraída: carece de leitura humana do texto integral"
+    },
+    {
+      "origem": "dje_cnj",
+      "fonte": "DJE_CNJ",
+      "id": "DJ303_2026#5",
+      "data": "2026-12-21",
+      "tipo": "Diário da Justiça Eletrônico do CNJ",
+      "classe": "",
+      "orgao": "CNJ",
+      "numero_processo": "",
+      "titulo": "DJe CNJ nº 303/2026",
+      "resumo": "Requerente: CONSELHO NACIONAL DE JUSTIÇA – CNJ Requerido: SEBASTIÃO COELHO DA SILVA Interessado: MINISTÉRIO PÚBLICO FEDERAL – MPF Advogados: EDSON DA SILVA MARQUES - OAB DF51923 SAMARA DE OLIVEIRA SANTOS LÉDA - OAB DF23867-A Assunto: TJDFT - Portaria PAD nº 22 de 17 de julho de 2024 - Apuração - Infração Disciplinar - Desembargador aposentado - Participação - Atos antidemocráticos - Manifestações depreciativas contra membros e decisões do Supremo Tribunal Federal. Decisão: retirado. REVISÃO DISCIPLINAR 0006079-48.2025.2.00.0000 Relator: CONSELHEIRO ILAN PRESSER Requerente: PETER ECKSCHMIEDT Requerido: TRIBUNAL DE JUSTIÇA DO ESTADO DE SÃO PAULO – TJSP Advogados: PAULO PEREIRA DE MIRANDA HERSCHANDER - OAB SP358406-A PAULO HAMILTON SIQUEIRA JUNIOR - OAB SP130623-A EDUARDO MAIMONE AGUILLAR - OAB SP170728-A MARCELO REINA FILHO - OAB SP235049-A e OAB DF36444 Assunto: TJSP - Revisão - PAD nº 2024/49.837 - Pena - Aposentadoria compulsória. Decisão: adiada. CONSULTA 0002968-22.2026.2.00.0000 Relator: CONSELHEIRO CARLOS VINÍCIUS ALVES RIBEIRO Requerente: ASSOCIAÇÃO NACIONAL DOS MAGISTRADOS ESTADUAIS - ANAMAGES Requerido: CONSELHO NACIONAL DE JUSTIÇA - CNJ Advogado: CRISTOVAM DIONÍSIO DE BARROS CAVALCANTI JUNIOR - OAB MG130440-A Assunto: CNJ - Interpretação - Art. 2º, VI, da Resolução nº 603/CNJ - Vedação - Participação - Magistrados estaduais - Permuta - Tribunais de justiça - Iminência - Aposentadoria - Saneamento - Ambiguidade - Modalidades possíveis - Compulsória por idade ou volunt",
+      "texto_truncated": true,
+      "url": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ303_2026-ASSINADO.PDF&statusDoDiario=ASSINADO",
+      "temas": [
+        "aposentadoria",
+        "cessao_remocao_permuta",
+        "tema_servidor_remuneracao"
+      ],
+      "aviso": "tese não extraída: carece de leitura humana do texto integral"
+    },
+    {
+      "origem": "dje_cnj",
+      "fonte": "DJE_CNJ",
+      "id": "DJ303_2026#6",
+      "data": "2026-12-21",
+      "tipo": "Diário da Justiça Eletrônico do CNJ",
+      "classe": "",
+      "orgao": "CNJ",
+      "numero_processo": "",
+      "titulo": "DJe CNJ nº 303/2026",
+      "resumo": "Decisão: “O Conselho, por unanimidade, aprovou a resolução, nos termos do voto do Relator. Presidiu o julgamento o Ministro Edson Fachin. Plenário Virtual, 29 de outubro de 2026.” Votaram os Excelentíssimos Conselheiros Edson Fachin, Benedito Gonçalves, Kátia Magalhães Arruda, Jaceguara Dantas, Andréa Cunha Esmeraldo, Paulo Régis Machado Botelho, Fabio Esteves, Ilan Presser, Noemia Porto, Silvio Amorim, Carlos Vinícius Alves Ribeiro, Marcello Terto, Daiane Nogueira de Lira e Rodrigo Badaró. Não votou, em razão de ausência justificada, o Conselheiro Ulisses Rabaneda. 5) ATO NORMATIVO 0007781-92.2026.2.00.0000 Relator: CONSELHEIRO MARCELLO TERTO Requerente: CONSELHO NACIONAL DE JUSTIÇA – CNJ Requerido: CONSELHO NACIONAL DE JUSTIÇA – CNJ Assunto: Proposta - Alteração - Resolução nº 343/CNJ - Extensão - Concessão - Condições especiais de trabalho - CET - Magistradas - Servidoras - Mães - Crianças de até 2 (dois) anos de idade. Decisão: “Após o voto do Relator, no sentido de aprovar a resolução, no que foi acompanhado pelos Conselheiros Silvio Amorim, Edson Fachin, Noemia Porto, Jaceguara Dantas, Daiane Nogueira de Lira, Ilan Presser, Rodrigo Badaró, Benedito Gonçalves, Carlos Vinícius Alves Ribeiro, Fabio Esteves e Andréa Cunha Esmeraldo, pediu vista regimental a Conselheira Kátia Arruda. Aguardam os demais. Presidiu o julgamento o Ministro Edson Fachin. Plenário Virtual, 29 de outubro de 2026.” Votaram os Excelentíssimos Conselheiros Edson Fachin, Benedito Gonçalves, Jaceguara D",
+      "texto_truncated": true,
+      "url": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ303_2026-ASSINADO.PDF&statusDoDiario=ASSINADO",
+      "temas": [
+        "tema_servidor_remuneracao"
+      ],
+      "aviso": "tese não extraída: carece de leitura humana do texto integral"
+    },
+    {
+      "origem": "dje_cnj",
+      "fonte": "DJE_CNJ",
+      "id": "DJ303_2026#7",
+      "data": "2026-12-21",
+      "tipo": "Diário da Justiça Eletrônico do CNJ",
+      "classe": "",
+      "orgao": "CNJ",
+      "numero_processo": "",
+      "titulo": "DJe CNJ nº 303/2026",
+      "resumo": "Decisão: “Após o voto do Conselheiro Fabio Esteves (vistor), o Conselho, por unanimidade, negou provimento ao recurso, nos termos do voto da Relatora. Presidiu o julgamento o Ministro Edson Fachin. Plenário Virtual, 29 de outubro de 2026.” Votaram os Excelentíssimos Conselheiros Edson Fachin, Benedito Gonçalves, Kátia Magalhães Arruda, Jaceguara Dantas, Andréa Cunha Esmeraldo, Paulo Régis Machado Botelho, Fabio Esteves, Ilan Presser, Noemia Porto, Silvio Amorim, Carlos Vinícius Alves Ribeiro, Marcello Terto, Daiane Nogueira de Lira e Rodrigo Badaró. Não votou, em razão de ausência justificada, o Conselheiro Ulisses Rabaneda. 8) RECURSO ADMINISTRATIVO NO PROCEDIMENTO DE CONTROLE ADMINISTRATIVO 0006966-66.2024.2.00.0000 Relator: CONSELHEIRO CARLOS VINÍCIUS ALVES RIBEIRO Requerente: ALFREDO VELOSO NETO Requerido: TRIBUNAL DE JUSTIÇA DO ESTADO DE MINAS GERAIS – TJMG Advogado: GABRIEL MASSOTE PEREIRA – OAB MG113869 e OAB SP 410539 Assunto: TJMG - Edital nº 1/2019 - Concurso Público de provas e títulos para a outorga de delegações de notas e de registro do Estado de Minas Gerais - Suspensão - Investidura - 2º Tabelionato de Notas e Protesto de Títulos da Comarca de Bocaiúva - MG - Manutenção - Designação anterior - Critério remoção. (Vista regimental ao Conselheiro Fabio Esteves) Decisão: “Após o voto do Conselheiro Fabio Esteves (vistor), o Conselho, por unanimidade, negou provimento ao recurso, nos termos do voto do Relator. Presidiu o julgamento o Ministro Edson Fachin. Plenário",
+      "texto_truncated": true,
+      "url": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ303_2026-ASSINADO.PDF&statusDoDiario=ASSINADO",
+      "temas": [
+        "cessao_remocao_permuta",
+        "tema_servidor_remuneracao"
+      ],
+      "aviso": "tese não extraída: carece de leitura humana do texto integral"
+    },
+    {
+      "origem": "dje_cnj",
+      "fonte": "DJE_CNJ",
+      "id": "DJ303_2026#8",
+      "data": "2026-12-21",
+      "tipo": "Diário da Justiça Eletrônico do CNJ",
+      "classe": "",
+      "orgao": "CNJ",
+      "numero_processo": "",
+      "titulo": "DJe CNJ nº 303/2026",
+      "resumo": "- Alegação - Ausência - Comprovação - Aprovação - Exame Nacional dos Cartórios - ENAC - Inobservância - Decisão judicial - Processo nº 1042941-65.2025.8.11.0041. Decisão: “O Conselho, por unanimidade, julgou prejudicado o pedido de tutela recursal, diante da perda superveniente de seu objeto, e conheceu do recurso administrativo para, no mérito, negar-lhe provimento, mantendo a decisão monocrática, nos termos do voto da Relatora. Presidiu o julgamento o Ministro Edson Fachin. Plenário Virtual, 29 de outubro de 2026.” Votaram os Excelentíssimos Conselheiros Edson Fachin, Benedito Gonçalves, Kátia Magalhães Arruda, Jaceguara Dantas, Andréa Cunha Esmeraldo, Paulo Régis Machado Botelho, Fabio Esteves, Ilan Presser, Noemia Porto, Silvio Amorim, Carlos Vinícius Alves Ribeiro, Marcello Terto, Daiane Nogueira de Lira e Rodrigo Badaró. Não votou, em razão de ausência justificada, o Conselheiro Ulisses Rabaneda. 11) RECURSO ADMINISTRATIVO NO PROCEDIMENTO DE CONTROLE ADMINISTRATIVO 0006800-63.2026.2.00.0000 Relatora: CONSELHEIRA JACEGUARA DANTAS Requerente: ANTONINO MACHADO DA SILVA JUNIOR Requeridos: TRIBUNAL DE JUSTIÇA DO ESTADO DE SANTA CATARINA - TJSC FUNDAÇÃO GETÚLIO VARGAS Advogado: ANTONINO MACHADO DA SILVA JUNIOR - OAB AM19326 Assunto: TJSC - Edital nº 10/2026 - Concurso Público para Ingresso no Quadro de Pessoal do Poder Judiciário do Estado de Santa Catarina - Irregularidade - Inclusão - Pontuação mínima - Candidatos cotistas - Nota de corte - Pessoas negras - Cotas raciais - ",
+      "texto_truncated": true,
+      "url": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ303_2026-ASSINADO.PDF&statusDoDiario=ASSINADO",
+      "temas": [
+        "tema_servidor_remuneracao"
+      ],
+      "aviso": "tese não extraída: carece de leitura humana do texto integral"
+    },
+    {
+      "origem": "dje_cnj",
+      "fonte": "DJE_CNJ",
+      "id": "DJ303_2026#10",
+      "data": "2026-12-21",
+      "tipo": "Diário da Justiça Eletrônico do CNJ",
+      "classe": "",
+      "orgao": "CNJ",
+      "numero_processo": "",
+      "titulo": "DJe CNJ nº 303/2026",
+      "resumo": "Votaram os Excelentíssimos Conselheiros Andréa Cunha Esmeraldo, Noemia Porto e Rodrigo Badaró. Não votaram os Excelentíssimos Conselheiros Edson Fachin, Benedito Gonçalves, Kátia Magalhães Arruda, Jaceguara Dantas, Paulo Régis Machado Botelho, Fabio Esteves, Ilan Presser, Silvio Amorim, Carlos Vinícius Alves Ribeiro, Marcello Terto, Daiane Nogueira de Lira e, em razão de ausência justificada, o Conselheiro Ulisses Rabaneda. 19) REVISÃO DISCIPLINAR 0003200-68.2025.2.00.0000 Relator: CONSELHEIRO ILAN PRESSER Requerente: ANGÉLICA CHAMON LAYOUN Requerido: TRIBUNAL DE JUSTIÇA DO ESTADO DO RIO GRANDE DO SUL - TJRS Advogados: NILSON DE OLIVEIRA RODRIGUES FILHO - OAB RS121624 PEDRO HENRIQUE CATANI FERREIRA LEITE - OAB PR60781 FÁBIO MEDINA OSÓRIO - OAB RS64975 e OAB DF29786 Assunto: TJRS - Revisão - Penalidade - Magistrada - PAD nº 8.2024.2199/000003-4 - Demissão - Censura. Decisão: Retirado de pauta. 20) RECURSOS ADMINISTRATIVOS NO PEDIDO DE PROVIDÊNCIAS 0006398-60.2018.2.00.0000 Relator: CONSELHEIRO BENEDITO GONÇALVES Requerente: PEDRO VALLS FEU ROSA Requerido: TRIBUNAL DE JUSTIÇA DO ESTADO DO ESPÍRITO SANTO – TJES Interessados: ESTADO DO ESPÍRITO SANTO ASSOCIAÇÃO DOS PROCURADORES DO ESTADO DO ESPÍRITO SANTO - APES SINDICATO DOS SERVIDORES PÚBLICOS DO PODER JUDICIÁRIO NO ESTADO DO ESPÍRITO SANTO - SINDIJUDICIÁRIO - ES SINDICATO DOS TRABALHADORES E SERVIDORES PÚBLICOS DO ESTADO DO ESPÍRITO SANTO - SINDIPÚBLICOS SINDIUPES - SINDICATO DOS TRABALHADORES EM EDUCAÇÃO PÚBLICA DO ESPÍRITO S",
+      "texto_truncated": true,
+      "url": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ303_2026-ASSINADO.PDF&statusDoDiario=ASSINADO",
+      "temas": [
+        "tema_servidor_remuneracao"
+      ],
+      "aviso": "tese não extraída: carece de leitura humana do texto integral"
+    },
+    {
+      "origem": "dje_cnj",
+      "fonte": "DJE_CNJ",
+      "id": "DJ303_2026#12",
+      "data": "2026-12-21",
+      "tipo": "Diário da Justiça Eletrônico do CNJ",
+      "classe": "",
+      "orgao": "CNJ",
+      "numero_processo": "",
+      "titulo": "DJe CNJ nº 303/2026",
+      "resumo": "Gonçalves e Carlos Vinicius Alves Ribeiro, que julgavam improcedentes os pedidos. Lavrará o acórdão o Conselheiro Paulo Régis Machado Botelho. Presidiu o julgamento o Ministro Edson Fachin. Plenário Virtual, 29 de outubro de 2026.” Votaram os Excelentíssimos Conselheiros Edson Fachin, Benedito Gonçalves, Kátia Magalhães Arruda, Jaceguara Dantas, Andréa Cunha Esmeraldo, Paulo Régis Machado Botelho, Fabio Esteves, Ilan Presser, Noemia Porto, Silvio Amorim, Carlos Vinícius Alves Ribeiro, Marcello Terto, Daiane Nogueira de Lira e Rodrigo Badaró. Não votou, em razão de ausência justificada, o Conselheiro Ulisses Rabaneda. 23) PROCEDIMENTO DE CONTROLE ADMINISTRATIVO 0005957-35.2025.2.00.0000 Relator: CONSELHEIRO ILAN PRESSER Requerente: MARIA CLARA SEVERIANO SANTOS E SOUSA Requerido: TRIBUNAL DE JUSTIÇA DO ESTADO DO RIO GRANDE DO NORTE – TJRN Advogada: MARIA CLARA SEVERIANO SANTOS E SOUSA - OAB PE49646 Assunto: TJRN - Concurso público para o provimento de 160 (cento e sessenta) vagas para os cargos de Técnico Judiciário do quadro de pessoal - Edital de abertura nº 03/2023 - Suspensão - Nomeação - Candidatos excedentes - Mesorregião leste - Irregularidade - Manutenção - Servidores cedidos e temporários - Mesorregião agreste. (Vista regimental à Conselheira Noemia Porto) Decisão: “Após o voto da Conselheira Noemia Porto (vistora), o Conselho, por unanimidade, julgou improcedentes os pedidos, nos termos do voto do Relator. Presidiu o julgamento o Ministro Edson Fachin. Plenário Virtua",
+      "texto_truncated": true,
+      "url": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ303_2026-ASSINADO.PDF&statusDoDiario=ASSINADO",
+      "temas": [
+        "tema_servidor_remuneracao"
+      ],
+      "aviso": "tese não extraída: carece de leitura humana do texto integral"
+    },
+    {
+      "origem": "dje_cnj",
+      "fonte": "DJE_CNJ",
+      "id": "DJ303_2026#13",
+      "data": "2026-12-21",
+      "tipo": "Diário da Justiça Eletrônico do CNJ",
+      "classe": "",
+      "orgao": "CNJ",
+      "numero_processo": "",
+      "titulo": "DJe CNJ nº 303/2026",
+      "resumo": "GUSTAVO SWAIN KFOURI - OAB PR35197 e OAB DF50723-S GABRIELA CHRISTINA SCHWEITZER DE MIRANDA - OAB PB33929 ALEXANDRE COUTINHO PAGLIARINI - OAB PR40248 MICHELLE TRINDADE LEITE PAGLIARINI - OAB PR128834 Assunto: TJPR - 3º Concurso Público de Provas e Títulos para Outorga de Delegações de Notas e de Registro do Estado do Paraná - Edital nº 01/2018 - Desconstituição - Editais nºs 01/2025 e 02/2025 - Designação - Audiência de Reescolha - Candidatos - Desvinculados - Certame - Renúncia. (Vista regimental à Conselheira Andréa Cunha Esmeraldo) Decisão: “Após o voto da Conselheira Andréa Cunha Esmeraldo (vistora), o Conselho, por unanimidade: I - julgou parcialmente procedente o pedido para declarar a nulidade parcial dos Editais nº 01/2025 e 02/2025 da Corregedoria-Geral da Justiça do Estado do Paraná, para determinar ao Tribunal de Justiça do Estado do Paraná que, ao realizar a nova audiência de escolha seja restrita aos candidatos beneficiados por decisões judiciais transitadas em julgado, e observe os critérios administrativos cumulativos, estabelecidos pela CONR no parecer Id6146762 e no voto da Relatora; II - em relação aos terceiros interessados admitidos neste procedimento e que tiveram a situação examinada nos autos: a) não conhecer dos pedidos formulados pelos terceiros interessados Bruno de Luca, Diego Hasmann Souza e Luiz Carlos Mokarzel Júnior; b) determinar a exclusão dos terceiros interessados Ana Paula Braga Bornia, Evandro Carlos Gomes, João Gustavo Garcia Nadal e Rica",
+      "texto_truncated": true,
+      "url": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ303_2026-ASSINADO.PDF&statusDoDiario=ASSINADO",
+      "temas": [
+        "tema_servidor_remuneracao"
+      ],
+      "aviso": "tese não extraída: carece de leitura humana do texto integral"
+    },
+    {
+      "origem": "dje_cnj",
+      "fonte": "DJE_CNJ",
+      "id": "DJ303_2026#14",
+      "data": "2026-12-21",
+      "tipo": "Diário da Justiça Eletrônico do CNJ",
+      "classe": "",
+      "orgao": "CNJ",
+      "numero_processo": "",
+      "titulo": "DJe CNJ nº 303/2026",
+      "resumo": "prevista no edital, no que foi acompanhada pelos Conselheiros Paulo Régis Machado Botelho e Ministro Edson Fachin, pediu vista regimental a Conselheira Kátia Arruda. Aguardam os demais. Presidiu o julgamento o Ministro Edson Fachin. Plenário Virtual, 29 de outubro de 2026.” Votaram os Excelentíssimos Conselheiros Edson Fachin, Paulo Régis Machado Botelho e Noemia Porto. Não votaram os Excelentíssimos Conselheiros Benedito Gonçalves, Kátia Magalhães Arruda, Jaceguara Dantas, Andréa Cunha Esmeraldo, Fabio Esteves, Ilan Presser, Silvio Amorim, Carlos Vinícius Alves Ribeiro, Marcello Terto, Daiane Nogueira de Lira, Rodrigo Badaró e, em razão de ausência justificada, o Conselheiro Ulisses Rabaneda. 26) PROCEDIMENTO DE CONTROLE ADMINISTRATIVO 0006792-86.2026.2.00.0000 Relatora: CONSELHEIRA JACEGUARA DANTAS Requerente: MARIANA VIEIRA RIBEIRO Requeridos: FUNDAÇÃO GETÚLIO VARGAS TRIBUNAL REGIONAL FEDERAL DA 5ª REGIÃO - TRF 5 Assunto: TRF 5ª Região - Edital nº 01/2026 - XVI concurso público para provimento de cargos de Juiz Federal Substituto da 5ª Região - Desconstituição - Exigência ilegal - Comprovação - Doação efetiva - Medula óssea - Suficiência - Cadastro - Entidade reconhecida - Ministério da Saúde - REDOME - Art. 1º, II, da Lei nº 13.656/2018. Decisão: “O Conselho, por unanimidade, ratificou a liminar anteriormente deferida e, no mérito, julgou procedente o pedido para reconhecer a ilegalidade do trecho final do item 10.2, \"b\", do Edital nº 01/2026 do XVI Concurso Público para ",
+      "texto_truncated": true,
+      "url": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ303_2026-ASSINADO.PDF&statusDoDiario=ASSINADO",
+      "temas": [
+        "tema_servidor_remuneracao"
+      ],
+      "aviso": "tese não extraída: carece de leitura humana do texto integral"
+    },
+    {
+      "origem": "dje_cnj",
+      "fonte": "DJE_CNJ",
+      "id": "DJ303_2026#15",
+      "data": "2026-12-21",
+      "tipo": "Diário da Justiça Eletrônico do CNJ",
+      "classe": "",
+      "orgao": "CNJ",
+      "numero_processo": "",
+      "titulo": "DJe CNJ nº 303/2026",
+      "resumo": "Às doze horas do dia seis de novembro de dois mil e vinte e seis, reuniu-se o plenário do Conselho Nacional de Justiça - CNJ, por meio do sistema de Plenário Virtual. Participaram da sessão os Excelentíssimos Conselheiros Edson Fachin, Benedito Gonçalves, Kátia Magalhães Arruda, Jaceguara Dantas, Andréa Cunha Esmeraldo, Paulo Régis Machado Botelho, Fabio Esteves, Ilan Presser, Noemia Porto, Silvio Amorim, Carlos Vinícius Alves Ribeiro, Marcello Terto, Daiane Nogueira de Lira e Rodrigo Badaró. Aberta a sessão, teve início o julgamento dos processos pautados, cujos resultados foram registrados abaixo: 1) PROCEDIMENTO DE CONTROLE ADMINISTRATIVO 0006582-35.2026.2.00.0000 Relatora: CONSELHEIRA ANDRÉA CUNHA ESMERALDO Requerente: OIDÊ PEREIRA BORGES Requerido: TRIBUNAL DE JUSTIÇA DO ESTADO DO AMAZONAS – TJAM Advogado: VAMÁRIO SOARES WANDERLEY DE SOUZA BREDERODES – OAB DF69680, OAB PE33622 e OAB CE49614-A Assunto: TJAM - Desconstituição - Portaria PTJ nº 2.023/2025 - Ilegalidade - Estipulação - Prazo de validade - Renovação periódica - Laudo médico - Perícia médica - Concessão - Condições especiais de trabalho - Teletrabalho - Servidor neurodivergente - TEA e TDAH - Deficiência permanente - Desnecessidade - Violação - Resoluções nºs 343/CNJ e 573/CNJ. (Ratificação de liminar)",
+      "texto_truncated": false,
+      "url": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ303_2026-ASSINADO.PDF&statusDoDiario=ASSINADO",
+      "temas": [
+        "teletrabalho_jornada",
+        "tema_servidor_remuneracao"
+      ],
+      "aviso": "tese não extraída: carece de leitura humana do texto integral"
+    },
+    {
+      "origem": "dje_cnj",
+      "fonte": "DJE_CNJ",
+      "id": "DJ303_2026#16",
+      "data": "2026-12-21",
+      "tipo": "Diário da Justiça Eletrônico do CNJ",
+      "classe": "",
+      "orgao": "CNJ",
+      "numero_processo": "",
+      "titulo": "DJe CNJ nº 303/2026",
+      "resumo": "Advogada: MARIA AUXILIADORA DOS SANTOS BENIGNO - OAB SP236604 E OAB AM619 Assunto: TJRJ - Apuração - Infração disciplinar - Magistrada - 46ª Vara Cível da Comarca do Rio de Janeiro - Perito Judicial Contábil - Processo nº 080196-27.2015.8.19.000. (Ratificação de liminar) Decisão: “Após o voto do Relator, no sentido da ratificação da liminar, no que foi acompanhado pelos Conselheiros Rodrigo Badaró. Paulo Régis Machado Botelho, Noemia Porto, Daiane Nogueira de Lira, Silvio Amorim, Ilan Presser, Kátia Arruda, Edson Fachin e Marcello Terto, pediu vista regimental o Conselheiro Fabio Esteves. Aguardam os demais. Presidiu o julgamento o Ministro Edson Fachin. Plenário Virtual, 13 de novembro de 2026.” Votaram os Excelentíssimos Conselheiros Edson Fachin, Benedito Gonçalves, Kátia Magalhães Arruda, Paulo Régis Machado Botelho, Ilan Presser, Noemia Porto, Silvio Amorim, Marcello Terto, Daiane Nogueira de Lira e Rodrigo Badaró. Não votaram os Excelentíssimos Conselheiros Jaceguara Dantas, Andréa Cunha Esmeraldo, Fabio Esteves, Carlos Vinícius Alves Ribeiro e, em razão de ausência justificada, o Conselheiro Ulisses Rabaneda. 5) ATO NORMATIVO 0005114-36.2026.2.00.0000 Relatora: CONSELHEIRA JACEGUARA DANTAS Requerente: CONSELHO NACIONAL DE JUSTIÇA – CNJ Requerido: CONSELHO NACIONAL DE JUSTIÇA – CNJ Assunto: Proposta - Resolução - Implementação, funcionamento e monitoramento dos Grupos Reflexivos e Responsabilizantes para Homens Autores de Violência Doméstica e Familiar contra as Mulhere",
+      "texto_truncated": true,
+      "url": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ303_2026-ASSINADO.PDF&statusDoDiario=ASSINADO",
+      "temas": [
+        "tema_servidor_remuneracao"
+      ],
+      "aviso": "tese não extraída: carece de leitura humana do texto integral"
+    },
+    {
+      "origem": "dje_cnj",
+      "fonte": "DJE_CNJ",
+      "id": "DJ303_2026#18",
+      "data": "2026-12-21",
+      "tipo": "Diário da Justiça Eletrônico do CNJ",
+      "classe": "",
+      "orgao": "CNJ",
+      "numero_processo": "",
+      "titulo": "DJe CNJ nº 303/2026",
+      "resumo": "Requerente: VITOR DE SOUZA VIEIRA Requeridos: TRIBUNAL DE JUSTIÇA DO ESTADO DE RORAIMA - TJRR CENTRO BRASILEIRO DE PESQUISA EM AVALIAÇÃO E SELEÇÃO E DE PROMOÇÃO DE EVENTOS - CEBRASPE DESEMBARGADOR E PRESIDENTE DA COMISSÃO DO II CONCURSO PÚBLICO DE PROVAS E TÍTULOS PARA OUTORGA DE DELEGAÇÕES DE SERVENTIAS EXTRAJUDICIAIS DE NOTAS E DE REGISTRO DO ESTADO DE RORAIMA Advogada: EVELLYN PRISCILLA OMENA GARCIA VIEIRA - OAB AM8254 Assunto: TJRR - II Concurso Público de Provas e Títulos para Outorga de Delegações de Serventias Extrajudiciais de Notas e de Registros - Edital nº 1/2025 - Suspensão - Certame - Aguardando julgamento - Processo nº 9003842-42.2025.8.23.0000. Decisão: “O Conselho, por unanimidade, negou provimento ao recurso, nos termos do voto da Relatora. Presidiu o julgamento o Ministro Edson Fachin. Plenário Virtual, 13 de novembro de 2026.” Votaram os Excelentíssimos Conselheiros Edson Fachin, Benedito Gonçalves, Kátia Magalhães Arruda, Jaceguara Dantas, Andréa Cunha Esmeraldo, Paulo Régis Machado Botelho, Fabio Esteves, Ilan Presser, Noemia Porto, Silvio Amorim, Carlos Vinícius Alves Ribeiro, Marcello Terto, Daiane Nogueira de Lira e Rodrigo Badaró. Não votou, em razão de ausência justificada, o Conselheiro Ulisses Rabaneda. 12) RECURSO ADMINISTRATIVO NO PROCEDIMENTO DE CONTROLE ADMINISTRATIVO 0006505-60.2025.2.00.0000 Relatora: CONSELHEIRA ANDRÉA CUNHA ESMERALDO Requerente: ASSOCIAÇÃO DOS MAGISTRADOS DO ESTADO DE RONDÔNIA - AMERON Requerido: TRIBUNAL DE JUSTIÇA DO ESTA",
+      "texto_truncated": true,
+      "url": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ303_2026-ASSINADO.PDF&statusDoDiario=ASSINADO",
+      "temas": [
+        "tema_servidor_remuneracao"
+      ],
+      "aviso": "tese não extraída: carece de leitura humana do texto integral"
+    },
+    {
+      "origem": "dje_cnj",
+      "fonte": "DJE_CNJ",
+      "id": "DJ303_2026#19",
+      "data": "2026-12-21",
+      "tipo": "Diário da Justiça Eletrônico do CNJ",
+      "classe": "",
+      "orgao": "CNJ",
+      "numero_processo": "",
+      "titulo": "DJe CNJ nº 303/2026",
+      "resumo": "Votaram os Excelentíssimos Conselheiros Edson Fachin, Benedito Gonçalves, Kátia Magalhães Arruda, Jaceguara Dantas, Andréa Cunha Esmeraldo, Paulo Régis Machado Botelho, Fabio Esteves, Ilan Presser, Noemia Porto, Silvio Amorim, Carlos Vinícius Alves Ribeiro, Marcello Terto, Daiane Nogueira de Lira e Rodrigo Badaró. Não votou, em razão de ausência justificada, o Conselheiro Ulisses Rabaneda. 14) RECURSO ADMINISTRATIVO NO PROCEDIMENTO DE CONTROLE ADMINISTRATIVO 0003935-67.2026.2.00.0000 Relatora: CONSELHEIRA ANDRÉA CUNHA ESMERALDO Requerente: ADRIANA GUIMARÃES REZENDE Requerido: TRIBUNAL DE JUSTIÇA DO ESTADO DE MINAS GERAIS - TJMG Advogado: RAFAEL COSTA DE SOUZA - OAB MG147808 Assunto: TJMG - Edital de Remoção nº 01/2025 - Desconstituição - Indeferimento - Remoção - Servidora - Comarca de Uberaba - Ampliação - Déficit - Unidades judiciárias - Processo nº 0020887-84.2026.8.13.0283. Decisão: “O Conselho, por unanimidade, negou provimento ao recurso, nos termos do voto da Relatora. Presidiu o julgamento o Ministro Edson Fachin. Plenário Virtual, 13 de novembro de 2026.” Votaram os Excelentíssimos Conselheiros Edson Fachin, Benedito Gonçalves, Kátia Magalhães Arruda, Jaceguara Dantas, Andréa Cunha Esmeraldo, Paulo Régis Machado Botelho, Fabio Esteves, Ilan Presser, Noemia Porto, Silvio Amorim, Carlos Vinícius Alves Ribeiro, Marcello Terto, Daiane Nogueira de Lira e Rodrigo Badaró. Não votou, em razão de ausência justificada, o Conselheiro Ulisses Rabaneda. 15) RECURSO ADMINISTRATIVO",
+      "texto_truncated": true,
+      "url": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ303_2026-ASSINADO.PDF&statusDoDiario=ASSINADO",
+      "temas": [
+        "cessao_remocao_permuta"
+      ],
+      "aviso": "tese não extraída: carece de leitura humana do texto integral"
+    },
+    {
+      "origem": "dje_cnj",
+      "fonte": "DJE_CNJ",
+      "id": "DJ303_2026#20",
+      "data": "2026-12-21",
+      "tipo": "Diário da Justiça Eletrônico do CNJ",
+      "classe": "",
+      "orgao": "CNJ",
+      "numero_processo": "",
+      "titulo": "DJe CNJ nº 303/2026",
+      "resumo": "Votaram os Excelentíssimos Conselheiros Edson Fachin, Benedito Gonçalves, Kátia Magalhães Arruda, Jaceguara Dantas, Andréa Cunha Esmeraldo, Paulo Régis Machado Botelho, Fabio Esteves, Ilan Presser, Noemia Porto, Silvio Amorim, Carlos Vinícius Alves Ribeiro, Marcello Terto, Daiane Nogueira de Lira e Rodrigo Badaró. Não votou, em razão de ausência justificada, o Conselheiro Ulisses Rabaneda. 17) RECURSO ADMINISTRATIVO NO PROCEDIMENTO DE CONTROLE ADMINISTRATIVO 0007801-20.2025.2.00.0000 Relatora: CONSELHEIRA ANDRÉA CUNHA ESMERALDO Requerente: ASSOCIAÇÃO DOS JUÍZES DO RIO GRANDE DO SUL - AJURIS Requerido: TRIBUNAL DE JUSTIÇA DO ESTADO DO RIO GRANDE DO SUL – TJRS Advogados: RAFAEL DE CÁS MAFFINI - OAB RS44404-A LUÍS AUGUSTO DA ROCHA PIRES - OAB RS113903 MAURÍCIO ROSADO XAVIER - OAB RS49780 BRUNO ROSSO ZINELLI - OAB RS76332 ISADORA FORMENTON BARGAS – OAB RS130422 Assunto: TJRS - Desconstituição - Indeferimento - Pagamento - Magistrados - Juros - Mora - Publicação - Resolução nº 783/2009 - COMAG - Gratificação exercício em comarca de difícil provimento - Correção - IPCA-E - SEI nº 8.2023.0139/000094-6 - Inaplicabilidade - Resolução nº 621/CNJ. Decisão: “O Conselho, por unanimidade, negou provimento ao recurso, nos termos do voto da Relatora. Presidiu o julgamento o Ministro Edson Fachin. Plenário Virtual, 13 de novembro de 2026.” Votaram os Excelentíssimos Conselheiros Edson Fachin, Benedito Gonçalves, Kátia Magalhães Arruda, Jaceguara Dantas, Andréa Cunha Esmeraldo, Paulo Régis Mac",
+      "texto_truncated": true,
+      "url": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ303_2026-ASSINADO.PDF&statusDoDiario=ASSINADO",
+      "temas": [
+        "tema_servidor_remuneracao"
+      ],
+      "aviso": "tese não extraída: carece de leitura humana do texto integral"
+    },
+    {
+      "origem": "dje_cnj",
+      "fonte": "DJE_CNJ",
+      "id": "DJ303_2026#21",
+      "data": "2026-12-21",
+      "tipo": "Diário da Justiça Eletrônico do CNJ",
+      "classe": "",
+      "orgao": "CNJ",
+      "numero_processo": "",
+      "titulo": "DJe CNJ nº 303/2026",
+      "resumo": "Interessada: VANIA APARECIDA FERREIRA DE LIMA ABREU Advogados: JOSÉ CARLOS DE FREITAS JUNIOR - OAB SP491422 ELIANA LUCIA FERREIRA - OAB SP115638-A CÉSAR RODOLFO SASSO LIGNELLI - OAB SP207804-A JOYCE NERES DE OLIVEIRA GUEDES DA SILVA - OAB SP317533-A MARINA LEMOS SOARES PIVA – OAB SP225306 Assunto: TRT 2ª Região - Desconstituição -Decisão de arquivamento - Pedido de Providências nº 0000477-88.2026.2.00.0502 - Apuração - Infração disciplinar - Oficiala de Justiça aposentada - Irregularidades - Emissão - Certidões contraditórias em imissão na posse. Decisão: “O Conselho, por unanimidade, negou provimento ao recurso, nos termos do voto da Relatora. Presidiu o julgamento o Ministro Edson Fachin. Plenário Virtual, 13 de novembro de 2026.” Votaram os Excelentíssimos Conselheiros Edson Fachin, Benedito Gonçalves, Kátia Magalhães Arruda, Jaceguara Dantas, Andréa Cunha Esmeraldo, Paulo Régis Machado Botelho, Fabio Esteves, Ilan Presser, Noemia Porto, Silvio Amorim, Carlos Vinícius Alves Ribeiro, Marcello Terto e Daiane Nogueira de Lira. Não votaram o Excelentíssimo Conselheiro Rodrigo Badaró e, em razão de ausência justificada, o Conselheiro Ulisses Rabaneda. 20) RECURSO ADMINISTRATIVO NO PROCEDIMENTO DE CONTROLE ADMINISTRATIVO 0004522-89.2026.2.00.0000 Relatora: CONSELHEIRA ANDRÉA CUNHA ESMERALDO Requerente: DANILO SILVA DA CANHOTA Requerido: TRIBUNAL DE JUSTIÇA DO ESTADO DO MARANHÃO – TJMA Advogado: DANILO SILVA DA CANHOTA - OAB MA10126-A Assunto: TJMA - Alteração - Provimento CGJ nº",
+      "texto_truncated": true,
+      "url": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ303_2026-ASSINADO.PDF&statusDoDiario=ASSINADO",
+      "temas": [
+        "aposentadoria"
+      ],
+      "aviso": "tese não extraída: carece de leitura humana do texto integral"
+    },
+    {
+      "origem": "dje_cnj",
+      "fonte": "DJE_CNJ",
+      "id": "DJ303_2026#23",
+      "data": "2026-12-21",
+      "tipo": "Diário da Justiça Eletrônico do CNJ",
+      "classe": "",
+      "orgao": "CNJ",
+      "numero_processo": "",
+      "titulo": "DJe CNJ nº 303/2026",
+      "resumo": "Assunto: TJGO - Portaria PAD nº 4 de 27 de maio de 2025 - Infração disciplinar - Condução temerária - Procedimento de interrupção da gestação de adolescente - Vítima - Estupro de vulnerável - Aborto legal (Vista regimental à Conselheira Noemia Porto) Decisão: “Após os votos dos Conselheiros Noemia Porto (vistora), Paulo Régis Machado Botelho e Silvio Amorim, acompanhando o voto do Relator que: (i) prorrogava o prazo de conclusão do PAD por 2 (dois) períodos sucessivos de 140 (cento e quarenta) dias, o primeiro de 4/3/2026 a 21/7/2026 e o segundo de 22/7/2026 a 8/12/2026, e (ii) julgava improcedentes as imputações atribuídas às magistradas requeridas, pediu vista regimental a Conselheira Kátia Arruda. Aguardam os demais. Presidiu o julgamento o Ministro Edson Fachin. Plenário Virtual, 13 de novembro de 2026.” Votaram em assentada anterior os Excelentíssimos Conselheiros Carlos Vinícius Alves Ribeiro, Marcello Terto e Rodrigo Badaró. Votaram na presente assentada os Excelentíssimos Conselheiros Paulo Régis Machado Botelho, Noemia Porto e Silvio Amorim. Não votaram os Excelentíssimos Conselheiros Edson Fachin, Benedito Gonçalves, Kátia Magalhães Arruda, Jaceguara Dantas, Andréa Cunha Esmeraldo, Fabio Esteves, Ilan Presser, Daiane Nogueira de Lira e, em razão de ausência justificada, o Conselheiro Ulisses Rabaneda. 26) REVISÃO DISCIPLINAR 0003199-25.2021.2.00.0000 Relatora: CONSELHEIRA ANDRÉA CUNHA ESMERALDO Requerente: MARCELO BORGES BARBOSA Requerido: TRIBUNAL DE JUSTIÇA DO EST",
+      "texto_truncated": true,
+      "url": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ303_2026-ASSINADO.PDF&statusDoDiario=ASSINADO",
+      "temas": [
+        "tema_servidor_remuneracao"
+      ],
+      "aviso": "tese não extraída: carece de leitura humana do texto integral"
+    },
+    {
+      "origem": "dje_cnj",
+      "fonte": "DJE_CNJ",
+      "id": "DJ303_2026#24",
+      "data": "2026-12-21",
+      "tipo": "Diário da Justiça Eletrônico do CNJ",
+      "classe": "",
+      "orgao": "CNJ",
+      "numero_processo": "",
+      "titulo": "DJe CNJ nº 303/2026",
+      "resumo": "THOMÁS RIETH MARCELLO – OAB DF25181 LEANDRO ARTIAGA E VIEIRA – OAB DF16733 JOÃO PAULO FERNANDES DE CARVALHO – OAB DF26930 Assunto: TJRJ - Revisão - Aposentadoria Compulsória - Magistrado - Desqualificação - Pena - Nulidade - Bis in idem - Processos nº 00171163-27.2019.8.19.0000; 00171165- 94.2019.8.19.0000; 0075040-22.2019.8.19.0000. Decisão: “Após o voto da Relatora, que julgava improcedentes os pedidos, no que foi acompanhada pelo Conselheiro Rodrigo Badaró, o processo foi retirado da pauta da 17ª Sessão Virtual a pedido do Conselheiro Carlos Vinícius Alves Ribeiro, nos termos do art. 118-A, §5º, I, do RICNJ. Presidiu o julgamento o Ministro Edson Fachin. Plenário Virtual, 13 de novembro de 2026.” Votaram os Excelentíssimos Conselheiros Andréa Cunha Esmeraldo e Rodrigo Badaró. Não votaram os Excelentíssimos Conselheiros Edson Fachin, Benedito Gonçalves, Kátia Magalhães Arruda, Jaceguara Dantas, Paulo Régis Machado Botelho, Fabio Esteves, Ilan Presser, Noemia Porto, Silvio Amorim, Carlos Vinícius Alves Ribeiro, Marcello Terto, Daiane Nogueira de Lira e, em razão de ausência justificada, o Conselheiro Ulisses Rabaneda. 28) REVISÃO DISCIPLINAR 0001959-98.2021.2.00.0000 Relatora: CONSELHEIRA ANDRÉA CUNHA ESMERALDO Requerente: MARCELO BORGES BARBOSA Requerido: TRIBUNAL DE JUSTIÇA DO ESTADO DO RIO DE JANEIRO – TJRJ Advogados: SAULO ALEXANDRE MORAIS E SÁ - OAB RJ135191 LUIZ GABRIEL DE OLIVEIRA E SILVA CURY - OAB RJ163230 ANDRÉA CHRISTINA SOBRAL RIBEIRO VON MELENTOVYTCH - OAB RJ225",
+      "texto_truncated": true,
+      "url": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ303_2026-ASSINADO.PDF&statusDoDiario=ASSINADO",
+      "temas": [
+        "aposentadoria",
+        "tema_servidor_remuneracao"
+      ],
+      "aviso": "tese não extraída: carece de leitura humana do texto integral"
+    },
+    {
+      "origem": "dje_cnj",
+      "fonte": "DJE_CNJ",
+      "id": "DJ303_2026#25",
+      "data": "2026-12-21",
+      "tipo": "Diário da Justiça Eletrônico do CNJ",
+      "classe": "",
+      "orgao": "CNJ",
+      "numero_processo": "",
+      "titulo": "DJe CNJ nº 303/2026",
+      "resumo": "Votaram os Excelentíssimos Conselheiros Edson Fachin, Benedito Gonçalves, Kátia Magalhães Arruda, Jaceguara Dantas, Andréa Cunha Esmeraldo, Paulo Régis Machado Botelho, Fabio Esteves, Ilan Presser, Noemia Porto, Silvio Amorim, Carlos Vinícius Alves Ribeiro, Marcello Terto e Daiane Nogueira de Lira. Não votaram o Excelentíssimo Conselheiro Rodrigo Badaró e, em razão de ausência justificada, o Conselheiro Ulisses Rabaneda. 35) PROCEDIMENTO DE CONTROLE ADMINISTRATIVO 0005160-59.2025.2.00.0000 Relator: CONSELHEIRO MARCELLO TERTO Requerente: PÂMELA ANDARA LEMOS BARREIRA HERENIO Requeridos: TRIBUNAL DE JUSTIÇA DO ESTADO DE TOCANTINS – TJTO FUNDAÇÃO GETÚLIO VARGAS Advogados: ANA MARIA GOMES DA SILVA - OAB GO57561 DÉCIO FLÁVIO GONÇALVES TORRES FREIRE - OAB RJ2255, OAB MG56543 e OAB DF1742-A Assunto: TJTO - Anulação - 1ª etapa - Concurso Público para Provimento de Cargo de Juiz Substituto - Edital nº 01/2025 - Impugnação - Composição - Comissão organizadora - Substituição - Membros - Impedimento - Vínculo - Candidatos inscritos - Violação - Resolução nº 75/CNJ. Decisão: “O Conselho, por unanimidade, julgou improcedentes os pedidos, restando prejudicado o pedido de reconsideração de Id 6154518, nos termos do voto do Relator. Presidiu o julgamento o Ministro Edson Fachin. Plenário Virtual, 13 de novembro de 2026.” Votaram os Excelentíssimos Conselheiros Edson Fachin, Benedito Gonçalves, Kátia Magalhães Arruda, Jaceguara Dantas, Andréa Cunha Esmeraldo, Paulo Régis Machado Botelho, Fabio ",
+      "texto_truncated": true,
+      "url": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ303_2026-ASSINADO.PDF&statusDoDiario=ASSINADO",
+      "temas": [
+        "substituicao_fc_cc",
+        "tema_servidor_remuneracao"
+      ],
+      "aviso": "tese não extraída: carece de leitura humana do texto integral"
+    },
+    {
+      "origem": "dje_cnj",
+      "fonte": "DJE_CNJ",
+      "id": "DJ303_2026#26",
+      "data": "2026-12-21",
+      "tipo": "Diário da Justiça Eletrônico do CNJ",
+      "classe": "",
+      "orgao": "CNJ",
+      "numero_processo": "",
+      "titulo": "DJe CNJ nº 303/2026",
+      "resumo": "ASSOCIAÇÃO DOS NOTÁRIOS E REGISTRADORES, DELEGADOS EFETIVOS, CONFORME ARTIGO 66, §2º, DOS ATOS DAS DISPOSIÇÕES CONSTITUCIONAIS TRANSITÓRIAS DA CONSTITUIÇÃO DO ESTADO DE MINAS GERAIS - 66MG Advogado: MAURÍCIO GARCIA PALLARES ZOCKUN - OAB SP156594 Assunto: TJMG - Declaração - Vacância - Serventias - Nulidade - Delegações - Não concursados - Inclusão - Lista geral de vacâncias - Concurso público - ADI nº 4.300/DF - Informativo 1144 do STF - Art. 66, § 2º do ADCT do Estado de Minas Gerais - Lei Complementar 166/2022 - Resolução nº 80/CNJ. Decisão: “Após o voto da Relatora, no sentido de: I - rejeitar as preliminares suscitadas; II - no mérito, julgar parcialmente procedentes os pedidos, para determinar que: a) O TJMG, no prazo de 15 (quinze) dias, promova o levantamento de todas as serventias extrajudiciais cujos atuais titulares foram investidos, depois da promulgação da Constituição da República de 1988, sem a devida aprovação em concurso público de provas e títulos, especialmente aquelas fundamentadas no art. 66 do ADCT da Constituição do Estado de Minas Gerais ou em outros atos normativos locais, remetendo a lista ao CNJ para fins de acompanhamento; b) Findo o levantamento, no mesmo prazo, deverá a Corte Mineira instaurar procedimentos administrativos individualizados, um para cada serventia identificada, com vistas a eventual declaração de vacância, assegurados, em todos os casos, o contraditório e a ampla defesa aos atuais ocupantes e preservados as suas situações fáticas p",
+      "texto_truncated": true,
+      "url": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ303_2026-ASSINADO.PDF&statusDoDiario=ASSINADO",
+      "temas": [
+        "tema_servidor_remuneracao"
+      ],
+      "aviso": "tese não extraída: carece de leitura humana do texto integral"
+    },
+    {
+      "origem": "dje_cnj",
+      "fonte": "DJE_CNJ",
+      "id": "DJ303_2026#27",
+      "data": "2026-12-21",
+      "tipo": "Diário da Justiça Eletrônico do CNJ",
+      "classe": "",
+      "orgao": "CNJ",
+      "numero_processo": "",
+      "titulo": "DJe CNJ nº 303/2026",
+      "resumo": "THIAGO MAGAROTTO MACHADO - OAB SP391779 GUSTAVO BRANCO FORTUNATO - OAB SP378116 CARLOS ERNANI CONSTANTINO - OAB SP112000 MAURÍCIO GARCIA PALLARES ZOCKUN - OAB SP156594 Assunto: TJMG - Declaração - Vacância - Cartório do 1º Ofício de Notas da Comarca de Cássia - Titular - Delegatária não concursada - Inviabilização - Acumulação - Resolução nº 80/CNJ - Lei Complementar Estadual nº 166/2022. Decisão: “Após o voto da Relatora, no sentido de: I - rejeitar as preliminares suscitadas; II - no mérito, julgar parcialmente procedentes os pedidos, para determinar que: a) O TJMG, no prazo de 15 (quinze) dias, promova o levantamento de todas as serventias extrajudiciais cujos atuais titulares foram investidos, depois da promulgação da Constituição da República de 1988, sem a devida aprovação em concurso público de provas e títulos, especialmente aquelas fundamentadas no art. 66 do ADCT da Constituição do Estado de Minas Gerais ou em outros atos normativos locais, remetendo a lista ao CNJ para fins de acompanhamento; b) Findo o levantamento, no mesmo prazo, deverá a Corte Mineira instaurar procedimentos administrativos individualizados, um para cada serventia identificada, com vistas a eventual declaração de vacância, assegurados, em todos os casos, o contraditório e a ampla defesa aos atuais ocupantes e preservados as suas situações fáticas particulares, nos seguintes termos: b.1) O processo administrativo terá por objeto o exame específico e cumulativo das seguintes hipóteses: I - a exis",
+      "texto_truncated": true,
+      "url": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ303_2026-ASSINADO.PDF&statusDoDiario=ASSINADO",
+      "temas": [
+        "tema_servidor_remuneracao"
+      ],
+      "aviso": "tese não extraída: carece de leitura humana do texto integral"
+    },
+    {
+      "origem": "dje_cnj",
+      "fonte": "DJE_CNJ",
+      "id": "DJ303_2026#28",
+      "data": "2026-12-21",
+      "tipo": "Diário da Justiça Eletrônico do CNJ",
+      "classe": "",
+      "orgao": "CNJ",
+      "numero_processo": "",
+      "titulo": "DJe CNJ nº 303/2026",
+      "resumo": "Assunto: TJMG - Declaração - Vacância - Cartório do 1º Tabelionato de Notas da Comarca de Carmo do Paranaíba - CNS 04.774-6 - Delegatária - Não concursada - Acumulação - Cartório de Registro Civil da Pessoas Naturais Interdições e Tutelas de Carmo do Paranaíba - ADI nº 4.300/ DF - Informativo 1144 do STF - Art. 66, § 2º do ADCT - MG - LC 166/2022 - Resolução nº 80/CNJ. Decisão: “Após o voto da Relatora, no sentido de: I - rejeitar as preliminares suscitadas; II - no mérito, julgar parcialmente procedentes os pedidos, para determinar que: a) O TJMG, no prazo de 15 (quinze) dias, promova o levantamento de todas as serventias extrajudiciais cujos atuais titulares foram investidos, depois da promulgação da Constituição da República de 1988, sem a devida aprovação em concurso público de provas e títulos, especialmente aquelas fundamentadas no art. 66 do ADCT da Constituição do Estado de Minas Gerais ou em outros atos normativos locais, remetendo a lista ao CNJ para fins de acompanhamento; b) Findo o levantamento, no mesmo prazo, deverá a Corte Mineira instaurar procedimentos administrativos individualizados, um para cada serventia identificada, com vistas a eventual declaração de vacância, assegurados, em todos os casos, o contraditório e a ampla defesa aos atuais ocupantes e preservados as suas situações fáticas particulares, nos seguintes termos: b.1) O processo administrativo terá por objeto o exame específico e cumulativo das seguintes hipóteses: I - a existência, ou não, de d",
+      "texto_truncated": true,
+      "url": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ303_2026-ASSINADO.PDF&statusDoDiario=ASSINADO",
+      "temas": [
+        "tema_servidor_remuneracao"
+      ],
+      "aviso": "tese não extraída: carece de leitura humana do texto integral"
+    },
+    {
+      "origem": "dje_cnj",
+      "fonte": "DJE_CNJ",
+      "id": "DJ303_2026#29",
+      "data": "2026-12-21",
+      "tipo": "Diário da Justiça Eletrônico do CNJ",
+      "classe": "",
+      "orgao": "CNJ",
+      "numero_processo": "",
+      "titulo": "DJe CNJ nº 303/2026",
+      "resumo": "I - rejeitar as preliminares suscitadas; II - no mérito, julgar parcialmente procedentes os pedidos, para determinar que: a) O TJMG, no prazo de 15 (quinze) dias, promova o levantamento de todas as serventias extrajudiciais cujos atuais titulares foram investidos, depois da promulgação da Constituição da República de 1988, sem a devida aprovação em concurso público de provas e títulos, especialmente aquelas fundamentadas no art. 66 do ADCT da Constituição do Estado de Minas Gerais ou em outros atos normativos locais, remetendo a lista ao CNJ para fins de acompanhamento; b) Findo o levantamento, no mesmo prazo, deverá a Corte Mineira instaurar procedimentos administrativos individualizados, um para cada serventia identificada, com vistas a eventual declaração de vacância, assegurados, em todos os casos, o contraditório e a ampla defesa aos atuais ocupantes e preservados as suas situações fáticas particulares, nos seguintes termos: b.1) O processo administrativo terá por objeto o exame específico e cumulativo das seguintes hipóteses: I - a existência, ou não, de decisão administrativa de mérito ou decisão judicial de mérito transitada em julgado que tenha convalidado expressamente a investidura do delegatário na serventia. II - a verificação de que o delegatário permanece no efetivo exercício das atribuições da serventia, inexistindo causa superveniente - de natureza legal, administrativa ou disciplinar - que indique impedimento, incompatibilidade ou impossibilidade de continui",
+      "texto_truncated": true,
+      "url": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ303_2026-ASSINADO.PDF&statusDoDiario=ASSINADO",
+      "temas": [
+        "tema_servidor_remuneracao"
+      ],
+      "aviso": "tese não extraída: carece de leitura humana do texto integral"
+    },
+    {
+      "origem": "dje_cnj",
+      "fonte": "DJE_CNJ",
+      "id": "DJ303_2026#31",
+      "data": "2026-12-21",
+      "tipo": "Diário da Justiça Eletrônico do CNJ",
+      "classe": "",
+      "orgao": "CNJ",
+      "numero_processo": "",
+      "titulo": "DJe CNJ nº 303/2026",
+      "resumo": "c.2) O resultado do processo administrativo correspondente. c.3) A indicação expressa da existência ou inexistência de amparo na coisa julgada administrativa ou judicial, com cópia do inteiro teor da decisão. c.4) As providências adotadas pelo Tribunal e d) Em ato administrativo próprio e específico, deverá o TJMG declarar a vacância das serventias providas sem concurso público após a CF/88 e cujas investiduras não estejam acobertadas pelo manto da coisa julgada material, administrativa ou judicial, promovendo, no mesmo ato, a inclusão das respectivas unidades na Lista Geral de Vacância, observando a ordem de antiguidade para seu ingresso, exceto se a vacância resultar na acumulação com outra serventia, na forma como determinado pela reorganização dos serviços notariais e de registro levada a efeito pela Lei Estadual (MG) 166/2022, que inseriu o art. 300-Q da Lei Complementar (MG) 59/2001, pediu vista regimental o Conselheiro Marcello Terto. Aguardam os demais. Presidiu o julgamento o Ministro Edson Fachin. Plenário Virtual, 13 de novembro de 2026.” Votou a Excelentíssima Conselheira Andréa Cunha Esmeraldo. Não votaram os Excelentíssimos Conselheiros Edson Fachin, Benedito Gonçalves, Kátia Magalhães Arruda, Jaceguara Dantas, Paulo Régis Machado Botelho, Fabio Esteves, Ilan Presser, Noemia Porto, Silvio Amorim, Carlos Vinícius Alves Ribeiro, Marcello Terto, Daiane Nogueira de Lira, Rodrigo Badaró e, em razão de ausência justificada, o Conselheiro Ulisses Rabaneda. 43) PROCEDIM",
+      "texto_truncated": true,
+      "url": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ303_2026-ASSINADO.PDF&statusDoDiario=ASSINADO",
+      "temas": [
+        "tema_servidor_remuneracao"
+      ],
+      "aviso": "tese não extraída: carece de leitura humana do texto integral"
+    },
+    {
+      "origem": "dje_cnj",
+      "fonte": "DJE_CNJ",
+      "id": "DJ303_2026#32",
+      "data": "2026-12-21",
+      "tipo": "Diário da Justiça Eletrônico do CNJ",
+      "classe": "",
+      "orgao": "CNJ",
+      "numero_processo": "",
+      "titulo": "DJe CNJ nº 303/2026",
+      "resumo": "c.4) As providências adotadas pelo Tribunal e d) Em ato administrativo próprio e específico, deverá o TJMG declarar a vacância das serventias providas sem concurso público após a CF/88 e cujas investiduras não estejam acobertadas pelo manto da coisa julgada material, administrativa ou judicial, promovendo, no mesmo ato, a inclusão das respectivas unidades na Lista Geral de Vacância, observando a ordem de antiguidade para seu ingresso, exceto se a vacância resultar na acumulação com outra serventia, na forma como determinado pela reorganização dos serviços notariais e de registro levada a efeito pela Lei Estadual (MG) 166/2022, que inseriu o art. 300-Q da Lei Complementar (MG) 59/2001, pediu vista regimental o Conselheiro Marcello Terto. Aguardam os demais. Presidiu o julgamento o Ministro Edson Fachin. Plenário Virtual, 13 de novembro de 2026.” Votou a Excelentíssima Conselheira Andréa Cunha Esmeraldo. Não votaram os Excelentíssimos Conselheiros Edson Fachin, Benedito Gonçalves, Kátia Magalhães Arruda, Jaceguara Dantas, Paulo Régis Machado Botelho, Fabio Esteves, Ilan Presser, Noemia Porto, Silvio Amorim, Carlos Vinícius Alves Ribeiro, Marcello Terto, Daiane Nogueira de Lira, Rodrigo Badaró e, em razão de ausência justificada, o Conselheiro Ulisses Rabaneda. 44) PROCEDIMENTO DE CONTROLE ADMINISTRATIVO 0006124-86.2024.2.00.0000 Relatora: CONSELHEIRA ANDRÉA CUNHA ESMERALDO Requerente: ANA CRISTINA RAFFUL Requerido: TRIBUNAL DE JUSTIÇA DO ESTADO DE MINAS GERAIS – TJMG Interessad",
+      "texto_truncated": true,
+      "url": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ303_2026-ASSINADO.PDF&statusDoDiario=ASSINADO",
+      "temas": [
+        "tema_servidor_remuneracao"
+      ],
+      "aviso": "tese não extraída: carece de leitura humana do texto integral"
+    },
+    {
+      "origem": "dje_cnj",
+      "fonte": "DJE_CNJ",
+      "id": "DJ303_2026#33",
+      "data": "2026-12-21",
+      "tipo": "Diário da Justiça Eletrônico do CNJ",
+      "classe": "",
+      "orgao": "CNJ",
+      "numero_processo": "",
+      "titulo": "DJe CNJ nº 303/2026",
+      "resumo": "inclusão das respectivas unidades na Lista Geral de Vacância, observando a ordem de antiguidade para seu ingresso, exceto se a vacância resultar na acumulação com outra serventia, na forma como determinado pela reorganização dos serviços notariais e de registro levada a efeito pela Lei Estadual (MG) 166/2022, que inseriu o art. 300-Q da Lei Complementar (MG) 59/2001, pediu vista regimental o Conselheiro Marcello Terto. Aguardam os demais. Presidiu o julgamento o Ministro Edson Fachin. Plenário Virtual, 13 de novembro de 2026.” Votou a Excelentíssima Conselheira Andréa Cunha Esmeraldo. Não votaram os Excelentíssimos Conselheiros Edson Fachin, Benedito Gonçalves, Kátia Magalhães Arruda, Jaceguara Dantas, Paulo Régis Machado Botelho, Fabio Esteves, Ilan Presser, Noemia Porto, Silvio Amorim, Carlos Vinícius Alves Ribeiro, Marcello Terto, Daiane Nogueira de Lira, Rodrigo Badaró e, em razão de ausência justificada, o Conselheiro Ulisses Rabaneda. Às dezesseis horas do dia treze de novembro de dois mil e vinte e seis, a Sessão foi encerrada.",
+      "texto_truncated": false,
+      "url": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ303_2026-ASSINADO.PDF&statusDoDiario=ASSINADO",
+      "temas": [
+        "tema_servidor_remuneracao"
+      ],
+      "aviso": "tese não extraída: carece de leitura humana do texto integral"
+    },
+    {
+      "origem": "dje_cnj",
+      "fonte": "DJE_CNJ",
+      "id": "DJ303_2026#35",
+      "data": "2026-12-21",
+      "tipo": "Diário da Justiça Eletrônico do CNJ",
+      "classe": "",
+      "orgao": "CNJ",
+      "numero_processo": "",
+      "titulo": "DJe CNJ nº 303/2026",
+      "resumo": "representativas de magistrados e servidores, em conformidade com as peculiaridades de sua governança institucional. IV. DISPOSITIVO E TESE 4.1. Recurso conhecido e, no mérito, desprovido. 4.2. Tese de julgamento: \"A participação de entidade sindical em Mesa de Negociação instituída por ato administrativo do tribunal, voltada à interlocução interna, à escuta institucional e ao encaminhamento de pleitos dos servidores, não implica, por si só, reconhecimento constitutivo de representação sindical com efeitos externos, nem afronta automaticamente o regime constitucional da unicidade sindical.\" 4.3. Tese de julgamento: \"Não demonstrada flagrante ilegalidade ou manifesta teratologia, descabe ao CNJ substituir a avaliação discricionária e organizacional do tribunal quanto aos critérios de interlocução com entidades cadastradas.\" ACÓRDÃO O Conselho, por unanimidade, negou provimento ao recurso, nos termos do voto da Relatora. Presidiu o julgamento o Ministro Edson Fachin. Plenário Virtual, 18 de dezembro de 2026. Votaram os Excelentíssimos Conselheiros Edson Fachin, Benedito Gonçalves, Kátia Magalhães Arruda, Jaceguara Dantas, Andréa Cunha Esmeraldo, Paulo Régis Machado Botelho, Fabio Esteves, Ilan Presser, Noemia Porto, Silvio Amorim, Carlos Vinícius Alves Ribeiro, Ulisses Rabaneda, Marcello Terto, Daiane Nogueira de Lira e Rodrigo Badaró. Conselho Nacional de Justiça Autos: PROCEDIMENTO DE CONTROLE ADMINISTRATIVO - 0007012-84.2026.2.00.0000 Requerente: SINDICATO UNIÃO DOS SERVIDORE",
+      "texto_truncated": true,
+      "url": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ303_2026-ASSINADO.PDF&statusDoDiario=ASSINADO",
+      "temas": [
+        "substituicao_fc_cc",
+        "tema_servidor_remuneracao"
+      ],
+      "aviso": "tese não extraída: carece de leitura humana do texto integral"
+    },
+    {
+      "origem": "dje_cnj",
+      "fonte": "DJE_CNJ",
+      "id": "DJ303_2026#37",
+      "data": "2026-12-21",
+      "tipo": "Diário da Justiça Eletrônico do CNJ",
+      "classe": "",
+      "orgao": "CNJ",
+      "numero_processo": "",
+      "titulo": "DJe CNJ nº 303/2026",
+      "resumo": "do comitê de segurança; neste procedimento, questiona-se a legalidade da motivação de ato administrativo à luz das normas de saúde do Tribunal. Lotado em Altamira, o Requerente foi colocado à disposição de Belém por um ano, a partir de 7 de janeiro de 2025, pela Portaria nº 316/2025-GP. Ao solicitar prorrogação, a Divisão de Administração de Pessoal sugeriu sua disponibilização para Ananindeua, com anuência da Secretaria de Gestão de Pessoas, diante do déficit de nove oficiais de justiça. A Presidência do TJPA, contudo, indeferiu a prorrogação e determinou seu retorno a Altamira em quinze dias, com base em manifestação da Junta de Saúde decorrente de perícia de novembro de 2025. Após pedir reconsideração e obter a juntada do laudo pericial presencial de 20 de julho de 2026, o Requerente solicitou manifestação técnica complementar sobre a compatibilidade da lotação com a continuidade do tratamento médico. A reconsideração foi indeferida por ausência de \"elemento técnico novo\", sem a complementação solicitada. Em seguida, a Portaria nº 3212/2026-GP determinou o retorno imediato a Altamira. O Requerente recorreu ao Conselho da Magistratura, com pedido de efeito suspensivo. Sem deliberação, requereu a remessa dos autos ao colegiado, providência que, segundo relata, não foi adotada pela Presidência do TJPA. Sustenta que a decisão de 3 de agosto de 2026 carece de motivação pormenorizada, exigida, segundo afirma, pelo art. 62 da Lei Estadual nº 8.972/2020 para decisões que limitam d",
+      "texto_truncated": true,
+      "url": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ303_2026-ASSINADO.PDF&statusDoDiario=ASSINADO",
+      "temas": [
+        "tema_servidor_remuneracao"
+      ],
+      "aviso": "tese não extraída: carece de leitura humana do texto integral"
+    }
+  ],
+  "total_matched": 30
+}

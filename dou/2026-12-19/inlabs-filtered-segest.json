@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-19",
+  "total_xml_files": 2,
+  "matched_articles": 0,
+  "discarded_individual_acts": {
+    "total": 0,
+    "by_section": {}
+  },
+  "parse_errors": [],
+  "strong_keyword_tags": [
+    "planejamento_estrategico",
+    "metas_nacionais",
+    "governanca",
+    "transparencia_integridade",
+    "gestao_riscos",
+    "gestao_projetos",
+    "estatistica_judiciaria",
+    "pesquisas_institucionais",
+    "sustentabilidade",
+    "acessibilidade_inclusao"
+  ],
+  "weak_keyword_tags": [
+    "estatistica_pesquisa",
+    "inovacao_processos",
+    "governanca_geral",
+    "riscos_projetos",
+    "sustentabilidade_geral",
+    "selos_premios",
+    "inclusao_diversidade",
+    "orcamento_estrategia"
+  ],
+  "priority_orgaos": [
+    "csjt",
+    "conselho superior da justica do trabalho",
+    "cnj",
+    "conselho nacional de justica",
+    "trt da 17",
+    "tribunal regional do trabalho da 17",
+    "controladoria-geral da uniao",
+    "controladoria geral da uniao"
+  ],
+  "articles": []
+}

@@ -1,0 +1,118 @@
+{
+  "run_utc": "2026-12-21T21:39:12Z",
+  "lookback_days": 4,
+  "desde": "2026-12-17",
+  "ate": "2026-12-21",
+  "fontes": {
+    "djen_csjt": {
+      "status": "error",
+      "endpoint": "https://comunicaapi.pje.jus.br/api/v1/comunicacao",
+      "itens_vistos": 0,
+      "fora_da_janela": 0,
+      "selecionados": 0,
+      "probe": [
+        {
+          "url": "https://comunicaapi.pje.jus.br/api/v1/comunicacao?siglaTribunal=CSJT&dataDisponibilizacaoInicio=2026-12-17&dataDisponibilizacaoFim=2026-12-21&pagina=1&itensPorPagina=100",
+          "http": 403,
+          "content_type": "text/html",
+          "bytes": 986,
+          "inicio": "<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.01 Transitional//EN\" \"http://www.w3.org/TR/html4/loose.dtd\"> <HTML><HEAD><META HTTP-EQUIV=\"Content-Type\" CONTENT=\"text/html; charset=iso-8859-1\"> <TITLE>ERROR"
+        }
+      ]
+    },
+    "dje_cnj": {
+      "status": "ok",
+      "endpoint": "https://www.cnj.jus.br/dje/djeletronico?visaoId=tjdf.djeletronico.comum.internet.apresentacao.VisaoDiarioEletronicoInternetPorData",
+      "itens_vistos": 7,
+      "fora_da_janela": 0,
+      "selecionados": 3,
+      "probe": [
+        {
+          "url": "https://www.cnj.jus.br/dje/djeletronico?visaoId=tjdf.djeletronico.comum.internet.apresentacao.VisaoDiarioEletronicoInternetPorData",
+          "http": 200,
+          "content_type": "text/html;charset=ISO-8859-1",
+          "bytes": 13090,
+          "inicio": "                   <!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Transitional//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd\">   <html lang=\"pt\"> <head> \t<title>CNJ - Conselho Nacional d"
+        },
+        {
+          "edicao": {
+            "ano": "2026",
+            "numero": "303",
+            "data": "2026-12-21",
+            "pdf": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ303_2026-ASSINADO.PDF&statusDoDiario=ASSINADO"
+          }
+        },
+        {
+          "pdf_http": 200,
+          "bytes": 775894
+        },
+        {
+          "chars_texto": 292130,
+          "blocos_tematicos": 7
+        }
+      ],
+      "edicao": "303/2026",
+      "data_edicao": "2026-12-21"
+    }
+  },
+  "articles": [
+    {
+      "origem": "dje_cnj",
+      "fonte": "DJE_CNJ",
+      "id": "DJ303_2026#1",
+      "data": "2026-12-21",
+      "tipo": "Diário da Justiça Eletrônico do CNJ",
+      "classe": "",
+      "orgao": "CNJ",
+      "numero_processo": "",
+      "titulo": "DJe CNJ nº 303/2026",
+      "resumo": "Às dez horas e oito minutos do dia dezessete de novembro de dois mil e vinte e seis, reuniu-se o plenário do Conselho Nacional de Justiça - CNJ, em sua sede, localizada no Setor Administração Federal - SAF Sul, Quadra 2, Lotes 5/6, Brasília/DF. Presentes o Presidente Conselheiro Luiz Edson Fachin, Conselheiro Benedito Gonçalves, Conselheira Kátia Magalhães Arruda, Conselheira Jaceguara Dantas da Silva, Conselheiro Fabio Francisco Esteves, Conselheiro Ilan Presser, Conselheira Noemia Aparecida Garcia Porto, Conselheiro Silvio Amorim Junior, Conselheiro Marcello Terto, Conselheira Daiane Nogueira de Lira e Conselheiro Luiz Rodrigo Badaró Almeida de Castro. A Conselheira Andréa Cunha Esmeraldo participou por videoconferência. Ausentes, justificadamente, os Conselheiros Paulo Régis Machado Botelho, Carlos Vinícius Alves Ribeiro e Ulisses Rabaneda dos Santos. Presente a Secretária-Geral do Conselho Nacional de Justiça Clara Mota. Presentes o Subprocurador-Geral da República José Adonis Callou de Araújo Sá e a Secretária-Geral do Conselho Federal da Ordem dos Advogados do Brasil, Roseline Rabelo de Jesus Morais. O Presidente, Ministro Edson Fachin, registrou as seguintes presenças: Juiz Cristiano Vilhalba Flores, Vice-Presidente de Planejamento Estratégico da Associação dos Magistrados Brasileiros; Juiz Valter Souza Pugliesi, Presidente da Associação Nacional das Magistradas e dos Magistrados da Justiça do Trabalho; Juiz Régis de Souza Araujo, Diretor de Assuntos Legislativos da As",
+      "texto_truncated": true,
+      "url": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ303_2026-ASSINADO.PDF&statusDoDiario=ASSINADO",
+      "temas": [
+        "orcamento_estrategia",
+        "planejamento_estrategico"
+      ],
+      "aviso": "tese não extraída: carece de leitura humana do texto integral"
+    },
+    {
+      "origem": "dje_cnj",
+      "fonte": "DJE_CNJ",
+      "id": "DJ303_2026#4",
+      "data": "2026-12-21",
+      "tipo": "Diário da Justiça Eletrônico do CNJ",
+      "classe": "",
+      "orgao": "CNJ",
+      "numero_processo": "",
+      "titulo": "DJe CNJ nº 303/2026",
+      "resumo": "de justiça gratuita - Juizados especiais - Honorários de advogado - Lei nº 14.806/2024 - Provimentos Conjuntos nºs 09/2012-CGJ-CCI, CGJ/ CCI nº 08/2018, CGJ/CCI - 06/2016. (Vista regimental ao Conselheiro Paulo Régis Machado Botelho) Decisão: “Após os votos dos Conselheiros Paulo Régis Machado Botelho (vistor), Rodrigo Badaró, Daiane Nogueira de Lira, Ilan Presser, Noemia Porto, Benedito Gonçalves e Edson Fachin, acompanhando o Relator, que negava provimento ao recurso, pediu vista regimental o Conselheiro Marcello Terto, que retirou o voto proferido em sessão anterior. Aguardam os demais. Presidiu o julgamento o Ministro Edson Fachin. Plenário Virtual, 13 de novembro de 2026.” Votaram os Excelentíssimos Conselheiros Edson Fachin, Benedito Gonçalves, Kátia Magalhães Arruda, Jaceguara Dantas, Paulo Régis Machado Botelho, Fabio Esteves, Ilan Presser, Noemia Porto, Silvio Amorim, Daiane Nogueira de Lira e Rodrigo Badaró. Não votaram os Excelentíssimos Conselheiros Andréa Cunha Esmeraldo, Carlos Vinícius Alves Ribeiro, Marcello Terto e, em razão de ausência justificada, o Conselheiro Ulisses Rabaneda. 22) RECURSO ADMINISTRATIVO NO PEDIDO DE PROVIDÊNCIAS 0008283-65.2025.2.00.0000 Relatora: CONSELHEIRA ANDRÉA CUNHA ESMERALDO Requerente: ERIVALDO SANTOS ALMEIDA Requerido: TRIBUNAL DE JUSTIÇA DO ESTADO DA BAHIA – TJBA Advogada: ANA CRISTINA DE JESUS - OAB BA81350 Assunto: TJBA - Averbação - Condição - Servidor - Pessoa com deficiência - PCD - Concessão - Condição Especial de Trabalho",
+      "texto_truncated": true,
+      "url": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ303_2026-ASSINADO.PDF&statusDoDiario=ASSINADO",
+      "temas": [
+        "acessibilidade_inclusao",
+        "inclusao_diversidade"
+      ],
+      "aviso": "tese não extraída: carece de leitura humana do texto integral"
+    },
+    {
+      "origem": "dje_cnj",
+      "fonte": "DJE_CNJ",
+      "id": "DJ303_2026#7",
+      "data": "2026-12-21",
+      "tipo": "Diário da Justiça Eletrônico do CNJ",
+      "classe": "",
+      "orgao": "CNJ",
+      "numero_processo": "",
+      "titulo": "DJe CNJ nº 303/2026",
+      "resumo": "representativas de magistrados e servidores, em conformidade com as peculiaridades de sua governança institucional. IV. DISPOSITIVO E TESE 4.1. Recurso conhecido e, no mérito, desprovido. 4.2. Tese de julgamento: \"A participação de entidade sindical em Mesa de Negociação instituída por ato administrativo do tribunal, voltada à interlocução interna, à escuta institucional e ao encaminhamento de pleitos dos servidores, não implica, por si só, reconhecimento constitutivo de representação sindical com efeitos externos, nem afronta automaticamente o regime constitucional da unicidade sindical.\" 4.3. Tese de julgamento: \"Não demonstrada flagrante ilegalidade ou manifesta teratologia, descabe ao CNJ substituir a avaliação discricionária e organizacional do tribunal quanto aos critérios de interlocução com entidades cadastradas.\" ACÓRDÃO O Conselho, por unanimidade, negou provimento ao recurso, nos termos do voto da Relatora. Presidiu o julgamento o Ministro Edson Fachin. Plenário Virtual, 18 de dezembro de 2026. Votaram os Excelentíssimos Conselheiros Edson Fachin, Benedito Gonçalves, Kátia Magalhães Arruda, Jaceguara Dantas, Andréa Cunha Esmeraldo, Paulo Régis Machado Botelho, Fabio Esteves, Ilan Presser, Noemia Porto, Silvio Amorim, Carlos Vinícius Alves Ribeiro, Ulisses Rabaneda, Marcello Terto, Daiane Nogueira de Lira e Rodrigo Badaró. Conselho Nacional de Justiça Autos: PROCEDIMENTO DE CONTROLE ADMINISTRATIVO - 0007012-84.2026.2.00.0000 Requerente: SINDICATO UNIÃO DOS SERVIDORE",
+      "texto_truncated": true,
+      "url": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ303_2026-ASSINADO.PDF&statusDoDiario=ASSINADO",
+      "temas": [
+        "governanca",
+        "governanca_geral"
+      ],
+      "aviso": "tese não extraída: carece de leitura humana do texto integral"
+    }
+  ],
+  "total_matched": 3
+}
