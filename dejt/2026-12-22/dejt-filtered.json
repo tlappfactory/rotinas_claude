@@ -8,16 +8,7 @@
       "status": "no_pdf"
     },
     "tst": {
-      "status": "ok",
-      "pdf_size_kb": 104,
-      "pdf_text_chars": 5182,
-      "total_atos_detectados": 3,
-      "matched_atos": 0,
-      "headers_sample": [
-        "ATO GDGSET.GP Nº 770, DE 18 DE DEZEMBRO DE 2026",
-        "ATO GDGSET.GP Nº 789, DE 18 DE DEZEMBRO DE 2026",
-        "ATO GDGSET.GP Nº 791, DE 18 DE DEZEMBRO DE 2026"
-      ]
+      "status": "no_pdf"
     }
   },
   "total_matched": 0,

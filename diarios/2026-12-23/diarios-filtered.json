@@ -1,0 +1,188 @@
+{
+  "run_utc": "2026-12-23T19:34:30Z",
+  "lookback_days": 4,
+  "desde": "2026-12-19",
+  "ate": "2026-12-23",
+  "fontes": {
+    "djen_csjt": {
+      "status": "error",
+      "endpoint": "https://comunicaapi.pje.jus.br/api/v1/comunicacao",
+      "itens_vistos": 0,
+      "fora_da_janela": 0,
+      "selecionados": 0,
+      "probe": [
+        {
+          "url": "https://comunicaapi.pje.jus.br/api/v1/comunicacao?siglaTribunal=CSJT&dataDisponibilizacaoInicio=2026-12-19&dataDisponibilizacaoFim=2026-12-23&pagina=1&itensPorPagina=100",
+          "http": 403,
+          "content_type": "text/html",
+          "bytes": 986,
+          "inicio": "<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.01 Transitional//EN\" \"http://www.w3.org/TR/html4/loose.dtd\"> <HTML><HEAD><META HTTP-EQUIV=\"Content-Type\" CONTENT=\"text/html; charset=iso-8859-1\"> <TITLE>ERROR"
+        }
+      ]
+    },
+    "dje_cnj": {
+      "status": "ok",
+      "endpoint": "https://www.cnj.jus.br/dje/djeletronico?visaoId=tjdf.djeletronico.comum.internet.apresentacao.VisaoDiarioEletronicoInternetPorData",
+      "itens_vistos": 14,
+      "fora_da_janela": 0,
+      "selecionados": 7,
+      "probe": [
+        {
+          "url": "https://www.cnj.jus.br/dje/djeletronico?visaoId=tjdf.djeletronico.comum.internet.apresentacao.VisaoDiarioEletronicoInternetPorData",
+          "http": 200,
+          "content_type": "text/html;charset=ISO-8859-1",
+          "bytes": 13735,
+          "inicio": "                   <!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Transitional//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd\">   <html lang=\"pt\"> <head> \t<title>CNJ - Conselho Nacional d"
+        },
+        {
+          "edicao": {
+            "ano": "2026",
+            "numero": "304",
+            "data": "2026-12-23",
+            "pdf": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ304_2026-ASSINADO.PDF&statusDoDiario=ASSINADO"
+          }
+        },
+        {
+          "pdf_http": 200,
+          "bytes": 651765
+        },
+        {
+          "chars_texto": 319165,
+          "blocos_tematicos": 14
+        }
+      ],
+      "edicao": "304/2026",
+      "data_edicao": "2026-12-23"
+    }
+  },
+  "articles": [
+    {
+      "origem": "dje_cnj",
+      "fonte": "DJE_CNJ",
+      "id": "DJ304_2026#4",
+      "data": "2026-12-23",
+      "tipo": "Diário da Justiça Eletrônico do CNJ",
+      "classe": "",
+      "orgao": "CNJ",
+      "numero_processo": "",
+      "titulo": "DJe CNJ nº 304/2026",
+      "resumo": "mediante: (f.1) visita técnica, com relatório no modelo do Anexo II da Resolução; (f.2) audiência de mediação; (f.3) proposta de plano de ação ou de medidas alternativas à remoção, com definição do destino das famílias vulneráveis (arts. 8º e 14 a 16); e (f.4) relatório final ao Juízo da causa; (g) a remessa de cópia do julgado à Comissão Nacional de Soluções Fundiárias, para que avalie a edição de nota técnica (Resolução, art. 1º, § 1º, VII) sobre as hipóteses e a forma de encerramento dos procedimentos das Comissões Regionais; (h) subsidiariamente, o recebimento desta petição como pedido de providências (RICNJ, art. 98). [...] 6. Instado a se manifestar, o TJGO apresenta informações (Id 6854326) a narrar que a situação da Fazenda Coqueiros foi objeto de análise no PROAD n° 202506000651279, instaurado a partir de solicitação do Juízo da Vara Cível da Comarca de Itajá para atuação administrativa da Comissão de Soluções Fundiárias (Id 6851357). Registra que, após a admissão do caso, foi designada reunião preliminar em 2/9/2025, quando se deliberou pela realização de levantamento técnico-social e pela ocorrência de providências destinadas à instrução do feito (Id 6851358). 7. Informa que foram realizadas visitas domiciliares e entrevistas sociais por assistentes sociais da Comissão, resultando em relatórios socioeconômicos (Id 6854932) e que, a partir desse levantamento, identificaram-se 45 famílias ou grupos familiares com vínculos diversos com a área, distribuídos, em síntese",
+      "texto_truncated": true,
+      "url": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ304_2026-ASSINADO.PDF&statusDoDiario=ASSINADO",
+      "temas": [
+        "cessao_remocao_permuta"
+      ],
+      "aviso": "tese não extraída: carece de leitura humana do texto integral"
+    },
+    {
+      "origem": "dje_cnj",
+      "fonte": "DJE_CNJ",
+      "id": "DJ304_2026#8",
+      "data": "2026-12-23",
+      "tipo": "Diário da Justiça Eletrônico do CNJ",
+      "classe": "",
+      "orgao": "CNJ",
+      "numero_processo": "",
+      "titulo": "DJe CNJ nº 304/2026",
+      "resumo": "julgado em 11/2/2023 e PAD nº 0007765-80.2022.2.00.0000, julgado em 13/03/2023), o prazo de instrução do presente feito foi sucessivamente prorrogado pelo Plenário, nos termos dos Acórdãos de Id 6342247 e Id 6445147, com efeitos até 20/03/2026 e 07/08/2026, respectivamente. Em continuação, a audiência de instrução foi realizada em 6/8/2026 (Id 6711604 e seguintes). Na oportunidade, foram ouvidas as testemunhas Kleber Heinz Schroeder, Danilo Henrique Deszczynski, Adriana Marcele Silva, Marcus Vinicius da Silva Batista e Patricia Bizzetto, bem como realizado o interrogatório do requerido. Encerrada a instrução, os autos foram encaminhados ao Ministério Público Federal, nos termos do art. 19 da Resolução CNJ nº 135/2011. Regularmente notificado, o MPF apresentou razões finais no Id 6752638, com manifestação pela procedência das imputações formuladas no presente PAD e aplicação da sanção administrativa de censura. O magistrado requerido apresentou razões finais no Id 6771073, onde reiterou os argumentos defensivos e pugnou pela total improcedência do presente PAD. Reforça o argumento de que o requerido enfrentou precárias condições de trabalho, incluindo déficit de servidores e um grande volume de processos herdados. Destacou, ainda, o enfrentamento de problemas pessoais e de saúde pelo juiz, além da constatação de que o atraso processual é uma realidade comum a outros magistrados devido à alta demanda. Por fim, ressaltou que o magistrado manteve sua produtividade na média e já s",
+      "texto_truncated": true,
+      "url": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ304_2026-ASSINADO.PDF&statusDoDiario=ASSINADO",
+      "temas": [
+        "tema_servidor_remuneracao"
+      ],
+      "aviso": "tese não extraída: carece de leitura humana do texto integral"
+    },
+    {
+      "origem": "dje_cnj",
+      "fonte": "DJE_CNJ",
+      "id": "DJ304_2026#10",
+      "data": "2026-12-23",
+      "tipo": "Diário da Justiça Eletrônico do CNJ",
+      "classe": "",
+      "orgao": "CNJ",
+      "numero_processo": "",
+      "titulo": "DJe CNJ nº 304/2026",
+      "resumo": "Nacional de Justiça. 2. A falha no envio do decreto prisional foi devidamente reconhecida pela magistrada e pelos servidores da Vara, tendo sido demonstrado, contudo, que decorreu de erro técnico no sistema de malote digital, porquanto impõe limite de tamanho aos arquivos remetidos. 3. Os depoimentos das testemunhas e da própria magistrada revelam a delegação da tarefa de anexar documentos aos sistemas eletrônicos, motivada por reconhecida limitação tecnológica da Requerida e não por desídia ou má-fé. 4. A prova testemunhal demonstrou atuação diligente e dedicada da magistrada no acompanhamento das atividades cartorárias e no cumprimento de suas obrigações jurisdicionais. 5. A falha técnica não acarretou prejuízo processual relevante, pois o habeas corpus foi julgado improcedente pelo STF, sendo ratificada a legalidade da prisão. 6. A responsabilidade disciplinar de magistrado exige a presença de dolo, má-fé ou culpa grave, inexistentes no caso concreto. 7. Precedentes do CNJ reconhecem que falhas operacionais em sistemas eletrônicos, desprovidas de dolo ou culpa grave, não caracterizam infração disciplinar. IV. DISPOSITIVO E TESE Pedido julgado improcedente. Tese de julgamento: a. A falha técnica no envio de documento por sistema eletrônico, sem comprovação de dolo, má-fé ou negligência grave, não configura infração disciplinar de magistrada (o). b. A atuação diligente e a ausência de prejuízo relevante ao processo devem ser consideradas na avaliação de responsabilidade disc",
+      "texto_truncated": true,
+      "url": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ304_2026-ASSINADO.PDF&statusDoDiario=ASSINADO",
+      "temas": [
+        "tema_servidor_remuneracao"
+      ],
+      "aviso": "tese não extraída: carece de leitura humana do texto integral"
+    },
+    {
+      "origem": "dje_cnj",
+      "fonte": "DJE_CNJ",
+      "id": "DJ304_2026#11",
+      "data": "2026-12-23",
+      "tipo": "Diário da Justiça Eletrônico do CNJ",
+      "classe": "",
+      "orgao": "CNJ",
+      "numero_processo": "",
+      "titulo": "DJe CNJ nº 304/2026",
+      "resumo": "os atrasos registrados na prolação de sentenças pelo requerido, no período de 2018 a 2020, associados à formação de passivos processuais e ao alegado descumprimento de planos de trabalho, configuraram conduta funcional negligente, apta a justificar a aplicação de sanção disciplinar. Para o caso, o art. 35, inciso II[10], da Lei Complementar nº 35/1979 estabelece como dever do magistrado não exceder injustificadamente os prazos para sentenciar ou despachar. No mesmo sentido, o art. 14[11] do Código de Ética da Magistratura Nacional estabelece o dever de colaboração com os órgãos de controle e aferição do desempenho profissional, enquanto o art. 20[12] impõe ao magistrado o dever de velar pela pontualidade dos atos processuais e pela solução dos processos em prazo razoável. As diretrizes acima mencionadas constituem obrigações que concretizam o direito fundamental à duração razoável do processo, previsto no art. 5º, inciso LXXVIII, da Constituição Federal, e integram o próprio conteúdo da responsabilidade institucional da magistratura. Nesse sentido, não se desconhece a relevância dos indicadores de produtividade, dos registros de processos conclusos fora do prazo e dos mecanismos de acompanhamento instituídos pelas corregedorias e continuamente objeto de acompanhamento por este próprio Conselho Nacional de Justiça. Isso não significa, entretanto, que a constatação de atrasos processuais, ainda que em quantidade relevante, conduza automaticamente à configuração de infração disc",
+      "texto_truncated": true,
+      "url": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ304_2026-ASSINADO.PDF&statusDoDiario=ASSINADO",
+      "temas": [
+        "tema_servidor_remuneracao"
+      ],
+      "aviso": "tese não extraída: carece de leitura humana do texto integral"
+    },
+    {
+      "origem": "dje_cnj",
+      "fonte": "DJE_CNJ",
+      "id": "DJ304_2026#12",
+      "data": "2026-12-23",
+      "tipo": "Diário da Justiça Eletrônico do CNJ",
+      "classe": "",
+      "orgao": "CNJ",
+      "numero_processo": "",
+      "titulo": "DJe CNJ nº 304/2026",
+      "resumo": "expressivo de processos paralisados na secretaria, estimando entre 250 e 350 feitos sem designação de audiência e mais de mil petições pendentes de despacho. Esclareceu, ainda, que a unidade precisava conciliar o esforço de saneamento desse passivo com o crescimento ordinário da distribuição processual, circunstância que dificultava a estabilização do acervo. · Danilo Henrique e Adriana Marcele Silva (lotada na Secretaria da VT) afirmaram que atrasos na prolação de sentenças também ocorriam em outras unidades do Tribunal, em razão do volume de trabalho sempre crescente. · Marcos Vinícius da Silva Batista relatou ter trabalhado com outros magistrados que também apresentavam acúmulos de processos, inclusive durante períodos de substituição, em decorrência da sempre crescente demanda processual. Os depoimentos não se limitaram a reproduzir a percepção subjetiva do requerido. Foram prestados por pessoas que conheciam diretamente a rotina de funcionamento da unidade e que acompanharam o desenvolvimento das atividades jurisdicionais no período de apuração. Entrementes, a gestão de uma unidade judiciária não se resume à solução dos processos já conclusos. Envolve a administração simultânea do fluxo de novas demandas, da realização de audiências, da apreciação de petições, da organização da secretaria e da elaboração de decisões. Quando o magistrado assume ou conduz unidade com passivo acumulado, a atividade de regularização precisa ocorrer paralelamente ao atendimento da demanda cor",
+      "texto_truncated": true,
+      "url": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ304_2026-ASSINADO.PDF&statusDoDiario=ASSINADO",
+      "temas": [
+        "substituicao_fc_cc",
+        "tema_servidor_remuneracao"
+      ],
+      "aviso": "tese não extraída: carece de leitura humana do texto integral"
+    },
+    {
+      "origem": "dje_cnj",
+      "fonte": "DJE_CNJ",
+      "id": "DJ304_2026#13",
+      "data": "2026-12-23",
+      "tipo": "Diário da Justiça Eletrônico do CNJ",
+      "classe": "",
+      "orgao": "CNJ",
+      "numero_processo": "",
+      "titulo": "DJe CNJ nº 304/2026",
+      "resumo": "e contínua no gabinete. O próprio magistrado declarou que proferia, em média, sessenta a setenta julgamentos mensais, procurando acompanhar os processos mais antigos e priorizar as pendências identificadas pela Corregedoria. É certo que tais informações não substituem os registros oficiais de produtividade, tampouco afastam os atrasos constatados. Entretanto, são elementos relevantes para afastar a interpretação de que a formação do passivo decorreria, necessariamente, de abandono das atribuições jurisdicionais ou de ausência de dedicação ao trabalho. A produtividade não se confunde exclusivamente com a inexistência de processos atrasados. Um magistrado pode manter produção expressiva e, ainda assim, enfrentar dificuldades para compatibilizar o volume de julgamentos com a demanda recebida. A análise disciplinar deve considerar ambas as dimensões: a quantidade de trabalho efetivamente realizado e a capacidade de administrar o acervo dentro dos parâmetros legalmente exigidos. No caso, os registros demonstram atrasos, mas também evidenciam trabalho contínuo, cumprimento de parte das metas estabelecidas e efetiva redução das pendências. A prova oral, por sua vez, confirma que o requerido se mostrava incomodado com as cobranças correicionais e se empenhava na superação dos atrasos. · Patrícia Bizzetto afirmou expressamente que as pendências causavam preocupação ao magistrado e que ele se esforçava para solucioná-las. · Marcos Vinícius da Silva Batista também relatou as providência",
+      "texto_truncated": true,
+      "url": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ304_2026-ASSINADO.PDF&statusDoDiario=ASSINADO",
+      "temas": [
+        "tema_servidor_remuneracao"
+      ],
+      "aviso": "tese não extraída: carece de leitura humana do texto integral"
+    },
+    {
+      "origem": "dje_cnj",
+      "fonte": "DJE_CNJ",
+      "id": "DJ304_2026#14",
+      "data": "2026-12-23",
+      "tipo": "Diário da Justiça Eletrônico do CNJ",
+      "classe": "",
+      "orgao": "CNJ",
+      "numero_processo": "",
+      "titulo": "DJe CNJ nº 304/2026",
+      "resumo": "da simples constatação de resultados inferiores aos parâmetros estabelecidos pela Administração. A atuação correicional deve ser rigorosa na identificação das irregularidades, mas também cuidadosa na individualização da responsabilidade, especialmente quando a prova demonstra que o desempenho do agente foi condicionado por fatores organizacionais e pessoais relevantes. No caso, o acervo probatório não permite afirmar, com a segurança necessária, que o magistrado tenha adotado conduta reiterada e descompromissada com a gestão processual. O que se verifica é a existência de dificuldades concretas no cumprimento dos prazos, acompanhadas de medidas efetivas de regularização, em ambiente de expressiva demanda jurisdicional e de limitações estruturais que não estavam integralmente sob o controle do requerido. A distinção entre deficiência administrativa e negligência funcional é indispensável para preservar a finalidade do regime disciplinar e evitar que dificuldades estruturais, somadas a circunstâncias pessoais comprovadas, sejam automaticamente convertidas em juízo sancionador. A disciplina da magistratura deve proteger a eficiência, a regularidade e a credibilidade da prestação jurisdicional. Mas também deve observar a individualização da responsabilidade, a proporcionalidade e a necessária demonstração dos elementos que caracterizam a infração. Por essas razões, entendo que a prova produzida, embora confirme a ocorrência de atrasos e dificuldades na regularização do acervo, nã",
+      "texto_truncated": true,
+      "url": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ304_2026-ASSINADO.PDF&statusDoDiario=ASSINADO",
+      "temas": [
+        "tema_servidor_remuneracao"
+      ],
+      "aviso": "tese não extraída: carece de leitura humana do texto integral"
+    }
+  ],
+  "total_matched": 7
+}
