@@ -1,7 +1,7 @@
 {
   "date": "2026-12-23",
-  "total_xml_files": 1745,
-  "matched_articles": 101,
+  "total_xml_files": 1771,
+  "matched_articles": 103,
   "discarded_individual_acts": {
     "total": 12,
     "by_section": {
@@ -548,6 +548,36 @@
       ],
       "score": 11,
       "xml_file": "515_20261223_24756638.xml"
+    },
+    {
+      "id": "52854381",
+      "section": "DO1E",
+      "pub_date": "23/12/2026",
+      "art_type": "Lei",
+      "art_category": "Atos do Poder Legislativo",
+      "identifica": "LEI COMPLEMENTAR Nº 237, DE 15 DE SETEMBRO DE 2026",
+      "orgao": "",
+      "ementa": "Altera a Lei Complementar nº 229, de 30 de março de 2026, para incluir o regime especial de tributação para serviços de datacenter, os programas federais de financiamento de ações de apoio às pessoas com câncer e às pessoas com deficiência, bem como a desoneração do Imposto sobre a Renda das Pessoas Jurídicas (IRPJ) e da Contribuição Social sobre o Lucro Líquido (CSLL) das sociedades resseguradoras locais, entre as exceções às regras aplicáveis à concessão de benefícios tributários; e altera a Lei Complementar nº 101, de 4 de maio de 2000 (Lei de Responsabilidade Fiscal), para desobrigar os Municípios com até 65.000 (sessenta e cinco mil) habitantes de comprovar, para fins de realização de transferências voluntárias, o pagamento de tributos, empréstimos e financiamentos devidos ao ente transferidor e a prestação de contas de recursos anteriormente dele recebidos.",
+      "titulo": "",
+      "subtitulo": "",
+      "texto_resumo": "LEI COMPLEMENTAR Nº 237, DE 15 DE SETEMBRO DE 2026 Altera a Lei Complementar nº 229, de 30 de março de 2026, para incluir o regime especial de tributação para serviços de datacenter, os programas federais de financiamento de ações de apoio às pessoas com câncer e às pessoas com deficiência, bem como a desoneração do Imposto sobre a Renda das Pessoas Jurídicas (IRPJ) e da Contribuição Social sobre o Lucro Líquido (CSLL) das sociedades resseguradoras locais, entre as exceções às regras aplicáveis à concessão de benefícios tributários; e altera a Lei Complementar nº 101, de 4 de maio de 2000 (Lei de Responsabilidade Fiscal), para desobrigar os Municípios com até 65.000 (sessenta e cinco mil) habitantes de comprovar, para fins de realização de transferências voluntárias, o pagamento de tributos, empréstimos e financiamentos devidos ao ente transferidor e a prestação de contas de recursos anteriormente dele recebidos. O P R E S I D E N T E D A R E P Ú B L I C A, Faço saber que o Congresso Nacional decreta e eu promulgo, nos termos do parágrafo 5º do art. 66 da Constituição Federal, as seguintes partes vetadas da Lei Complementar nº 237, de 15 de setembro de 2026: \"Art. 3º O art. 25 da Lei Complementar nº 101, de 4 de maio de 2000 (Lei de Responsabilidade Fiscal), passa a vigorar acrescido do seguinte § 4º: 'Art. 25. .................................................................................................................. .......................................................................................................................................... § 4º As exigências previstas na alínea \"a\" do inciso IV do § 1º deste artigo ficam dispensadas para os Municípios com até 65.000 (sessenta e cinco mil) habitantes.' (NR)\" Brasília, 23 de dezembro de 2026; 205º da Independência e 138º da República. LUIZ INÁCIO LULA DA SILVA",
+      "texto_truncated": false,
+      "assina": "",
+      "cargo": "",
+      "page": "1",
+      "edition": "241-D",
+      "url": "https://www.in.gov.br/web/dou/-/2312_LCP_237_PARTES VETADAS_S1_E-12405086",
+      "url_pagina_pesquisa": "https://www.in.gov.br/leiturajornal?data=23-12-2026&secao=do1e",
+      "orgao_emissor_hits": [],
+      "strong_keywords": [
+        "acessibilidade_inclusao",
+        "transparencia_integridade"
+      ],
+      "weak_keywords": [
+        "inclusao_diversidade"
+      ],
+      "score": 11,
+      "xml_file": "603_20261223_24800379.xml"
     },
     {
       "id": "52832544",
@@ -2893,6 +2923,33 @@
       "weak_keywords": [],
       "score": 5,
       "xml_file": "515_20261223_24793346.xml"
+    },
+    {
+      "id": "52851672",
+      "section": "DO1E",
+      "pub_date": "23/12/2026",
+      "art_type": "Lei",
+      "art_category": "Atos do Poder Legislativo",
+      "identifica": "LEI Nº 15.597, DE 23 DE DEZEMBRO DE 2026",
+      "orgao": "",
+      "ementa": "Institui o Símbolo Nacional de Acessibilidade da Pessoa com Visão Monocular e dispõe sobre sua utilização.",
+      "titulo": "",
+      "subtitulo": "",
+      "texto_resumo": "LEI Nº 15.597, DE 23 DE DEZEMBRO DE 2026 Institui o Símbolo Nacional de Acessibilidade da Pessoa com Visão Monocular e dispõe sobre sua utilização. O P R E S I D E N T E D A R E P Ú B L I C A Faço saber que o Congresso Nacional decreta e eu promulgo, nos termos do parágrafo 5º do art. 66 da Constituição Federal, a seguinte Lei: Art. 1º É instituído o Símbolo Nacional de Acessibilidade da Pessoa com Visão Monocular, na forma do Anexo desta Lei, e a sua utilização obedecerá ao disposto nesta Lei. Art. 2º É obrigatória a colocação, de forma visível, do Símbolo Nacional de Acessibilidade da Pessoa com Visão Monocular em todos os locais que possibilitem acesso, circulação e utilização por pessoas com deficiências e em todos os serviços que forem postos à sua disposição ou que possibilitem o seu uso. Art. 3º O Símbolo Nacional de Acessibilidade da Pessoa com Visão Monocular deverá ser colocado, obrigatoriamente, em local visível ao público, não sendo permitida nenhuma modificação do desenho reproduzido no Anexo desta Lei ou adição a ele. Art. 4º É proibida a utilização do Símbolo Nacional de Acessibilidade da Pessoa com Visão Monocular para outra finalidade que não seja identificar ou assinalar local ou serviço habilitado ao uso por pessoas com deficiências ou indicar prioridade em atendimento. Art. 5º Esta Lei entra em vigor na data de sua publicação. Brasília, 23 de dezembro de 2026; 205º da Independência e 138º da República. LUIZ INÁCIO LULA DA SILVA",
+      "texto_truncated": false,
+      "assina": "",
+      "cargo": "",
+      "page": "2",
+      "edition": "241-D",
+      "url": "https://www.in.gov.br/web/dou/-/2312_LEI_15597_VETO TOTAL_S1_EXT-12404920",
+      "url_pagina_pesquisa": "https://www.in.gov.br/leiturajornal?data=23-12-2026&secao=do1e",
+      "orgao_emissor_hits": [],
+      "strong_keywords": [
+        "acessibilidade_inclusao"
+      ],
+      "weak_keywords": [],
+      "score": 5,
+      "xml_file": "603_20261223_24800259.xml"
     },
     {
       "id": "52818464",
