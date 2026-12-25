@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-25",
+  "sources": {
+    "trt17": {
+      "status": "no_pdf"
+    },
+    "csjt": {
+      "status": "no_pdf"
+    },
+    "tst": {
+      "status": "ok",
+      "pdf_size_kb": 103,
+      "pdf_text_chars": 5205,
+      "total_atos_detectados": 1,
+      "matched_atos": 0,
+      "headers_sample": [
+        "ATO TST.SEGPES.GDGSET.GP Nº 806, DE 23 DE DEZEMBRO DE 2026"
+      ]
+    }
+  },
+  "total_matched": 0,
+  "strong_keyword_tags": [
+    "planejamento_estrategico",
+    "metas_nacionais",
+    "governanca",
+    "transparencia_integridade",
+    "gestao_riscos",
+    "gestao_projetos",
+    "estatistica_judiciaria",
+    "pesquisas_institucionais",
+    "sustentabilidade",
+    "acessibilidade_inclusao"
+  ],
+  "weak_keyword_tags": [
+    "estatistica_pesquisa",
+    "inovacao_processos",
+    "governanca_geral",
+    "riscos_projetos",
+    "sustentabilidade_geral",
+    "selos_premios",
+    "inclusao_diversidade",
+    "orcamento_estrategia"
+  ],
+  "articles": []
+}

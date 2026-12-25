@@ -5,25 +5,10 @@
       "status": "no_pdf"
     },
     "csjt": {
-      "status": "ok",
-      "pdf_size_kb": 104,
-      "pdf_text_chars": 6634,
-      "total_atos_detectados": 1,
-      "matched_atos": 0,
-      "headers_sample": [
-        "ATO CONJUNTO TST.CSJT.GP N.º 89, DE 23 DE DEZEMBRO DE 2026."
-      ]
+      "status": "no_pdf"
     },
     "tst": {
-      "status": "ok",
-      "pdf_size_kb": 103,
-      "pdf_text_chars": 4236,
-      "total_atos_detectados": 2,
-      "matched_atos": 0,
-      "headers_sample": [
-        "ATO GDGSET.GP Nº 797, DE 21 DE DEZEMBRO DE 2026",
-        "ATO GDGSET.GP Nº 796, DE 21 DE DEZEMBRO DE 2026"
-      ]
+      "status": "no_pdf"
     }
   },
   "total_matched": 0,

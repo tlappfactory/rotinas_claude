@@ -5,28 +5,13 @@
       "status": "no_pdf"
     },
     "csjt": {
-      "status": "ok",
-      "pdf_size_kb": 104,
-      "pdf_text_chars": 6634,
-      "total_atos_detectados": 1,
-      "matched_atos": 1,
-      "headers_sample": [
-        "ATO CONJUNTO TST.CSJT.GP N.º 89, DE 23 DE DEZEMBRO DE 2026."
-      ]
+      "status": "no_pdf"
     },
     "tst": {
-      "status": "ok",
-      "pdf_size_kb": 103,
-      "pdf_text_chars": 4236,
-      "total_atos_detectados": 2,
-      "matched_atos": 0,
-      "headers_sample": [
-        "ATO GDGSET.GP Nº 797, DE 21 DE DEZEMBRO DE 2026",
-        "ATO GDGSET.GP Nº 796, DE 21 DE DEZEMBRO DE 2026"
-      ]
+      "status": "no_pdf"
     }
   },
-  "total_matched": 1,
+  "total_matched": 0,
   "strong_keyword_tags": [
     "planejamento_estrategico",
     "metas_nacionais",
@@ -49,23 +34,5 @@
     "inclusao_diversidade",
     "orcamento_estrategia"
   ],
-  "articles": [
-    {
-      "source": "csjt",
-      "orgao": "Conselho Superior da Justiça do Trabalho",
-      "identifica": "ATO CONJUNTO TST.CSJT.GP N.º 89, DE 23 DE DEZEMBRO DE 2026.",
-      "text_resumo": "ATO CONJUNTO TST.CSJT.GP N.º 89, DE 23 DE DEZEMBRO DE 2026.\n\n                                                                                         Designa os integrantes da Equipe de Trabalho do\n                                                                                         Projeto ATLAS.\n\n\n\n\n  O PRESIDENTE DO TRIBUNAL SUPERIOR DO TRABALHO e do CONSELHO SUPERIOR DA JUSTIÇA DO TRABALHO, no uso de suas\n  atribuições legais e regimentais,\n\n  considerando a Resolução CNJ n.º 615, de 11 de março de 2025, que estabelece diretrizes para o desenvolvimento, a utilização e a governança\n  de soluções de inteligência artificial no Poder Judiciário;\n\n  considerando o levantamento realizado junto aos Tribunais Regionais do Trabalho acerca de soluções de classificação de assuntos processuais;\n\n  considerando o teor do Processo Administrativo SEI n.º 6019791/2026-00,\n\n\n\n   RESOLVE:\n\n\n\n   Art. 1º Ficam designados os seguintes integrantes para compor a Equipe de Trabalho do Projeto ATLAS (Assistente de Triagem Local com\n  Análise Semântica), destinado ao desenvolvimento e à implementação de solução de apoio à classificação de assuntos da petição inicial no\n  âmbito da Justiça do Trabalho:\n\n  I - magistrados:\n\n  a) Rodrigo Trindade de Souza, Juiz Auxiliar da Presidência do Conselho Superior da Justiça do Trabalho (CSJT) e Magistrado Supervisor do\n  Centro de Pesquisas Judiciárias, Coordenador;\n\n  b) b) Francisca Brenna Vieira Nepomuceno, Juíza Auxiliar da Presidência do Conselho Superior da Justiça do Trabalho (CSJT);\n\n  c) Lucas Carvalho de Miranda Sá, Juiz do Trabalho Substituto do Tribunal Regional do Trabalho da 3ª Região (TRT-3);\n\n  d) André Oliveira Neves, Juiz do Trabalho do Tribunal Regional do Trabalho da 5ª Região (TRT-5);\n\n\n\nCódigo para aferir autenticidade deste caderno: 243462\n\f    4613/2026                                                Conselho Superior da Justiça do Trabalho                                            2\n    Data da Disponibilização: Quarta-feira, 23 de Dezembro de 2026\n\n\n\n  e) Alexandre de Azevedo Silva, Juiz do Trabalho do Tribunal Regional do Trabalho da 10ª Região (TRT-10);\n\n  f) Danielle Bertachini Monteleone, Juíza do Trabalho do Tribunal Regional do Trabalho da 12ª Região (TRT-12);\n\n  II - servidores:\n\n  a) Camila Ribeiro Rocha Torres, Secretária de Pesquisa Judiciária, Estatística e Ciência de Dados do Tribunal Superior do Trabalho (TST), Vice-\n  coordenadora;\n\n  b) Sheila Rezende Abdala, servidora do Tribunal Superior do Trabalho (TST);\n\n  c) Ana Pereira Rocha, servidora do Tribunal Superior do Trabalho (TST), Líder Técnica do Projeto ATLAS;\n\n  d) Hugo Emilio dos Santos Machado, servidor do Conselho Superior da Justiça do Trabalho (CSJT);\n\n  e) Elton Lima da Silva, servidor do Tribunal Regional do Trabalho da 1ª Região (TRT-1);\n\n  f) José Humberto Cruvinel Resende Junior, servidor do Tribunal Regional do Trabalho da 3ª Região (TRT-3);\n\n  g) Geraldo Cruz Teixeira, servidor do Tribunal Regional do Trabalho da 4ª Região (TRT-4);\n\n  h) Nataniel Soares Medeiros, servidor do Tribunal Regional do Trabalho da 4ª Região (TRT-4);\n\n  i) Mateus Santos Marinho, servidor do Tribunal Regional do Trabalho da 5ª Região (TRT-5);\n\n  j) Raphael Souza de Oliveira, servidor do Tribunal Regional do Trabalho da 5ª Região (TRT-5);\n\n  k) Ruivaldo Azevedo Lobão Neto, servidor do Tribunal Regional do Trabalho da 5ª Região (TRT-5);\n\n  l) Alessandra Souza Garcia, servidora do Tribunal Regional do Trabalho da 9ª Região (TRT-9);\n\n  m) Rodrigo Madalosso Araújo, servidor do Tribunal Regional do Trabalho da 18ª Região (TRT-18).\n\n  Parágrafo único. A Coordenação da Equipe de Trabalho poderá solicitar à Presidência do CSJT a participação de outros magistrados ou\n  servidores da Justiça do Trabalho para demandas específicas.\n\n  Art. 2º Os integrantes da Equipe de Trabalho desempenharão suas atividades sem prejuízo das atribuições regulares de seus cargos ou funções.\n\n  Art. 3º O apoio administrativo à Equipe será prestado pela Secretaria de Pesquisa Judiciária, Estatística e Ciência de Dados do Tribunal Superior\n  do Trabalho.\n\n  Art. 4º As reuniões da Equipe serão convocadas pela Coordenação e realizadas, preferencialmente, por videoconferência, com periodicidade\n  mínima mensal.\n\n  Art. 5º O prazo para conclusão dos trabalhos é de 6 (seis) meses, contado da publicação deste Ato, admitida a prorrogação por igual período,\n  mediante ato próprio.\n\n  Art. 6º Este Ato entra em vigor na data de sua publicação.\n\n\n\n\n                                                              VIEIRA DE MELLO FILHO\n                                              Ministro Presidente do Tribunal Superior do Trabalho e do\n                                                      Conselho Superior da Justiça do Trabalho\n\n\n\n\n                                                                          ÍNDICE\n\n\n   Conselho Superior da Justiça do Trabalho                           1\n    Ato                                                               1\n     ATO CONJUNTO                                                     1\n\n\n\n\nCódigo para aferir autenticidade deste caderno: 243462",
-      "text_truncated": false,
-      "strong_keywords": [
-        "transparencia_integridade"
-      ],
-      "weak_keywords": [
-        "estatistica_pesquisa",
-        "governanca_geral",
-        "riscos_projetos",
-        "selos_premios"
-      ],
-      "score": 19
-    }
-  ]
+  "articles": []
 }
