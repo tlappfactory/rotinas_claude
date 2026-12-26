@@ -8,14 +8,7 @@
       "status": "no_pdf"
     },
     "tst": {
-      "status": "ok",
-      "pdf_size_kb": 103,
-      "pdf_text_chars": 5205,
-      "total_atos_detectados": 1,
-      "matched_atos": 0,
-      "headers_sample": [
-        "ATO TST.SEGPES.GDGSET.GP Nº 806, DE 23 DE DEZEMBRO DE 2026"
-      ]
+      "status": "no_pdf"
     }
   },
   "total_matched": 0,
