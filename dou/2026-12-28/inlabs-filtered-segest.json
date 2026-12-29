@@ -1,7 +1,7 @@
 {
   "date": "2026-12-28",
-  "total_xml_files": 706,
-  "matched_articles": 60,
+  "total_xml_files": 716,
+  "matched_articles": 64,
   "discarded_individual_acts": {
     "total": 18,
     "by_section": {
@@ -428,6 +428,41 @@
       "xml_file": "515_20261228_24800713.xml"
     },
     {
+      "id": "52864067",
+      "section": "DO1E",
+      "pub_date": "28/12/2026",
+      "art_type": "Resolução",
+      "art_category": "Ministério do Meio Ambiente e Mudança do Clima/Comissão Nacional para REDD+",
+      "identifica": "RESOLUÇÃO CONAREDD+ Nº 27, DE 25 DE NOVEMBRO DE 2026",
+      "orgao": "",
+      "ementa": "Aprova o conjunto de indicadores voltados ao monitoramento das Salvaguardas de Cancun pelo Brasil e dá outras providências",
+      "titulo": "",
+      "subtitulo": "",
+      "texto_resumo": "RESOLUÇÃO CONAREDD+ Nº 27, DE 25 DE NOVEMBRO DE 2026 Aprova o conjunto de indicadores voltados ao monitoramento das Salvaguardas de Cancun pelo Brasil e dá outras providências A Comissão Nacional para Redução das Emissões de Gases de Efeito Estufa Provenientes do Desmatamento e da Degradação Florestal, Conservação dos Estoques de Carbono Florestal, Manejo Sustentável de Florestas e Aumento de Estoques de Carbono Florestal - CONAREDD+, no uso das competências que lhe são atribuídas pelo artigo 3º do Decreto nº 11.548, de 05 de junho de 2023, e o constante dos autos do processo nº 02000.012502/2026-56, resolve: Art. 1º Aprovar o conjunto de indicadores voltados ao monitoramento da abordagem e do respeito às Salvaguardas de Cancun pelo Brasil, conforme consta no Anexo desta Resolução. Parágrafo Único Os indicadores poderão ser revistos ou ajustados, sempre que necessário, por deliberação da CONAREDD+. Art. 2º O monitoramento dos indicadores obedecerá à metodologia estabelecida no Manual de Procedimentos Operacionais Padronizados, mantido pela Secretaria Executiva da CONAREDD+. § 1º O monitoramento de que trata o caput será consolidado em Relatório Anual de Monitoramento dos Indicadores de Salvaguardas do Brasil, a ser submetido à CONAREDD+ § 2º Caberá à Secretaria-Executiva da CONAREDD+: I - Manter atualizado e divulgar o Manual de Procedimentos Operacionais Padronizados; II - Divulgar o resultado do monitoramento dos indicadores, mantendo atualizadas e acessíveis as informações ao cidadão; III - Comunicar à CONAREDD+ a detecção de inconsistência nos dados que compõem os indicadores ou outra situação de desconformidade; IV - Elaborar Relatório Anual de Monitoramento dos Indicadores de Salvaguardas do Brasil e submetê-lo à apreciação da CONAREDD+; V - Emitir declaração de provimento de dados para o monitoramento de Salvaguardas do Brasil aos entes federais ou estaduais que dela necessitem, para fins de certificação de seus programas e projetos. Art. 3º Os dados oriundos do monitoramento dos indicadores adotados pela CONAREDD+ deverão ser considerados: I - Na elaboração e nas revisões da Estratégia Nacional para a Redução das Emissões de Gases de Efeito Estufa Provenientes do Desmatamento e da Degradação Florestal, Conservação dos Estoques de Carbono Florestal, Manejo Sustentável de Florestas e Aumento de Estoques de Carbono Florestal - ENREDD+; II - Na elaboração do Sumário Informações sobre Salvaguardas do Brasil, submetido periodicamente à Convenção-Quadro das Nações Unidas sobre Mudança do Clima, na forma estabelecida no Marco de Varsóvia; e III - Na análise e manifestação do colegiado no processo de credenciamento de metodologias de que trata a alínea a, do inciso II, do Art.12 da Lei 15.042, de 11 de dezembro de 2024, quando aplicável. Art. 4º Esta Resolução entra em vigor na data de sua publicação. ALOISIO LOPES PEREIRA DE MELO Presidente da Comissão ANEXO INDICADORES DE MONITORAMENTO DAS SALVAGUARDAS DE CANCÚN PELO BRASIL Os indicadores deste Anexo têm como referência as sete Salvaguardas de Cancún, previstas no parágrafo 2 do Apêndice I da Decisão 1/CP.16 da Conferência das Partes da Convenção-Quadro das Nações Unidas sobre Mudança do Clima, e sua interpretação no contexto brasileiro, adotada pela Resolução CONAREDD+ n° 9 de 7 de dezembro de 2017. Nome do indicador Descrição Salvaguardas relacionadas 1. Variação anual das emissões de Gases de Efeito Estufa do Setor de Uso da Terra, Mudança do Uso da Terra e Florestas Mede a variação anual das emissões antrópicas líquidas de GEE, em quilotoneladas de CO 2 equivalente (ktCO 2 eq, métrica GWP-AR5 do IPCC), do setor LULUCF no território nacional. Considera os subsetores Floresta, Agricultura, Campo e Pastagem, Áreas Úmidas, Assentamentos, Outras Terras e Produtos Florestais Madeireiros. A, F, G 2. Status dos Planos Federais de Prevenção e Controle do Desmatamento e Queimadas (PPCDQs) Mede o status dos PPCDQs nacionais em todos os biomas, considerando as etapas: a. não existe plano; b. plano elaborado, mas ainda não implementado; c. plano em implementação; d. plano implementado e sendo monitorado; e. plano vencido sendo implementado; f. plano vencido. A, E, F, G 3. Status dos Planos Estaduais de Prevenção e Controle do Desmatamento e Queimadas (PPCDQs) Mede o status dos PPCDQs nos estados brasileiros, considerando as etapas: a. não existe plano; b. plano elaborado, mas ainda não implementado; c. plano em implementação; d. plano implementado e sendo monitorado; e. plano vencido sendo implementado; f. plano vencido. A, E, F, G 4. Percentual de Zoneamentos Ecológico-Econômicos (ZEE) com todas as fases metodológicas concluídas Mede o percentual de ZEEs federais e estaduais que concluíram todas as fases metodológicas previstas nas Diretrizes Metodológicas para o ZEE do Território Nacional: planejamento, diagnóstico, prognóstico e proposta de gestão/implementação. A, F, G 5. Número de entidades elegíveis para acesso e captação de resultados de REDD+ Mede o número de entidades federais e estaduais cuja elegibilidade para acesso e captação de resultados de REDD+ foi aprovada pela CONAREDD+. A 6. Percentual de resultados de REDD+ captados no bioma Amazônia Mede o percentual acumulado dos resultados de REDD+ utilizados por cada entidade elegível, federal ou estadual, no bioma Amazônia, em relação ao limite de captação que lhe foi atribuído pela CONAREDD+. A 7. Percentual de resultados de REDD+ captados no bioma Cerrado Mede o percentual acumulado dos resultados de REDD+ utilizados por cada entidade elegível, federal ou estadual, no bioma Cerrado, em relação ao limite de captação que lhe foi atribuído pela CONAREDD+. A 8. Caracterização da participação setorial nos espaços de governança para REDD+ Mede o percentual de assentos titulares designados a diferentes setores da sociedade nos espaços de governança com atuação em programas e políticas de REDD+ das entidades elegíveis aprovadas pela CONAREDD+. B, D 9. Participação por gênero nos espaços de go",
+      "texto_truncated": true,
+      "assina": "",
+      "cargo": "",
+      "page": "5",
+      "edition": "243-D",
+      "url": "https://www.in.gov.br/web/dou/-/ATO RESOLUCAO CONAREDD 27-12406202",
+      "url_pagina_pesquisa": "https://www.in.gov.br/leiturajornal?data=28-12-2026&secao=do1e",
+      "orgao_emissor_hits": [],
+      "strong_keywords": [
+        "sustentabilidade"
+      ],
+      "weak_keywords": [
+        "estatistica_pesquisa",
+        "governanca_geral",
+        "inclusao_diversidade",
+        "orcamento_estrategia",
+        "riscos_projetos",
+        "selos_premios",
+        "sustentabilidade_geral"
+      ],
+      "score": 12,
+      "xml_file": "603_20261228_24802198.xml"
+    },
+    {
       "id": "52864415",
       "section": "DO2",
       "pub_date": "28/12/2026",
@@ -604,6 +639,37 @@
       "xml_file": "515_20261228_24801626.xml"
     },
     {
+      "id": "52864043",
+      "section": "DO1E",
+      "pub_date": "28/12/2026",
+      "art_type": "Portaria",
+      "art_category": "Ministério da Integração e do Desenvolvimento Regional/Gabinete do Ministro",
+      "identifica": "PORTARIA MIDR Nº 4691, DE 24 DE DEZEMBRO DE 2026",
+      "orgao": "",
+      "ementa": "Disciplina os procedimentos para identificar, prevenir e tratar as situações de nepotismo no âmbito do Ministério da Integração e do Desenvolvimento Regional  MIDR.",
+      "titulo": "",
+      "subtitulo": "",
+      "texto_resumo": "PORTARIA MIDR Nº 4691, DE 24 DE DEZEMBRO DE 2026 Disciplina os procedimentos para identificar, prevenir e tratar as situações de nepotismo no âmbito do Ministério da Integração e do Desenvolvimento Regional  MIDR. O MINISTRO DE ESTADO DA INTEGRAÇÃO E DO DESENVOLVIMENTO REGIONAL, no uso das atribuições que lhe confere o art. 87, parágrafo único, incisos I, II e IV, da Constituição Federal, e considerando o disposto no Decreto Legislativo nº 36, de 7 de maio de 2024, na Medida Provisória nº 1.219, de 15 de maio de 2024, na Portaria MIDR nº 1.774, de 21 de maio de 2024 e na Instrução Normativa nº 4, de 7 de junho de 2024, e com fundamento nos elementos constantes do processo 59000.014726/2026-10, resolve: CAPÍTULO I DAS DISPOSIÇÕES GERAIS Art. 1º Esta Portaria disciplina os procedimentos e as rotinas a serem observados para identificar, prevenir e tratar situações de nepotismo no âmbito do Ministério da Integração e do Desenvolvimento Regional  MIDR. Art. 2º Para fins do disposto nesta Portaria, considera-se: I - agente público: o agente político, o servidor público e todo aquele que exerce, ainda que transitoriamente ou sem remuneração, por eleição, nomeação, designação, contratação ou qualquer outra forma de investidura ou vínculo, mandato, cargo, emprego ou função pública; II - autoridade: o servidor ou o agente público dotado de poder de decisão; III - familiar: o cônjuge, o companheiro ou o parente em linha reta ou colateral, por consanguinidade ou afinidade, até o terceiro grau, conforme Anexo I; IV - nepotismo: a prática de ato em que o agente público se utiliza do poder do cargo, emprego ou função para nomear, designar, contratar ou favorecer familiar, em linha reta, colateral ou por afinidade, até o terceiro grau, em desacordo com o Decreto nº 7.203, de 4 de junho de 2010, e com a Súmula Vinculante nº 13 do Supremo Tribunal Federal; V - nepotismo cruzado: a circunstância caracterizada por ajuste com a finalidade de burlar as restrições ao nepotismo, especialmente mediante nomeações ou designações recíprocas de cônjuge, companheiro ou parente em linha reta, colateral ou por afinidade, até o terceiro grau, inclusive, da autoridade nomeante ou de servidor da mesma pessoa jurídica, investido em cargo de direção, chefia ou assessoramento, para o exercício de cargo em comissão ou função de confiança, ou, ainda, de função gratificada envolvendo órgãos ou entidades da Administração Pública federal; e VI - empregado terceirizado: o funcionário de empresa contratada pelo Ministério da Integração e do Desenvolvimento Regional  MIDR, que atue executando atividades materiais acessórias, instrumentais ou complementares aos assuntos que constituam área de competência legal do órgão. Parágrafo único. Para fins desta Portaria, incluem-se entre os agentes públicos, entre outros, os servidores efetivos, os ocupantes de cargos em comissão ou funções de confiança, empregados públicos, militares, colaboradores eventuais, estagiários, residentes, empregados terceirizados, consultores, bolsistas e demais pessoas físicas que desempenhem atividades em nome ou no interesse da Administração. CAPÍTULO II DA PREVENÇÃO E TRATAMENTO DAS SITUAÇÕES DE NEPOTISMO Seção I Da identificação e das medidas de prevenção Art. 3º Todos os agentes públicos do Ministério da Integração e do Desenvolvimento Regional  MIDR deverão zelar pela observância das vedações e exceções à configuração de nepotismo previstas nos arts. 3º e 4º, respectivamente, do Decreto nº 7.203, de 4 de junho de 2010, assim como pelo fiel e especial cumprimento aos princípios constitucionais da legalidade, impessoalidade e moralidade da administração pública. Art. 4º Os editais, os termos de referência, os contratos de prestação de serviços terceirizados, com ou sem dedicação exclusiva de mão de obra, os instrumentos relativos à contratação de consultorias e de estagiários, os termos de execução descentralizada, os convênios, os acordos de cooperação técnica e os instrumentos equivalentes para execução de projetos no âmbito do Ministério da Integração e do Desenvolvimento Regional  MIDR deverão conter, quando aplicável, cláusula específica destinada a assegurar a observância do disposto nos arts. 3º e 7º do Decreto nº 7.203, de 4 de junho de 2010 e nos arts. 14 e 122 da Lei nº 14.133, de 1º de abril de 2021, sob pena de aplicação das consequências previstas na legislação e no instrumento correspondente. Art. 5º É obrigatória, no que couber, a assinatura das Declarações de Vínculo Familiar, constantes: I - do Anexo II, por indicados para Cargos Comissionados Executivos  CCE ou Funções Comissionadas Executivas  FCE, antes da respectiva publicação no Diário Oficial da União  DOU; II - do Anexo III: a) por empregados terceirizados que prestem serviços ao Ministério da Integração e do Desenvolvimento Regional  MIDR, mediante solicitação sob responsabilidade da empresa contratada e antes do início das respectivas atividades no órgão; b) por estagiários, no ato de celebração do termo de compromisso do estágio; e c) por demais contratados, a exemplo de consultores, bolsistas, temporários e congêneres, de organismos nacionais ou internacionais, mediante solicitação sob responsabilidade da empresa contratada ou daquela que tenha firmado instrumento de cooperação institucional e antes do início das atividades no Ministério da Integração e do Desenvolvimento Regional  MIDR; e III - do Anexo IV, no ato da entrega da proposta e previamente à assinatura do contrato: a) por representante legal de pessoa jurídica, participante de licitação promovida pelo Ministério da Integração e do Desenvolvimento Regional  MIDR, no ato da entrega da proposta; b) por pessoa física ou pelos representantes legais, administradores e sócios com poder de direção da pessoa jurídica licitante ou participante da execução de contrato, direta ou indiretamente, em relação a dirigente do Ministério da Integração e do Desenvolvimento Regional  MIDR ou a agente público que no órgão desemp",
+      "texto_truncated": true,
+      "assina": "",
+      "cargo": "",
+      "page": "1",
+      "edition": "243-D",
+      "url": "https://www.in.gov.br/web/dou/-/PORTARIA MIDR N 4691_001-12406112",
+      "url_pagina_pesquisa": "https://www.in.gov.br/leiturajornal?data=28-12-2026&secao=do1e",
+      "orgao_emissor_hits": [],
+      "strong_keywords": [
+        "governanca"
+      ],
+      "weak_keywords": [
+        "governanca_geral",
+        "riscos_projetos",
+        "selos_premios"
+      ],
+      "score": 8,
+      "xml_file": "603_20261228_24802020-1.xml"
+    },
+    {
       "id": "52862664",
       "section": "DO1",
       "pub_date": "28/12/2026",
@@ -632,6 +698,66 @@
       ],
       "score": 7,
       "xml_file": "515_20261228_24801581.xml"
+    },
+    {
+      "id": "52862661",
+      "section": "DO1E",
+      "pub_date": "28/12/2026",
+      "art_type": "Portaria",
+      "art_category": "Ministério da Igualdade Racial/Gabinete da Ministra",
+      "identifica": "PORTARIA GAB/MIR Nº 688, DE 24 DE DEZEMBRO DE 2026",
+      "orgao": "",
+      "ementa": "Institui a 2ª edição do Programa de Integridade do Ministério da Igualdade Racial e aprova o Plano de Integridade do Ministério da Igualdade Racial para o Biênio 2027-2028.",
+      "titulo": "",
+      "subtitulo": "",
+      "texto_resumo": "PORTARIA GAB/MIR Nº 688, DE 24 DE DEZEMBRO DE 2026 Institui a 2ª edição do Programa de Integridade do Ministério da Igualdade Racial e aprova o Plano de Integridade do Ministério da Igualdade Racial para o Biênio 2027-2028. A MINISTRA DE ESTADO DA IGUALDADE RACIAL, SUBSTITUTA, no uso das atribuições que lhe foram conferidas pelo art. 87, parágrafo único, inciso II, da Constituição Federal de 1988, considerando o disposto no Decreto n. 9.203, de 22 de novembro de 2017 e no Decreto nº 11.529, de 16 de maio de 2023, observadas as orientações editadas pelo órgão central do Sistema de Integridade, Transparência e Acesso à Informação da Administração Pública Federal - SITAI, e com base no que consta dos autos do processo SEI 21290.204745/2023-01, resolve: Art. 1º Fica instituída a 2ª edição do Programa de Integridade do Ministério da Igualdade Racial, que estabelece o conjunto de princípios, normas, procedimentos e mecanismos de prevenção, detecção e remediação de práticas de corrupção e fraude, de irregularidades, ilícitos e outros desvios éticos e de conduta, de violação ou desrespeito a direitos, valores e princípios que impactem a confiança, a credibilidade e a reputação institucional. Art. 2º Fica aprovado o Plano de Integridade do Ministério da Igualdade Racial do Biênio 2027-2028, instrumento que organiza as ações de aperfeiçoamento, implementação, monitoramento e avaliação do Programa de Integridade do Ministério da Igualdade Racial. Art. 3º A 2ª edição Programa de Integridade do Ministério da Igualdade Racial e o Plano de Integridade do Ministério da Igualdade Racial do Biênio 2027-2028 estão disponíveis para consulta no endereço eletrônico www.gov.br/igualdaderacial/pt-br/acesso-a-informacao/integridade. Art. 4º Fica revogada a Portaria nº 155, de 9 de maio de 2024. Art. 5º Esta Portaria entra em vigor na data de sua publicação. BÁRBARA OLIVEIRA SOUZA",
+      "texto_truncated": false,
+      "assina": "",
+      "cargo": "",
+      "page": "1",
+      "edition": "243-D",
+      "url": "https://www.in.gov.br/web/dou/-/AECI__TL191K-12405861",
+      "url_pagina_pesquisa": "https://www.in.gov.br/leiturajornal?data=28-12-2026&secao=do1e",
+      "orgao_emissor_hits": [],
+      "strong_keywords": [
+        "governanca"
+      ],
+      "weak_keywords": [
+        "governanca_geral",
+        "selos_premios"
+      ],
+      "score": 7,
+      "xml_file": "603_20261228_24801603.xml"
+    },
+    {
+      "id": "52863992",
+      "section": "DO1E",
+      "pub_date": "28/12/2026",
+      "art_type": "Portaria",
+      "art_category": "Ministério da Integração e do Desenvolvimento Regional/Gabinete do Ministro",
+      "identifica": "PORTARIA MIDR Nº 4.692, DE 24 DE DEZEMBRO DE 2026",
+      "orgao": "",
+      "ementa": "Disciplina os procedimentos de prevenção e tratamento de situações de conflito de interesses no âmbito do Ministério da Integração e do Desenvolvimento Regional - MIDR.",
+      "titulo": "",
+      "subtitulo": "",
+      "texto_resumo": "PORTARIA MIDR Nº 4.692, DE 24 DE DEZEMBRO DE 2026 Disciplina os procedimentos de prevenção e tratamento de situações de conflito de interesses no âmbito do Ministério da Integração e do Desenvolvimento Regional - MIDR. O MINISTRO DE ESTADO DA INTEGRAÇÃO E DO DESENVOLVIMENTO REGIONAL, no uso das atribuições que lhe confere o art. 87, parágrafo único, incisos I, II e IV, da Constituição Federal, e considerando o disposto no Decreto Legislativo nº 36, de 7 de maio de 2024, na Medida Provisória nº 1.219, de 15 de maio de 2024, na Portaria MIDR nº 1.774, de 21 de maio de 2024 e na Instrução Normativa nº 4, de 7 de junho de 2024, e com fundamento nos elementos constantes do Processo nº 59000.014726/2026-10, resolve: CAPÍTULO I DAS DISPOSIÇÕES GERAIS Art. 1º Esta Portaria disciplina os procedimentos gerais de prevenção ao conflito de interesses e os procedimentos relativos às consultas sobre a existência de potencial conflito de interesses e aos pedidos de autorização para o exercício de atividade privada formulados pelos agentes públicos: I - em exercício no Ministério da Integração e do Desenvolvimento Regional - MIDR; II - cedidos ou requisitados, com exercício em outro ente federativo, esfera ou Poder, quando o órgão de lotação seja o Ministério da Integração e do Desenvolvimento Regional - MIDR; e III - em gozo de licença ou afastamento, quando o órgão de lotação seja o Ministério da Integração e do Desenvolvimento Regional - MIDR. Art. 2º Excluem-se do âmbito de aplicação do disposto nesta Portaria os agentes públicos mencionados nos incisos I a IV do art. 2º da Lei nº 12.813, de 16 de maio de 2013, cujas consultas e pedidos de autorização devem ser tratados pela Comissão de Ética Pública da Presidência da República, conforme parágrafo único do art. 8º da referida Lei. Art. 3º Para fins do disposto nesta Portaria, considera-se: I - agente público: o agente político, o servidor público e todo aquele que exerce, ainda que transitoriamente ou sem remuneração, por eleição, nomeação, designação, contratação ou qualquer outra forma de investidura ou vínculo, mandato, cargo, emprego ou função pública; II - atividade privada: qualquer atividade, remunerada ou não, exercida fora do âmbito das atribuições da função pública; III - autoridade: o agente público dotado de poder de decisão; IV - conflito de interesses: a situação gerada pelo confronto entre interesses públicos e privados, que possa comprometer o interesse coletivo ou influenciar, de maneira imprópria, o desempenho da função pública; V - informação privilegiada: a que diz respeito a assuntos sigilosos ou aquela relevante ao processo de decisão no âmbito do Poder Executivo federal que tenha repercussão econômica ou financeira e que não seja de amplo conhecimento público; e VI - pessoa requerente: o agente público que formula consulta sobre a existência de potencial conflito de interesses ou pedido de autorização para o exercício de atividade privada. Parágrafo único. Incluem-se entre os agentes públicos os servidores efetivos, ocupantes de cargos em comissão, empregados públicos, militares, colaboradores eventuais, estagiários, empregados terceirizados, consultores, bolsistas e demais pessoas físicas que desempenhem atividades em nome ou no interesse do Ministério da Integração e do Desenvolvimento Regional - MIDR. Art. 4º Os agentes públicos devem observar as situações que configuram conflito de interesses, durante e após o exercício do cargo ou emprego, conforme disposto nos arts. 5º e 6º da Lei nº 12.813, de 16 de maio de 2013. Art. 5º A ocorrência de conflito de interesses independe da existência de lesão ao patrimônio público, bem como do recebimento de qualquer vantagem ou ganho pelo agente público ou por terceiro. CAPÍTULO II DA CONSULTA E DO PEDIDO DE AUTORIZAÇÃO Art. 6º A consulta sobre a existência de potencial conflito de interesse e o pedido de autorização para o exercício de atividade privada deverão ser formulados pelo servidor público interessado, exclusivamente, por meio do Sistema Eletrônico de Prevenção de Conflito de Interesses - SeCI da Controladoria-Geral da União - CGU, observados, no mínimo, os seguintes requisitos: I - identificação da pessoa requerente; II - descrição do objeto específico e diretamente vinculado às atividades da pessoa requerente ou à função pública por ela exercida; e III - descrição contextualizada e detalhada dos elementos que suscitam a dúvida ou potencial configuração de conflito de interesses. Art. 7º Caso a consulta ou o pedido de autorização não contenha os elementos mínimos de que trata o art. 6º, a solicitação será encerrada no Sistema Eletrônico de Prevenção de Conflito de Interesses - SeCI, sem prejuízo da apresentação de nova consulta ou de novo pedido. Parágrafo único. Não será apreciada consulta ou pedido de autorização formulado em tese, de forma genérica ou sem relação direta com situação concreta envolvendo a pessoa requerente. Art. 8º Os agentes públicos cedidos, requisitados ou com exercício em outro ente federativo, esfera ou Poder, assim como aqueles que se encontrem em gozo de licença ou afastamento, poderão formular a consulta e o pedido de autorização de que trata o art. 6º quando houver situação que configure potencial conflito de interesses. Art. 9º O servidor que solicitar licença para tratar de interesses particulares com a finalidade de exercer atividade privada deverá apresentar autorização para o exercício de atividade privada emitida por meio do Sistema Eletrônico de Prevenção de Conflito de Interesses quando houver situação que configure potencial conflito de interesses ou eventuais dúvidas quanto à sua configuração. CAPÍTULO III DAS COMPETÊNCIAS DE FORMALIZAÇÃO E ANÁLISE Art. 10. Sem prejuízo de suas competências institucionais, compete à Coordenação-Geral de Gestão de Pessoas - CGGP: I - manter os representantes da unidade devidamente cadastrados no Sistema Eletrônico de Prevenção de Conflito de Interesses - SeCI, bem como os respectivos perfis institucionais, c",
+      "texto_truncated": true,
+      "assina": "",
+      "cargo": "",
+      "page": "3",
+      "edition": "243-D",
+      "url": "https://www.in.gov.br/web/dou/-/PORTARIA MIDR N 4692-12406117",
+      "url_pagina_pesquisa": "https://www.in.gov.br/leiturajornal?data=28-12-2026&secao=do1e",
+      "orgao_emissor_hits": [],
+      "strong_keywords": [
+        "governanca"
+      ],
+      "weak_keywords": [
+        "governanca_geral",
+        "selos_premios"
+      ],
+      "score": 7,
+      "xml_file": "603_20261228_24802027.xml"
     },
     {
       "id": "52862166",

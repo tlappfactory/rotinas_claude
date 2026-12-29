@@ -1,5 +1,5 @@
 {
-  "run_utc": "2026-12-29T00:20:35Z",
+  "run_utc": "2026-12-29T20:45:56Z",
   "lookback_days": 4,
   "desde": "2026-12-25",
   "ate": "2026-12-29",
@@ -21,25 +21,59 @@
       ]
     },
     "dje_cnj": {
-      "status": "error",
+      "status": "ok",
       "endpoint": "https://www.cnj.jus.br/dje/djeletronico?visaoId=tjdf.djeletronico.comum.internet.apresentacao.VisaoDiarioEletronicoInternetPorData",
-      "itens_vistos": 0,
+      "itens_vistos": 3,
       "fora_da_janela": 0,
-      "selecionados": 0,
+      "selecionados": 1,
       "probe": [
         {
           "url": "https://www.cnj.jus.br/dje/djeletronico?visaoId=tjdf.djeletronico.comum.internet.apresentacao.VisaoDiarioEletronicoInternetPorData",
           "http": 200,
           "content_type": "text/html;charset=ISO-8859-1",
-          "bytes": 9980,
+          "bytes": 13090,
           "inicio": "                   <!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Transitional//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd\">   <html lang=\"pt\"> <head> \t<title>CNJ - Conselho Nacional d"
         },
         {
-          "erro": "tabela da última edição não encontrada (layout mudou?)"
+          "edicao": {
+            "ano": "2026",
+            "numero": "306",
+            "data": "2026-12-29",
+            "pdf": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ306_2026-ASSINADO.PDF&statusDoDiario=ASSINADO"
+          }
+        },
+        {
+          "pdf_http": 200,
+          "bytes": 447528
+        },
+        {
+          "chars_texto": 47317,
+          "blocos_tematicos": 3
         }
-      ]
+      ],
+      "edicao": "306/2026",
+      "data_edicao": "2026-12-29"
     }
   },
-  "articles": [],
-  "total_matched": 0
+  "articles": [
+    {
+      "origem": "dje_cnj",
+      "fonte": "DJE_CNJ",
+      "id": "DJ306_2026#3",
+      "data": "2026-12-29",
+      "tipo": "Diário da Justiça Eletrônico do CNJ",
+      "classe": "",
+      "orgao": "CNJ",
+      "numero_processo": "",
+      "titulo": "DJe CNJ nº 306/2026",
+      "resumo": "das circunstâncias do caso concreto, que ostentem elementos justificadores do uso do poder geral de cautela; (iii) destinada à proteção de pessoas em estado de vulnerabilidade socioeconômica (como, por exemplo, aposentado com baixa renda, indígena, pessoas com deficiência, mutuário de pequenos empréstimos, o hipossuficiente, entre outros), desde que (iv) sejam demandas de massa previamente identificadas pelo tribunal\" (CNJ - RA - Recurso Administrativo em PCA - Procedimento de Controle Administrativo - 0000699-78.2024.2.00.0000 - Rel. DAIANE NOGUEIRA DE LIRA - 13ª Sessão Ordinária de 2025 - julgado em 14/10/2025). A expedição de alvarás em nome de advogados regularmente constituídos com poderes especiais deve, portanto, ser observada, em respeito à vontade da parte representada e às prerrogativas da advocacia. Seu afastamento é excepcional e depende de decisão fundamentada nas circunstâncias do caso concreto, não se legitimando a adoção genérica e indiscriminada de procedimentos restritivos, nem a invocação de limitações tecnológicas ou operacionais dos sistemas informatizados como justificativa para impô-los. Ante o exposto, RECONHEÇO a perda superveniente do objeto do presente pedido de providências, dando-se ciência às partes das considerações consignadas nesta decisão. P.R.I. Cópia da presente decisão valerá como ofício, cuja resposta deverá fazer referência ao número do presente procedimento e ser enviada eletronicamente, nos termos da Resolução CNJ n.º 185/2013. Em caso",
+      "texto_truncated": true,
+      "url": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ306_2026-ASSINADO.PDF&statusDoDiario=ASSINADO",
+      "temas": [
+        "aposentadoria"
+      ],
+      "aviso": "tese não extraída: carece de leitura humana do texto integral"
+    }
+  ],
+  "total_matched": 1
 }

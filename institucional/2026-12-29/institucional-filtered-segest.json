@@ -1,12 +1,12 @@
 {
-  "run_utc": "2026-12-29T00:20:36Z",
+  "run_utc": "2026-12-29T20:46:00Z",
   "lookback_days": 7,
   "desde": "2026-12-22",
   "fontes": {
     "cnj": {
       "status": "ok",
       "endpoint": "https://www.cnj.jus.br/wp-json/wp/v2/posts",
-      "itens_vistos": 9,
+      "itens_vistos": 10,
       "fora_da_janela": 0,
       "selecionados": 0,
       "probe": [
@@ -14,17 +14,17 @@
           "url": "https://www.cnj.jus.br/wp-json/wp/v2/posts?per_page=100&after=2026-12-22T00:00:00&_fields=id,date,link,title,excerpt",
           "http": 200,
           "content_type": "application/json; charset=UTF-8",
-          "bytes": 7085,
-          "inicio": "[{\"id\":442510,\"date\":\"2026-12-28T17:30:18\",\"link\":\"https:\\/\\/www.cnj.jus.br\\/cnj-esclarece-criterios-para-uso-de-penas-pecuniarias-em-projetos-sociais\\/\",\"title\":{\"rendered\":\"CNJ esclarece crit\\u00e9rios para uso de penas pecuni\\u00e1rias em projetos sociais\"},\"excerpt\":{\"rendered\":\"<p>Os recursos p"
+          "bytes": 7951,
+          "inicio": "[{\"id\":442651,\"date\":\"2026-12-29T10:50:15\",\"link\":\"https:\\/\\/www.cnj.jus.br\\/domicilio-judicial-eletronico-confira-as-novidades-e-melhorias-implementadas-em-2026\\/\",\"title\":{\"rendered\":\"Domic\\u00edlio Judicial Eletr\\u00f4nico: confira as novidades e as melhorias implementadas em 2026\"},\"excerpt\":{\"r"
         },
         {
           "amostra_titulos": [
+            "Domicílio Judicial Eletrônico: confira as novidades e as melhorias implementadas em 2026",
             "CNJ esclarece critérios para uso de penas pecuniárias em projetos sociais",
             "STJ cumpre meta para julgamento de casos de violência contra a mulher",
             "Agenda Justiça Juvenil mobilizou tribunais em 2026 e ampliou conhecimento sobre socioeduca",
             "Nova edição da Revista CNJ debate precatórios, execução fiscal e juizados especiais",
-            "Programa Justiça 4.0: 10 destaques de 2026 em inovação e tecnologia do Judiciário",
-            "Justiça Itinerante terá rede nacional e calendário integrado de ações"
+            "Programa Justiça 4.0: 10 destaques de 2026 em inovação e tecnologia do Judiciário"
           ]
         }
       ]
