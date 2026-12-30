@@ -1,7 +1,7 @@
 {
   "date": "2026-12-29",
-  "total_xml_files": 1017,
-  "matched_articles": 98,
+  "total_xml_files": 1058,
+  "matched_articles": 102,
   "discarded_individual_acts": {
     "total": 54,
     "by_section": {
@@ -329,6 +329,35 @@
       "weak_keywords": [],
       "score": 15,
       "xml_file": "515_20261229_24808652.xml"
+    },
+    {
+      "id": "52875623",
+      "section": "DO1E",
+      "pub_date": "29/12/2026",
+      "art_type": "Portaria Conjunta",
+      "art_category": "Ministério da Gestão e da Inovação em Serviços Públicos/Gabinete da Ministra",
+      "identifica": "PORTARIA CONJUNTA MGI/MDS/MPS Nº 86, DE 16 DE DEZEMBRO DE 2026",
+      "orgao": "",
+      "ementa": "Altera a Portaria Conjunta MGI/MDS/MPS nº 76, de 19 de novembro de 2025, que dispõe sobre o cadastro biométrico obrigatório para concessão, manutenção e renovação de benefícios da seguridade social e as hipóteses de dispensa.",
+      "titulo": "",
+      "subtitulo": "",
+      "texto_resumo": "PORTARIA CONJUNTA MGI/MDS/MPS Nº 86, DE 16 DE DEZEMBRO DE 2026 Altera a Portaria Conjunta MGI/MDS/MPS nº 76, de 19 de novembro de 2025, que dispõe sobre o cadastro biométrico obrigatório para concessão, manutenção e renovação de benefícios da seguridade social e as hipóteses de dispensa. A MINISTRA DE ESTADO DA GESTÃO E DA INOVAÇÃO EM SERVIÇOS PÚBLICOS, O MINISTRO DE ESTADO DO DESENVOLVIMENTO E ASSISTÊNCIA SOCIAL, FAMÍLIA E COMBATE À FOME E O MINISTRO DE ESTADO DA PREVIDÊNCIA SOCIAL, no uso das atribuições que lhes confere o art. 87, parágrafo único, incisos I e II, da Constituição, e tendo em vista o disposto no art. 1º da Lei nº 15.077, de 27 de dezembro de 2024, e nos art. 2º e art. 3º do Decreto nº 12.561, de 23 de julho de 2025, e no processo nº 19974.001975/2025-32, resolvem: Art. 1º A Portaria Conjunta MGI/MDS/MPS nº 76, de 19 de novembro de 2025, passa a vigorar com as seguintes alterações: \"Art. 2º ..................................................................................................................... VI - que requeiram salário-maternidade, salário-paternidade, benefício de afastamento protetivo - Lei Maria da Penha, benefício por incapacidade e pensão por morte ao Instituto Nacional do Seguro Social - INSS até 30 de junho de 2027; VII - que requeiram seguro-desemprego ou se enquadrem nos critérios de concessão do abono salarial até 30 de junho de 2027; VIII - que integrem famílias elegíveis ao Programa Bolsa Família, identificadas no Cadastro Único para Programas Sociais do Governo Federal - CadÚnico, ou que sejam beneficiárias do Programa até 30 de junho de 2027; e IX - que recebam o benefício de prestação continuada da assistência social até 30 de junho de 2027. Parágrafo único. O disposto no inciso IX não se aplica a novos requerimentos do benefício de prestação continuada.\" (NR) Art. 2º Fica revogado o art. 1º da Portaria Conjunta MGI/MDS/MPS nº 23, de 29 de abril de 2026, na parte em que altera os incisos VI, VII e VIII do art. 2º da Portaria Conjunta MGI/MDS/MPS nº 76, de 19 de novembro de 2025. Art. 3º Esta Portaria Conjunta entra em vigor em 31 de dezembro de 2026. ESTHER DWECK Ministra de Estado da Gestão e da Inovação em Serviços Públicos JOSÉ WELLINGTON BARROSO DE ARAÚJO DIAS Ministro de Estado do Desenvolvimento e Assistência Social, Família e Combate à Fome WOLNEY QUEIROZ MACIEL Ministro de Estado da Previdência Social",
+      "texto_truncated": false,
+      "assina": "",
+      "cargo": "",
+      "page": "22",
+      "edition": "244-B",
+      "url": "https://www.in.gov.br/web/dou/-/PORTARIA CONJUNTA MGI-MDS-MPS NA-12407765",
+      "url_pagina_pesquisa": "https://www.in.gov.br/leiturajornal?data=29-12-2026&secao=do1e",
+      "orgao_emissor_hits": [
+        "ministerio da gestao"
+      ],
+      "strong_keywords": [
+        "pensao"
+      ],
+      "weak_keywords": [],
+      "score": 15,
+      "xml_file": "601_20261229_24804398.xml"
     },
     {
       "id": "52875419",
@@ -1329,6 +1358,61 @@
       "xml_file": "601_20261229_24809629.xml"
     },
     {
+      "id": "52895114",
+      "section": "DO1E",
+      "pub_date": "29/12/2026",
+      "art_type": "Lei",
+      "art_category": "Atos do Poder Legislativo",
+      "identifica": "LEI Nº 15.616, DE 29 DE DEZEMBRO DE 2026",
+      "orgao": "",
+      "ementa": "Dispõe sobre a oferta de serviços de vídeo sob demanda ao mercado brasileiro e cria nova modalidade de Contribuição para o Desenvolvimento da Indústria Cinematográfica Nacional (Condecine).",
+      "titulo": "",
+      "subtitulo": "",
+      "texto_resumo": "LEI Nº 15.616, DE 29 DE DEZEMBRO DE 2026 Dispõe sobre a oferta de serviços de vídeo sob demanda ao mercado brasileiro e cria nova modalidade de Contribuição para o Desenvolvimento da Indústria Cinematográfica Nacional (Condecine). O P R E S I D E N T E D A R E P Ú B L I C A Faço saber que o Congresso Nacional decreta e eu sanciono a seguinte Lei: Art. 1º Esta Lei dispõe sobre a oferta de serviços de vídeo sob demanda ao mercado brasileiro e cria nova modalidade de Contribuição para o Desenvolvimento da Indústria Cinematográfica Nacional (Condecine). § 1º Submetem-se ao disposto nesta Lei os agentes econômicos provedores de serviços de vídeo sob demanda, de plataformas de compartilhamento de conteúdos audiovisuais e de televisão por aplicação de internet a usuários baseados no Brasil, independentemente da localização da sua sede ou da infraestrutura para a prestação do serviço, observado o disposto no art. 3º. § 2º Os serviços de vídeo sob demanda, de plataformas de compartilhamento de conteúdos audiovisuais e de televisão por aplicação de internet são considerados serviços de valor adicionado, nos termos do art. 61 da Lei nº 9.472, de 16 de julho de 1997. § 3º O agente econômico que prestar mais de um serviço previsto no § 1º deste artigo será considerado provedor de cada um deles, ainda que os serviços sejam disponibilizados por meio de uma única plataforma ou aplicação de internet. § 4º O agente econômico que prestar os serviços previstos no § 1º deste artigo em conjunto com outros serviços ou atividades deverá cumprir, de forma independente, as disposições desta Lei no que se refere às atividades caracterizadas como serviços de vídeo sob demanda, de plataformas de compartilhamento de conteúdos audiovisuais e de televisão por aplicação de internet. CAPÍTULO I DAS DEFINIÇÕES Art. 2º Para os efeitos desta Lei, considera-se: I - conteúdo audiovisual: resultado da atividade de produção, que consiste na fixação ou transmissão de imagens, acompanhadas ou não de som, que tenha a finalidade de criar a impressão de movimento, independentemente do processo de captação, do suporte utilizado inicial ou posteriormente para fixá-las ou transmiti-las, ou do meio utilizado para sua veiculação, reprodução, transmissão ou difusão; II - conteúdo brasileiro: conteúdo audiovisual produzido de acordo com os critérios estabelecidos no inciso V do caput do art. 1º da Medida Provisória nº 2.228-1, de 6 de setembro de 2001; III - conteúdo brasileiro independente: obra cujos direitos patrimoniais pertençam majoritariamente a produtora brasileira independente, conforme definição do inciso XIII deste artigo; IV - catálogo: conjunto de conteúdos audiovisuais organizados ou selecionados para acesso pelos usuários, a qualquer momento, resultante ou não de curadoria do provedor do serviço de vídeo sob demanda; V - disponibilização: atividade de tornar o catálogo disponível aos usuários, onerosamente ou não, com ou sem cessão definitiva do suporte das obras, não se confundindo com as atividades complementares descritas no inciso VII deste artigo; VI - serviço de vídeo sob demanda: disponibilização de catálogo para fruição pelo usuário a qualquer momento, de forma principal ou acessória a outro serviço, onerosa ou gratuitamente, excluídas atividades complementares como comercialização, atendimento ao usuário, faturamento, cobrança e disponibilização secundária por agente não responsável pelo catálogo; VII - provedor de serviço de vídeo sob demanda: agente econômico constituído na forma de pessoa jurídica, responsável pela disponibilização de catálogo ao usuário, podendo ser, também, responsável final por atividades complementares, incluindo comercialização, atendimento ao usuário, faturamento e cobrança; VIII - plataforma de compartilhamento de conteúdo audiovisual: aquela por meio da qual terceiros podem hospedar, gerenciar e compartilhar conteúdos audiovisuais, não sendo o provedor responsável pela seleção dos conteúdos disponibilizados; IX - provedor de televisão por aplicação de internet: agente econômico responsável pela oferta de canais de televisão linear, de sua propriedade ou de terceiros, por meio de aplicação de internet, com cobrança de assinatura ou financiado pela veiculação de conteúdos publicitários, salvo quando provido por concessionária do serviço de radiodifusão de sons e imagens ou por prestadoras das atividades da comunicação audiovisual de acesso condicionado; X - usuário: pessoa física ou jurídica que utiliza serviço de vídeo sob demanda, de plataforma de compartilhamento de conteúdo audiovisual e de televisão por aplicação de internet, como destinatário final; XI - produção: atividade de elaboração, composição, constituição ou criação de conteúdo audiovisual em qualquer meio de suporte; XII - produtora brasileira: empresa constituída nos termos do § 1º do art. 1º da Medida Provisória nº 2.228-1, de 6 de setembro de 2001; XIII - produtora brasileira independente: produtora brasileira que atenda aos seguintes requisitos, cumulativamente: a) não ser controladora, controlada ou coligada a provedores de vídeo sob demanda, plataformas de compartilhamento de conteúdo audiovisual, provedores de televisão por aplicação de internet, concessionárias de serviços de radiodifusão de sons e imagens ou programadoras, empacotadoras ou prestadoras de serviços de telecomunicações; b) não estar vinculada a instrumento que, direta ou indiretamente, confira ou objetive conferir a sócios minoritários, quando esses forem provedores de vídeo sob demanda, plataformas de compartilhamento de conteúdo audiovisual, provedores de televisão por aplicação de internet, concessionárias de serviços de radiodifusão de sons e imagens ou programadoras, empacotadoras ou prestadoras de serviços de telecomunicações, direito de veto comercial ou qualquer tipo de interferência comercial sobre os conteúdos produzidos; e c) não manter vínculo de exclusividade que a impeça de produzir ou comercializar para terceiros os conteúdos audiovisuais",
+      "texto_truncated": true,
+      "assina": "",
+      "cargo": "",
+      "page": "1",
+      "edition": "244-C",
+      "url": "https://www.in.gov.br/web/dou/-/2912_LEI_15616_S1_EXTRA_-12412128",
+      "url_pagina_pesquisa": "https://www.in.gov.br/leiturajornal?data=29-12-2026&secao=do1e",
+      "orgao_emissor_hits": [],
+      "strong_keywords": [
+        "cessao_remocao_permuta",
+        "tributario_folha"
+      ],
+      "weak_keywords": [],
+      "score": 10,
+      "xml_file": "602_20261229_24809629.xml"
+    },
+    {
+      "id": "52880526",
+      "section": "DO1E",
+      "pub_date": "29/12/2026",
+      "art_type": "Portaria",
+      "art_category": "Ministério da Gestão e da Inovação em Serviços Públicos/Secretaria Executiva/Diretoria de Carreiras Transversais",
+      "identifica": "PORTARIA DICAT/SE/MGI Nº 10.325, DE 28 DE DEZEMBRO DE 2026",
+      "orgao": "",
+      "ementa": "Dispõe sobre a segunda edição do Programa de Profissionalização de Carreiras.",
+      "titulo": "",
+      "subtitulo": "",
+      "texto_resumo": "PORTARIA DICAT/SE/MGI Nº 10.325, DE 28 DE DEZEMBRO DE 2026 Dispõe sobre a segunda edição do Programa de Profissionalização de Carreiras. O DIRETOR SUBSTITUTO DE CARREIRAS TRANSVERSAIS DA SECRETARIA-EXECUTIVA D0 MINISTÉRIO DA GESTÃO E DA INOVAÇÃO EM SERVIÇOS PÚBLICOS, no uso das atribuições que lhe confere o art. 15, caput, incisos IV e V, e parágrafo único, incisos I, V e VII, do Anexo I ao Decreto nº 12.904, de 27 de março de 2026, e tendo em vista o disposto no art. 8º, caput, inciso II, e art. 9º, § 1º a 3, e § 6º a 8º, do Decreto nº 12.374, de 6 de fevereiro de 2025, e a Portaria DICAT/SE/MGI nº 5.724, de 10 de julho de 2026, resolve: Art. 1º Fica aprovada a segunda edição do Programa de Profissionalização para as Carreiras de Desenvolvimento de Políticas de Justiça e Defesa e de Desenvolvimento Socioeconômico - PROFCAR, instituído pela Portaria DICAT/SE/MGI nº 5.724, de 10 de julho de 2026. § 1º À exceção do cronograma, permanecem válidas as disposições constantes da Portaria DICAT/SE/MGI nº 5.724, de 10 de julho de 2026, que regeram a primeira edição do PROFCAR. § 2º O PROFCAR será realizado após a posse e o exercício nos respectivos cargos efetivos, nos termos do cronograma previsto no Anexo I. Art. 2º As pessoas servidoras que, mediante justificativa formal a ser analisada pela Diretoria de Carreiras Transversais da Secretaria-Executiva do Ministério da Gestão e da Inovação, não tenham realizado a primeira edição do PROFCAR poderão ser convocadas para a edição de que trata esta Portaria. Art. 3º Os casos omissos serão decididos pela Diretoria de Carreiras Transversais. Art. 4º Esta Portaria entra em vigor na data da sua publicação. DOUGLAS ANDRADE DA SILVA ANEXO I CRONOGRAMA PRELIMINAR Nomeação 29 de dezembro de 2026 Atividades pré-ambientação para servidores que entrarem em exercício 29 de dezembro de 2026 a 22 de janeiro de 2027 Posse e exercício coletivos 25 de janeiro de 2027 Ambientação 26 de janeiro de 2027 a 22 de fevereiro de 2027 Matrícula no PROFCAR 25 de janeiro de 2027 a 12 de fevereiro de 2027 Realização do PROFCAR 23 de fevereiro de 2027 a 7 de maio de 2027 Fixação de exercício nos órgãos e entidades 10 de maio de 2027",
+      "texto_truncated": false,
+      "assina": "",
+      "cargo": "",
+      "page": "23",
+      "edition": "244-B",
+      "url": "https://www.in.gov.br/web/dou/-/PORTARIA DICAT-SE-MGI NA 10325 --12410276",
+      "url_pagina_pesquisa": "https://www.in.gov.br/leiturajornal?data=29-12-2026&secao=do1e",
+      "orgao_emissor_hits": [
+        "ministerio da gestao"
+      ],
+      "strong_keywords": [],
+      "weak_keywords": [],
+      "score": 10,
+      "xml_file": "601_20261229_24807432.xml"
+    },
+    {
       "id": "52897620",
       "section": "DO1E",
       "pub_date": "29/12/2026",
@@ -2233,6 +2317,33 @@
       "weak_keywords": [],
       "score": 5,
       "xml_file": "515_20261229_24808667-6.xml"
+    },
+    {
+      "id": "52900364",
+      "section": "DO1E",
+      "pub_date": "29/12/2026",
+      "art_type": "Ato",
+      "art_category": "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil",
+      "identifica": "ATO CONJUNTO RFB/CGIBS Nº 29, DE 29 DE DEZEMBRO DE 2026",
+      "orgao": "",
+      "ementa": "Dispõe sobre as alíquotas da Contribuição Social sobre Bens e Serviços - CBS e do Imposto sobre Bens e Serviços - IBS aplicáveis no ano-calendário de 2027 para as operações que especifica.",
+      "titulo": "",
+      "subtitulo": "",
+      "texto_resumo": "ATO CONJUNTO RFB/CGIBS Nº 29, DE 29 DE DEZEMBRO DE 2026 Dispõe sobre as alíquotas da Contribuição Social sobre Bens e Serviços - CBS e do Imposto sobre Bens e Serviços - IBS aplicáveis no ano-calendário de 2027 para as operações que especifica. O SECRETÁRIO ESPECIAL DA RECEITA FEDERAL DO BRASIL e o PRESIDENTE DO COMITÊ GESTOR DO IMPOSTO SOBRE BENS E SERVIÇOS, no uso das atribuições que lhes conferem, respectivamente, o art. 350, caput, inciso III, do Regimento Interno da Secretaria Especial da Receita Federal do Brasil, aprovado pela Portaria ME nº 284, de 27 de julho de 2020, e o art. 15 do Regimento Interno Procedimental do Comitê Gestor do Imposto sobre Bens e Serviços, aprovado pela Resolução CGIBS nº 4, de 8 de abril de 2026, e tendo em vista o disposto nos arts. 269, 443, 461, 462, 463, 480, caput, inciso II, e parágrafo único, inciso II, 481, caput, inciso I e § 2º, inciso I, 482, 585 e 590 do Decreto nº 12.955, de 29 de abril de 2026, nos arts. 269, 479, caput, inciso II, 461, 462, 463 e 481 da Resolução CGIBS nº 6, de 30 de abril de 2026, e na Resolução do Senado Federal nº 61, de 10 de dezembro de 2026, e considerando a aprovação deste Ato Conjunto pelo Conselho Superior do Comitê Gestor do Imposto sobre Bens e Serviços em sua 26ª Reunião Extraordinária, realizada em 29 de dezembro de 2026, nos termos do inciso V do art. 11 da Lei Complementar nº 227, de 13 de janeiro de 2026, resolvem: CAPÍTULO I DISPOSIÇÃO INICIAL Art. 1º Este Ato Conjunto dispõe sobre as alíquotas da Contribuição Social sobre Bens e Serviços - CBS e do Imposto sobre Bens e Serviços - IBS aplicáveis no ano-calendário de 2027 para as operações que especifica. CAPÍTULO II DAS ALÍQUOTAS DA CBS NO ANO-CALENDÁRIO DE 2027 Art. 2º A alíquota de referência da CBS será 10,5% (dez inteiros e cinco décimos por cento) no ano-calendário de 2027, conforme estabelecida no art. 1º da Resolução do Senado Federal nº 61, de 10 de dezembro de 2026. Art. 3º Em relação aos fatos geradores que ocorrerem de 1º de janeiro a 31 de dezembro de 2027, a alíquota da CBS aplicável será aquela fixada pela lei específica referida no art. 466 do Decreto nº 12.955, de 29 de abril de 2026, reduzida em 0,1 (um décimo) ponto percentual. § 1º Na ausência da lei específica referida no art. 466 do Decreto nº 12.955, de 29 de abril de 2026, a alíquota da CBS aplicável será a estabelecida no art. 2º deste Ato Conjunto, reduzida em 0,1 (um décimo) ponto percentual. § 2º As reduções de alíquota previstas no caput e no § 1º serão: I - ajustadas na mesma proporção da redução de alíquota no caso das operações sujeitas a alíquota reduzida, no âmbito de regimes diferenciados de tributação; II - aplicadas em relação aos regimes específicos de que trata o Decreto nº 12.955, de 29 de abril de 2026, observadas as respectivas bases de cálculo; e III - aplicadas antes de qualquer outra redução de alíquota, inclusive a de que trata o art. 6º deste Ato Conjunto. § 3º O disposto no caput não se aplica aos combustíveis sujeitos ao regime específico de que tratam os arts. 259 a 268 do Decreto nº 12.955, de 29 de abril de 2026, que observarão o disposto no § 4º. § 4º Durante o período de que trata o caput, o montante do IBS recolhido nos termos do art. 4º deste Ato Conjunto poderá ser deduzido do montante da CBS a recolher pelos contribuintes sujeitos ao regime específico de combustíveis de que tratam os arts. 259 a 268 do Decreto nº 12.955, de 29 de abril de 2026. CAPÍTULO III DAS ALÍQUOTAS DO IBS NO ANO-CALENDÁRIO DE 2027 Art. 4º Em relação aos fatos geradores que ocorrerem de 1º de janeiro a 31 de dezembro de 2027, o IBS será cobrado à alíquota estadual de 0,05% (cinco centésimos por cento), e à alíquota municipal de 0,05% (cinco centésimos por cento). § 1º A alíquota distrital aplicável para os fatos geradores de que trata o caput corresponde à soma das alíquotas estadual e municipal do IBS. § 2º As alíquotas previstas no caput e no § 1º serão: I - aplicadas com a respectiva redução no caso das operações sujeitas a alíquota reduzida, no âmbito de regimes diferenciados de tributação; II - aplicadas em relação aos regimes específicos de que trata a Resolução CGIBS nº 6, de 30 de abril de 2026, observadas as respectivas bases de cálculo, exceto em relação aos combustíveis sujeitos ao regime específico de que tratam os arts. 259 a 268 da mencionada Resolução; III - aplicadas sobre o valor da operação no momento da incidência monofásica, em relação aos combustíveis sujeitos ao regime específico de que tratam os arts. 259 a 268 da Resolução CGIBS nº 6, de 30 de abril de 2026; e IV - consideradas como alíquotas de referência do IBS para fins do disposto no art. 461, § 11, no art. 462, § 14, e no art. 463, § 13, da Resolução CGIBS nº 6, de 30 de abril de 2026. CAPÍTULO IV DA DIVISÃO DAS ALÍQUOTAS AGREGADAS DA CBS E DO IBS NO ANO-CALENDÁRIO DE 2027 Art. 5º As alíquotas da CBS, as alíquotas estaduais do IBS e as alíquotas municipais do IBS, incidentes de forma agregada sobre os fatos geradores que ocorrerem de 1º de janeiro a 31 de dezembro de 2027, serão individualizadas, respectivamente, da seguinte forma: I - 10,746% (dez inteiros e setecentos e quarenta e seis milésimos por cento), 0,052% (cinquenta e dois milésimos por cento) e 0,052% (cinquenta e dois milésimos por cento), para os serviços financeiros de que tratam os arts. 269 do Decreto nº 12.955, de 29 de abril de 2026, e da Resolução CGIBS nº 6, de 30 de abril de 2026, somando a alíquota agregada de 10,85% (dez inteiros e oitenta e cinco centésimos por cento); II - 8,766% (oito inteiros e setecentos e sessenta e seis milésimos por cento), 0,042% (quarenta e dois milésimos por cento) e 0,042% (quarenta e dois milésimos por cento), para os serviços financeiros de que tratam os arts. 269 do Decreto nº 12.955, de 29 de abril de 2026, e da Resolução CGIBS nº 6, de 30 de abril de 2026, no caso de também incidir sobre esses serviços o imposto a que se refere o art. 156, inciso III, da Constituição, somando a alíquota agreg",
+      "texto_truncated": true,
+      "assina": "",
+      "cargo": "",
+      "page": "20",
+      "edition": "244-B",
+      "url": "https://www.in.gov.br/web/dou/-/ATOCONJRFB CGIBS29-12414199",
+      "url_pagina_pesquisa": "https://www.in.gov.br/leiturajornal?data=29-12-2026&secao=do1e",
+      "orgao_emissor_hits": [],
+      "strong_keywords": [
+        "cessao_remocao_permuta"
+      ],
+      "weak_keywords": [],
+      "score": 5,
+      "xml_file": "601_20261229_24812188.xml"
     },
     {
       "id": "52871139",

@@ -1,7 +1,7 @@
 {
   "date": "2026-12-29",
-  "total_xml_files": 1017,
-  "matched_articles": 69,
+  "total_xml_files": 1058,
+  "matched_articles": 77,
   "discarded_individual_acts": {
     "total": 17,
     "by_section": {
@@ -640,6 +640,41 @@
       "xml_file": "515_20261229_24808667-8.xml"
     },
     {
+      "id": "52876766",
+      "section": "DO1E",
+      "pub_date": "29/12/2026",
+      "art_type": "Portaria",
+      "art_category": "Ministério da Ciência, Tecnologia e Inovação/Gabinete da Ministra",
+      "identifica": "PORTARIA MCTI Nº 10.717, DE 28 DE DEZEMBRO DE 2026",
+      "orgao": "",
+      "ementa": "Institui o Programa de Serviços Climáticos do Ministério da Ciência, Tecnologia e Inovação - PSC/MCTI e dispõe sobre sua governança.",
+      "titulo": "",
+      "subtitulo": "",
+      "texto_resumo": "PORTARIA MCTI Nº 10.717, DE 28 DE DEZEMBRO DE 2026 Institui o Programa de Serviços Climáticos do Ministério da Ciência, Tecnologia e Inovação - PSC/MCTI e dispõe sobre sua governança. A MINISTRA DE ESTADO DA CIÊNCIA, TECNOLOGIA E INOVAÇÃO, no uso das atribuições que lhe confere o art. 87, parágrafo único, inciso II, da Constituição Federal, e tendo em vista o disposto no art. 22 da Lei nº 14.600, de 19 de junho de 2023, na Lei nº 12.187, de 29 de dezembro de 2009, na Lei nº 12.608, de 10 de abril de 2012, na Lei nº 14.904, de 27 de junho de 2024, e no Decreto nº 11.493, de 17 de abril de 2023, resolve: CAPÍTULO I DAS DISPOSIÇÕES GERAIS Art. 1º Fica instituído o Programa de Serviços Climáticos do Ministério da Ciência, Tecnologia e Inovação - PSC/MCTI, com a finalidade de integrar e fortalecer as capacidades científicas, tecnológicas e operacionais das unidades de pesquisa e das organizações sociais vinculadas ao Ministério na produção, na qualificação e na disponibilização de serviços climáticos destinados a subsidiar a tomada de decisão por órgãos e entidades públicas, setores produtivos e sociedade. Art. 2º Para os fins desta Portaria, considera-se: I - serviços climáticos: a disponibilização e a utilização de dados, informações e conhecimentos sobre o tempo e o clima, em diferentes escalas de tempo e de espaço, para subsidiar a tomada de decisão, mediante interação adequada entre provedores e usuários e mecanismos eficazes de acesso que permitam a adoção de medidas em tempo hábil; II - produto climático: dado, informação, previsão, projeção, índice, indicador, mapa, alerta, sistema, plataforma ou estudo gerado ou mantido pelas instituições participantes e disponibilizado no âmbito do Programa; III - instituição participante: unidade de pesquisa ou organização social vinculada ou supervisionada pelo Ministério que integre o Programa na forma do art. 5º; e IV - usuário: órgão ou entidade da administração pública, setor produtivo, instituição de ensino e pesquisa, organização da sociedade civil ou cidadão que utilize os produtos e serviços do Programa. Art. 3º São objetivos do Programa de Serviços Climáticos do Ministério da Ciência, Tecnologia e Inovação - PSC/MCTI: I - organizar, integrar e dar visibilidade aos produtos climáticos gerados pelas instituições participantes; II - promover a interoperabilidade, a padronização, a qualidade e o acesso aberto aos dados e produtos climáticos, segundo os princípios de dados localizáveis, acessíveis, interoperáveis e reutilizáveis (FAIR), observada a legislação aplicável; III - fortalecer a observação, o monitoramento, a previsão e as projeções do tempo e do clima, inclusive dos eventos extremos, para o território nacional, a zona costeira e o oceano; IV - apoiar a avaliação de impactos, riscos e vulnerabilidades associados à variabilidade e à mudança do clima e a formulação, a implementação e o monitoramento de planos de adaptação; V - contribuir para a gestão de riscos e a redução de desastres, inclusive para o aprimoramento dos sistemas de monitoramento e alerta; VI - promover a coprodução de serviços climáticos com os usuários e a adequação dos produtos às suas necessidades; VII - avaliar os efeitos da mudança do clima sobre a biodiversidade e a provisão de serviços ecossistêmicos, inclusive os relacionados à regulação climática e ao armazenamento e ao sequestro de carbono; VIII - identificar lacunas de conhecimento, de observação, de dados e de capacidades e propor ações para supri-las; IX - promover a formação de recursos humanos, a comunicação e a disseminação de informações climáticas; e X - contribuir para a participação do País em iniciativas internacionais de serviços climáticos, inclusive o Quadro Global para Serviços Climáticos da Organização Meteorológica Mundial e a iniciativa Alertas Antecipados para Todos. Art. 4º A atuação do PSC/MCTI observará as seguintes diretrizes: I - excelência, integridade e transparência científicas, com explicitação de incertezas, limitações e grau de maturidade operacional dos produtos e rastreabilidade de sua origem; II - orientação às necessidades dos usuários e à utilidade das informações para a tomada de decisão; III - complementaridade entre as missões institucionais e as especializações regionais e temáticas das instituições participantes; IV - compartilhamento de dados, infraestruturas e conhecimentos entre as instituições participantes; V - abrangência territorial, com atenção aos biomas, à zona costeira, ao oceano e às populações mais expostas e vulneráveis; VI - respeito às competências legais de outros órgãos e entidades responsáveis por informações meteorológicas, hidrológicas, ambientais e de proteção e defesa civil; VII - sustentabilidade e continuidade dos produtos, observadas as capacidades operacionais e orçamentárias das instituições participantes; e VIII - abordagem integrada dos processos climáticos, hidrológicos e ecológicos, considerando as interações entre extremos ambientais, biodiversidade e serviços ecossistêmicos. CAPÍTULO II DAS INSTITUIÇÕES PARTICIPANTES Art. 5º Integram inicialmente o PSC/MCTI: I - o Instituto Nacional de Pesquisas da Amazônia - INPA; II - o Instituto Nacional do Semiárido - INSA; III - o Instituto Nacional de Pesquisa do Pantanal - INPP; IV - o Instituto Nacional de Pesquisas Espaciais - INPE; V - o Centro Nacional de Monitoramento e Alertas de Desastres Naturais - Cemaden; e VI - o Instituto Nacional de Pesquisas Oceânicas - INPO, organização social supervisionada pelo Ministério, mediante anuência e nos termos do respectivo contrato de gestão. Parágrafo único. Outras unidades de pesquisa e organizações sociais vinculadas ou supervisionadas pelo Ministério poderão integrar o Programa, mediante manifestação de interesse e deliberação do Comitê Gestor, formalizada por ato do Secretário de Políticas e Programas Estratégicos. Art. 6º Compete às instituições participantes, no âmbito de suas missões e competências regimentais: I - disponibilizar ao Programa o",
+      "texto_truncated": true,
+      "assina": "",
+      "cargo": "",
+      "page": "1",
+      "edition": "244-B",
+      "url": "https://www.in.gov.br/web/dou/-/1 GM PORTARIA 10717 PSC_MCTI-12408454",
+      "url_pagina_pesquisa": "https://www.in.gov.br/leiturajornal?data=29-12-2026&secao=do1e",
+      "orgao_emissor_hits": [],
+      "strong_keywords": [
+        "gestao_riscos"
+      ],
+      "weak_keywords": [
+        "estatistica_pesquisa",
+        "governanca_geral",
+        "inovacao_processos",
+        "orcamento_estrategia",
+        "riscos_projetos",
+        "selos_premios",
+        "sustentabilidade_geral"
+      ],
+      "score": 12,
+      "xml_file": "601_20261229_24805194.xml"
+    },
+    {
       "id": "52885893",
       "section": "DO1",
       "pub_date": "29/12/2026",
@@ -938,6 +973,39 @@
       "xml_file": "515_20261229_24802655.xml"
     },
     {
+      "id": "52877390",
+      "section": "DO1E",
+      "pub_date": "29/12/2026",
+      "art_type": "Resolução",
+      "art_category": "Ministério dos Direitos Humanos e da Cidadania/Secretaria Nacional dos Direitos da Criança e do Adolescente/Coordenação-Geral do Conselho Nacional dos Direitos da Criança e do Adolescente",
+      "identifica": "RESOLUÇÃO Nº 301, DE 16 DE DEZEMBRO DE 2026",
+      "orgao": "",
+      "ementa": "Dispõe sobre os parâmetros nacionais para a execução do Acolhimento Familiar em Família Solidária no âmbito do Programa de Proteção a Crianças e Adolescentes Ameaçados de Morte (PPCAAM) e do Acolhimento Familiar de Proteção Imediata no âmbito dos Programas de Proteção Imediata e Provisória, estabelece disposições comuns às duas modalidades e ações complementares de apoio à proteção e revoga a Resolução Conanda nº 241, de 3 de outubro de 2023.",
+      "titulo": "",
+      "subtitulo": "",
+      "texto_resumo": "RESOLUÇÃO Nº 301, DE 16 DE DEZEMBRO DE 2026 Dispõe sobre os parâmetros nacionais para a execução do Acolhimento Familiar em Família Solidária no âmbito do Programa de Proteção a Crianças e Adolescentes Ameaçados de Morte (PPCAAM) e do Acolhimento Familiar de Proteção Imediata no âmbito dos Programas de Proteção Imediata e Provisória, estabelece disposições comuns às duas modalidades e ações complementares de apoio à proteção e revoga a Resolução Conanda nº 241, de 3 de outubro de 2023. O CONSELHO NACIONAL DOS DIREITOS DA CRIANÇA E DO ADOLESCENTE - CONANDA, o uso das atribuições que lhe conferem a Lei nº 8.242, de 12 de outubro de 1991, e o Decreto nº 9.579, de 22 de novembro de 2018, e tendo em vista o disposto em seu Regimento Interno, aprovado pela Resolução Conanda nº 217, de 26 de dezembro de 2018 que aprova o seu Regimento Interno, resolve: CAPÍTULO I DA DISPOSIÇÕES GERAIS Art. 1º Esta Resolução estabelece parâmetros nacionais para o funcionamento das modalidades de acolhimento familiar no âmbito do Programa de Proteção a Crianças e Adolescentes Ameaçados de Morte (PPCAAM), denominada Acolhimento Familiar em Família Solidária, e no âmbito dos Programas de Proteção Imediata e Provisória, denominada Acolhimento Familiar de Proteção Imediata, bem como estabelece ações complementares de apoio à proteção. §1º A Estratégia Família Solidária, no âmbito do PPCAAM, compreende: I - o acolhimento familiar em Família Solidária; e II - o apoio à proteção, que compreende ações complementares de apoio familiar e comunitário destinadas às pessoas protegidas, observada a regulamentação específica do Programa. §2º As modalidades de acolhimento familiar previstas nesta Resolução possuem caráter excepcional, provisório, sigiloso e protetivo e pressupõem avaliação técnica individualizada e, quando cabível, decisão da autoridade judiciária competente, na forma da legislação aplicável. §3º O acolhimento familiar previsto nesta Resolução não se confunde com adoção, guarda definitiva, serviço de família acolhedora no âmbito do Sistema Único de Assistência Social (SUAS) ou colocação permanente em família substituta. §4º Os Programas de Proteção Imediata e Provisória poderão adotar denominação local própria para o acolhimento familiar de proteção imediata, inclusive Família Protetora, sem que isso implique sua vinculação ao Acolhimento Familiar em Família Solidária, no âmbito do PPCAAM. Art. 2º O acolhimento familiar no âmbito do PPCAAM e dos Programas de Proteção Imediata e Provisória tem por finalidade: I - contribuir para a proteção à vida e à integridade física e psicológica das pessoas protegidas; II - ampliar as alternativas protetivas disponíveis para crianças, adolescentes, jovens e seus familiares, observadas as especificidades dos respectivos programas de proteção; III - favorecer, sempre que possível e seguro, a convivência familiar e comunitária; IV - evitar ou reduzir a institucionalização, quando o acolhimento familiar se mostrar tecnicamente adequado à proteção; V - proporcionar alternativas individualizadas de proteção adequadas às necessidades e ao ciclo de vida das pessoas protegidas; VI - contribuir para a construção e o fortalecimento da autonomia das pessoas protegidas; e VII - contribuir para a construção de alternativas protetivas duradouras e seguras, compatíveis com o superior interesse da criança e do adolescente e com a autonomia dos jovens protegidos. Art. 3º Para os fins desta Resolução, considera-se: I - Família Solidária: pessoa ou núcleo familiar previamente selecionado, avaliado, capacitado, habilitado e acompanhado por equipe técnica do Programa de Proteção a Crianças e Adolescentes Ameaçados de Morte (PPCAAM), para atuação no acolhimento familiar especializado de crianças e adolescentes em situação de ameaça de morte ou nas ações complementares de apoio à proteção destinadas às pessoas protegidas, previstas nesta Resolução; II - Família de Proteção Imediata: pessoa ou núcleo familiar previamente selecionado, avaliado, capacitado, habilitado e acompanhado por equipe técnica dos Programas de Proteção Imediata e Provisória para atuação no acolhimento familiar especializado de crianças e adolescentes em situação de ameaça de morte ou risco grave e concreto à vida ou à integridade física; III - Estratégia Família Solidária: conjunto articulado de ações de proteção desenvolvidas no âmbito do Programa de Proteção a Crianças e Adolescentes Ameaçados de Morte (PPCAAM), destinado a ampliar as alternativas de proteção por meio do acolhimento familiar especializado em Família Solidária e de ações de apoio à proteção, ao fortalecimento de vínculos familiares e comunitários e à promoção da autonomia das pessoas protegidas; IV - acolhimento familiar especializado de proteção: gênero que compreende as modalidades de acolhimento familiar disciplinadas nesta Resolução, caracterizadas pela finalidade de proteção à vida, pela exigência de habilitação prévia das famílias e pela submissão a regime de sigilo e de segurança; V - Acolhimento Familiar em Família Solidária: modalidade de acolhimento familiar especializado que compõe a Estratégia Família Solidária, destinada ao acolhimento provisório e excepcional de crianças e adolescentes incluídos no PPCAAM, desacompanhados de seus pais ou responsáveis, em famílias solidárias previamente habilitadas, mediante decisão da autoridade judiciária competente e acompanhamento técnico do Programa; VI - Acolhimento Familiar de Proteção Imediata: modalidade de acolhimento familiar especializado, de caráter excepcional e provisório, realizada no âmbito dos Programas de Proteção Imediata e Provisória, destinada ao acolhimento de crianças e adolescentes em situação de ameaça de morte ou de risco grave e concreto à vida ou à integridade física, em ambiente familiar previamente selecionado, capacitado e acompanhado por equipe técnica; VII - Programa de Proteção Imediata e Provisória: programa ou estratégia pública destinada a assegurar proteção emergencial e trans",
+      "texto_truncated": true,
+      "assina": "",
+      "cargo": "",
+      "page": "12",
+      "edition": "244-B",
+      "url": "https://www.in.gov.br/web/dou/-/RESOLUCAO 301-2026-12408915",
+      "url_pagina_pesquisa": "https://www.in.gov.br/leiturajornal?data=29-12-2026&secao=do1e",
+      "orgao_emissor_hits": [],
+      "strong_keywords": [
+        "acessibilidade_inclusao"
+      ],
+      "weak_keywords": [
+        "estatistica_pesquisa",
+        "governanca_geral",
+        "inclusao_diversidade",
+        "orcamento_estrategia",
+        "riscos_projetos"
+      ],
+      "score": 10,
+      "xml_file": "601_20261229_24805729.xml"
+    },
+    {
       "id": "52878533",
       "section": "DO2",
       "pub_date": "29/12/2026",
@@ -1088,6 +1156,70 @@
       "xml_file": "601_20261229_24809629.xml"
     },
     {
+      "id": "52895114",
+      "section": "DO1E",
+      "pub_date": "29/12/2026",
+      "art_type": "Lei",
+      "art_category": "Atos do Poder Legislativo",
+      "identifica": "LEI Nº 15.616, DE 29 DE DEZEMBRO DE 2026",
+      "orgao": "",
+      "ementa": "Dispõe sobre a oferta de serviços de vídeo sob demanda ao mercado brasileiro e cria nova modalidade de Contribuição para o Desenvolvimento da Indústria Cinematográfica Nacional (Condecine).",
+      "titulo": "",
+      "subtitulo": "",
+      "texto_resumo": "LEI Nº 15.616, DE 29 DE DEZEMBRO DE 2026 Dispõe sobre a oferta de serviços de vídeo sob demanda ao mercado brasileiro e cria nova modalidade de Contribuição para o Desenvolvimento da Indústria Cinematográfica Nacional (Condecine). O P R E S I D E N T E D A R E P Ú B L I C A Faço saber que o Congresso Nacional decreta e eu sanciono a seguinte Lei: Art. 1º Esta Lei dispõe sobre a oferta de serviços de vídeo sob demanda ao mercado brasileiro e cria nova modalidade de Contribuição para o Desenvolvimento da Indústria Cinematográfica Nacional (Condecine). § 1º Submetem-se ao disposto nesta Lei os agentes econômicos provedores de serviços de vídeo sob demanda, de plataformas de compartilhamento de conteúdos audiovisuais e de televisão por aplicação de internet a usuários baseados no Brasil, independentemente da localização da sua sede ou da infraestrutura para a prestação do serviço, observado o disposto no art. 3º. § 2º Os serviços de vídeo sob demanda, de plataformas de compartilhamento de conteúdos audiovisuais e de televisão por aplicação de internet são considerados serviços de valor adicionado, nos termos do art. 61 da Lei nº 9.472, de 16 de julho de 1997. § 3º O agente econômico que prestar mais de um serviço previsto no § 1º deste artigo será considerado provedor de cada um deles, ainda que os serviços sejam disponibilizados por meio de uma única plataforma ou aplicação de internet. § 4º O agente econômico que prestar os serviços previstos no § 1º deste artigo em conjunto com outros serviços ou atividades deverá cumprir, de forma independente, as disposições desta Lei no que se refere às atividades caracterizadas como serviços de vídeo sob demanda, de plataformas de compartilhamento de conteúdos audiovisuais e de televisão por aplicação de internet. CAPÍTULO I DAS DEFINIÇÕES Art. 2º Para os efeitos desta Lei, considera-se: I - conteúdo audiovisual: resultado da atividade de produção, que consiste na fixação ou transmissão de imagens, acompanhadas ou não de som, que tenha a finalidade de criar a impressão de movimento, independentemente do processo de captação, do suporte utilizado inicial ou posteriormente para fixá-las ou transmiti-las, ou do meio utilizado para sua veiculação, reprodução, transmissão ou difusão; II - conteúdo brasileiro: conteúdo audiovisual produzido de acordo com os critérios estabelecidos no inciso V do caput do art. 1º da Medida Provisória nº 2.228-1, de 6 de setembro de 2001; III - conteúdo brasileiro independente: obra cujos direitos patrimoniais pertençam majoritariamente a produtora brasileira independente, conforme definição do inciso XIII deste artigo; IV - catálogo: conjunto de conteúdos audiovisuais organizados ou selecionados para acesso pelos usuários, a qualquer momento, resultante ou não de curadoria do provedor do serviço de vídeo sob demanda; V - disponibilização: atividade de tornar o catálogo disponível aos usuários, onerosamente ou não, com ou sem cessão definitiva do suporte das obras, não se confundindo com as atividades complementares descritas no inciso VII deste artigo; VI - serviço de vídeo sob demanda: disponibilização de catálogo para fruição pelo usuário a qualquer momento, de forma principal ou acessória a outro serviço, onerosa ou gratuitamente, excluídas atividades complementares como comercialização, atendimento ao usuário, faturamento, cobrança e disponibilização secundária por agente não responsável pelo catálogo; VII - provedor de serviço de vídeo sob demanda: agente econômico constituído na forma de pessoa jurídica, responsável pela disponibilização de catálogo ao usuário, podendo ser, também, responsável final por atividades complementares, incluindo comercialização, atendimento ao usuário, faturamento e cobrança; VIII - plataforma de compartilhamento de conteúdo audiovisual: aquela por meio da qual terceiros podem hospedar, gerenciar e compartilhar conteúdos audiovisuais, não sendo o provedor responsável pela seleção dos conteúdos disponibilizados; IX - provedor de televisão por aplicação de internet: agente econômico responsável pela oferta de canais de televisão linear, de sua propriedade ou de terceiros, por meio de aplicação de internet, com cobrança de assinatura ou financiado pela veiculação de conteúdos publicitários, salvo quando provido por concessionária do serviço de radiodifusão de sons e imagens ou por prestadoras das atividades da comunicação audiovisual de acesso condicionado; X - usuário: pessoa física ou jurídica que utiliza serviço de vídeo sob demanda, de plataforma de compartilhamento de conteúdo audiovisual e de televisão por aplicação de internet, como destinatário final; XI - produção: atividade de elaboração, composição, constituição ou criação de conteúdo audiovisual em qualquer meio de suporte; XII - produtora brasileira: empresa constituída nos termos do § 1º do art. 1º da Medida Provisória nº 2.228-1, de 6 de setembro de 2001; XIII - produtora brasileira independente: produtora brasileira que atenda aos seguintes requisitos, cumulativamente: a) não ser controladora, controlada ou coligada a provedores de vídeo sob demanda, plataformas de compartilhamento de conteúdo audiovisual, provedores de televisão por aplicação de internet, concessionárias de serviços de radiodifusão de sons e imagens ou programadoras, empacotadoras ou prestadoras de serviços de telecomunicações; b) não estar vinculada a instrumento que, direta ou indiretamente, confira ou objetive conferir a sócios minoritários, quando esses forem provedores de vídeo sob demanda, plataformas de compartilhamento de conteúdo audiovisual, provedores de televisão por aplicação de internet, concessionárias de serviços de radiodifusão de sons e imagens ou programadoras, empacotadoras ou prestadoras de serviços de telecomunicações, direito de veto comercial ou qualquer tipo de interferência comercial sobre os conteúdos produzidos; e c) não manter vínculo de exclusividade que a impeça de produzir ou comercializar para terceiros os conteúdos audiovisuais",
+      "texto_truncated": true,
+      "assina": "",
+      "cargo": "",
+      "page": "1",
+      "edition": "244-C",
+      "url": "https://www.in.gov.br/web/dou/-/2912_LEI_15616_S1_EXTRA_-12412128",
+      "url_pagina_pesquisa": "https://www.in.gov.br/leiturajornal?data=29-12-2026&secao=do1e",
+      "orgao_emissor_hits": [],
+      "strong_keywords": [
+        "acessibilidade_inclusao"
+      ],
+      "weak_keywords": [
+        "inclusao_diversidade",
+        "inovacao_processos",
+        "riscos_projetos",
+        "selos_premios"
+      ],
+      "score": 9,
+      "xml_file": "602_20261229_24809629.xml"
+    },
+    {
+      "id": "52878371",
+      "section": "DO1E",
+      "pub_date": "29/12/2026",
+      "art_type": "Portaria",
+      "art_category": "Ministério da Educação/Fundo Nacional de Desenvolvimento da Educação",
+      "identifica": "PORTARIA Nº 1.128, DE 17 DE DEZEMBRO DE 2026",
+      "orgao": "",
+      "ementa": "Aprova o Propósito, a Missão, a Visão e os Valores do Fundo Nacional de Desenvolvimento da Educação - FNDE.",
+      "titulo": "",
+      "subtitulo": "",
+      "texto_resumo": "PORTARIA Nº 1.128, DE 17 DE DEZEMBRO DE 2026 Aprova o Propósito, a Missão, a Visão e os Valores do Fundo Nacional de Desenvolvimento da Educação - FNDE. A PRESIDENTE DO FUNDO NACIONAL DE DESENVOLVIMENTO DA EDUCAÇÃO, no uso das atribuições que lhe foram conferidas pelo art. 22 do Anexo I do Decreto nº 12.458, de 21 de maio de 2025, e tendo em vista o disposto no art. 5º, inciso II, do Decreto nº 9.203, de 22 de novembro de 2017, e na Portaria FNDE nº 842, de 5 de setembro de 2025, resolve: Art. 1º Ficam aprovados o Propósito, a Missão, a Visão e os Valores do Fundo Nacional de Desenvolvimento da Educação - FNDE, que compõem o seu Referencial Estratégico. CAPÍTULO I DAS DISPOSIÇÕES GERAIS Art. 2º Para fins do disposto nesta Portaria, considera-se: I - propósito: a razão de ser do FNDE, que expressa a contribuição da Autarquia para a sociedade; II - missão: o que o FNDE faz, para quem e de que forma, no cumprimento de suas competências legais; III - visão: a situação futura que o FNDE pretende alcançar; e IV - valores: os princípios que orientam as decisões e a conduta dos agentes públicos do FNDE. Art. 3º O Referencial Estratégico orientará: I - o Plano Estratégico Institucional do FNDE e os seus desdobramentos táticos e operacionais; II - as políticas internas e os demais instrumentos de planejamento e de gestão da Autarquia; e III - as ações de comunicação institucional e de desenvolvimento de pessoas. CAPÍTULO II DO REFERENCIAL ESTRATÉGICO Art. 4º O Propósito do FNDE é contribuir para que as políticas públicas educacionais alcancem os estudantes com equidade e qualidade, transformando recursos em condições efetivas de acesso, permanência e aprendizagem. Art. 5º A Missão do FNDE é viabilizar políticas educacionais com equidade, por meio de assistência técnica e financeira, atuação em regime de colaboração e monitoramento orientado por evidências. Art. 6º A Visão do FNDE é ser referência na estruturação integrada e equitativa de políticas educacionais em cooperação com os entes federados. Art. 7º São Valores do FNDE: I - equidade; II - compromisso; III - colaboração; IV - ética; e V - resultados. CAPÍTULO III DA GESTÃO E DA DIVULGAÇÃO Art. 8º Compete à Assessoria de Governança, Gestão Estratégica e Inovação - AGEST coordenar a gestão do Referencial Estratégico e propor a sua revisão. Parágrafo único. A revisão do Referencial Estratégico ocorrerá a cada ciclo de planejamento estratégico ou quando houver alteração relevante das competências do FNDE, mediante deliberação do Conselho Executivo do FNDE. Art. 9º O Referencial Estratégico será divulgado nos canais de comunicação institucional e constará, sempre que possível, dos materiais institucionais do FNDE. Parágrafo único. Compete à Assessoria de Comunicação Social - ASCOM, com o apoio da AGEST, promover a divulgação de que trata o caput. CAPÍTULO IV DAS DISPOSIÇÕES FINAIS Art. 10. Esta Portaria entra em vigor na data de sua publicação. FERNANDA MARA DE OLIVEIRA MACEDO CARNEIRO PACOBAHYBA",
+      "texto_truncated": false,
+      "assina": "",
+      "cargo": "",
+      "page": "17",
+      "edition": "244-B",
+      "url": "https://www.in.gov.br/web/dou/-/FNDE_1 PORTARIA NA 1128 DE 17 DE-12409462",
+      "url_pagina_pesquisa": "https://www.in.gov.br/leiturajornal?data=29-12-2026&secao=do1e",
+      "orgao_emissor_hits": [],
+      "strong_keywords": [
+        "planejamento_estrategico"
+      ],
+      "weak_keywords": [
+        "governanca_geral",
+        "inclusao_diversidade",
+        "inovacao_processos",
+        "orcamento_estrategia"
+      ],
+      "score": 9,
+      "xml_file": "601_20261229_24806496.xml"
+    },
+    {
       "id": "52878877",
       "section": "DO1",
       "pub_date": "29/12/2026",
@@ -1148,6 +1280,37 @@
       ],
       "score": 8,
       "xml_file": "515_20261229_24808667-1.xml"
+    },
+    {
+      "id": "52877120",
+      "section": "DO1E",
+      "pub_date": "29/12/2026",
+      "art_type": "Resolução",
+      "art_category": "Ministério da Educação/Fundo Nacional de Desenvolvimento da Educação/Conselho Deliberativo",
+      "identifica": "RESOLUÇÃO CD/FNDE Nº 23, DE 24 DE DEZEMBRO DE 2026",
+      "orgao": "",
+      "ementa": "Dispõe sobre o repasse de recursos financeiros, nos moldes operacionais e regulamentares do Programa Dinheiro Direto na Escola - PDDE, no âmbito do Programa Escolas Interculturais e de Fronteira - PEIF.",
+      "titulo": "",
+      "subtitulo": "",
+      "texto_resumo": "RESOLUÇÃO CD/FNDE Nº 23, DE 24 DE DEZEMBRO DE 2026 Dispõe sobre o repasse de recursos financeiros, nos moldes operacionais e regulamentares do Programa Dinheiro Direto na Escola - PDDE, no âmbito do Programa Escolas Interculturais e de Fronteira - PEIF. O PRESIDENTE DO CONSELHO DELIBERATIVO DO FUNDO NACIONAL DE DESENVOLVIMENTO DA EDUCAÇÃO, no uso das atribuições que lhe conferem o art. 7º da Lei nº 5.537, de 21 de novembro de 1968, o art. 6º, inciso I, do Anexo I ao Decreto nº 12.458, de 21 de maio de 2025, e os arts. 3º e 6º, inciso VI, do Anexo à Resolução CD/FNDE nº 31, de 30 de setembro de 2003, e tendo em vista o disposto na Lei nº 11.947, de 16 de junho de 2009, e na Portaria MEC nº 645, de 28 de julho de 2026, resolve, ad referendum: Art. 1º Fica disciplinado o repasse de recursos financeiros, nos moldes operacionais e regulamentares do Programa Dinheiro Direto na Escola - PDDE, no âmbito do Programa Escolas Interculturais e de Fronteira - PEIF, com a finalidade de promover a educação intercultural. § 1º Os recursos financeiros de que trata o caput serão repassados na categoria econômica de custeio. § 2º Os recursos financeiros de que trata o caput serão repassados às Unidades Executoras Próprias - UEx representativas das escolas selecionadas pelas Entidades Executoras - EEx dos estados e municípios da faixa de fronteira, cujos planos de atendimento tenham sido homologados pelo Ministério da Educação, para a realização de projetos interdisciplinares, intersetoriais e interseccionais, nos termos dos arts. 4º, inciso II, e 5º da Portaria MEC nº 645, de 28 de julho de 2026. § 3º Os recursos financeiros para escolas interculturais, em razão de matrículas a partir de 10% (dez por cento) de estudantes não brasileiros, no primeiro ciclo de adesão, serão destinados a unidades escolares localizadas em cidade gêmea com medidas de assistência emergencial, para o acolhimento de pessoas em situação de vulnerabilidade decorrente de fluxo migratório, provocado por crise humanitária, nos termos do art. 2º, § 1º, da Portaria MEC nº 645, de 28 de julho de 2026. Art. 2º A adesão ao PEIF será realizada pelas EEx, por meio do módulo Programa Escolas Interculturais e de Fronteira, na plataforma PDDE Interativo, compreendendo os seguintes procedimentos: I - assinatura do Termo de Adesão; II - seleção das escolas com base na lista disponibilizada pela Secretaria de Articulação Intersetorial e com os Sistemas de Ensino do Ministério da Educação; e III - designação de servidor da área pedagógica da Secretaria de Educação como responsável pelo acompanhamento do PEIF. Parágrafo único. No ato de seleção das escolas localizadas nas cidades gêmeas de que trata o inciso II co caput, a Secretaria de Educação priorizará os seguintes critérios cumulativos, nos termos do art. 7º, § 2º, da Portaria MEC nº 645, de 28 de julho de 2026: I - oferta de educação integral em tempo integral; e II - localização em contexto de vulnerabilidade social, aferida pelo Indicador de Nível Socioeconômico - Inse do Instituto Nacional de Estudos e Pesquisas Educacionais Anísio Teixeira - Inep. Art. 3º As escolas selecionadas pelas Secretarias de Educação deverão: I - preencher o Plano de Atendimento no módulo Programa Escolas Interculturais e de Fronteira, na plataforma PDDE Interativo; e II - indicar um professor coordenador para atuar como interlocutor e articulador do PEIF na escola. § 1º O Plano de Atendimento elaborado pela escola deverá observar o disposto no art. 5º da Portaria MEC nº 645, de 28 de julho de 2026, e conter informações sobre o planejamento da utilização dos recursos, nos termos do art. 4º da Resolução CD/FNDE nº 15, de 16 de setembro de 2021. § 2º As orientações para o atendimento e a execução do PEIF bem como outras instruções relativas à sua operacionalização serão divulgadas no Manual Operacional do PEIF, a ser disponibilizado no portal eletrônico do Ministério da Educação. Art. 4º O apoio financeiro às escolas participantes seguirá os procedimentos operacionais do PDDE. Parágrafo único. Para o recebimento do apoio financeiro de que trata o caput, as escolas deverão instituir suas UEx até a data de formalização da adesão da respectiva Secretaria de Educação e manter atualizado o cadastro da UEx no PDDE-Web, nos termos do art. 15 da Resolução CD/FNDE nº 15, de 16 de setembro de 2021. Art. 5º Os recursos de que trata o art. 4º deverão ser destinados à cobertura de despesas de custeio para a execução do Plano de Atendimento, e poderão ser empregados na aquisição de material de consumo e na contratação de serviços necessários ao desenvolvimento dos projetos. § 1º O valor destinado por escola será de R$ 25.000,00 (vinte e cinco mil reais), repassado em parcela única anual. § 2º As escolas participantes do PEIF deverão apresentar o quantitativo mínimo de cem matrículas para o recebimento de que trata o § 1º. Art. 6º Os recursos executados serão objeto de prestação de contas, nos termos da Resolução CD/FNDE nº 15, de 16 de setembro de 2021, da Resolução CD/FNDE nº 7, de 2 de maio de 2024, e da Resolução CD/FNDE nº 25, de 25 de outubro de 2024. § 1º As UEx deverão acessar o módulo de prestação de contas do Sistema Solução BB Gestão Ágil simultaneamente à execução dos recursos financeiros recebidos e comprovar as despesas efetivadas. § 2º A comprovação das despesas será realizada por meio da classificação dos lançamentos constantes do extrato bancário da conta corrente específica, de acordo com as categorias de despesa do Programa e do registro dos documentos de despesas. § 3º O Fundo Nacional de Desenvolvimento da Educação - FNDE publicará em seu portal eletrônico as informações acerca das formas de categorização das despesas. § 4º As EEx deverão analisar e julgar as prestações de contas relativas à execução dos recursos do PDDE recebidas das UEx e registrar os respectivos dados no Sistema de Gestão de Prestação de Contas - SiGPC. Art. 7º A transferência financeira de que trata esta Resolução ocorrerá mediante depósito ",
+      "texto_truncated": true,
+      "assina": "",
+      "cargo": "",
+      "page": "17",
+      "edition": "244-B",
+      "url": "https://www.in.gov.br/web/dou/-/FNDE_1 RESOLUCAO CD-FNDE NA 23 D-12408729",
+      "url_pagina_pesquisa": "https://www.in.gov.br/leiturajornal?data=29-12-2026&secao=do1e",
+      "orgao_emissor_hits": [],
+      "strong_keywords": [
+        "transparencia_integridade"
+      ],
+      "weak_keywords": [
+        "governanca_geral",
+        "orcamento_estrategia",
+        "riscos_projetos"
+      ],
+      "score": 8,
+      "xml_file": "601_20261229_24805478.xml"
     },
     {
       "id": "52872309",
@@ -1270,6 +1433,36 @@
       "xml_file": "515_20261229_24807717.xml"
     },
     {
+      "id": "52878335",
+      "section": "DO1E",
+      "pub_date": "29/12/2026",
+      "art_type": "Resolução",
+      "art_category": "Ministério dos Direitos Humanos e da Cidadania/Secretaria Nacional dos Direitos da Criança e do Adolescente/Coordenação-Geral do Conselho Nacional dos Direitos da Criança e do Adolescente",
+      "identifica": "RESOLUÇÃO Nº 303, DE 22 DE DEZEMBRO DE 2026",
+      "orgao": "",
+      "ementa": "Aprova e institui o Plano Nacional de não Institucionalização e Desinstitucionalização de Crianças e Adolescentes em Comunidades Terapêuticas e Instituições Congêneres e estabelece diretrizes para sua implementação.",
+      "titulo": "",
+      "subtitulo": "",
+      "texto_resumo": "RESOLUÇÃO Nº 303, DE 22 DE DEZEMBRO DE 2026 Aprova e institui o Plano Nacional de não Institucionalização e Desinstitucionalização de Crianças e Adolescentes em Comunidades Terapêuticas e Instituições Congêneres e estabelece diretrizes para sua implementação. O CONSELHO NACIONAL DOS DIREITOS DA CRIANÇA E DO ADOLESCENTE - CONANDA, órgão colegiado de caráter deliberativo, elaborador de normas gerais da política nacional de atendimento dos direitos da criança e do adolescente, conforme estabelece o Estatuto da Criança e do Adolescente (Lei nº 8.069, de 13 de julho de 1990), no exercício das atribuições previstas na Lei nº 8.242, de 12 de outubro de 1991, no Decreto nº 11.473, de 6 de abril de 2023, e na Resolução nº 217, de 26 de dezembro de 2018, do CONANDA, que aprova o seu Regimento Interno, resolve: Art. 1º Fica aprovado e instituído o Plano Nacional de Não Institucionalização e Desinstitucionalização de Crianças e Adolescentes em Comunidades Terapêuticas e Instituições Congêneres, na forma do Anexo Único desta Resolução. Art. 2º O Plano Nacional tem por objetivo estabelecer diretrizes e orientações nacionais para subsidiar e fortalecer os processos de não institucionalização e de desinstitucionalização de crianças e adolescentes e acolhidos em Comunidades Terapêuticas e instituições congêneres, assegurando a proteção integral, o direito à saúde, à convivência familiar e comunitária e o acesso à proteção social, mediante articulação intersetorial e interfederativa, corresponsabilização dos entes federativos e a atuação articulada dos órgãos integrantes do Sistema de Garantia dos Direitos da Criança e do Adolescente (SGDCA). Art. 3º São metas estratégicas do Plano Nacional: I - Meta 1: Diagnóstico, prevenção de não institucionalização e desinstitucionalização; II - Meta 2: Fortalecimento e expansão da rede de proteção e cuidado; e III - Meta 3: Governança, acompanhamento e avaliação. Art. 4º A implementação do Plano Nacional deverá ocorrer mediante articulação intersetorial e interfederativa e corresponsabilização da União, dos Estados, do Distrito Federal e dos Municípios, em articulação com os órgãos e instituições integrantes do Sistema de Garantia dos Direitos da Criança e do Adolescente, incluindo os órgãos do Sistema de Justiça, respeitadas suas respectivas competências e atribuições legais. Art. 5º O Conanda no âmbito de suas competências, acompanhará e monitorará a implementação do Plano Nacional, em articulação com os órgãos e instituições responsáveis pela execução das ações nele previstas. Art. 6ª Esta Resolução entra em vigor na data da sua publicação. DEILA MARTINS DO NASCIMENTO CAVALCANTI Presidente do Conselho",
+      "texto_truncated": false,
+      "assina": "",
+      "cargo": "",
+      "page": "16",
+      "edition": "244-B",
+      "url": "https://www.in.gov.br/web/dou/-/RESOLUCAO 303-2026-12409449",
+      "url_pagina_pesquisa": "https://www.in.gov.br/leiturajornal?data=29-12-2026&secao=do1e",
+      "orgao_emissor_hits": [],
+      "strong_keywords": [
+        "metas_nacionais"
+      ],
+      "weak_keywords": [
+        "governanca_geral",
+        "orcamento_estrategia"
+      ],
+      "score": 7,
+      "xml_file": "601_20261229_24806443.xml"
+    },
+    {
       "id": "52890761",
       "section": "DO1",
       "pub_date": "29/12/2026",
@@ -1326,6 +1519,64 @@
       ],
       "score": 6,
       "xml_file": "515_20261229_24805957.xml"
+    },
+    {
+      "id": "52877336",
+      "section": "DO1E",
+      "pub_date": "29/12/2026",
+      "art_type": "Portaria",
+      "art_category": "Ministério da Educação/Fundo Nacional de Desenvolvimento da Educação",
+      "identifica": "PORTARIA Nº 1.152, DE 24 DE DEZEMBRO DE 2026",
+      "orgao": "",
+      "ementa": "Dispõe sobre a autorização para utilização de recursos próprios pelos entes federativos nas ações do Plano de Ações Articuladas - PAR e do Programa de Aceleração do Crescimento - PAC, no período de 1º de janeiro a 31 de março de 2027.",
+      "titulo": "",
+      "subtitulo": "",
+      "texto_resumo": "PORTARIA Nº 1.152, DE 24 DE DEZEMBRO DE 2026 Dispõe sobre a autorização para utilização de recursos próprios pelos entes federativos nas ações do Plano de Ações Articuladas - PAR e do Programa de Aceleração do Crescimento - PAC, no período de 1º de janeiro a 31 de março de 2027. A PRESIDENTE DO FUNDO NACIONAL DE DESENVOLVIMENTO DA EDUCAÇÃO - FNDE, no uso das suas atribuições legais que lhe confere o art. 22, II, do Decreto nº 12.458, de 21 de maio de 2025, resolve: Art. 1º Fica autorizada, no período de 1º de janeiro a 31 de março de 2027, a utilização de recursos próprios pelos Estados, Distrito Federal e Municípios na execução de despesas relacionadas às ações do PAR e do PAC, dispensada a solicitação formal ao FNDE. Parágrafo único. A autorização prevista no caput aplica-se ao caso de atraso na liberação de recursos financeiros por parte do FNDE. Art. 2º Os recursos próprios poderão ser utilizados na execução de ações, etapas ou itens previstos nos instrumentos pactuados com o FNDE, desde que observadas as seguintes condições: I - a existência de ações com desembolso pendente de pagamento pelo FNDE, em razão de atraso ou indisponibilidade orçamentária momentânea; II - a observância das especificações técnicas e das condições de execução estabelecidas nos respectivos termos de compromisso ou convênios; III - a conformidade com os normativos vigentes e as diretrizes dos programas de apoio financeiro; e IV - a comprovação da execução mediante documentação hábil. Art. 3º Os valores utilizados com recursos próprios pelos entes federativos, nas condições previstas nesta Portaria, serão posteriormente ressarcidos pelo FNDE. Parágrafo único. O ressarcimento dependerá da disponibilidade orçamentária e financeira, bem como da apresentação de documentação comprobatória das despesas executadas, por meio dos sistemas informatizados de acompanhamento das respectivas ações, vedada a inclusão de juros, correção monetária, atualização de valores ou quaisquer outros acréscimos financeiros sobre o montante a ser restituído pelo FNDE. Art. 4º A utilização dos recursos próprios não exime os entes federativos do cumprimento das normas de execução, acompanhamento e prestação de contas previstas para as ações do PAR e do PAC. Art. 5º A autorização prevista nesta Portaria não implica aumento de valores pactuados, nem reconhecimento automático de obrigações financeiras por parte do FNDE. Art. 6º Esta Portaria entra em vigor na data de sua publicação. FERNANDA MARA DE OLIVEIRA MACEDO CARNEIRO PACOBAHYBA",
+      "texto_truncated": false,
+      "assina": "",
+      "cargo": "",
+      "page": "17",
+      "edition": "244-B",
+      "url": "https://www.in.gov.br/web/dou/-/FNDE_1 PORTARIA NA 1152 DE 24 DE-12408899",
+      "url_pagina_pesquisa": "https://www.in.gov.br/leiturajornal?data=29-12-2026&secao=do1e",
+      "orgao_emissor_hits": [],
+      "strong_keywords": [
+        "transparencia_integridade"
+      ],
+      "weak_keywords": [
+        "inclusao_diversidade"
+      ],
+      "score": 6,
+      "xml_file": "601_20261229_24805677.xml"
+    },
+    {
+      "id": "52883165",
+      "section": "DO1E",
+      "pub_date": "29/12/2026",
+      "art_type": "Portaria Interministerial",
+      "art_category": "Ministério dos Transportes/Gabinete do Ministro",
+      "identifica": "Portaria INTERMINISTERIAL Nº 5, DE 23 DE DEZEMBRO DE 2026",
+      "orgao": "",
+      "ementa": "Altera a Portaria Interministerial nº 3, de 3 de fevereiro de 2026, que disciplina os procedimentos para concessão e a administração do benefício do Passe Livre às pessoas com deficiência, comprovadamente carentes, no sistema de transporte coletivo interestadual de passageiros, de que trata a Lei nº 8.899, de 29 de junho de 1994.",
+      "titulo": "",
+      "subtitulo": "",
+      "texto_resumo": "Portaria INTERMINISTERIAL Nº 5, DE 23 DE DEZEMBRO DE 2026 Altera a Portaria Interministerial nº 3, de 3 de fevereiro de 2026, que disciplina os procedimentos para concessão e a administração do benefício do Passe Livre às pessoas com deficiência, comprovadamente carentes, no sistema de transporte coletivo interestadual de passageiros, de que trata a Lei nº 8.899, de 29 de junho de 1994. OS MINISTROS DE ESTADO DOS TRANSPORTES E DE PORTOS E AEROPORTOS, no uso das atribuições que lhes conferem o art. 87, parágrafo único, inciso II da Constituição, considerando o disposto na Convenção Internacional sobre os Direitos das Pessoas com Deficiência, promulgada pelo Decreto nº 6.949, de 25 de agosto de 2009; na Lei nº 13.146, de 6 de julho de 2015; na Lei nº 7.853, de 24 de outubro de 1989, regulamentada pelo Decreto nº 3.298, de 20 de dezembro de 1999; e na Lei nº 8.899, de 29 de junho de 1994, regulamentada pelo Decreto nº 3.691, de 19 de dezembro de 2000 e no Decreto nº 5.296 de 2 de dezembro de 2004, resolvem: Art. 1º A Portaria Interministerial nº 3, de 3 de fevereiro de 2026, passa a vigorar com a seguinte redação: \"Art. 31. A Agência Nacional de Transportes Terrestres - ANTT poderá, em caráter excepcional e transitório, manter disponível na plataforma Passe Livre a funcionalidade que permita a comprovação da condição de pessoa com deficiência mediante atestado médico inserido no sistema, operacionalizado por profissional médico regularmente inscrito no Conselho Federal de Medicina - CFM, mediante autenticação na plataforma GOV.BR, até 31 de dezembro de 2028.\" (NR) Art. 2º Esta Portaria entra em vigor na data de sua publicação. GEORGE SANTORO Ministro de Estado dos Transportes TOMÉ BARROS MONTEIRO DA FRANCA Ministro de Estado de Portos e Aeroportos",
+      "texto_truncated": false,
+      "assina": "",
+      "cargo": "",
+      "page": "25",
+      "edition": "244-B",
+      "url": "https://www.in.gov.br/web/dou/-/PORTARIA INTERMINISTERIAL NA 5 D-12411129",
+      "url_pagina_pesquisa": "https://www.in.gov.br/leiturajornal?data=29-12-2026&secao=do1e",
+      "orgao_emissor_hits": [],
+      "strong_keywords": [
+        "acessibilidade_inclusao"
+      ],
+      "weak_keywords": [
+        "inclusao_diversidade"
+      ],
+      "score": 6,
+      "xml_file": "601_20261229_24808421.xml"
     },
     {
       "id": "52878898",
