@@ -1,0 +1,79 @@
+{
+  "run_utc": "2026-12-31T20:31:49Z",
+  "lookback_days": 4,
+  "desde": "2026-12-27",
+  "ate": "2026-12-31",
+  "fontes": {
+    "djen_csjt": {
+      "status": "error",
+      "endpoint": "https://comunicaapi.pje.jus.br/api/v1/comunicacao",
+      "itens_vistos": 0,
+      "fora_da_janela": 0,
+      "selecionados": 0,
+      "probe": [
+        {
+          "url": "https://comunicaapi.pje.jus.br/api/v1/comunicacao?siglaTribunal=CSJT&dataDisponibilizacaoInicio=2026-12-27&dataDisponibilizacaoFim=2026-12-31&pagina=1&itensPorPagina=100",
+          "http": 403,
+          "content_type": "text/html",
+          "bytes": 986,
+          "inicio": "<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.01 Transitional//EN\" \"http://www.w3.org/TR/html4/loose.dtd\"> <HTML><HEAD><META HTTP-EQUIV=\"Content-Type\" CONTENT=\"text/html; charset=iso-8859-1\"> <TITLE>ERROR"
+        }
+      ]
+    },
+    "dje_cnj": {
+      "status": "ok",
+      "endpoint": "https://www.cnj.jus.br/dje/djeletronico?visaoId=tjdf.djeletronico.comum.internet.apresentacao.VisaoDiarioEletronicoInternetPorData",
+      "itens_vistos": 1,
+      "fora_da_janela": 0,
+      "selecionados": 1,
+      "probe": [
+        {
+          "url": "https://www.cnj.jus.br/dje/djeletronico?visaoId=tjdf.djeletronico.comum.internet.apresentacao.VisaoDiarioEletronicoInternetPorData",
+          "http": 200,
+          "content_type": "text/html;charset=ISO-8859-1",
+          "bytes": 13090,
+          "inicio": "                   <!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Transitional//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd\">   <html lang=\"pt\"> <head> \t<title>CNJ - Conselho Nacional d"
+        },
+        {
+          "edicao": {
+            "ano": "2026",
+            "numero": "308",
+            "data": "2026-12-31",
+            "pdf": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ308_2026-ASSINADO.PDF&statusDoDiario=ASSINADO"
+          }
+        },
+        {
+          "pdf_http": 200,
+          "bytes": 427706
+        },
+        {
+          "chars_texto": 22138,
+          "blocos_tematicos": 1
+        }
+      ],
+      "edicao": "308/2026",
+      "data_edicao": "2026-12-31"
+    }
+  },
+  "articles": [
+    {
+      "origem": "dje_cnj",
+      "fonte": "DJE_CNJ",
+      "id": "DJ308_2026#1",
+      "data": "2026-12-31",
+      "tipo": "Diário da Justiça Eletrônico do CNJ",
+      "classe": "",
+      "orgao": "CNJ",
+      "numero_processo": "",
+      "titulo": "DJe CNJ nº 308/2026",
+      "resumo": "N. 0010702-24.2026.2.00.0000 - PROCEDIMENTO DE CONTROLE ADMINISTRATIVO - A: ANTONIO ALCESTE CALLIL DE CASTRO. Adv(s).: SP407391 - PAULO SERGIO ABUJAMRA FILHO. A: CAROLINE MARTINS DE QUADROS OLIVEIRA. Adv(s).: SP407391 - PAULO SERGIO ABUJAMRA FILHO. R: TRIBUNAL DE JUSTIÇA DO ESTADO DO ACRE - TJAC. Adv(s).: Nao Consta Advogado. Poder Judiciário Conselho Nacional de Justiça Gabinete do Conselheiro Ulisses Rabaneda Autos PCA 0010702-24.2026.2.00.0000 Requerentes Antônio Alceste Calil de Castro e Outra Requerido Tribunal de Justiça do Estado do Acre - TJAC DECISÃO Trata-se de Procedimento de Controle Administrativo (PCA), com pedido de medida liminar, formulado por ANTÔNIO ALCESTE CALLIL DE CASTRO e CAROLINE MARTINS DE QUADROS OLIVEIRA, em face do TRIBUNAL DE JUSTIÇA DO ESTADO DO ACRE (TJAC), no qual questionam os efeitos eliminatórios atribuídos à ausência dos candidatos na sessão pública de reescolha de serventias extrajudiciais, realizada em 9/10/2026, no âmbito do concurso público regido pelo Edital nº 01/2023. Narram os requerentes que o TJAC instaurou, em 15/6/2023, concurso público de provas e títulos para a outorga de delegações de notas e de registro do Estado do Acre, tendo ambos sido aprovados pelo critério de provimento geral, nas 8ª e 10ª colocações, respectivamente. A primeira audiência pública de escolha foi realizada em 20/12/2024, ocasião em que se iniciou o procedimento de outorga das serventias disponíveis. Afirmam que, após aproximadamente um ano e nove meses, ",
+      "texto_truncated": true,
+      "url": "https://www.cnj.jus.br/dje/jsp/dje/DownloadDeDiario.jsp?dj=DJ308_2026-ASSINADO.PDF&statusDoDiario=ASSINADO",
+      "temas": [
+        "tema_servidor_remuneracao"
+      ],
+      "aviso": "tese não extraída: carece de leitura humana do texto integral"
+    }
+  ],
+  "total_matched": 1
+}
